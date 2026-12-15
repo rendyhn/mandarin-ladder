@@ -1,0 +1,29 @@
+{
+  "name": "Mandarin Ladder",
+  "short_name": "Mandarin Ladder",
+  "description": "Belajar bahasa Mandarin dari nol sampai mahir: pinyin, nada, hanzi, pelajaran bertahap, kartu hafalan, latihan berbicara, dan persiapan YCT 1–4, YCT Speaking, HSK 1–6 serta HSK 3.0 (1–9).",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3F5F8",
+  "theme_color": "#2340B8",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

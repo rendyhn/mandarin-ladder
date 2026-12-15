@@ -1,0 +1,48 @@
+# Mandarin Ladder
+
+Belajar bahasa Mandarin **dari nol sampai mahir**, langkah demi langkah, dalam bahasa Indonesia.
+Satu halaman web statis (bisa dipasang sebagai aplikasi / PWA, dan tetap jalan offline setelah dibuka sekali).
+
+## Isi
+
+| Tahap | Isi | Setara ujian |
+|---|---|---|
+| 0 · Fondasi | Apa itu Mandarin, empat nada, inisial & final pinyin, perubahan nada, goresan & radikal hanzi, angka, cara belajar | – |
+| 1 · Pemula | 12 pelajaran: salam, nama, keluarga, makan, waktu, belanja, tempat, sekolah, kerja, transportasi, hobi, cuaca | YCT 1–2, HSK 1, HSK 3.0 · 1 (sebagian) |
+| 2 · Pemula lanjut | 12 pelajaran: rutinitas, arah, perjalanan, restoran, warna & pakaian, olahraga, 正在, 给, 比, 过/着, 因为/虽然 | YCT 3, HSK 2, HSK 3.0 · 1, YCT Speaking Dasar |
+| 3 · Dasar mandiri | 15 pelajaran: penampilan, rumah & 把, kota & arah, belanja, kesehatan, sekolah, kantor, musim, perjalanan & 是…的, perasaan, bercerita, acara, kata penghubung, 被 & 地 | YCT 4, HSK 3, HSK 3.0 · 2, YCT Speaking Menengah |
+| 4–7 · Panduan level | Strategi, rencana belajar, tata bahasa kunci dengan contoh, kosakata inti pilihan, latihan | HSK 4, 5, 6 dan HSK 3.0 · 7–9 |
+
+Setiap pelajaran berisi: tujuan, kosakata (hanzi, pinyin berwarna nada, arti, level YCT/HSK), tata bahasa dengan contoh, dialog, catatan budaya, dan latihan otomatis (arti, dengar, pinyin, gambar, menyusun kalimat, isian).
+
+Fitur lain:
+
+- **Ujian**: panduan format, jumlah kata, tips dan **simulasi bertimer** untuk YCT 1–4, YCT Speaking Dasar & Menengah, HSK 1–6 (2.0) dan HSK 3.0 level 1–6 serta 7–9.
+- **Kartu hafalan** dengan pengulangan berjarak (kotak Leitner: 1, 3, 7, 16, 40 hari).
+- **Kamus** semua kata, bisa dicari dengan hanzi, pinyin tanpa nada, atau arti.
+- **Latihan berbicara**: dengar & ulangi, dengar & jawab, ceritakan gambar, jawab pertanyaan; rekam suaramu dan (di Chrome/Edge) dicocokkan otomatis.
+- **Suara** memakai mesin suara Mandarin di perangkat (Web Speech API); **urutan goresan** memakai [Hanzi Writer](https://hanziwriter.org/).
+- Mode malam, progres tersimpan di browser, cadangan/pulihkan progres.
+
+Seluruh kosakata HSK 1–3 (600 kata) diajarkan di Tahap 1–3; `python build.py --check` memeriksa daftar ini, pinyin setiap kata dan kalimat (jumlah suku kata = jumlah hanzi), serta kata yang terduplikasi.
+
+## Menjalankan
+
+```bash
+python build.py            # periksa data dan tulis index.html + sw.js
+python build.py --check    # hanya pemeriksaan data
+python -m http.server 8000 # buka http://localhost:8000
+```
+
+Sumber ada di `src/` (`core.js`, `widgets.js`, `app.js`, `style.css`) dan `src/data/` (isi pelajaran, panduan ujian, latihan bicara). `build.py` menggabungkan semuanya menjadi satu `index.html`.
+
+## Catatan
+
+- Level YCT setiap kata diturunkan dari kesetaraan YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3) dengan penyesuaian untuk kata anak-anak; daftar resmi YCT bisa sedikit berbeda.
+- Kosakata Tahap 4–7 adalah pilihan kata inti, bukan daftar resmi lengkap.
+- Format HSK 3.0 dirangkum dari silabus 2025 dan sumber publik (lihat halaman tiap ujian). Selalu cek situs resmi [chinesetest.cn](https://www.chinesetest.cn/) sebelum mendaftar.
+- Konten disusun dengan bantuan AI dan belum ditinjau penuh oleh guru; laporkan kesalahan lewat issue.
+
+## Lisensi
+
+Kode: MIT (lihat `LICENSE`). Konten pelajaran: CC BY-NC 4.0 (lihat `LICENSE-CONTENT`).
