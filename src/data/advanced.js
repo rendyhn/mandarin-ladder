@@ -61,71 +61,47 @@ ${BOX('tip', 'Bahan belajar', '<p>Buku resmi <i>HSK Standard Course</i> (标准�
 按照|ànzhào|menurut, sesuai|4
 包括|bāokuò|termasuk, mencakup|5
 保护|bǎohù|melindungi|4
-报名|bào míng|mendaftar|4
-毕业|bì yè|lulus|4|🎓
 表示|biǎoshì|menyatakan, menunjukkan|4
 表演|biǎoyǎn|pertunjukan; tampil|4|🎭
 不过|búguò|tetapi, hanya saja|4
-参观|cānguān|mengunjungi (tempat)|4
-成功|chénggōng|berhasil; sukses|4
-出发|chūfā|berangkat|4
 打扰|dǎrǎo|mengganggu|4
-大概|dàgài|kira-kira, mungkin|4
 戴|dài|memakai (aksesori: topi, kacamata)|4
-当时|dāngshí|saat itu|4
-到处|dàochù|di mana-mana|4
 到底|dàodǐ|sebenarnya; akhirnya|4
 地球|dìqiú|bumi|4|🌍
 调查|diàochá|survei, menyelidiki|4
 丢|diū|hilang; membuang|4
-堵车|dǔ chē|macet|4|🚗
-对面|duìmiàn|seberang, di depan|4
 而|ér|sedangkan; dan|4
 发生|fāshēng|terjadi|4
 发展|fāzhǎn|berkembang; perkembangan|4|📈
 法律|fǎlǜ|hukum|4|⚖️
-翻译|fānyì|menerjemahkan; penerjemah|4
 烦恼|fánnǎo|risau; kerisauan|4
 反对|fǎnduì|menentang|4
-方法|fāngfǎ|metode, cara|4
 方面|fāngmiàn|aspek, segi|4
 放弃|fàngqì|menyerah, melepaskan|4
 放松|fàngsōng|santai, rileks|4|🧘
 丰富|fēngfù|kaya, berlimpah|4
-复杂|fùzá|rumit|4
 改变|gǎibiàn|mengubah|4
 敢|gǎn|berani|4
 感觉|gǎnjué|merasa; perasaan|4
 感谢|gǎnxiè|berterima kasih|4
 各|gè|masing-masing, setiap|4
 够|gòu|cukup|4
-估计|gūjì|memperkirakan|4
-鼓励|gǔlì|mendorong, menyemangati|4
 故意|gùyì|sengaja|4
 关键|guānjiàn|kunci, penting|4|🔑
-广告|guǎnggào|iklan|4
 规定|guīdìng|peraturan; menetapkan|4
-国际|guójì|internasional|4
 过程|guòchéng|proses|4
 好处|hǎochu|manfaat, keuntungan|4
-互联网|hùliánwǎng|internet|4
 活动|huódòng|kegiatan|4
-获得|huòdé|memperoleh|4
 积极|jījí|aktif, positif|4
-基础|jīchǔ|dasar, fondasi|4
 激动|jīdòng|bersemangat, terharu|4
 既然|jìrán|karena sudah|4
 技术|jìshù|teknologi, teknik|4
 继续|jìxù|melanjutkan|4
 建议|jiànyì|saran; menyarankan|4
-将来|jiānglái|masa depan|4
 交流|jiāoliú|bertukar, berkomunikasi|4
-交通|jiāotōng|lalu lintas, transportasi|4|🚦
-教育|jiàoyù|pendidikan|4
 接受|jiēshòu|menerima|4
 节约|jiéyuē|menghemat|4
 结果|jiéguǒ|hasil; akhirnya|4
-解释|jiěshì|menjelaskan|4
 紧张|jǐnzhāng|gugup, tegang|4
 经济|jīngjì|ekonomi|4
 经历|jīnglì|pengalaman (hidup); mengalami|4
@@ -134,52 +110,31 @@ ${BOX('tip', 'Bahan belajar', '<p>Buku resmi <i>HSK Standard Course</i> (标准�
 考虑|kǎolǜ|mempertimbangkan|4
 可惜|kěxī|sayang sekali|4
 肯定|kěndìng|pasti; menegaskan|4
-恐怕|kǒngpà|jangan-jangan, sepertinya|4
 困难|kùnnan|kesulitan|4
 理想|lǐxiǎng|cita-cita; ideal|4
-流利|liúlì|lancar, fasih|4
 麻烦|máfan|merepotkan; repot|4
-目的|mùdì|tujuan|4|🎯
 难道|nándào|masa (pertanyaan retoris)|4
 排队|pái duì|antre|4
-批评|pīpíng|mengkritik|4
 其中|qízhōng|di antaranya|4
-签证|qiānzhèng|visa|4
 情况|qíngkuàng|keadaan, situasi|4
 区别|qūbié|perbedaan|4
 确实|quèshí|memang benar|4
 热闹|rènao|ramai|4|🎊
-仍然|réngrán|tetap, masih|4
 社会|shèhuì|masyarakat|4
-申请|shēnqǐng|melamar, mengajukan|4
 甚至|shènzhì|bahkan|4
-失败|shībài|gagal|4
 适应|shìyìng|beradaptasi|4
-随便|suíbiàn|terserah, sembarangan|4
 随着|suízhe|seiring dengan|4
-通过|tōngguò|melalui; lulus|4
 完全|wánquán|sepenuhnya|4
-往往|wǎngwǎng|sering kali (cenderung)|4
-危险|wēixiǎn|berbahaya|4|⚠️
 文章|wénzhāng|artikel, tulisan|4
 吸引|xīyǐn|menarik (perhatian)|4
-详细|xiángxì|terperinci|4
-消息|xiāoxi|kabar, berita|4
 效果|xiàoguǒ|efek, hasil|4
-研究|yánjiū|meneliti; penelitian|4|🔬
-也许|yěxǔ|mungkin|4
 因此|yīncǐ|oleh karena itu|4
 勇敢|yǒnggǎn|berani|4|🦁
 由于|yóuyú|karena, disebabkan|4
-于是|yúshì|maka, lalu|4
-原来|yuánlái|ternyata; semula|4
 原因|yuányīn|alasan, sebab|4
 增加|zēngjiā|menambah|4
-正确|zhèngquè|benar, tepat|4
 支持|zhīchí|mendukung|4
-只要|zhǐyào|asalkan|4
-主意|zhǔyi|ide|4|💡
-左右|zuǒyòu|kira-kira, sekitar|4`
+主意|zhǔyi|ide|4|💡`
 });
 
 stage({

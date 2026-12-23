@@ -11,7 +11,7 @@ Satu halaman web statis (bisa dipasang sebagai aplikasi / PWA, dan tetap jalan o
 | 1 · Pemula | 12 pelajaran: salam, nama, keluarga, makan, waktu, belanja, tempat, sekolah, kerja, transportasi, hobi, cuaca | YCT 1–2, HSK 1, HSK 3.0 · 1 (sebagian) |
 | 2 · Pemula lanjut | 12 pelajaran: rutinitas, arah, perjalanan, restoran, warna & pakaian, olahraga, 正在, 给, 比, 过/着, 因为/虽然 | YCT 3, HSK 2, HSK 3.0 · 1, YCT Speaking Dasar |
 | 3 · Dasar mandiri | 15 pelajaran: penampilan, rumah & 把, kota & arah, belanja, kesehatan, sekolah, kantor, musim, perjalanan & 是…的, perasaan, bercerita, acara, kata penghubung, 被 & 地 | YCT 4, HSK 3, HSK 3.0 · 2, YCT Speaking Menengah |
-| 4 · Menengah | 8 pelajaran (200 kata, bagian pertama dari tiga): sifat orang, persahabatan, keluarga, melamar kerja, kantor, belanja, restoran, kesehatan; setiap pelajaran punya bacaan pendek dengan pertanyaan. Ditambah panduan level | HSK 4, HSK 3.0 · 3–4 |
+| 4 · Menengah | 16 pelajaran (401 kata, dua dari tiga bagian): sifat orang, persahabatan, keluarga, melamar kerja, kantor, belanja, restoran, kesehatan, lalu lintas, perjalanan, rumah sewa, internet, belajar bahasa, kuliah, kenangan, alam; setiap pelajaran punya bacaan pendek dengan pertanyaan. Ditambah panduan level | HSK 4, HSK 3.0 · 3–4 |
 | 5–7 · Panduan level | Strategi, rencana belajar, tata bahasa kunci dengan contoh, kosakata inti pilihan, latihan | HSK 5, 6 dan HSK 3.0 · 7–9 |
 
 Setiap pelajaran berisi: tujuan, kosakata (hanzi, pinyin berwarna nada, arti, level YCT/HSK), tata bahasa dengan contoh, dialog, catatan budaya, dan latihan otomatis (arti, dengar, pinyin, gambar, menyusun kalimat, isian).

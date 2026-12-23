@@ -277,7 +277,7 @@ A|好，请填一下这张表格。我们下个星期通知你。|Hǎo, qǐng ti
       qs: [
         ['应聘的人首先要会什么？', '说汉语和英语', '用电脑', '开车', '做午饭', 'Teks: 首先要会说汉语和英语，其次要会用电脑.'],
         ['公司给大家提供什么？', '午饭', '早饭', '房子', '电脑', 'Teks: 我们提供午饭.'],
-        ['合格的人怎么知道结果？', '公司会打电话', '公司会发传真', '要自己去公司问', '要在电脑上看', 'Teks: 我们会打电话通知.']
+        ['公司怎么通知条件合格的人？', '打电话', '发传真', '发电子邮件', '在公司见面', 'Teks: 我们会打电话通知.']
       ] },
     note: `<p><b>工资, 奖金, 收入:</b> 工资 = gaji tetap, 奖金 = bonus, <b>收入</b> = seluruh pendapatan. Mengisi formulir memakai kata kerja <b>填</b> (tián): 填表格.</p>
 <p><b>Tips HSK 4:</b> soal menyimak sering bertanya 他们可能在做什么？ Kata seperti 应聘, 专业, 经验 langsung menunjukkan wawancara kerja. <b>传真</b> kini jarang dipakai sehari-hari, tetapi masih muncul di soal ujian.</p>`
