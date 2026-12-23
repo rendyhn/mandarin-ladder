@@ -1,5 +1,5 @@
 /* Tahap 4–5: how to study the level, key grammar with examples, and a core word list (a selection, not the full official list).
-   Tahap 4 also has lessons (data/stage4.js); they teach all of its words, so it has no core list. */
+   Tahap 4 also has lessons (data/stage4.js); they teach all of its words, so it has no core list. The lessons of Tahap 5 (data/stage5.js) are still being added: its core list holds words that no lesson teaches yet. */
 stage({
   id: 's4', no: 4, guide: true, lessons: S4, name: 'Menengah', zh: '中级', lv: 'var(--lv4)',
   targets: ['HSK 4', 'HSK 3.0 · 3–4'],
@@ -60,7 +60,7 @@ ${BOX('tip', 'Bahan belajar', '<p>Buku resmi <i>HSK Standard Course</i> (标准�
 });
 
 stage({
-  id: 's5', no: 5, guide: true, name: 'Menengah atas', zh: '中高级', lv: 'var(--lv5)',
+  id: 's5', no: 5, guide: true, lessons: S5, soon: 'Baru 10 dari 50 pelajaran Tahap 5 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Menengah atas', zh: '中高级', lv: 'var(--lv5)',
   targets: ['HSK 5', 'HSK 3.0 · 4–5'],
   blurb: 'Dari ±1.200 ke ±2.500 kata. Membaca artikel dan koran, menonton film tanpa subtitel Indonesia, menulis paragraf 80 karakter, presentasi dan rapat.',
   html: () => `
@@ -79,7 +79,7 @@ ${BOX('key', 'Target kemampuan', `<ul>
 <p>Struktur sederhana yang aman: <b>waktu/tempat → kejadian → perasaan/pelajaran</b>. Contoh dengan kata wajib 毕业、紧张、准备、终于、成功:</p>
 ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备了很久。第一次面试的时候，我特别紧张，回答得不太好。但是我没有放弃，继续努力练习。最后，我终于成功了，进入了一家国际公司。这次经历让我明白：只要坚持，就一定会有收获。|Qùnián wǒ dàxué bì yè le. Wèile zhǎodào yí fèn hǎo gōngzuò, wǒ rènzhēn zhǔnbèi le hěn jiǔ. Dì-yī cì miànshì de shíhou, wǒ tèbié jǐnzhāng, huídá de bú tài hǎo. Dànshì wǒ méiyǒu fàngqì, jìxù nǔlì liànxí. Zuìhòu, wǒ zhōngyú chénggōng le, jìnrù le yì jiā guójì gōngsī. Zhè cì jīnglì ràng wǒ míngbai: zhǐyào jiānchí, jiù yídìng huì yǒu shōuhuò.|Tahun lalu saya lulus kuliah. Untuk mendapat pekerjaan yang baik, saya lama bersiap. Saat wawancara pertama saya sangat gugup dan menjawab kurang baik. Tetapi saya tidak menyerah dan terus berlatih. Akhirnya saya berhasil masuk perusahaan internasional. Pengalaman ini mengajarkan: asal tekun, pasti ada hasilnya.`)}
 <h3>Rencana 9–12 bulan</h3>
-<ol><li>±8–10 kata baru per hari (≈ 1.300 kata dalam 5 bulan), selalu dengan kolokasi.</li>
+<ol><li>±8–10 kata baru per hari (≈ 1.300 kata dalam 5 bulan), selalu dengan kolokasi. Mulai dari tab <i>Pelajaran</i>, 2–3 pelajaran per minggu.</li>
 <li>Satu artikel pendek per hari (berita, blog, cerita). Catat 5 kata dan 1 pola kalimat.</li>
 <li>Satu karangan 80 karakter per minggu; bandingkan dengan contoh di atas dan perbaiki.</li>
 <li>Bulan terakhir: simulasi lengkap 125 menit setiap minggu.</li></ol>
@@ -115,7 +115,6 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 本领|běnlǐng|keahlian|5
 比例|bǐlì|proporsi, rasio|5
 避免|bìmiǎn|menghindari|5
-毕竟|bìjìng|bagaimanapun juga|5
 表达|biǎodá|mengungkapkan|5
 表现|biǎoxiàn|menunjukkan; penampilan|5
 不断|búduàn|terus-menerus|5
@@ -126,7 +125,6 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 产品|chǎnpǐn|produk|5
 产生|chǎnshēng|menimbulkan|5
 长期|chángqī|jangka panjang|5
-吵架|chǎo jià|bertengkar|5
 彻底|chèdǐ|tuntas|5
 成熟|chéngshú|matang, dewasa|5
 程度|chéngdù|tingkat, derajat|5
@@ -138,11 +136,8 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 代表|dàibiǎo|mewakili; wakil|5
 当地|dāngdì|setempat|5
 导致|dǎozhì|mengakibatkan|5
-地道|dìdao|asli, autentik|5
-独立|dúlì|mandiri, merdeka|5
 对待|duìdài|memperlakukan|5
 发挥|fāhuī|mengembangkan (kemampuan)|5
-反而|fǎn'ér|malah|5
 范围|fànwéi|lingkup|5
 方式|fāngshì|cara|5
 分析|fēnxī|menganalisis|5
@@ -150,24 +145,16 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 改善|gǎishàn|memperbaiki|5
 概念|gàiniàn|konsep|5
 感受|gǎnshòu|merasakan; perasaan|5
-个性|gèxìng|kepribadian|5
 根本|gēnběn|sama sekali; mendasar|5
 公平|gōngpíng|adil|5
 沟通|gōutōng|berkomunikasi|5
 观念|guānniàn|pandangan, gagasan|5
 规律|guīlǜ|keteraturan, hukum (alam)|5
-何必|hébì|buat apa|5
-何况|hékuàng|apalagi|5
 合作|hézuò|bekerja sama|5|🤝
-忽然|hūrán|tiba-tiba|5
 话题|huàtí|topik pembicaraan|5
-恢复|huīfù|pulih|5
 记录|jìlù|mencatat; rekor|5
-坚强|jiānqiáng|tangguh|5
-简直|jiǎnzhí|benar-benar|5
 角度|jiǎodù|sudut pandang|5
 结构|jiégòu|struktur|5
-尽量|jǐnliàng|sebisa mungkin|5
 精神|jīngshén|semangat; jiwa|5
 具体|jùtǐ|konkret, spesifik|5
 绝对|juéduì|mutlak|5
@@ -177,32 +164,26 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 矛盾|máodùn|kontradiksi; konflik|5
 面对|miànduì|menghadapi|5
 明确|míngquè|jelas, tegas|5
-难怪|nánguài|pantas saja|5
 宁可|nìngkě|lebih rela|5
 培养|péiyǎng|membina, memupuk|5
 平衡|pínghéng|seimbang|5
 气氛|qìfēn|suasana|5
-谦虚|qiānxū|rendah hati|5
 强调|qiángdiào|menekankan|5
 趋势|qūshì|tren, kecenderungan|5
 确定|quèdìng|memastikan|5
 人生|rénshēng|kehidupan manusia|5
 如何|rúhé|bagaimana|5
-善良|shànliáng|baik hati|5
 设计|shèjì|merancang; desain|5
 深刻|shēnkè|mendalam|5
 失去|shīqù|kehilangan|5
 时代|shídài|zaman|5
 实践|shíjiàn|praktik|5
-始终|shǐzhōng|dari awal sampai akhir|5
-似乎|sìhū|tampaknya|5
 损失|sǔnshī|kerugian|5
 所谓|suǒwèi|yang disebut|5
 特殊|tèshū|khusus, istimewa|5
 体会|tǐhuì|memahami (dari pengalaman)|5
 体验|tǐyàn|mengalami langsung|5
 完善|wánshàn|menyempurnakan|5
-万一|wànyī|kalau-kalau|5
 未必|wèibì|belum tentu|5
 稳定|wěndìng|stabil|5
 显然|xiǎnrán|jelas sekali|5

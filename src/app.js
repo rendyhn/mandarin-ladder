@@ -1,7 +1,7 @@
 /* Mandarin Ladder app: navigation, pages, quizzes, mock exams, flashcards, dictionary, speaking practice. */
 const main = $('#main');
 const lvStyle = s => `style="--lv:${s.lv}"`;
-/* a guide stage opens on its guide; one that also has lessons (Tahap 4) opens on the lesson list, with the guide in its own tab */
+/* a guide stage opens on its guide; one that also has lessons (Tahap 4, 5) opens on the lesson list, with the guide in its own tab */
 const guideTab = s => s.lessons.length ? 'panduan' : '';
 const coreTab = s => s.coreList.length ? 'Kosakata inti' : 'Kosakata';   // no core list: the tab shows every lesson word
 const REG = STAGES.filter(s => s.lessons.length), GUIDE = STAGES.filter(s => s.guide);
@@ -314,7 +314,7 @@ VIEWS.lesson = (L, tab) => {
 <header class="page-head"><p class="eyebrow"><span class="rung">${S.no}</span> Pelajaran ${L.id} · ${esc(S.name)}</p><h1>${esc(L.title)} <span class="zh">${esc(L.zh)}</span></h1></header>
 <nav class="tabs" aria-label="Bagian pelajaran"><a href="${lessonHref(L)}"${isQuiz ? '' : ' aria-current="page"'}>Pelajaran</a><a href="${lessonHref(L)}/latihan"${isQuiz ? ' aria-current="page"' : ''}>Latihan</a></nav>
 <div id="panel"></div>
-<nav class="pager" aria-label="Pelajaran lain">${prev ? `<a href="${lessonHref(prev)}"><small>Sebelumnya</small>${prev.id} · ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a class="pager-next" href="${lessonHref(next)}"><small>Berikutnya</small>${next.id} · ${esc(next.title)}</a>` : `<a class="pager-next" href="#/tahap/s4/panduan"><small>Berikutnya</small>Tahap 4 · Panduan HSK 4</a>`}</nav></div>`;
+<nav class="pager" aria-label="Pelajaran lain">${prev ? `<a href="${lessonHref(prev)}"><small>Sebelumnya</small>${prev.id} · ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a class="pager-next" href="${lessonHref(next)}"><small>Berikutnya</small>${next.id} · ${esc(next.title)}</a>` : `<a class="pager-next" href="#/tahap/${S.id}/panduan"><small>Berikutnya</small>${esc(stageLabel(S))} · panduan level</a>`}</nav></div>`;
   const panel = $('#panel');
   if (isQuiz) {
     const custom = L.quiz ? fromCustom(L.quiz) : [], gen = L.quizGen ? fromCustom(QUIZGEN[L.quizGen]()) : [];
@@ -366,7 +366,7 @@ VIEWS.stage = (S, tab) => {
 <header class="page-head"><p class="eyebrow"><span class="rung">${S.no}</span> Tahap ${S.no} · ${[S.lessons.length ? S.lessons.length + ' pelajaran' : '', S.guide ? 'panduan level' : ''].filter(Boolean).join(' + ')}</p><h1>${esc(S.name)} <span class="zh">${esc(S.zh)}</span></h1><p class="lede">${esc(S.blurb)}</p><div class="chips" style="margin-top:12px">${S.targets.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div></header>`;
   const lessonList = () => {
     const pg = stagePg(S), words = S.lessons.flatMap(L => L.wordList);
-    return `<div style="margin-top:24px"><div class="pg-track"><span style="width:${pg.pct}%"></span></div><span class="pg-text">${pg.done} dari ${pg.total} pelajaran selesai · ${words.length} kata</span></div>
+    return `<div style="margin-top:24px"><div class="pg-track"><span style="width:${pg.pct}%"></span></div><span class="pg-text">${pg.done} dari ${pg.total} pelajaran selesai · ${words.length} kata</span></div>${S.soon ? `<p class="muted">${esc(S.soon)}</p>` : ''}
 <div class="ladder" style="margin-top:20px">${S.lessons.map(L => { const st = Progress.state(L.id), p = Progress.get(L.id); return `<a class="rungrow" href="${lessonHref(L)}"><span class="rung rung-lg" style="font-size:0.85rem">${L.id}</span><div><h3>${esc(L.title)} <span class="zh">${esc(L.zh)}</span></h3><p>${esc((L.goals || []).join(' · '))}</p></div><div class="pg"><span class="pg-text">${st === 'done' ? `✓ selesai · ${p.best}%` : st === 'started' ? (p.best != null ? `terbaik ${p.best}%` : 'sudah dibuka') : L.wordList.length ? L.wordList.length + ' kata' : ''}</span></div></a>`; }).join('')}</div>
 ${words.length ? `<div class="btn-row" style="margin-top:20px"><button class="btn" type="button" data-srs="${words.map(w => w.id).join(',')}">+ Semua kosakata tahap ini ke kartu hafalan</button><a class="btn" href="#/kamus">Lihat di kamus</a></div>` : ''}</div>`;
   };

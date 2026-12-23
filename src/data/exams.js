@@ -143,7 +143,7 @@ exam({
 exam({
   id: 'hsk5', family: 'HSK 2.0', note: OLD20, name: 'HSK 5', lv: 'var(--lv5)', words: '2.500 kata', time: '±125 menit', score: '300 · lulus 180',
   who: 'Pelajar menengah atas. Syarat umum program sarjana/magister berbahasa Mandarin.',
-  learn: [['s5', 'Tahap 5 · panduan HSK 5']],
+  learn: [['s5', 'Tahap 5 · pelajaran dan panduan HSK 5']],
   sections: [['Menyimak 听力', '2 bagian: dialog pendek (20), dialog dan monolog panjang (25)', 45, 30], ['Membaca 阅读', '3 bagian: isian dalam teks (15), memilih ringkasan (10), memahami teks panjang (20)', 45, 45], ['Menulis 书写', 'Menyusun kalimat (8) + 2 karangan ±80 karakter (dari kata dan dari gambar)', 10, 40]],
   cando: ['Membaca koran dan majalah, menonton film dan acara TV', 'Memberi pidato lengkap dalam bahasa Mandarin'],
   prep: ['Ikuti rencana di Tahap 5', 'Latih karangan 80 karakter setiap minggu', 'Latih membaca cepat: 45 soal dalam 45 menit'],

@@ -181,7 +181,7 @@ const BOX = (kind, label, html) => `<div class="box box-${kind}"><p class="box-l
 const W = (name, attrs = '') => `<div data-w="${name}" ${attrs}></div>`;
 
 /* ---------------- course registry ---------------- */
-const STAGES = [];      // { id, no, name, zh, lv, targets, blurb, lessons:[...] }, a guide stage { guide: true, ... }, or both (Tahap 4)
+const STAGES = [];      // { id, no, name, zh, lv, targets, blurb, lessons:[...] }, a guide stage { guide: true, ... }, or both (Tahap 4, 5)
 const LESSONS = [];     // flat list, in course order
 const EXAMS = [];       // exam guides (data/exams.js)
 function stage(def) {
