@@ -21,7 +21,7 @@ const S3 = [
 聪明|cōngming|pintar, cerdas|3|🧠
 像|xiàng|mirip, seperti|3
 一样|yíyàng|sama|3
-相同|xiāngtóng|sama, identik|3
+相同|xiāngtóng|sama, identik|4
 叔叔|shūshu|paman; om|3
 阿姨|āyí|bibi; tante|3
 奶奶|nǎinai|nenek (dari ayah)|3|👵
@@ -68,6 +68,7 @@ B|对，他们很聪明，也很热情。|Duì, tāmen hěn cōngming, yě hěn 
 碗|wǎn|mangkuk|3|🥣
 盘子|pánzi|piring|3|🍽️
 筷子|kuàizi|sumpit|3|🥢
+瓶子|píngzi|botol|3|🍾
 洗手间|xǐshǒujiān|toilet, kamar kecil|3|🚻
 洗澡|xǐ zǎo|mandi|3|🛁
 刷牙|shuā yá|menggosok gigi|3|🪥
@@ -154,6 +155,7 @@ A|这个城市真方便！谢谢！|Zhège chéngshì zhēn fāngbiàn! Xièxie!
 条|tiáo|(satuan benda panjang: celana, rok, ikan, jalan)|3
 张|zhāng|(satuan benda pipih: kertas, meja, foto)|3
 元|yuán|yuan (tertulis)|3|💴
+信用卡|xìnyòngkǎ|kartu kredit|3|💳
 角|jiǎo|1/10 yuan; sudut|3
 一共|yígòng|seluruhnya, total|3
 选择|xuǎnzé|memilih; pilihan|3
@@ -201,11 +203,11 @@ B|一共三百五十元。|Yígòng sānbǎi wǔshí yuán.|Total tiga ratus lim
 甜|tián|manis|3|🍬
 蛋糕|dàngāo|kue|3|🍰
 面包|miànbāo|roti|3|🍞
-葡萄|pútao|anggur|3|🍇
+葡萄|pútao|anggur|4|🍇
 香蕉|xiāngjiāo|pisang|3|🍌
 啤酒|píjiǔ|bir|3|🍺
 饮料|yǐnliào|minuman|3|🧃
-果汁|guǒzhī|jus buah|3|🧃
+果汁|guǒzhī|jus buah|4|🧃
 新鲜|xīnxiān|segar|3
 菜单|càidān|menu|3|📋
 发烧|fā shāo|demam|3|🤒
@@ -263,7 +265,8 @@ A|吃这个药，一天三次。多喝水，多吃新鲜水果，以后要多锻
 容易|róngyì|mudah|3
 难|nán|sulit|3
 句子|jùzi|kalimat|3
-普通话|pǔtōnghuà|bahasa Mandarin standar|3`,
+普通话|pǔtōnghuà|bahasa Mandarin standar|4
+中文|Zhōngwén|bahasa Tionghoa (lisan dan tulisan)|3`,
     grammar: [
       { t: 'Makin lama makin …: 越来越 + adj', zh: '越来越', p: '<span class="pattern">越来越 + kata sifat / kata kerja perasaan</span>. Tidak boleh ditambah 很.',
         ex: `我的汉语越来越好了。|Wǒ de Hànyǔ yuè lái yuè hǎo le.|Bahasa Mandarin saya makin lama makin bagus.
@@ -347,7 +350,7 @@ A|好的，这个办法很好。谢谢经理！|Hǎo de, zhège bànfǎ hěn hǎ
 刮风|guā fēng|berangin|3|🌬️
 太阳|tàiyáng|matahari|3|☀️
 月亮|yuèliang|bulan (di langit)|3|🌕
-云|yún|awan|3|☁️
+云|yún|awan|4|☁️
 草|cǎo|rumput|3|🌿
 树|shù|pohon|3|🌳
 鸟|niǎo|burung|3 y2|🐦

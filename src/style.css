@@ -202,10 +202,19 @@ svg { flex: none; }
 .ex .m { color: var(--ink-3); font-size: 0.93rem; font-style: italic; }
 .hide-py .ex .p, .hide-py .dlg .p, .hide-py .wt .p-col { visibility: hidden; }
 .hide-id .ex .m, .hide-id .dlg .m { visibility: hidden; }
+.hide-py .rd .p, .hide-id .rd .m { display: none; }
 .dlg { display: grid; gap: 10px; margin: 1em 0; }
 .dlg-line { display: grid; grid-template-columns: 36px minmax(0, 1fr) auto; gap: 2px 12px; align-items: start; }
 .dlg-who { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--sunken); font: 700 0.85rem var(--f-zh); color: var(--ink-2); }
 .dlg-line:nth-child(even) .dlg-who { background: var(--accent-soft); color: var(--accent); }
+.reading { padding: 14px 18px; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px; }
+.reading .dlg-title { margin-top: 0; }
+.rd { padding: 5px 0; }
+.rd .h { display: block; padding: 0; font: 500 1.2rem/1.6 var(--f-zh); text-align: start; color: var(--ink); background: none; border: 0; }
+.rd .h:hover { color: var(--accent); background: none; }
+.rd .p { color: var(--ink-2); font-size: 0.95rem; }
+.rd .m { color: var(--ink-3); font-size: 0.93rem; font-style: italic; }
+.qread { margin: 0 0 14px; padding: 12px 16px; font: 500 1.12rem/1.8 var(--f-zh); background: var(--paper); border: 1px solid var(--rule); border-radius: 10px; }
 .dlg-bub { padding: 8px 14px; background: var(--paper); border: 1px solid var(--rule); border-radius: 4px 14px 14px 14px; }
 .dlg .h { font: 500 1.25rem/1.45 var(--f-zh); }
 .dlg .p { color: var(--ink-2); font-size: 0.93rem; }

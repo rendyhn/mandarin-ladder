@@ -1,7 +1,9 @@
 /* Mandarin Ladder app: navigation, pages, quizzes, mock exams, flashcards, dictionary, speaking practice. */
 const main = $('#main');
 const lvStyle = s => `style="--lv:${s.lv}"`;
-const REG = STAGES.filter(s => !s.guide), GUIDE = STAGES.filter(s => s.guide);
+/* a guide stage opens on its guide; one that also has lessons (Tahap 4) opens on the lesson list, with the guide in its own tab */
+const guideTab = s => s.lessons.length ? 'panduan' : '';
+const REG = STAGES.filter(s => s.lessons.length), GUIDE = STAGES.filter(s => s.guide);
 const ZH_SEC = { Menyimak: '听力', Membaca: '阅读', Menulis: '书写', Berbicara: '口语', Menerjemahkan: '翻译' };
 const levelChips = w => (w.yct ? `<span class="chip chip-y">YCT ${w.yct}</span>` : '') + (w.hsk ? `<span class="chip chip-h">${w.hsk === 7 ? 'HSK 7–9' : 'HSK ' + w.hsk}</span>` : '');
 const crumbs = list => `<nav class="crumbs" aria-label="Lokasi">${list.map(([t, h]) => h ? `<a href="${h}">${esc(t)}</a>` : `<span>${esc(t)}</span>`).join('<span>/</span>')}</nav>`;
@@ -21,9 +23,8 @@ const togHTML = () => `<div class="view-tog" role="group" aria-label="Tampilan">
 function buildNav() {
   $('#nav-levels').innerHTML = STAGES.map(s => `<div class="nav-level" ${lvStyle(s)}>
 <a class="nav-level-title" href="#/tahap/${s.id}"><span class="rung">${s.no}</span><span>${esc(s.name)}<small>${esc(s.targets.join(' · '))}</small></span></a>
-<ul class="nav-topics">${s.guide
-    ? [['', 'Panduan level'], ['tata-bahasa', 'Tata bahasa penting'], ['kosakata', 'Kosakata inti'], ['latihan', 'Latihan']].map(([t, n]) => `<li><a href="#/tahap/${s.id}${t ? '/' + t : ''}" data-id="${s.id}${t ? ':' + t : ''}"><span class="num">${s.no}</span>${n}</a></li>`).join('')
-    : s.lessons.map(L => `<li><a href="${lessonHref(L)}" data-id="${L.id}" data-pg="${L.id}"><span class="num">${L.id}</span>${esc(L.title)}</a></li>`).join('')}</ul></div>`).join('');
+<ul class="nav-topics">${s.lessons.map(L => `<li><a href="${lessonHref(L)}" data-id="${L.id}" data-pg="${L.id}"><span class="num">${L.id}</span>${esc(L.title)}</a></li>`).join('')}${s.guide
+    ? [[guideTab(s), 'Panduan level'], ['tata-bahasa', 'Tata bahasa penting'], ['kosakata', 'Kosakata inti'], ['latihan', 'Latihan']].map(([t, n]) => `<li><a href="#/tahap/${s.id}${t ? '/' + t : ''}" data-id="${s.id}${t ? ':' + t : ''}"><span class="num">${s.no}</span>${n}</a></li>`).join('') : ''}</ul></div>`).join('');
   markNav();
 }
 function markNav() {
@@ -105,7 +106,7 @@ ${ex.length ? `<h3 style="margin-top:18px">Contoh kalimat</h3>${exHTML(ex)}` : '
 
 /* ---------------- sentences from the whole course ---------------- */
 const ALL_SENT = [];
-LESSONS.forEach(L => { L.grammar.forEach(g => g.exList.forEach(x => ALL_SENT.push({ ...x, st: L.stage.id }))); L.dialogs.forEach(d => d.lines.forEach(x => ALL_SENT.push({ h: x.h, p: x.p, m: x.m, st: L.stage.id }))); });
+LESSONS.forEach(L => { L.grammar.forEach(g => g.exList.forEach(x => ALL_SENT.push({ ...x, st: L.stage.id }))); L.dialogs.forEach(d => d.lines.forEach(x => ALL_SENT.push({ h: x.h, p: x.p, m: x.m, st: L.stage.id }))); if (L.reading) L.reading.list.forEach(x => ALL_SENT.push({ ...x, st: L.stage.id })); });
 GUIDE.forEach(S => (S.grammarGuide || []).forEach(g => g.exList.forEach(x => ALL_SENT.push({ ...x, st: S.id }))));
 const goodSent = s => s.h && s.p && s.m && !s.h.includes('…') && s.h.length <= 40;
 function sentencesWith(h, n) { return uniqBy(ALL_SENT.filter(s => goodSent(s) && s.h.includes(h)), s => s.h).slice(0, n); }
@@ -166,7 +167,7 @@ const fromCustom = list => list.map(x => { const right = x.o[x.a]; return choice
 
 /* ---------------- quiz runner ---------------- */
 function qBody(q, py) {
-  return `${q.say ? `<div class="btn-row" style="margin:6px 0">${`<button class="btn btn-primary" type="button" data-say="${esc(q.say)}" data-rate="0.75">${SPK} Putar</button>`}</div>` : ''}
+  return `${q.read ? `<p class="qread" lang="zh-CN">${esc(q.read)}</p>` : ''}${q.say ? `<div class="btn-row" style="margin:6px 0">${`<button class="btn btn-primary" type="button" data-say="${esc(q.say)}" data-rate="0.75">${SPK} Putar</button>`}</div>` : ''}
 ${q.big ? `<p class="qbig" lang="zh-CN">${esc(q.big)}</p>${py && q.py ? `<p class="py" style="margin:0">${toneHTML(q.py)}</p>` : ''}` : ''}
 ${q.sent ? `<p class="qsent" lang="zh-CN">${esc(q.sent)}</p>${py && q.py && !q.sent.includes('＿') ? `<p class="py" style="margin:0">${toneHTML(q.py)}</p>` : ''}` : ''}${q.emoji ? `<p class="qemoji">${q.emoji}</p>` : ''}${q.hint && (View.id || q.needHint) ? `<p class="muted" style="margin:0">${esc(q.hint)}</p>` : ''}`;
 }
@@ -250,7 +251,7 @@ ${ex ? `<p class="wotd-ex"><button class="say" type="button" data-say="${esc(ex.
 <div class="card"><p class="card-label">Jalur cepat</p><p style="margin:0">Anak SD–SMP: <b>Fondasi → Tahap 1–3 → YCT 1–4</b>.<br>Remaja &amp; dewasa: <b>Fondasi → Tahap 1–3 → HSK 1–3 → Tahap 4–7</b>.</p></div></div></section>
 <div class="section-title"><h2>Tangga belajar</h2><p>Kerjakan dari bawah ke atas. Satu pelajaran ±30–45 menit.</p></div>
 <div class="ladder">${STAGES.map(s => { const pg = stagePg(s); return `<a class="rungrow" href="#/tahap/${s.id}" ${lvStyle(s)}><span class="rung rung-lg">${s.no}</span><div><h3>${esc(s.name)} <span class="zh">${esc(s.zh)}</span></h3><p>${esc(s.blurb)}</p><div class="chips">${s.targets.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div></div>
-<div class="pg">${s.guide ? `<span class="pg-text">Panduan level · ${s.coreList ? s.coreList.length + ' kata inti' : ''}</span>` : `<div class="pg-track"><span style="width:${pg.pct}%"></span></div><span class="pg-text">${pg.done}/${pg.total} pelajaran</span>`}</div></a>`; }).join('')}</div>
+<div class="pg">${!s.lessons.length ? `<span class="pg-text">Panduan level · ${s.coreList ? s.coreList.length + ' kata inti' : ''}</span>` : `<div class="pg-track"><span style="width:${pg.pct}%"></span></div><span class="pg-text">${pg.done}/${pg.total} pelajaran${s.guide ? ' + panduan level' : ''}</span>`}</div></a>`; }).join('')}</div>
 <div class="section-title"><h2>Ujian</h2><p>Format, tips dan simulasi.</p></div>
 <div class="grid3">${fam.map(([f, n, d, lv, ch]) => `<a class="tile" href="#/ujian" data-fam="${f}" style="--lv:${lv}"><h3>${n}</h3><p>${d}</p><div class="chips">${ch.map(c => `<span class="chip">${c}</span>`).join('')}</div></a>`).join('')}</div>
 <div class="section-title"><h2>Alat belajar</h2></div>
@@ -312,13 +313,14 @@ VIEWS.lesson = (L, tab) => {
 <header class="page-head"><p class="eyebrow"><span class="rung">${S.no}</span> Pelajaran ${L.id} · ${esc(S.name)}</p><h1>${esc(L.title)} <span class="zh">${esc(L.zh)}</span></h1></header>
 <nav class="tabs" aria-label="Bagian pelajaran"><a href="${lessonHref(L)}"${isQuiz ? '' : ' aria-current="page"'}>Pelajaran</a><a href="${lessonHref(L)}/latihan"${isQuiz ? ' aria-current="page"' : ''}>Latihan</a></nav>
 <div id="panel"></div>
-<nav class="pager" aria-label="Pelajaran lain">${prev ? `<a href="${lessonHref(prev)}"><small>Sebelumnya</small>${prev.id} · ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a class="pager-next" href="${lessonHref(next)}"><small>Berikutnya</small>${next.id} · ${esc(next.title)}</a>` : `<a class="pager-next" href="#/tahap/s4"><small>Berikutnya</small>Tahap 4 · Panduan HSK 4</a>`}</nav></div>`;
+<nav class="pager" aria-label="Pelajaran lain">${prev ? `<a href="${lessonHref(prev)}"><small>Sebelumnya</small>${prev.id} · ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a class="pager-next" href="${lessonHref(next)}"><small>Berikutnya</small>${next.id} · ${esc(next.title)}</a>` : `<a class="pager-next" href="#/tahap/s4/panduan"><small>Berikutnya</small>Tahap 4 · Panduan HSK 4</a>`}</nav></div>`;
   const panel = $('#panel');
   if (isQuiz) {
     const custom = L.quiz ? fromCustom(L.quiz) : [], gen = L.quizGen ? fromCustom(QUIZGEN[L.quizGen]()) : [];
     const pool = S.lessons.flatMap(x => x.wordList).concat(L.wordList);
-    const sents = L.grammar.flatMap(g => g.exList).concat(L.dialogs.flatMap(d => d.lines));
-    const qs = custom.length || gen.length ? [...gen, ...custom, ...(L.wordList.length ? wordQuestions(L.wordList, pool, sents, 6) : [])] : wordQuestions(L.wordList, pool, sents);
+    const sents = L.grammar.flatMap(g => g.exList).concat(L.dialogs.flatMap(d => d.lines), L.reading ? L.reading.list : []);
+    const qs = custom.length || gen.length ? [...gen, ...custom, ...(L.wordList.length ? wordQuestions(L.wordList, pool, sents, 6) : [])] : wordQuestions(L.wordList, pool, sents, L.reading ? 16 : 12);
+    if (L.reading) qs.push(...readQs(L, true));
     runQuiz(panel, qs, { title: `Latihan ${L.id}`, onDone: (pct, after) => {
       Progress.score(L.id, pct); markNav();
       after.innerHTML = `<div class="btn-row" style="justify-content:center;margin-top:12px">${pct >= 80 && next ? `<a class="btn btn-primary" href="${lessonHref(next)}">Lanjut ke ${next.id} ${ARROW}</a>` : `<a class="btn" href="${lessonHref(L)}">Baca lagi pelajarannya</a>`}${L.wordList.length ? `<button class="btn" type="button" data-srs="${L.wordList.map(w => w.id).join(',')}">+ Kosakata ke kartu</button>` : ''}</div>`;
@@ -332,9 +334,11 @@ VIEWS.lesson = (L, tab) => {
   else if (L.wordList.length) html += wordSection(L.wordList, 'Kosakata', 0);
   if (L.grammar.length) html += `<h2 style="margin-top:2em">${L.html ? '' : '2. '}Tata bahasa</h2>` + L.grammar.map(g => `<section class="gram"><h3>${esc(g.t)} <span class="zh">${esc(g.zh || '')}</span></h3>${g.p ? `<p>${g.p}</p>` : ''}${exHTML(g.exList)}</section>`).join('');
   if (L.dialogs.length) html += `<h2 style="margin-top:2em">3. Dialog</h2>${togHTML()}` + L.dialogs.map(d => dialogHTML(d)).join('');
-  if (L.note) html += `<h2 style="margin-top:2em">4. Catatan</h2>${BOX('id', 'Budaya dan tips', L.note)}`;
+  if (L.reading) html += `<h2 style="margin-top:2em">4. Bacaan</h2><p class="muted">Seperti di ujian: coba baca dulu tanpa pinyin dan arti, lalu jawab pertanyaannya.</p>${togHTML()}<div style="margin-top:10px">${readHTML(L.reading)}</div><h3 style="margin-top:1.4em">Pertanyaan bacaan</h3><div id="read-q"></div>`;
+  if (L.note) html += `<h2 style="margin-top:2em">${L.reading ? 5 : 4}. Catatan</h2>${BOX('id', 'Budaya dan tips', L.note)}`;
   html += `<div class="btn-row" style="margin-top:2em"><a class="btn btn-primary" href="${lessonHref(L)}/latihan">Kerjakan latihan ${ARROW}</a>${L.wordList.length ? `<button class="btn" type="button" data-srs="${L.wordList.map(w => w.id).join(',')}">+ Semua kosakata ke kartu hafalan</button>` : ''}</div>`;
   panel.innerHTML = html;
+  if (L.reading) runQuiz($('#read-q'), readQs(L), { title: 'Bacaan ' + L.id });
   return `${L.id} ${L.title}`;
 };
 function wordTable(list, { lesson = false } = {}) {
@@ -345,6 +349,11 @@ function wordSection(list, title, n) {
   return `<h2 style="margin-top:1.2em">${n ? n + '. ' : ''}${title} <span class="muted" style="font-size:0.9rem;font-weight:500">${list.length} kata</span></h2>${togHTML()}<div style="margin-top:10px">${wordTable(list)}</div>
 <p class="muted" style="font-size:0.88rem">Ketuk hanzi untuk melihat contoh kalimat. Warna pinyin = nada: <span class="tone1">nada 1</span>, <span class="tone2">nada 2</span>, <span class="tone3">nada 3</span>, <span class="tone4">nada 4</span>, <span class="tone5">netral</span>.</p>`;
 }
+/* the short text of a lesson: one block, each sentence with its own pinyin and translation */
+function readHTML(r) {
+  return `<div class="reading"><p class="dlg-title"><span lang="zh-CN">${esc(r.title)}</span> <span class="muted">${esc(r.id)}</span> <button class="btn btn-small" type="button" data-say="${esc(r.list.map(x => x.h).join(''))}">${SPK} Putar semua</button></p>${r.list.map(x => `<div class="rd"><button class="say h" type="button" data-say="${esc(x.h)}" lang="zh-CN">${esc(x.h)}</button><div class="p">${toneHTML(x.p)}</div><div class="m">${esc(x.m)}</div></div>`).join('')}</div>`;
+}
+const readQs = (L, withText) => L.reading.qs.map(([q, right, w1, w2, w3, why]) => choiceQ({ q, read: withText ? L.reading.list.map(x => x.h).join('') : '' }, zhOpt(right), [w1, w2, w3].map(zhOpt), why));
 function dialogHTML(d) {
   const all = d.lines.map(x => x.h).join('');
   return `<p class="dlg-title">${esc(d.title)} <button class="btn btn-small" type="button" data-say="${esc(all)}">${SPK} Putar semua</button></p><div class="dlg">${d.lines.map(x => `<div class="dlg-line"><span class="dlg-who">${esc(x.who)}</span><div class="dlg-bub"><div class="h" lang="zh-CN">${esc(x.h)}</div><div class="p">${toneHTML(x.p)}</div><div class="m">${esc(x.m)}</div></div>${sayBtn(x.h, 'sm')}</div>`).join('')}</div>`;
@@ -353,26 +362,26 @@ function dialogHTML(d) {
 /* ----- stage ----- */
 VIEWS.stage = (S, tab) => {
   const head = `<div class="page" ${lvStyle(S)}>${crumbs([['Beranda', '#'], [stageLabel(S)]])}
-<header class="page-head"><p class="eyebrow"><span class="rung">${S.no}</span> Tahap ${S.no} · ${S.guide ? 'panduan level' : S.lessons.length + ' pelajaran'}</p><h1>${esc(S.name)} <span class="zh">${esc(S.zh)}</span></h1><p class="lede">${esc(S.blurb)}</p><div class="chips" style="margin-top:12px">${S.targets.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div></header>`;
-  if (!S.guide) {
+<header class="page-head"><p class="eyebrow"><span class="rung">${S.no}</span> Tahap ${S.no} · ${[S.lessons.length ? S.lessons.length + ' pelajaran' : '', S.guide ? 'panduan level' : ''].filter(Boolean).join(' + ')}</p><h1>${esc(S.name)} <span class="zh">${esc(S.zh)}</span></h1><p class="lede">${esc(S.blurb)}</p><div class="chips" style="margin-top:12px">${S.targets.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div></header>`;
+  const lessonList = () => {
     const pg = stagePg(S), words = S.lessons.flatMap(L => L.wordList);
-    main.innerHTML = head + `<div style="margin-top:24px"><div class="pg-track"><span style="width:${pg.pct}%"></span></div><span class="pg-text">${pg.done} dari ${pg.total} pelajaran selesai · ${words.length} kata</span></div>
+    return `<div style="margin-top:24px"><div class="pg-track"><span style="width:${pg.pct}%"></span></div><span class="pg-text">${pg.done} dari ${pg.total} pelajaran selesai · ${words.length} kata</span></div>
 <div class="ladder" style="margin-top:20px">${S.lessons.map(L => { const st = Progress.state(L.id), p = Progress.get(L.id); return `<a class="rungrow" href="${lessonHref(L)}"><span class="rung rung-lg" style="font-size:0.85rem">${L.id}</span><div><h3>${esc(L.title)} <span class="zh">${esc(L.zh)}</span></h3><p>${esc((L.goals || []).join(' · '))}</p></div><div class="pg"><span class="pg-text">${st === 'done' ? `✓ selesai · ${p.best}%` : st === 'started' ? (p.best != null ? `terbaik ${p.best}%` : 'sudah dibuka') : L.wordList.length ? L.wordList.length + ' kata' : ''}</span></div></a>`; }).join('')}</div>
 ${words.length ? `<div class="btn-row" style="margin-top:20px"><button class="btn" type="button" data-srs="${words.map(w => w.id).join(',')}">+ Semua kosakata tahap ini ke kartu hafalan</button><a class="btn" href="#/kamus">Lihat di kamus</a></div>` : ''}</div>`;
-    return stageLabel(S);
-  }
-  const tabs = [['', 'Panduan'], ['tata-bahasa', 'Tata bahasa'], ['kosakata', 'Kosakata inti'], ['latihan', 'Latihan']];
+  };
+  if (!S.guide) { main.innerHTML = head + lessonList() + '</div>'; return stageLabel(S); }
+  const tabs = [...(S.lessons.length ? [['', 'Pelajaran']] : []), [guideTab(S), 'Panduan'], ['tata-bahasa', 'Tata bahasa'], ['kosakata', 'Kosakata inti'], ['latihan', 'Latihan']];
   main.innerHTML = head + `<nav class="tabs">${tabs.map(([t, n]) => `<a href="#/tahap/${S.id}${t ? '/' + t : ''}"${(tab || '') === t ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav><div id="panel"></div>
 <nav class="pager">${S.no > 0 ? `<a href="#/tahap/${STAGES[STAGES.indexOf(S) - 1].id}"><small>Sebelumnya</small>${esc(stageLabel(STAGES[STAGES.indexOf(S) - 1]))}</a>` : '<span></span>'}${STAGES[STAGES.indexOf(S) + 1] ? `<a class="pager-next" href="#/tahap/${STAGES[STAGES.indexOf(S) + 1].id}"><small>Berikutnya</small>${esc(stageLabel(STAGES[STAGES.indexOf(S) + 1]))}</a>` : `<a class="pager-next" href="#/ujian"><small>Berikutnya</small>Ujian YCT &amp; HSK</a>`}</nav></div>`;
   const panel = $('#panel');
   if (tab === 'tata-bahasa') { panel.innerHTML = `${togHTML()}` + S.grammarGuide.map(g => `<section class="gram"><h3>${esc(g.t)} <span class="zh">${esc(g.zh || '')}</span></h3>${g.p ? `<p>${g.p}</p>` : ''}${exHTML(g.exList)}</section>`).join(''); }
   else if (tab === 'kosakata') {
-    panel.innerHTML = `<p>Daftar ini berisi <b>${S.coreList.length} kata inti pilihan</b> untuk level ini: kata penghubung, kata kerja dan kata benda yang paling sering muncul di ujian. Ini bukan daftar resmi lengkap; level ini mencakup ribuan kata, jadi lanjutkan dengan membaca bahan asli dan daftar resmi.</p>
+    panel.innerHTML = `<p>${S.lessons.length ? `Selain ${S.lessons.reduce((a, L) => a + L.wordList.length, 0)} kata di tab Pelajaran, berikut <b>${S.coreList.length} kata inti pilihan</b> yang belum masuk pelajaran.` : `Daftar ini berisi <b>${S.coreList.length} kata inti pilihan</b> untuk level ini: kata penghubung, kata kerja dan kata benda yang paling sering muncul di ujian. Ini bukan daftar resmi lengkap; level ini mencakup ribuan kata, jadi lanjutkan dengan membaca bahan asli dan daftar resmi.`}</p>
 <div class="btn-row" style="margin:12px 0"><button class="btn btn-primary" type="button" data-srs="${S.coreList.map(w => w.id).join(',')}">+ Semua ke kartu hafalan</button>${togHTML()}</div>${wordTable(S.coreList)}`;
   } else if (tab === 'latihan') {
-    const pool = S.coreList, sents = S.grammarGuide.flatMap(g => g.exList);
+    const pool = S.lessons.flatMap(L => L.wordList).concat(S.coreList), sents = S.grammarGuide.flatMap(g => g.exList);
     runQuiz(panel, wordQuestions(pick(pool, 12), pool, sents, 15), { title: `Latihan Tahap ${S.no}`, onDone: pct => Progress.score(S.id, pct) });
-  } else panel.innerHTML = `<div class="prose">${S.html()}</div>`;
+  } else panel.innerHTML = S.lessons.length && !tab ? lessonList() : `<div class="prose">${S.html()}</div>`;
   return stageLabel(S);
 };
 
@@ -531,7 +540,7 @@ VIEWS.kartu = () => {
 <div class="boxes" style="margin-top:20px">${boxes.map((b, i) => `<span><b>${b}</b>kotak ${i}</span>`).join('')}</div>
 <div class="btn-row" style="margin:10px 0 0"><span class="muted">Sisi depan:</span><div class="view-tog"><button type="button" data-mode="zh" aria-pressed="${mode === 'zh'}">Hanzi → arti</button><button type="button" data-mode="id" aria-pressed="${mode === 'id'}">Arti → hanzi</button><button type="button" data-mode="au" aria-pressed="${mode === 'au'}">Dengar → arti</button></div></div>
 <div class="fc-wrap" id="fc"></div>
-<h2 style="margin-top:36px">Tambah kartu</h2><p>Pilih kosakata yang ingin dihafal:</p><div class="btn-row">${STAGES.map(s => { const ws = s.guide ? s.coreList || [] : s.lessons.flatMap(L => L.wordList); return ws.length ? `<button class="btn btn-small" type="button" data-srs="${ws.map(w => w.id).join(',')}">${esc(stageLabel(s))} (${ws.length})</button>` : ''; }).join('')}</div>
+<h2 style="margin-top:36px">Tambah kartu</h2><p>Pilih kosakata yang ingin dihafal:</p><div class="btn-row">${STAGES.map(s => { const ws = s.lessons.flatMap(L => L.wordList).concat(s.coreList || []); return ws.length ? `<button class="btn btn-small" type="button" data-srs="${ws.map(w => w.id).join(',')}">${esc(stageLabel(s))} (${ws.length})</button>` : ''; }).join('')}</div>
 <p class="muted" style="font-size:0.88rem">Total ${total} kartu. Data tersimpan di browser ini saja.</p></div>`;
   $$('[data-mode]').forEach(b => b.onclick = () => { store.set('fcMode', b.dataset.mode); route(); });
   const fc = $('#fc'); let i = 0;

@@ -51,7 +51,7 @@ const Speech = {
 const MARKS = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ūúǔù', 'ü': 'ǖǘǚǜ' };
 const MARK2 = {}; for (const [v, m] of Object.entries(MARKS)) [...m].forEach((c, i) => { MARK2[c] = [v, i + 1]; });
 /* tone of a single syllable: 1-4, or 5 for the neutral tone */
-function toneOf(syl) { for (const c of syl) if (MARK2[c]) return MARK2[c][1]; return 5; }
+function toneOf(syl) { for (const c of syl.toLowerCase()) if (MARK2[c]) return MARK2[c][1]; return 5; }
 /* put tone t on a bare syllable, following the usual rule (a/e first, then the o of ou, else the last vowel) */
 function markTone(base, t) {
   if (!(t >= 1 && t <= 4)) return base;
@@ -104,7 +104,7 @@ function splitSyl(w) {
 const syllables = p => p.split(/[\s'’\-]+/).filter(Boolean).flatMap(t => splitSyl(t.replace(/[^A-Za-zÀ-ɏ]/g, '')));
 /* colour each syllable by its tone */
 function toneHTML(p) {
-  return esc(p).replace(/[A-Za-zÀ-ɏ]+/g, w => splitSyl(w).map(s => `<span class="tone${toneOf(s)}">${s}</span>`).join(''));
+  return p.replace(/([A-Za-zÀ-ɏ]+)|[^A-Za-zÀ-ɏ]+/g, (t, w) => w ? splitSyl(w).map(s => `<span class="tone${toneOf(s)}">${s}</span>`).join('') : esc(t));
 }
 
 /* ---------------- words ---------------- */
@@ -181,7 +181,7 @@ const BOX = (kind, label, html) => `<div class="box box-${kind}"><p class="box-l
 const W = (name, attrs = '') => `<div data-w="${name}" ${attrs}></div>`;
 
 /* ---------------- course registry ---------------- */
-const STAGES = [];      // { id, no, name, zh, lv, targets, blurb, lessons:[...] } or a guide stage { guide: true, ... }
+const STAGES = [];      // { id, no, name, zh, lv, targets, blurb, lessons:[...] }, a guide stage { guide: true, ... }, or both (Tahap 4)
 const LESSONS = [];     // flat list, in course order
 const EXAMS = [];       // exam guides (data/exams.js)
 function stage(def) {
@@ -192,6 +192,7 @@ function stage(def) {
     L.wordList = parseWords(L.words, L.id);
     L.grammar = (L.grammar || []).map(g => ({ ...g, exList: parseLines(g.ex) }));
     L.dialogs = (L.dialogs || []).map(d => ({ ...d, lines: (d.lines || '').trim().split('\n').map(l => l.trim()).filter(Boolean).map(l => { const [who, h, p, m] = l.split('|').map(s => (s || '').trim()); return { who, h, p, m }; }) }));
+    if (L.reading) L.reading.list = parseLines(L.reading.lines);
     LESSONS.push(L);
   });
   if (def.core) def.coreList = parseWords(def.core, def.id);

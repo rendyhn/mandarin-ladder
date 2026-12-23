@@ -130,7 +130,7 @@ exam({
 exam({
   id: 'hsk4', family: 'HSK 2.0', note: OLD20, name: 'HSK 4', lv: 'var(--lv4)', words: '1.200 kata', time: '±105 menit', score: '300 · lulus 180',
   who: 'Pelajar menengah (±4 semester intensif). Sering menjadi syarat beasiswa dan kuliah berbahasa Mandarin di Tiongkok.',
-  learn: [['s4', 'Tahap 4 · panduan HSK 4']],
+  learn: [['s4', 'Tahap 4 · pelajaran dan panduan HSK 4']],
   sections: [['Menyimak 听力', '3 bagian: benar/salah (10), dialog pendek (15), dialog dan monolog panjang (20)', 45, 30], ['Membaca 阅读', '3 bagian: isian (10), mengurutkan 3 kalimat (10), memahami teks (20)', 40, 40], ['Menulis 书写', 'Menyusun kalimat (10) + menulis kalimat dari gambar dan kata (5)', 15, 25]],
   cando: ['Berdiskusi tentang berbagai topik dengan lancar', 'Berkomunikasi dengan penutur asli dengan cukup lancar'],
   prep: ['Ikuti rencana 6 bulan di Tahap 4', 'Kuasai pola kata penghubung (连…都, 无论…都, 即使…也, 只要…就)', 'Latih bagian mengurutkan kalimat: cari kata penghubung dan kata ganti'],

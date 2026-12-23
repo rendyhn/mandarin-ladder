@@ -62,7 +62,7 @@ B|太好了！这是一个很好的机会。|Tài hǎo le! Zhè shì yí ge hěn
 愿意|yuànyì|bersedia, mau|3
 同意|tóngyì|setuju|3|👍
 相信|xiāngxìn|percaya|3
-以为|yǐwéi|mengira (ternyata salah)|3
+以为|yǐwéi|mengira (ternyata salah)|4
 认为|rènwéi|berpendapat|3
 感兴趣|gǎn xìngqù|tertarik|3
 兴趣|xìngqù|minat|3
@@ -164,8 +164,8 @@ A|你运气真好！以后别忘记了。|Nǐ yùnqi zhēn hǎo! Yǐhòu bié w�
 游戏|yóuxì|permainan, game|3|🎮
 新闻|xīnwén|berita|3|📰
 影响|yǐngxiǎng|pengaruh; memengaruhi|3
-作用|zuòyòng|fungsi, peran|3
-举行|jǔxíng|menyelenggarakan|3
+作用|zuòyòng|fungsi, peran|4
+举行|jǔxíng|menyelenggarakan|4
 欢迎|huānyíng|selamat datang; menyambut|3|🙌`,
     grammar: [
       { t: 'Mengucapkan selamat: 祝 + orang + harapan', zh: '祝', p: '<span class="pattern">祝 + (kamu) + harapan</span>.',
@@ -202,6 +202,8 @@ A|不用送礼物，你来我就很高兴了！|Bú yòng sòng lǐwù, nǐ lái
 而且|érqiě|tetapi juga, lagi pula|3
 根据|gēnjù|berdasarkan|3
 只|zhǐ|hanya|3
+只有|zhǐyǒu|hanya; hanya jika (只有 … 才 …)|3
+才|cái|baru (lebih lambat dari harapan)|3
 几乎|jīhū|hampir|3
 其实|qíshí|sebenarnya|3
 其他|qítā|lainnya|3
@@ -229,6 +231,9 @@ A|不用送礼物，你来我就很高兴了！|Bú yòng sòng lǐwù, nǐ lái
       { t: 'Selain …: 除了 … 以外, 还/也/都', zh: '除了……以外', p: '<b>除了 A 以外, 还/也 …</b> = selain A, juga … (menambah). <b>除了 A 以外, 都 …</b> = kecuali A, semuanya … (mengecualikan).',
         ex: `除了汉语以外，我还学习英语。|Chúle Hànyǔ yǐwài, wǒ hái xuéxí Yīngyǔ.|Selain bahasa Mandarin, saya juga belajar bahasa Inggris.
 除了他以外，大家都来了。|Chúle tā yǐwài, dàjiā dōu lái le.|Kecuali dia, semua sudah datang.` },
+      { t: 'Hanya jika …, baru …: 只有 … 才 …', zh: '只有……才……', p: 'Syarat mutlak: tanpa itu tidak mungkin. <b>才</b> diletakkan setelah subjek, sebelum kata kerja.',
+        ex: `只有多练习，才能说好中文。|Zhǐyǒu duō liànxí, cái néng shuōhǎo Zhōngwén.|Hanya dengan banyak berlatih, baru bisa berbahasa Mandarin dengan baik.
+只有周末我才有时间运动。|Zhǐyǒu zhōumò wǒ cái yǒu shíjiān yùndòng.|Hanya di akhir pekan saya baru punya waktu berolahraga.` },
       { t: '还是 (pertanyaan) vs 或者 (pernyataan)', zh: '还是 · 或者', p: 'Keduanya “atau”. <b>还是</b> untuk <i>pertanyaan pilihan</i>; <b>或者</b> untuk <i>pernyataan</i>.',
         ex: `你喝茶还是喝咖啡？|Nǐ hē chá háishi hē kāfēi?|Kamu minum teh atau kopi?
 我周末一般看书或者听音乐。|Wǒ zhōumò yìbān kàn shū huòzhě tīng yīnyuè.|Akhir pekan saya biasanya membaca atau mendengarkan musik.` },

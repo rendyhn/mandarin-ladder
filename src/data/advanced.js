@@ -1,7 +1,7 @@
-/* Tahap 4–5 — guide stages for HSK 4 and HSK 5: how to study the level, key grammar with examples, and a core word list
-   (a selection, not the full official list). */
+/* Tahap 4–5: how to study the level, key grammar with examples, and a core word list (a selection, not the full official list).
+   Tahap 4 also has lessons (data/stage4.js); its core list holds only words that no lesson teaches yet. */
 stage({
-  id: 's4', no: 4, guide: true, name: 'Menengah', zh: '中级', lv: 'var(--lv4)',
+  id: 's4', no: 4, guide: true, lessons: S4, name: 'Menengah', zh: '中级', lv: 'var(--lv4)',
   targets: ['HSK 4', 'HSK 3.0 · 3–4'],
   blurb: 'Dari ±600 ke ±1.200 kata. Membaca teks pendek, berdiskusi tentang topik umum, kalimat majemuk dengan kata penghubung. Sering menjadi syarat kuliah di Tiongkok.',
   html: () => `
@@ -21,7 +21,7 @@ ${BOX('key', 'Target kemampuan (can-do)', `<ul>
 <tr><td><b>Kosakata</b></td><td>±10 kata baru per hari di kartu hafalan, selalu dengan satu contoh kalimat.</td></tr>
 </tbody></table></div>
 <h3>Rencana 6 bulan (±45 menit/hari)</h3>
-<ol><li><b>Bulan 1–2:</b> pola tata bahasa di tab <i>Tata bahasa</i> (3–4 pola per minggu) + 300 kata.</li>
+<ol><li><b>Bulan 1–2:</b> tab <i>Pelajaran</i> (1–2 pelajaran per minggu) + pola di tab <i>Tata bahasa</i>, sampai 300 kata.</li>
 <li><b>Bulan 3–4:</b> 300 kata berikutnya; membaca cerita bergradasi (graded readers) level 600–1.200 kata.</li>
 <li><b>Bulan 5:</b> latihan soal per bagian (menyimak, membaca, menulis), catat kesalahan.</li>
 <li><b>Bulan 6:</b> simulasi ujian lengkap dengan waktu, 1 kali per minggu.</li></ol>
@@ -58,34 +58,23 @@ ${BOX('tip', 'Bahan belajar', '<p>Buku resmi <i>HSK Standard Course</i> (标准�
 请继续说下去。|Qǐng jìxù shuō xiaqu.|Silakan teruskan bicaranya.` }
   ],
   core: `
-安排|ānpái|mengatur, menjadwalkan|4
 按照|ànzhào|menurut, sesuai|4
-包括|bāokuò|termasuk, mencakup|4
+包括|bāokuò|termasuk, mencakup|5
 保护|bǎohù|melindungi|4
 报名|bào míng|mendaftar|4
 毕业|bì yè|lulus|4|🎓
 表示|biǎoshì|menyatakan, menunjukkan|4
 表演|biǎoyǎn|pertunjukan; tampil|4|🎭
-并且|bìngqiě|dan juga, serta|4
 不过|búguò|tetapi, hanya saja|4
-材料|cáiliào|bahan, materi|4
 参观|cānguān|mengunjungi (tempat)|4
-差不多|chàbuduō|hampir sama, kurang lebih|4
-尝|cháng|mencicipi|4
 成功|chénggōng|berhasil; sukses|4
-诚实|chéngshí|jujur|4
-出差|chū chāi|dinas ke luar kota|4
 出发|chūfā|berangkat|4
-出生|chūshēng|lahir|4|👶
-粗心|cūxīn|ceroboh|4
 打扰|dǎrǎo|mengganggu|4
-打折|dǎ zhé|diskon|4|🏷️
 大概|dàgài|kira-kira, mungkin|4
 戴|dài|memakai (aksesori: topi, kacamata)|4
 当时|dāngshí|saat itu|4
 到处|dàochù|di mana-mana|4
 到底|dàodǐ|sebenarnya; akhirnya|4
-道歉|dào qiàn|minta maaf|4
 地球|dìqiú|bumi|4|🌍
 调查|diàochá|survei, menyelidiki|4
 丢|diū|hilang; membuang|4
@@ -103,46 +92,31 @@ ${BOX('tip', 'Bahan belajar', '<p>Buku resmi <i>HSK Standard Course</i> (标准�
 放弃|fàngqì|menyerah, melepaskan|4
 放松|fàngsōng|santai, rileks|4|🧘
 丰富|fēngfù|kaya, berlimpah|4
-否则|fǒuzé|kalau tidak|4
-负责|fùzé|bertanggung jawab|4
 复杂|fùzá|rumit|4
 改变|gǎibiàn|mengubah|4
 敢|gǎn|berani|4
-感动|gǎndòng|terharu|4|🥹
 感觉|gǎnjué|merasa; perasaan|4
 感谢|gǎnxiè|berterima kasih|4
 各|gè|masing-masing, setiap|4
-工资|gōngzī|gaji|4|💵
-共同|gòngtóng|bersama|4
 够|gòu|cukup|4
-购物|gòuwù|berbelanja|4|🛍️
 估计|gūjì|memperkirakan|4
 鼓励|gǔlì|mendorong, menyemangati|4
 故意|gùyì|sengaja|4
 关键|guānjiàn|kunci, penting|4|🔑
-管理|guǎnlǐ|mengelola|4
 广告|guǎnggào|iklan|4
 规定|guīdìng|peraturan; menetapkan|4
 国际|guójì|internasional|4
 过程|guòchéng|proses|4
-害羞|hàixiū|malu|4|😳
 好处|hǎochu|manfaat, keuntungan|4
-合适|héshì|cocok, pas|4
 互联网|hùliánwǎng|internet|4
-互相|hùxiāng|saling|4
 活动|huódòng|kegiatan|4
 获得|huòdé|memperoleh|4
 积极|jījí|aktif, positif|4
 基础|jīchǔ|dasar, fondasi|4
 激动|jīdòng|bersemangat, terharu|4
-即使|jíshǐ|sekalipun|4
-计划|jìhuà|rencana|4|🗓️
 既然|jìrán|karena sudah|4
 技术|jìshù|teknologi, teknik|4
 继续|jìxù|melanjutkan|4
-加班|jiā bān|lembur|4
-坚持|jiānchí|bertahan, tekun|4
-减肥|jiǎn féi|diet, menurunkan berat badan|4
 建议|jiànyì|saran; menyarankan|4
 将来|jiānglái|masa depan|4
 交流|jiāoliú|bertukar, berkomunikasi|4
@@ -153,106 +127,58 @@ ${BOX('tip', 'Bahan belajar', '<p>Buku resmi <i>HSK Standard Course</i> (标准�
 结果|jiéguǒ|hasil; akhirnya|4
 解释|jiěshì|menjelaskan|4
 紧张|jǐnzhāng|gugup, tegang|4
-尽管|jǐnguǎn|meskipun|4
-进行|jìnxíng|melakukan, berlangsung|4
 经济|jīngjì|ekonomi|4
 经历|jīnglì|pengalaman (hidup); mengalami|4
-经验|jīngyàn|pengalaman (keahlian)|4
 精彩|jīngcǎi|menarik, seru|4
-竞争|jìngzhēng|bersaing; persaingan|4
 竟然|jìngrán|ternyata (di luar dugaan)|4
-拒绝|jùjué|menolak|4
-开玩笑|kāi wánxiào|bercanda|4|😜
 考虑|kǎolǜ|mempertimbangkan|4
 可惜|kěxī|sayang sekali|4
 肯定|kěndìng|pasti; menegaskan|4
 恐怕|kǒngpà|jangan-jangan, sepertinya|4
 困难|kùnnan|kesulitan|4
-浪费|làngfèi|memboroskan|4
-理解|lǐjiě|memahami|4
 理想|lǐxiǎng|cita-cita; ideal|4
-联系|liánxì|menghubungi; hubungan|4|📲
 流利|liúlì|lancar, fasih|4
 麻烦|máfan|merepotkan; repot|4
-免费|miǎnfèi|gratis|4|🆓
 目的|mùdì|tujuan|4|🎯
-耐心|nàixīn|sabar; kesabaran|4
 难道|nándào|masa (pertanyaan retoris)|4
-能力|nénglì|kemampuan|4
 排队|pái duì|antre|4
 批评|pīpíng|mengkritik|4
 其中|qízhōng|di antaranya|4
-千万|qiānwàn|jangan sampai, harus|4
 签证|qiānzhèng|visa|4
-轻松|qīngsōng|ringan, santai|4
 情况|qíngkuàng|keadaan, situasi|4
 区别|qūbié|perbedaan|4
-却|què|namun|4
 确实|quèshí|memang benar|4
 热闹|rènao|ramai|4|🎊
-任务|rènwu|tugas|4
 仍然|réngrán|tetap, masih|4
 社会|shèhuì|masyarakat|4
 申请|shēnqǐng|melamar, mengajukan|4
 甚至|shènzhì|bahkan|4
-生活|shēnghuó|kehidupan; hidup|4
 失败|shībài|gagal|4
 适应|shìyìng|beradaptasi|4
-收入|shōurù|pendapatan|4
-首先|shǒuxiān|pertama-tama|4
-熟悉|shúxī|akrab, kenal baik|4
-顺利|shùnlì|lancar|4
 随便|suíbiàn|terserah, sembarangan|4
 随着|suízhe|seiring dengan|4
-态度|tàidu|sikap|4
-讨论|tǎolùn|berdiskusi|4
-提供|tígōng|menyediakan|4
-条件|tiáojiàn|syarat, kondisi|4
 通过|tōngguò|melalui; lulus|4
-通知|tōngzhī|memberi tahu; pemberitahuan|4
-推迟|tuīchí|menunda|4
 完全|wánquán|sepenuhnya|4
 往往|wǎngwǎng|sering kali (cenderung)|4
 危险|wēixiǎn|berbahaya|4|⚠️
-味道|wèidào|rasa|4
 文章|wénzhāng|artikel, tulisan|4
 吸引|xīyǐn|menarik (perhatian)|4
 详细|xiángxì|terperinci|4
 消息|xiāoxi|kabar, berita|4
 效果|xiàoguǒ|efek, hasil|4
-辛苦|xīnkǔ|berat, melelahkan|4
-信心|xìnxīn|kepercayaan diri|4
-幸福|xìngfú|bahagia|4
-压力|yālì|tekanan|4
 研究|yánjiū|meneliti; penelitian|4|🔬
-严重|yánzhòng|serius, parah|4
-邀请|yāoqǐng|mengundang|4|💌
 也许|yěxǔ|mungkin|4
-意见|yìjiàn|pendapat, keberatan|4
 因此|yīncǐ|oleh karena itu|4
-印象|yìnxiàng|kesan|4
 勇敢|yǒnggǎn|berani|4|🦁
-优点|yōudiǎn|kelebihan|4
-幽默|yōumò|humoris|4
-尤其|yóuqí|terutama|4
 由于|yóuyú|karena, disebabkan|4
 于是|yúshì|maka, lalu|4
 原来|yuánlái|ternyata; semula|4
 原因|yuányīn|alasan, sebab|4
-责任|zérèn|tanggung jawab|4
 增加|zēngjiā|menambah|4
 正确|zhèngquè|benar, tepat|4
 支持|zhīchí|mendukung|4
 只要|zhǐyào|asalkan|4
-值得|zhídé|layak, pantas|4
-质量|zhìliàng|kualitas|4
-至少|zhìshǎo|setidaknya|4
 主意|zhǔyi|ide|4|💡
-祝贺|zhùhè|memberi selamat|4
-专业|zhuānyè|jurusan; profesional|4
-准时|zhǔnshí|tepat waktu|4
-仔细|zǐxì|teliti|4
-尊重|zūnzhòng|menghormati|4
 左右|zuǒyòu|kira-kira, sekitar|4`
 });
 
@@ -314,7 +240,6 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 毕竟|bìjìng|bagaimanapun juga|5
 表达|biǎodá|mengungkapkan|5
 表现|biǎoxiàn|menunjukkan; penampilan|5
-不得不|bùdébù|terpaksa|5
 不断|búduàn|terus-menerus|5
 采取|cǎiqǔ|mengambil (tindakan)|5
 参考|cānkǎo|merujuk; referensi|5
@@ -402,7 +327,7 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 万一|wànyī|kalau-kalau|5
 未必|wèibì|belum tentu|5
 稳定|wěndìng|stabil|5
-无论|wúlùn|apa pun, bagaimanapun|5
+无论|wúlùn|apa pun, bagaimanapun|4
 显然|xiǎnrán|jelas sekali|5
 现象|xiànxiàng|fenomena|5
 相对|xiāngduì|relatif|5
