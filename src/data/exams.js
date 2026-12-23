@@ -3,12 +3,16 @@
    mock.words: which words a question may use ({yct:n} = YCT level ≤ n, {hsk:n} = HSK 2.0 tag ≤ n, 7 = HSK 7–9)
    mock.stages: stages whose example sentences and dialogue lines may be used
    mock.parts: {sec, type, n}; types are built in app.js (l-judge, l-pic, l-mean, r-judge, r-pic, r-mean, r-sent, r-fill, w-order, w-hanzi)
+   mock.plays: how often each recording may be played (2 unless given; HSK 4–6 play it once)
+   note: a box above the format table
    mock.py: show pinyin on the paper (the real YCT 1–2 and HSK 1–2 papers print it) */
 const SRC = {
   yct: ['chinesetest.cn — YCT (format dan tingkat)', 'https://www.chinesetest.cn/'],
   hsk: ['Wikipedia — Hanyu Shuiping Kaoshi', 'https://en.wikipedia.org/wiki/Hanyu_Shuiping_Kaoshi'],
   hsk3: ['Studycli — The New HSK (HSK 3.0)', 'https://www.studycli.org/hsk/the-new-hsk/'],
-  ola: ['OLA China — HSK 3.0 mulai Desember 2026', 'https://olachina.org/hsk-3-0-exam-december-2026']
+  ola: ['OLA China — HSK 3.0 mulai Desember 2026', 'https://olachina.org/hsk-3-0-exam-december-2026'],
+  pass: ['HSK3Prep — format dan nilai lulus HSK 3.0', 'https://hsk3prep.com/hsk-3-0-exam-format/'],
+  official: ['chinesetest.cn — situs resmi HSK', 'https://www.chinesetest.cn/']
 };
 
 /* ---------------- YCT: Youth Chinese Test, for pupils (SD–SMP) ---------------- */
@@ -81,9 +85,10 @@ exam({
 });
 
 /* ---------------- HSK 2.0 (levels 1–6) ---------------- */
+const OLD20 = BOX('key', 'Format lama', '<p>Sejak <b>13 Desember 2026</b>, ujian reguler HSK 1–6 memakai <a href="#/ujian/hsk30">format HSK 3.0</a>. Jadwal reguler format 2.0 yang terakhir dilaporkan 7 November 2026, dan sampai saat itu belum ada jadwal 2.0 untuk 2027. Nomor levelnya sama di kedua format, jadi periksa versi ujian di pendaftaranmu. Halaman ini tetap berguna sebagai tangga belajar dan untuk pusat ujian yang masih memakai format lama.</p>');
 const HSKK = BOX('tip', 'Ujian lisan terpisah: HSKK', `<p>Di format HSK 2.0, ujian berbicara terpisah bernama <b>HSKK</b>: 初级 Dasar (setara HSK 1–2: ulangi 15 kalimat, jawab 10 pertanyaan, 2 pertanyaan terbuka), 中级 Menengah (HSK 3–4: ulangi 10 kalimat, gambarkan 2 gambar, 2 pertanyaan) dan 高级 Lanjut (HSK 5–6: ulangi 3 kalimat, membaca keras 1 teks, 2 pertanyaan). Di HSK 3.0, berbicara menjadi bagian wajib mulai level 3.</p>`);
 exam({
-  id: 'hsk1', family: 'HSK 2.0', name: 'HSK 1', lv: 'var(--lv1)', words: '150 kata', time: '±40 menit', score: '200 · lulus 120',
+  id: 'hsk1', family: 'HSK 2.0', note: OLD20, name: 'HSK 1', lv: 'var(--lv1)', words: '150 kata', time: '±40 menit', score: '200 · lulus 120',
   who: 'Pemula yang sudah belajar ±1 semester (±2–3 jam per minggu). Kertas ujian mencetak pinyin.',
   learn: [['s0', 'Fondasi'], ['s1', 'Tahap 1 (lengkap)']],
   sections: [['Menyimak 听力', '4 bagian × 5: kata–gambar benar/salah, memilih gambar, dialog–gambar, pertanyaan pendek', 20, 15], ['Membaca 阅读', '4 bagian × 5: kata–gambar, kalimat–gambar, pertanyaan–jawaban, isian', 20, 17]],
@@ -93,10 +98,10 @@ exam({
   mock: { words: { hsk: 1 }, stages: ['s0', 's1'], py: true, minutes: 35, parts: [
     { sec: 'Menyimak', type: 'l-judge', n: 5 }, { sec: 'Menyimak', type: 'l-pic', n: 5 }, { sec: 'Menyimak', type: 'l-mean', n: 10 },
     { sec: 'Membaca', type: 'r-judge', n: 5 }, { sec: 'Membaca', type: 'r-pic', n: 5 }, { sec: 'Membaca', type: 'r-sent', n: 5 }, { sec: 'Membaca', type: 'r-fill', n: 5 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 exam({
-  id: 'hsk2', family: 'HSK 2.0', name: 'HSK 2', lv: 'var(--lv2)', words: '300 kata', time: '±55 menit', score: '200 · lulus 120',
+  id: 'hsk2', family: 'HSK 2.0', note: OLD20, name: 'HSK 2', lv: 'var(--lv2)', words: '300 kata', time: '±55 menit', score: '200 · lulus 120',
   who: 'Pelajar yang sudah belajar ±2 semester. Kertas ujian masih mencetak pinyin.',
   learn: [['s2', 'Tahap 2 (lengkap)']],
   sections: [['Menyimak 听力', '4 bagian (10, 10, 10, 5): kalimat–gambar, dialog–gambar, dialog pendek, dialog lebih panjang', 35, 25], ['Membaca 阅读', '4 bagian (5, 5, 5, 10): kalimat–gambar, isian, benar/salah, pasangan kalimat', 25, 22]],
@@ -106,10 +111,10 @@ exam({
   mock: { words: { hsk: 2 }, stages: ['s1', 's2'], py: true, minutes: 50, parts: [
     { sec: 'Menyimak', type: 'l-judge', n: 10 }, { sec: 'Menyimak', type: 'l-pic', n: 10 }, { sec: 'Menyimak', type: 'l-mean', n: 15 },
     { sec: 'Membaca', type: 'r-pic', n: 5 }, { sec: 'Membaca', type: 'r-fill', n: 5 }, { sec: 'Membaca', type: 'r-sent', n: 15 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 exam({
-  id: 'hsk3', family: 'HSK 2.0', name: 'HSK 3', lv: 'var(--lv3)', words: '600 kata', time: '±90 menit', score: '300 · lulus 180',
+  id: 'hsk3', family: 'HSK 2.0', note: OLD20, name: 'HSK 3', lv: 'var(--lv3)', words: '600 kata', time: '±90 menit', score: '300 · lulus 180',
   who: 'Pelajar yang sudah belajar ±3 semester. Tanpa pinyin; mulai ada bagian menulis.',
   learn: [['s3', 'Tahap 3 (lengkap)']],
   sections: [['Menyimak 听力', '4 bagian × 10: dialog–gambar, benar/salah, dialog pendek, dialog lebih panjang', 40, 35], ['Membaca 阅读', '3 bagian × 10: pasangan kalimat, isian, memahami teks pendek', 30, 30], ['Menulis 书写', '5 menyusun kalimat + 5 menulis hanzi dari pinyin', 10, 15]],
@@ -120,52 +125,52 @@ exam({
     { sec: 'Menyimak', type: 'l-pic', n: 10 }, { sec: 'Menyimak', type: 'l-judge', n: 10 }, { sec: 'Menyimak', type: 'l-mean', n: 20 },
     { sec: 'Membaca', type: 'r-sent', n: 10 }, { sec: 'Membaca', type: 'r-fill', n: 10 }, { sec: 'Membaca', type: 'r-mean', n: 10 },
     { sec: 'Menulis', type: 'w-order', n: 5 }, { sec: 'Menulis', type: 'w-hanzi', n: 5 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 exam({
-  id: 'hsk4', family: 'HSK 2.0', name: 'HSK 4', lv: 'var(--lv4)', words: '1.200 kata', time: '±105 menit', score: '300 · lulus 180',
+  id: 'hsk4', family: 'HSK 2.0', note: OLD20, name: 'HSK 4', lv: 'var(--lv4)', words: '1.200 kata', time: '±105 menit', score: '300 · lulus 180',
   who: 'Pelajar menengah (±4 semester intensif). Sering menjadi syarat beasiswa dan kuliah berbahasa Mandarin di Tiongkok.',
   learn: [['s4', 'Tahap 4 · panduan HSK 4']],
   sections: [['Menyimak 听力', '3 bagian: benar/salah (10), dialog pendek (15), dialog dan monolog panjang (20)', 45, 30], ['Membaca 阅读', '3 bagian: isian (10), mengurutkan 3 kalimat (10), memahami teks (20)', 40, 40], ['Menulis 书写', 'Menyusun kalimat (10) + menulis kalimat dari gambar dan kata (5)', 15, 25]],
   cando: ['Berdiskusi tentang berbagai topik dengan lancar', 'Berkomunikasi dengan penutur asli dengan cukup lancar'],
   prep: ['Ikuti rencana 6 bulan di Tahap 4', 'Kuasai pola kata penghubung (连…都, 无论…都, 即使…也, 只要…就)', 'Latih bagian mengurutkan kalimat: cari kata penghubung dan kata ganti'],
   extra: HSKK,
-  mock: { words: { hsk: 4 }, stages: ['s3', 's4'], py: false, minutes: 50, short: true, parts: [
+  mock: { words: { hsk: 4 }, stages: ['s3', 's4'], py: false, minutes: 50, short: true, plays: 1, parts: [
     { sec: 'Menyimak', type: 'l-mean', n: 15 }, { sec: 'Membaca', type: 'r-fill', n: 10 }, { sec: 'Membaca', type: 'r-mean', n: 10 }, { sec: 'Membaca', type: 'r-sent', n: 10 },
     { sec: 'Menulis', type: 'w-order', n: 5 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 exam({
-  id: 'hsk5', family: 'HSK 2.0', name: 'HSK 5', lv: 'var(--lv5)', words: '2.500 kata', time: '±125 menit', score: '300 · lulus 180',
+  id: 'hsk5', family: 'HSK 2.0', note: OLD20, name: 'HSK 5', lv: 'var(--lv5)', words: '2.500 kata', time: '±125 menit', score: '300 · lulus 180',
   who: 'Pelajar menengah atas. Syarat umum program sarjana/magister berbahasa Mandarin.',
   learn: [['s5', 'Tahap 5 · panduan HSK 5']],
   sections: [['Menyimak 听力', '2 bagian: dialog pendek (20), dialog dan monolog panjang (25)', 45, 30], ['Membaca 阅读', '3 bagian: isian dalam teks (15), memilih ringkasan (10), memahami teks panjang (20)', 45, 45], ['Menulis 书写', 'Menyusun kalimat (8) + 2 karangan ±80 karakter (dari kata dan dari gambar)', 10, 40]],
   cando: ['Membaca koran dan majalah, menonton film dan acara TV', 'Memberi pidato lengkap dalam bahasa Mandarin'],
   prep: ['Ikuti rencana di Tahap 5', 'Latih karangan 80 karakter setiap minggu', 'Latih membaca cepat: 45 soal dalam 45 menit'],
   extra: HSKK,
-  mock: { words: { hsk: 5 }, stages: ['s4', 's5'], py: false, minutes: 40, short: true, parts: [
+  mock: { words: { hsk: 5 }, stages: ['s4', 's5'], py: false, minutes: 40, short: true, plays: 1, parts: [
     { sec: 'Menyimak', type: 'l-mean', n: 10 }, { sec: 'Membaca', type: 'r-fill', n: 10 }, { sec: 'Membaca', type: 'r-mean', n: 15 }, { sec: 'Membaca', type: 'r-sent', n: 5 },
     { sec: 'Menulis', type: 'w-order', n: 5 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 exam({
-  id: 'hsk6', family: 'HSK 2.0', name: 'HSK 6', lv: 'var(--lv6)', words: '5.000+ kata', time: '±140 menit', score: '300 · lulus 180',
+  id: 'hsk6', family: 'HSK 2.0', note: OLD20, name: 'HSK 6', lv: 'var(--lv6)', words: '5.000+ kata', time: '±140 menit', score: '300 · lulus 180',
   who: 'Pelajar mahir. Level tertinggi HSK 2.0.',
   learn: [['s6', 'Tahap 6 · panduan HSK 6']],
   sections: [['Menyimak 听力', '3 bagian: memilih kalimat yang sesuai (15), wawancara (15), monolog panjang (20)', 50, 35], ['Membaca 阅读', '4 bagian: kalimat salah 病句 (10), isian (10), kalimat dalam teks (10), memahami teks (20)', 50, 50], ['Menulis 书写', 'Meringkas 缩写: baca ±1.000 karakter (10 menit), tulis ringkasan ±400 karakter (35 menit)', 1, 45]],
   cando: ['Memahami informasi lisan dan tulisan dengan mudah', 'Mengungkapkan pendapat dengan lancar, lisan maupun tulis'],
   prep: ['Ikuti strategi di Tahap 6', 'Latih 病句: kolokasi, kata berlebih, bagian kalimat hilang', 'Latih 缩写 setiap minggu dengan batas waktu'],
   extra: HSKK,
-  mock: { words: { hsk: 6 }, stages: ['s5', 's6'], py: false, minutes: 40, short: true, parts: [
+  mock: { words: { hsk: 6 }, stages: ['s5', 's6'], py: false, minutes: 40, short: true, plays: 1, parts: [
     { sec: 'Menyimak', type: 'l-mean', n: 10 }, { sec: 'Membaca', type: 'r-fill', n: 10 }, { sec: 'Membaca', type: 'r-mean', n: 15 }, { sec: 'Membaca', type: 'r-sent', n: 5 },
     { sec: 'Menulis', type: 'w-order', n: 5 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 
 /* ---------------- HSK 3.0 (9 levels, from 13 Dec 2026) ---------------- */
 exam({
   id: 'hsk30', family: 'HSK 3.0', name: 'HSK 3.0 · ringkasan', short: 'Ringkasan 3.0', lv: 'var(--lv8)', words: 'sampai ±11.000 kata', time: '40–210 menit', score: 'lihat di bawah',
-  who: 'Format baru HSK dengan 9 level dalam 3 tahap: 初等 Dasar (1–3), 中等 Menengah (4–6), 高等 Lanjut (7–9). Ujian reguler pertama digelar <b>13 Desember 2026</b>.',
+  who: 'Format baru HSK dengan 9 level dalam 3 tahap: 初等 Dasar (1–3), 中等 Menengah (4–6), 高等 Lanjut (7–9). Ujian reguler level 1–6 dengan format ini dimulai <b>13 Desember 2026</b>.',
   info: true,
   html: () => `
 <h3>Apa yang berubah dari HSK 2.0?</h3>
@@ -194,10 +199,12 @@ exam({
 <tr><td>6</td><td>40</td><td>40</td><td>2</td><td>5</td><td>–</td><td>82 soal · 125 mnt</td></tr>
 <tr><td>7–9</td><td>40</td><td>40</td><td>2</td><td>5</td><td>2</td><td>±91–98 soal · ±200–210 mnt</td></tr>
 </tbody></table></div>
-${BOX('tip', 'Catatan', '<p>Angka di atas dirangkum dari silabus 2025 dan sumber di bawah. Nilai kelulusan resmi tiap level HSK 3.0 belum dipublikasikan secara lengkap; simulasi di sini memakai batas 60%. Sebelum mendaftar, selalu cek detail terbaru di situs resmi chinesetest.cn atau pusat ujian setempat.</p>')}`,
-  src: [SRC.hsk, SRC.hsk3, SRC.ola]
+${BOX('tip', 'Catatan', '<p>Angka di atas dirangkum dari silabus 2025 dan sumber di bawah. <b>Nilai lulus</b> yang dilaporkan dari halaman level di chinesetest.cn per akhir November 2026: level 1 = 120 dari 200, level 2–4 = 180 dari 300, dan ujian berbicara level 3–6 = 60 dari 100. Untuk level 5 dan 6 (maksimal 300) belum tercantum nilai lulus, sedangkan di 7–9 skor menentukan levelmu; simulasi untuk level-level ini memakai patokan 60%. Sebelum mendaftar, selalu cek detail terbaru di situs resmi chinesetest.cn atau pusat ujian setempat.</p>')}`,
+  src: [SRC.hsk, SRC.hsk3, SRC.pass, SRC.ola, SRC.official]
 });
 const STAGE_NAMES = Object.fromEntries(STAGES.map(s => [s.id, `Tahap ${s.no} · ${s.name}`]));
+/* pass marks reported from chinesetest.cn at the end of November 2026; levels 5 and 6 list a maximum score but no pass mark */
+const SCORE30 = { h31: '200 · lulus 120', h32: '300 · lulus 180', h33: '300 · lulus 180', h34: '300 · lulus 180', h35: '300 · batas lulus belum ada', h36: '300 · batas lulus belum ada', h379: 'menentukan level 7–9' };
 const H30 = [
   ['h31', 'HSK 3.0 · 1', 'var(--lv1)', '300 kata', '±40 menit', [['Menyimak', 20, 12], ['Membaca', 20, 20]], 's2', { hsk: 2 }, ['s1', 's2'], [['l-pic', 5], ['l-judge', 5], ['l-mean', 10], ['r-pic', 5], ['r-mean', 5], ['r-sent', 10]]],
   ['h32', 'HSK 3.0 · 2', 'var(--lv2)', '500 kata', '±60 menit', [['Menyimak', 25, 20], ['Membaca', 25, 25], ['Menulis', 10, 15]], 's3', { hsk: 3 }, ['s2', 's3'], [['l-judge', 10], ['l-mean', 15], ['r-fill', 10], ['r-sent', 15], ['w-order', 5], ['w-hanzi', 5]]],
@@ -208,12 +215,12 @@ const H30 = [
   ['h379', 'HSK 3.0 · 7–9', 'var(--lv7)', '±11.000 kata', '±210 menit', [['Menyimak', 40, 40], ['Membaca', 40, 60], ['Menulis', 2, 55], ['Menerjemahkan', 2, 30], ['Berbicara', 5, 25]], 's7', { hsk: 7 }, ['s6', 's7'], [['l-mean', 10], ['r-fill', 10], ['r-mean', 20], ['r-sent', 10]]]
 ];
 H30.forEach(([id, name, lv, words, time, secs, st, w, stages, parts]) => exam({
-  id, family: 'HSK 3.0', name, lv, words, time, score: 'nilai lulus resmi belum diumumkan',
-  who: `Lihat <a href="#/ujian/hsk30">ringkasan HSK 3.0</a> untuk ukuran level dan perbedaannya dengan HSK 2.0.`,
+  id, family: 'HSK 3.0', name, lv, words, time, score: SCORE30[id],
+  who: `Lihat <a href="#/ujian/hsk30">ringkasan HSK 3.0</a> untuk ukuran level dan perbedaannya dengan HSK 2.0.${/^h3[3-6]$/.test(id) ? ' Berbicara dinilai terpisah: maksimal 100, lulus 60.' : ''}`,
   learn: [[st, STAGE_NAMES[st]]],
   sections: secs.map(([s, n, m]) => [s, '', n, m]),
   cando: [],
   prep: ['Pelajari tahap yang disarankan di atas', 'Untuk bagian berbicara, latih di <a href="#/bicara">Latihan Bicara</a>', 'Kerjakan simulasi ringkas di bawah'],
-  mock: { words: w, stages, py: id === 'h31', minutes: 45, short: true, parts: parts.map(([type, n]) => ({ sec: type[0] === 'l' ? 'Menyimak' : type[0] === 'r' ? 'Membaca' : 'Menulis', type, n })) },
-  src: [SRC.hsk3, SRC.hsk]
+  mock: { words: w, stages, py: id === 'h31', minutes: 45, short: true, plays: /^h3[123]$/.test(id) ? 2 : 1, parts: parts.map(([type, n]) => ({ sec: type[0] === 'l' ? 'Menyimak' : type[0] === 'r' ? 'Membaca' : 'Menulis', type, n })) },
+  src: [SRC.hsk3, SRC.pass, SRC.hsk, SRC.official]
 }));

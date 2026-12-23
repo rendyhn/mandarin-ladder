@@ -403,6 +403,9 @@ select { font: 15px var(--f-body); color: var(--ink); background: var(--paper); 
 .subj-item span { display: flex; flex-direction: column; line-height: 1.25; }
 .subj-item b { font: 700 0.95rem var(--f-display); } .subj-item small { color: var(--ink-3); font-size: 0.8rem; }
 .set-menu { width: 300px; padding: 12px 14px; }
+/* on phones the menu hangs from the top bar, not from its button, so it never runs off the screen */
+.subj-menu { max-height: calc(100vh - 72px); overflow-y: auto; }
+@media (max-width: 560px) { .subj { position: static; } .subj-menu { inset-inline-end: 12px; max-width: calc(100vw - 24px); } }
 .set-row { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; font-size: 0.9rem; }
 .set-row label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
 .set-row input[type="range"] { width: 100%; accent-color: var(--accent); }
@@ -611,8 +614,30 @@ function parseWords(src, ref) {
   return out;
 }
 const word = h => WMAP.get(h);
-/* greedy longest-match split of a sentence into known words (for the word-order exercises) */
-function segment(s) {
+/* split a sentence into words, for the word-order and fill-in exercises. The spacing of the pinyin says where words
+   end (雅加达 Yǎjiādá, 听懂 tīngdǒng), neighbours that form a known word are joined (没关系 méi guānxi), and so are a
+   surname and a given name (李月 Lǐ Yuè). Without matching pinyin: greedy longest match against the word list. */
+const isHan = c => (c >= '一' && c <= '鿿') || c === '〇';
+function segment(s, p) {
+  const chars = [], cut = new Set();   // cut: a punctuation mark stands before this character, never join across it
+  for (const c of s) { if (isHan(c)) chars.push(c); else cut.add(chars.length); }
+  const py = (p || '').split(/[^A-Za-zÀ-ɏ'’]+/).filter(t => /[A-Za-zÀ-ɏ]/.test(t));
+  const parts = [];
+  let n = 0;
+  for (const t of py) { const k = syllables(t).length; parts.push({ at: n, h: chars.slice(n, n + k).join(''), cap: t[0] !== t[0].toLowerCase() }); n += k; }
+  if (!parts.length || n !== chars.length || /[A-Za-z0-9]/.test(s)) return segmentByList(s);
+  const out = [];
+  for (let i = 0; i < parts.length;) {
+    let take = 1;
+    for (let j = i + 1, h = parts[i].h; j < parts.length && !cut.has(parts[j].at); j++) {
+      h += parts[j].h; if (h.length > 5) break;
+      if (WMAP.has(h) || (j === i + 1 && /^[李王张陈刘黄]$/.test(parts[i].h) && parts[i].cap && parts[j].cap)) take = j - i + 1;
+    }
+    out.push(parts.slice(i, i + take).map(x => x.h).join('')); i += take;
+  }
+  return out;
+}
+function segmentByList(s) {
   const out = []; const t = s.replace(/[，。！？、：；“”‘’（）《》…—,.!?\s]/g, ' ').trim();
   for (const chunk of t.split(/\s+/)) {
     let i = 0;
@@ -681,7 +706,7 @@ const SRS = {
   rate(w, r) {   // r: 0 = lupa, 1 = ragu, 2 = ingat
     const a = this.all(), c = a[w.id] || { b: 0, d: 0 };
     c.b = r === 0 ? 0 : r === 1 ? Math.max(1, c.b) : Math.min(5, c.b + 1);
-    c.d = Date.now() + (r === 0 ? 0 : this.GAPS[c.b] * 864e5 - 36e5);
+    c.d = Date.now() + (r === 0 ? 0 : (r === 1 ? 1 : this.GAPS[c.b]) * 864e5 - 36e5);   // ragu: tomorrow, whatever the box
     a[w.id] = c; store.set('srs', a);
   },
   due() { const a = this.all(), now = Date.now(); return Object.keys(a).filter(k => a[k].d <= now).map(k => WMAP.get(k)).filter(Boolean); },
@@ -3494,12 +3519,16 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
    mock.words: which words a question may use ({yct:n} = YCT level ≤ n, {hsk:n} = HSK 2.0 tag ≤ n, 7 = HSK 7–9)
    mock.stages: stages whose example sentences and dialogue lines may be used
    mock.parts: {sec, type, n}; types are built in app.js (l-judge, l-pic, l-mean, r-judge, r-pic, r-mean, r-sent, r-fill, w-order, w-hanzi)
+   mock.plays: how often each recording may be played (2 unless given; HSK 4–6 play it once)
+   note: a box above the format table
    mock.py: show pinyin on the paper (the real YCT 1–2 and HSK 1–2 papers print it) */
 const SRC = {
   yct: ['chinesetest.cn — YCT (format dan tingkat)', 'https://www.chinesetest.cn/'],
   hsk: ['Wikipedia — Hanyu Shuiping Kaoshi', 'https://en.wikipedia.org/wiki/Hanyu_Shuiping_Kaoshi'],
   hsk3: ['Studycli — The New HSK (HSK 3.0)', 'https://www.studycli.org/hsk/the-new-hsk/'],
-  ola: ['OLA China — HSK 3.0 mulai Desember 2026', 'https://olachina.org/hsk-3-0-exam-december-2026']
+  ola: ['OLA China — HSK 3.0 mulai Desember 2026', 'https://olachina.org/hsk-3-0-exam-december-2026'],
+  pass: ['HSK3Prep — format dan nilai lulus HSK 3.0', 'https://hsk3prep.com/hsk-3-0-exam-format/'],
+  official: ['chinesetest.cn — situs resmi HSK', 'https://www.chinesetest.cn/']
 };
 
 /* ---------------- YCT: Youth Chinese Test, for pupils (SD–SMP) ---------------- */
@@ -3572,9 +3601,10 @@ exam({
 });
 
 /* ---------------- HSK 2.0 (levels 1–6) ---------------- */
+const OLD20 = BOX('key', 'Format lama', '<p>Sejak <b>13 Desember 2026</b>, ujian reguler HSK 1–6 memakai <a href="#/ujian/hsk30">format HSK 3.0</a>. Jadwal reguler format 2.0 yang terakhir dilaporkan 7 November 2026, dan sampai saat itu belum ada jadwal 2.0 untuk 2027. Nomor levelnya sama di kedua format, jadi periksa versi ujian di pendaftaranmu. Halaman ini tetap berguna sebagai tangga belajar dan untuk pusat ujian yang masih memakai format lama.</p>');
 const HSKK = BOX('tip', 'Ujian lisan terpisah: HSKK', `<p>Di format HSK 2.0, ujian berbicara terpisah bernama <b>HSKK</b>: 初级 Dasar (setara HSK 1–2: ulangi 15 kalimat, jawab 10 pertanyaan, 2 pertanyaan terbuka), 中级 Menengah (HSK 3–4: ulangi 10 kalimat, gambarkan 2 gambar, 2 pertanyaan) dan 高级 Lanjut (HSK 5–6: ulangi 3 kalimat, membaca keras 1 teks, 2 pertanyaan). Di HSK 3.0, berbicara menjadi bagian wajib mulai level 3.</p>`);
 exam({
-  id: 'hsk1', family: 'HSK 2.0', name: 'HSK 1', lv: 'var(--lv1)', words: '150 kata', time: '±40 menit', score: '200 · lulus 120',
+  id: 'hsk1', family: 'HSK 2.0', note: OLD20, name: 'HSK 1', lv: 'var(--lv1)', words: '150 kata', time: '±40 menit', score: '200 · lulus 120',
   who: 'Pemula yang sudah belajar ±1 semester (±2–3 jam per minggu). Kertas ujian mencetak pinyin.',
   learn: [['s0', 'Fondasi'], ['s1', 'Tahap 1 (lengkap)']],
   sections: [['Menyimak 听力', '4 bagian × 5: kata–gambar benar/salah, memilih gambar, dialog–gambar, pertanyaan pendek', 20, 15], ['Membaca 阅读', '4 bagian × 5: kata–gambar, kalimat–gambar, pertanyaan–jawaban, isian', 20, 17]],
@@ -3584,10 +3614,10 @@ exam({
   mock: { words: { hsk: 1 }, stages: ['s0', 's1'], py: true, minutes: 35, parts: [
     { sec: 'Menyimak', type: 'l-judge', n: 5 }, { sec: 'Menyimak', type: 'l-pic', n: 5 }, { sec: 'Menyimak', type: 'l-mean', n: 10 },
     { sec: 'Membaca', type: 'r-judge', n: 5 }, { sec: 'Membaca', type: 'r-pic', n: 5 }, { sec: 'Membaca', type: 'r-sent', n: 5 }, { sec: 'Membaca', type: 'r-fill', n: 5 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 exam({
-  id: 'hsk2', family: 'HSK 2.0', name: 'HSK 2', lv: 'var(--lv2)', words: '300 kata', time: '±55 menit', score: '200 · lulus 120',
+  id: 'hsk2', family: 'HSK 2.0', note: OLD20, name: 'HSK 2', lv: 'var(--lv2)', words: '300 kata', time: '±55 menit', score: '200 · lulus 120',
   who: 'Pelajar yang sudah belajar ±2 semester. Kertas ujian masih mencetak pinyin.',
   learn: [['s2', 'Tahap 2 (lengkap)']],
   sections: [['Menyimak 听力', '4 bagian (10, 10, 10, 5): kalimat–gambar, dialog–gambar, dialog pendek, dialog lebih panjang', 35, 25], ['Membaca 阅读', '4 bagian (5, 5, 5, 10): kalimat–gambar, isian, benar/salah, pasangan kalimat', 25, 22]],
@@ -3597,10 +3627,10 @@ exam({
   mock: { words: { hsk: 2 }, stages: ['s1', 's2'], py: true, minutes: 50, parts: [
     { sec: 'Menyimak', type: 'l-judge', n: 10 }, { sec: 'Menyimak', type: 'l-pic', n: 10 }, { sec: 'Menyimak', type: 'l-mean', n: 15 },
     { sec: 'Membaca', type: 'r-pic', n: 5 }, { sec: 'Membaca', type: 'r-fill', n: 5 }, { sec: 'Membaca', type: 'r-sent', n: 15 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 exam({
-  id: 'hsk3', family: 'HSK 2.0', name: 'HSK 3', lv: 'var(--lv3)', words: '600 kata', time: '±90 menit', score: '300 · lulus 180',
+  id: 'hsk3', family: 'HSK 2.0', note: OLD20, name: 'HSK 3', lv: 'var(--lv3)', words: '600 kata', time: '±90 menit', score: '300 · lulus 180',
   who: 'Pelajar yang sudah belajar ±3 semester. Tanpa pinyin; mulai ada bagian menulis.',
   learn: [['s3', 'Tahap 3 (lengkap)']],
   sections: [['Menyimak 听力', '4 bagian × 10: dialog–gambar, benar/salah, dialog pendek, dialog lebih panjang', 40, 35], ['Membaca 阅读', '3 bagian × 10: pasangan kalimat, isian, memahami teks pendek', 30, 30], ['Menulis 书写', '5 menyusun kalimat + 5 menulis hanzi dari pinyin', 10, 15]],
@@ -3611,52 +3641,52 @@ exam({
     { sec: 'Menyimak', type: 'l-pic', n: 10 }, { sec: 'Menyimak', type: 'l-judge', n: 10 }, { sec: 'Menyimak', type: 'l-mean', n: 20 },
     { sec: 'Membaca', type: 'r-sent', n: 10 }, { sec: 'Membaca', type: 'r-fill', n: 10 }, { sec: 'Membaca', type: 'r-mean', n: 10 },
     { sec: 'Menulis', type: 'w-order', n: 5 }, { sec: 'Menulis', type: 'w-hanzi', n: 5 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 exam({
-  id: 'hsk4', family: 'HSK 2.0', name: 'HSK 4', lv: 'var(--lv4)', words: '1.200 kata', time: '±105 menit', score: '300 · lulus 180',
+  id: 'hsk4', family: 'HSK 2.0', note: OLD20, name: 'HSK 4', lv: 'var(--lv4)', words: '1.200 kata', time: '±105 menit', score: '300 · lulus 180',
   who: 'Pelajar menengah (±4 semester intensif). Sering menjadi syarat beasiswa dan kuliah berbahasa Mandarin di Tiongkok.',
   learn: [['s4', 'Tahap 4 · panduan HSK 4']],
   sections: [['Menyimak 听力', '3 bagian: benar/salah (10), dialog pendek (15), dialog dan monolog panjang (20)', 45, 30], ['Membaca 阅读', '3 bagian: isian (10), mengurutkan 3 kalimat (10), memahami teks (20)', 40, 40], ['Menulis 书写', 'Menyusun kalimat (10) + menulis kalimat dari gambar dan kata (5)', 15, 25]],
   cando: ['Berdiskusi tentang berbagai topik dengan lancar', 'Berkomunikasi dengan penutur asli dengan cukup lancar'],
   prep: ['Ikuti rencana 6 bulan di Tahap 4', 'Kuasai pola kata penghubung (连…都, 无论…都, 即使…也, 只要…就)', 'Latih bagian mengurutkan kalimat: cari kata penghubung dan kata ganti'],
   extra: HSKK,
-  mock: { words: { hsk: 4 }, stages: ['s3', 's4'], py: false, minutes: 50, short: true, parts: [
+  mock: { words: { hsk: 4 }, stages: ['s3', 's4'], py: false, minutes: 50, short: true, plays: 1, parts: [
     { sec: 'Menyimak', type: 'l-mean', n: 15 }, { sec: 'Membaca', type: 'r-fill', n: 10 }, { sec: 'Membaca', type: 'r-mean', n: 10 }, { sec: 'Membaca', type: 'r-sent', n: 10 },
     { sec: 'Menulis', type: 'w-order', n: 5 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 exam({
-  id: 'hsk5', family: 'HSK 2.0', name: 'HSK 5', lv: 'var(--lv5)', words: '2.500 kata', time: '±125 menit', score: '300 · lulus 180',
+  id: 'hsk5', family: 'HSK 2.0', note: OLD20, name: 'HSK 5', lv: 'var(--lv5)', words: '2.500 kata', time: '±125 menit', score: '300 · lulus 180',
   who: 'Pelajar menengah atas. Syarat umum program sarjana/magister berbahasa Mandarin.',
   learn: [['s5', 'Tahap 5 · panduan HSK 5']],
   sections: [['Menyimak 听力', '2 bagian: dialog pendek (20), dialog dan monolog panjang (25)', 45, 30], ['Membaca 阅读', '3 bagian: isian dalam teks (15), memilih ringkasan (10), memahami teks panjang (20)', 45, 45], ['Menulis 书写', 'Menyusun kalimat (8) + 2 karangan ±80 karakter (dari kata dan dari gambar)', 10, 40]],
   cando: ['Membaca koran dan majalah, menonton film dan acara TV', 'Memberi pidato lengkap dalam bahasa Mandarin'],
   prep: ['Ikuti rencana di Tahap 5', 'Latih karangan 80 karakter setiap minggu', 'Latih membaca cepat: 45 soal dalam 45 menit'],
   extra: HSKK,
-  mock: { words: { hsk: 5 }, stages: ['s4', 's5'], py: false, minutes: 40, short: true, parts: [
+  mock: { words: { hsk: 5 }, stages: ['s4', 's5'], py: false, minutes: 40, short: true, plays: 1, parts: [
     { sec: 'Menyimak', type: 'l-mean', n: 10 }, { sec: 'Membaca', type: 'r-fill', n: 10 }, { sec: 'Membaca', type: 'r-mean', n: 15 }, { sec: 'Membaca', type: 'r-sent', n: 5 },
     { sec: 'Menulis', type: 'w-order', n: 5 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 exam({
-  id: 'hsk6', family: 'HSK 2.0', name: 'HSK 6', lv: 'var(--lv6)', words: '5.000+ kata', time: '±140 menit', score: '300 · lulus 180',
+  id: 'hsk6', family: 'HSK 2.0', note: OLD20, name: 'HSK 6', lv: 'var(--lv6)', words: '5.000+ kata', time: '±140 menit', score: '300 · lulus 180',
   who: 'Pelajar mahir. Level tertinggi HSK 2.0.',
   learn: [['s6', 'Tahap 6 · panduan HSK 6']],
   sections: [['Menyimak 听力', '3 bagian: memilih kalimat yang sesuai (15), wawancara (15), monolog panjang (20)', 50, 35], ['Membaca 阅读', '4 bagian: kalimat salah 病句 (10), isian (10), kalimat dalam teks (10), memahami teks (20)', 50, 50], ['Menulis 书写', 'Meringkas 缩写: baca ±1.000 karakter (10 menit), tulis ringkasan ±400 karakter (35 menit)', 1, 45]],
   cando: ['Memahami informasi lisan dan tulisan dengan mudah', 'Mengungkapkan pendapat dengan lancar, lisan maupun tulis'],
   prep: ['Ikuti strategi di Tahap 6', 'Latih 病句: kolokasi, kata berlebih, bagian kalimat hilang', 'Latih 缩写 setiap minggu dengan batas waktu'],
   extra: HSKK,
-  mock: { words: { hsk: 6 }, stages: ['s5', 's6'], py: false, minutes: 40, short: true, parts: [
+  mock: { words: { hsk: 6 }, stages: ['s5', 's6'], py: false, minutes: 40, short: true, plays: 1, parts: [
     { sec: 'Menyimak', type: 'l-mean', n: 10 }, { sec: 'Membaca', type: 'r-fill', n: 10 }, { sec: 'Membaca', type: 'r-mean', n: 15 }, { sec: 'Membaca', type: 'r-sent', n: 5 },
     { sec: 'Menulis', type: 'w-order', n: 5 }] },
-  src: [SRC.hsk]
+  src: [SRC.hsk, SRC.hsk3, SRC.official]
 });
 
 /* ---------------- HSK 3.0 (9 levels, from 13 Dec 2026) ---------------- */
 exam({
   id: 'hsk30', family: 'HSK 3.0', name: 'HSK 3.0 · ringkasan', short: 'Ringkasan 3.0', lv: 'var(--lv8)', words: 'sampai ±11.000 kata', time: '40–210 menit', score: 'lihat di bawah',
-  who: 'Format baru HSK dengan 9 level dalam 3 tahap: 初等 Dasar (1–3), 中等 Menengah (4–6), 高等 Lanjut (7–9). Ujian reguler pertama digelar <b>13 Desember 2026</b>.',
+  who: 'Format baru HSK dengan 9 level dalam 3 tahap: 初等 Dasar (1–3), 中等 Menengah (4–6), 高等 Lanjut (7–9). Ujian reguler level 1–6 dengan format ini dimulai <b>13 Desember 2026</b>.',
   info: true,
   html: () => `
 <h3>Apa yang berubah dari HSK 2.0?</h3>
@@ -3685,10 +3715,12 @@ exam({
 <tr><td>6</td><td>40</td><td>40</td><td>2</td><td>5</td><td>–</td><td>82 soal · 125 mnt</td></tr>
 <tr><td>7–9</td><td>40</td><td>40</td><td>2</td><td>5</td><td>2</td><td>±91–98 soal · ±200–210 mnt</td></tr>
 </tbody></table></div>
-${BOX('tip', 'Catatan', '<p>Angka di atas dirangkum dari silabus 2025 dan sumber di bawah. Nilai kelulusan resmi tiap level HSK 3.0 belum dipublikasikan secara lengkap; simulasi di sini memakai batas 60%. Sebelum mendaftar, selalu cek detail terbaru di situs resmi chinesetest.cn atau pusat ujian setempat.</p>')}`,
-  src: [SRC.hsk, SRC.hsk3, SRC.ola]
+${BOX('tip', 'Catatan', '<p>Angka di atas dirangkum dari silabus 2025 dan sumber di bawah. <b>Nilai lulus</b> yang dilaporkan dari halaman level di chinesetest.cn per akhir November 2026: level 1 = 120 dari 200, level 2–4 = 180 dari 300, dan ujian berbicara level 3–6 = 60 dari 100. Untuk level 5 dan 6 (maksimal 300) belum tercantum nilai lulus, sedangkan di 7–9 skor menentukan levelmu; simulasi untuk level-level ini memakai patokan 60%. Sebelum mendaftar, selalu cek detail terbaru di situs resmi chinesetest.cn atau pusat ujian setempat.</p>')}`,
+  src: [SRC.hsk, SRC.hsk3, SRC.pass, SRC.ola, SRC.official]
 });
 const STAGE_NAMES = Object.fromEntries(STAGES.map(s => [s.id, `Tahap ${s.no} · ${s.name}`]));
+/* pass marks reported from chinesetest.cn at the end of November 2026; levels 5 and 6 list a maximum score but no pass mark */
+const SCORE30 = { h31: '200 · lulus 120', h32: '300 · lulus 180', h33: '300 · lulus 180', h34: '300 · lulus 180', h35: '300 · batas lulus belum ada', h36: '300 · batas lulus belum ada', h379: 'menentukan level 7–9' };
 const H30 = [
   ['h31', 'HSK 3.0 · 1', 'var(--lv1)', '300 kata', '±40 menit', [['Menyimak', 20, 12], ['Membaca', 20, 20]], 's2', { hsk: 2 }, ['s1', 's2'], [['l-pic', 5], ['l-judge', 5], ['l-mean', 10], ['r-pic', 5], ['r-mean', 5], ['r-sent', 10]]],
   ['h32', 'HSK 3.0 · 2', 'var(--lv2)', '500 kata', '±60 menit', [['Menyimak', 25, 20], ['Membaca', 25, 25], ['Menulis', 10, 15]], 's3', { hsk: 3 }, ['s2', 's3'], [['l-judge', 10], ['l-mean', 15], ['r-fill', 10], ['r-sent', 15], ['w-order', 5], ['w-hanzi', 5]]],
@@ -3699,14 +3731,14 @@ const H30 = [
   ['h379', 'HSK 3.0 · 7–9', 'var(--lv7)', '±11.000 kata', '±210 menit', [['Menyimak', 40, 40], ['Membaca', 40, 60], ['Menulis', 2, 55], ['Menerjemahkan', 2, 30], ['Berbicara', 5, 25]], 's7', { hsk: 7 }, ['s6', 's7'], [['l-mean', 10], ['r-fill', 10], ['r-mean', 20], ['r-sent', 10]]]
 ];
 H30.forEach(([id, name, lv, words, time, secs, st, w, stages, parts]) => exam({
-  id, family: 'HSK 3.0', name, lv, words, time, score: 'nilai lulus resmi belum diumumkan',
-  who: `Lihat <a href="#/ujian/hsk30">ringkasan HSK 3.0</a> untuk ukuran level dan perbedaannya dengan HSK 2.0.`,
+  id, family: 'HSK 3.0', name, lv, words, time, score: SCORE30[id],
+  who: `Lihat <a href="#/ujian/hsk30">ringkasan HSK 3.0</a> untuk ukuran level dan perbedaannya dengan HSK 2.0.${/^h3[3-6]$/.test(id) ? ' Berbicara dinilai terpisah: maksimal 100, lulus 60.' : ''}`,
   learn: [[st, STAGE_NAMES[st]]],
   sections: secs.map(([s, n, m]) => [s, '', n, m]),
   cando: [],
   prep: ['Pelajari tahap yang disarankan di atas', 'Untuk bagian berbicara, latih di <a href="#/bicara">Latihan Bicara</a>', 'Kerjakan simulasi ringkas di bawah'],
-  mock: { words: w, stages, py: id === 'h31', minutes: 45, short: true, parts: parts.map(([type, n]) => ({ sec: type[0] === 'l' ? 'Menyimak' : type[0] === 'r' ? 'Membaca' : 'Menulis', type, n })) },
-  src: [SRC.hsk3, SRC.hsk]
+  mock: { words: w, stages, py: id === 'h31', minutes: 45, short: true, plays: /^h3[123]$/.test(id) ? 2 : 1, parts: parts.map(([type, n]) => ({ sec: type[0] === 'l' ? 'Menyimak' : type[0] === 'r' ? 'Membaca' : 'Menulis', type, n })) },
+  src: [SRC.hsk3, SRC.pass, SRC.hsk, SRC.official]
 }));
 
 /* Latihan Bicara: practice items shaped like YCT Speaking (Dasar / Menengah), HSKK and the HSK 3.0 speaking part.
@@ -4227,23 +4259,31 @@ function choiceQ(base, right, wrongs, why) {
 }
 const zhOpt = h => `<span class="zhc" lang="zh-CN">${esc(h)}</span>`;
 const emoOpt = e => `<span class="emo">${e}</span>`;
+/* two words that could both be right: they sound the same (坐/做) or share a meaning (年/岁 = tahun) */
+const glossesOf = w => w.gl || (w.gl = new Set(w.m.replace(/\([^)]*\)/g, '').toLowerCase().split(/[;,]/).map(t => t.trim()).filter(Boolean)));
+const soundOf = w => w.p.toLowerCase().replace(/[^a-zà-ɏ]/g, '');
+const clash = (a, b) => soundOf(a) === soundOf(b) || [...glossesOf(a)].some(g => glossesOf(b).has(g));
+/* the hanzi that must not be offered as a wrong answer for w; all readings count (长 cháng / zhǎng) */
+function rivals(w, pool) { const me = [w, ...pool.filter(x => x.h === w.h)]; return new Set(pool.filter(x => me.some(y => clash(y, x))).map(x => x.h)); }
 function distract(w, pool, key, n = 3) {
-  const others = shuffle(pool.filter(x => x.h !== w.h && x[key] && x[key] !== w[key]));
+  const no = rivals(w, pool), others = shuffle(pool.filter(x => x[key] && x[key] !== w[key] && !no.has(x.h)));
   return uniqBy(others, x => x[key]).slice(0, n);
 }
 function orderQ(s, why) {
-  const toks = segment(s.h);
+  if (/[。！？].*[一-鿿]/.test(s.h)) return null;   // two sentences: their order is anyone's guess
+  const toks = segment(s.h, s.p);
   if (toks.length < 3 || toks.length > 9) return null;
   return { type: 'order', q: 'Susun menjadi kalimat yang benar.', hint: s.m, tokens: shuffle(toks.map((t, i) => ({ t, i }))), answer: toks.join(''), full: s.h, p: s.p, why: `${s.h} (${s.p}) = ${s.m}` };
 }
 function fillQ(s, pool) {
-  const toks = segment(s.h), cands = toks.map((t, i) => [t, i]).filter(([t]) => t.length >= 1 && pool.some(w => w.h === t) && !/^[的了吗呢吧啊]$/.test(t));
+  const toks = segment(s.h, s.p), cands = toks.map((t, i) => [t, i]).filter(([t]) => t.length >= 1 && pool.some(w => w.h === t) && !/^[的了吗呢吧啊]$/.test(t));
   if (!cands.length) return null;
-  const [t] = rnd(cands), w = pool.find(x => x.h === t);
-  const sameLen = pool.filter(x => x.h !== t && [...x.h].length === [...t].length);
-  const wrongs = uniqBy(shuffle(sameLen.length >= 3 ? sameLen : pool.filter(x => x.h !== t)), x => x.h).slice(0, 3).map(x => zhOpt(x.h));
+  const [t, i] = rnd(cands), w = pool.find(x => x.h === t);
+  let at = 0; toks.forEach((x, k) => { if (k <= i) { at = s.h.indexOf(x, at) + (k < i ? x.length : 0); } });
+  const no = rivals(w, pool), rest = pool.filter(x => !no.has(x.h)), sameLen = rest.filter(x => [...x.h].length === [...t].length);
+  const wrongs = uniqBy(shuffle(sameLen.length >= 3 ? sameLen : rest), x => x.h).slice(0, 3).map(x => zhOpt(x.h));
   if (wrongs.length < 2) return null;
-  return choiceQ({ q: 'Pilih kata yang tepat untuk mengisi bagian kosong.', sent: s.h.replace(t, '＿＿'), hint: s.m }, zhOpt(t), wrongs, `${s.h} (${s.p}) = ${s.m}`);
+  return choiceQ({ q: 'Pilih kata yang tepat untuk mengisi bagian kosong.', sent: s.h.slice(0, at) + '＿＿' + s.h.slice(at + t.length), hint: s.m, needHint: true }, zhOpt(t), wrongs, `${s.h} (${s.p}) = ${s.m}`);
 }
 /* lesson / stage practice: about 12 mixed questions */
 function wordQuestions(words, pool, sents, n = 12) {
@@ -4269,7 +4309,7 @@ const fromCustom = list => list.map(x => { const right = x.o[x.a]; return choice
 function qBody(q, py) {
   return `${q.say ? `<div class="btn-row" style="margin:6px 0">${`<button class="btn btn-primary" type="button" data-say="${esc(q.say)}" data-rate="0.75">${SPK} Putar</button>`}</div>` : ''}
 ${q.big ? `<p class="qbig" lang="zh-CN">${esc(q.big)}</p>${py && q.py ? `<p class="py" style="margin:0">${toneHTML(q.py)}</p>` : ''}` : ''}
-${q.sent ? `<p class="qsent" lang="zh-CN">${esc(q.sent)}</p>${py && q.py && !q.sent.includes('＿') ? `<p class="py" style="margin:0">${toneHTML(q.py)}</p>` : ''}` : ''}${q.emoji ? `<p class="qemoji">${q.emoji}</p>` : ''}${q.hint && View.id ? `<p class="muted" style="margin:0">${esc(q.hint)}</p>` : ''}`;
+${q.sent ? `<p class="qsent" lang="zh-CN">${esc(q.sent)}</p>${py && q.py && !q.sent.includes('＿') ? `<p class="py" style="margin:0">${toneHTML(q.py)}</p>` : ''}` : ''}${q.emoji ? `<p class="qemoji">${q.emoji}</p>` : ''}${q.hint && (View.id || q.needHint) ? `<p class="muted" style="margin:0">${esc(q.hint)}</p>` : ''}`;
 }
 function runQuiz(el, qs, { title = 'Latihan', onDone } = {}) {
   qs = qs.filter(Boolean);
@@ -4341,7 +4381,7 @@ VIEWS.home = () => {
   const ex = sentencesWith(w.h, 1)[0];
   const last = store.get('last', '0-1'), lastL = lessonById(last) || LESSONS[0];
   const started = Object.keys(Progress.all()).length > 0, due = SRS.due().length;
-  const fam = [['YCT', 'YCT 1–4', 'Untuk pelajar SD dan SMP: 80 sampai 600 kata, dengan banyak gambar.', 'var(--lv1)', ['Anak & remaja', '4 level']], ['YCT Speaking', 'YCT Speaking', 'Tes berbicara Dasar dan Menengah: mengulang, menjawab, bercerita dari gambar.', 'var(--lv2)', ['Lisan', 'Dasar · Menengah']], ['HSK 2.0', 'HSK 1–6', 'Ujian standar internasional, 150 sampai 5.000+ kata. Syarat beasiswa dan kerja.', 'var(--lv5)', ['Remaja & dewasa', '6 level']], ['HSK 3.0', 'HSK 3.0 · 1–9', 'Format baru mulai 13 Desember 2026, termasuk level 7–9 dan bagian menerjemahkan.', 'var(--lv8)', ['Format baru', '9 level']]];
+  const fam = [['YCT', 'YCT 1–4', 'Untuk pelajar SD dan SMP: 80 sampai 600 kata, dengan banyak gambar.', 'var(--lv1)', ['Anak & remaja', '4 level']], ['YCT Speaking', 'YCT Speaking', 'Tes berbicara Dasar dan Menengah: mengulang, menjawab, bercerita dari gambar.', 'var(--lv2)', ['Lisan', 'Dasar · Menengah']], ['HSK 2.0', 'HSK 1–6', 'Format lama, 150 sampai 5.000+ kata. Tangga belajar yang masih banyak dipakai buku dan kursus.', 'var(--lv5)', ['Remaja & dewasa', '6 level']], ['HSK 3.0', 'HSK 3.0 · 1–9', 'Format ujian reguler sejak 13 Desember 2026, dengan berbicara mulai level 3 dan menerjemahkan di level 7–9.', 'var(--lv8)', ['Format baru', '9 level']]];
   main.innerHTML = `<section class="hero"><div><div class="hero-logo">${$('.brand-logo').outerHTML}</div>
 <h1>Belajar Mandarin dari nol sampai HSK 9 <span class="zh">从零开始学汉语</span></h1>
 <p class="lede">Tangga belajar yang runut untuk pemula sungguhan: mulai dari bunyi dan nada, lalu pelajaran bertahap dengan kosakata, tata bahasa, dialog, latihan dan kartu hafalan, sampai persiapan ujian YCT 1–4, YCT Speaking, HSK 1–6 dan HSK 3.0.</p>
@@ -4478,7 +4518,7 @@ ${words.length ? `<div class="btn-row" style="margin-top:20px"><button class="bt
 };
 
 /* ----- exams ----- */
-const FAMILIES = [['YCT', 'YCT (Youth Chinese Test) · untuk pelajar SD–SMP'], ['YCT Speaking', 'YCT Speaking · tes berbicara'], ['HSK 2.0', 'HSK 1–6 (format 2.0)'], ['HSK 3.0', 'HSK 3.0 · sembilan level (mulai Desember 2026)']];
+const FAMILIES = [['YCT', 'YCT (Youth Chinese Test) · untuk pelajar SD–SMP'], ['YCT Speaking', 'YCT Speaking · tes berbicara'], ['HSK 2.0', 'HSK 1–6 (format lama 2.0)'], ['HSK 3.0', 'HSK 3.0 · sembilan level (format sejak Desember 2026)']];
 VIEWS.exams = () => {
   main.innerHTML = `<div class="page-wide">${crumbs([['Beranda', '#'], ['Ujian']])}<header class="page-head"><p class="eyebrow">Peta ujian</p><h1>Ujian YCT dan HSK <span class="zh">考试</span></h1>
 <p class="lede">Semua ujian ini diselenggarakan oleh Chinese Testing International (CTI). Pilih ujian untuk melihat format, jumlah kata, tips persiapan, dan mengerjakan simulasi.</p></header>
@@ -4500,7 +4540,7 @@ VIEWS.exam = X => {
   main.innerHTML = `<div class="page" style="--lv:${X.lv}">${crumbs([['Beranda', '#'], ['Ujian', '#/ujian'], [X.name]])}
 <header class="page-head"><p class="eyebrow">${esc(X.family)}</p><h1>${esc(X.name)}</h1><p class="lede">${X.who}</p>
 <div class="chips" style="margin-top:12px"><span class="chip">${esc(X.words)}</span><span class="chip">${esc(X.time)}</span><span class="chip">skor ${esc(X.score)}</span></div></header>
-<div class="prose" style="margin-top:28px">
+<div class="prose" style="margin-top:28px">${X.note || ''}
 ${X.info ? X.html() : `<h2>Format ujian</h2><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Bagian</th>${X.sections.some(s => s[1]) ? '<th>Isi</th>' : ''}<th class="c">Soal</th><th class="c">± Menit</th></tr></thead><tbody>
 ${X.sections.map(([n, d, q, m]) => `<tr><td><b>${esc(n)}</b></td>${X.sections.some(s => s[1]) ? `<td>${esc(d)}</td>` : ''}<td class="c">${q}</td><td class="c">${m}</td></tr>`).join('')}</tbody>
 <tfoot><tr><td>Total</td>${X.sections.some(s => s[1]) ? '<td></td>' : ''}<td class="c">${total[0]}</td><td class="c">±${total[1]}</td></tr></tfoot></table></div>
@@ -4539,14 +4579,14 @@ function mockQ(type, P, py) {
       const s = rnd(S), others = uniqBy(shuffle(S.filter(x => x.m !== s.m)), x => x.m).slice(0, 3);
       return choiceQ({ listen: type === 'l-mean', q: type === 'l-mean' ? 'Dengarkan kalimatnya, lalu pilih artinya.' : 'Apa arti kalimat ini?', say: type === 'l-mean' ? s.h : null, sent: type === 'r-sent' ? s.h : null, py: s.p }, esc(s.m), others.map(x => esc(x.m)), `${s.h} (${s.p}) = ${s.m}`);
     }
-    case 'r-fill': { for (let k = 0; k < 8; k++) { const q = S.length && fillQ(rnd(S), W); if (q) return { ...q, hint: null }; } return mockQ('r-mean', P, py); }
+    case 'r-fill': { for (let k = 0; k < 8; k++) { const q = S.length && fillQ(rnd(S), W); if (q) return q; } return mockQ('r-mean', P, py); }
     case 'w-order': { for (let k = 0; k < 10; k++) { const q = S.length && orderQ(rnd(S)); if (q) return q; } return mockQ('r-mean', P, py); }
     case 'w-hanzi': {
       const s = rnd(S.filter(x => x.h.length < 20)) || null;
       if (!s) return mockQ('r-mean', P, py);
       const q = fillQ(s, W); if (!q) return mockQ('r-mean', P, py);
       const t = q.opts[q.a].replace(/<[^>]+>/g, ''), wt = W.find(x => x.h === t);
-      return { ...q, q: `Tulis hanzi yang tepat untuk pinyin ( ${wt ? wt.p : ''} ).`, hint: null };
+      return { ...q, q: `Tulis hanzi yang tepat untuk pinyin ( ${wt ? wt.p : ''} ).`, hint: null, needHint: false };
     }
   }
   return null;
@@ -4556,12 +4596,13 @@ VIEWS.mock = X => {
   const P = mockPool(X), used = new Set(), qs = [];
   m.parts.forEach(part => { for (let k = 0; k < part.n; k++) { let q = null; for (let t = 0; t < 6; t++) { q = mockQ(part.type, P, m.py); if (q && !used.has(q.q + (q.say || q.big || q.sent || q.full || ''))) break; } if (q) { used.add(q.q + (q.say || q.big || q.sent || q.full || '')); qs.push({ ...q, sec: part.sec, part: part.type }); } } });
   const secs = uniqBy(qs.map(q => q.sec), s => s);
+  const maxPlay = m.plays || 2;
   let n = 0, plays = {};
   main.innerHTML = `<div class="page" style="--lv:${X.lv}">${crumbs([['Beranda', '#'], ['Ujian', '#/ujian'], [X.name, '#/ujian/' + X.id], ['Simulasi']])}
 <div class="timer" id="timer"><span>Sisa waktu <b data-left>${m.minutes}:00</b></span><span data-count>0/${qs.length} dijawab</span><button class="btn btn-small btn-primary" type="button" data-finish style="margin-inline-start:auto">Selesai &amp; nilai</button></div>
 <div class="sheet"><div class="sheet-head"><div><p class="eyebrow" style="margin:0">${esc(X.family)} · simulasi</p><h2>${esc(X.name)}</h2></div><p class="muted" style="margin:0">${qs.length} soal · ${m.minutes} menit${m.py ? ' · dengan pinyin' : ''}</p></div>
-${secs.map(sec => `<h3 class="sec-h">${sec} <span class="zh">${ZH_SEC[sec] || ''}</span></h3>${sec === 'Menyimak' ? '<p class="part-h">Setiap audio boleh diputar <b>2 kali</b>, seperti di ujian asli.</p>' : ''}${qs.filter(q => q.sec === sec).map(q => { const k = n++; q.k = k; return `<div class="sq" data-q="${k}"><div class="sq-row"><span class="sq-n">${k + 1}</span><span>${esc(q.q)}</span>${q.say ? `<button class="btn btn-small" type="button" data-play="${k}">${SPK} Putar <span data-pl>(2)</span></button>` : ''}</div>
-${qBody({ ...q, say: null, hint: null }, m.py)}
+${secs.map(sec => `<h3 class="sec-h">${sec} <span class="zh">${ZH_SEC[sec] || ''}</span></h3>${sec === 'Menyimak' ? '<p class="part-h">Setiap audio boleh diputar <b>' + maxPlay + ' kali</b>' + (X.family === 'HSK 3.0' ? ' di simulasi ini.' : ', seperti di ujian asli.') + '</p>' : ''}${qs.filter(q => q.sec === sec).map(q => { const k = n++; q.k = k; return `<div class="sq" data-q="${k}"><div class="sq-row"><span class="sq-n">${k + 1}</span><span>${esc(q.q)}</span>${q.say ? `<button class="btn btn-small" type="button" data-play="${k}">${SPK} Putar <span data-pl>(${maxPlay})</span></button>` : ''}</div>
+${qBody({ ...q, say: null, hint: q.needHint ? q.hint : null }, m.py)}
 ${q.type === 'order' ? `<div class="tokens answer" data-ans></div><div class="tokens" data-pool>${q.tokens.map((t, j) => `<button class="tok" type="button" data-t="${j}">${esc(t.t)}</button>`).join('')}</div>`
     : `<div class="${q.judge ? 'judge' : `choices${q.opts.every(o => o.includes('class="emo"')) ? ' emoji-choices' : ''}`}">${q.opts.map((o, j) => `<button class="choice" type="button" data-c="${j}"${q.judge ? ` aria-label="${j ? 'Tidak sesuai' : 'Sesuai'}"` : ''}>${q.judge ? '' : `<span class="letter">${'ABCD'[j]}</span>`}${o}</button>`).join('')}</div>`}<p class="sq-fb" hidden></p></div>`; }).join('')}`).join('')}
 <div class="btn-row" style="margin-top:24px"><button class="btn btn-primary" type="button" data-finish>Selesai &amp; nilai</button><button class="btn" type="button" data-again>Soal baru</button></div><div id="score"></div></div></div>`;
@@ -4571,7 +4612,7 @@ ${q.type === 'order' ? `<div class="tokens answer" data-ans></div><div class="to
   sheet.addEventListener('click', e => {
     if (sheet.dataset.done) return;
     const p = e.target.closest('[data-play]');
-    if (p) { const k = +p.dataset.play; plays[k] = (plays[k] || 0) + 1; if (plays[k] <= 2) { Speech.say(qs[k].say, 0.8); $('[data-pl]', p).textContent = `(${2 - plays[k]})`; if (plays[k] === 2) p.disabled = true; } return; }
+    if (p) { const k = +p.dataset.play; plays[k] = (plays[k] || 0) + 1; if (plays[k] <= maxPlay) { Speech.say(qs[k].say, 0.8); $('[data-pl]', p).textContent = `(${maxPlay - plays[k]})`; if (plays[k] === maxPlay) p.disabled = true; } return; }
     const box = e.target.closest('.sq'); if (!box) return;
     const k = +box.dataset.q, q = qs[k];
     const c = e.target.closest('[data-c]');
@@ -4606,11 +4647,12 @@ ${q.type === 'order' ? `<div class="tokens answer" data-ans></div><div class="to
       if (q.type === 'choice') { $$('.choice', box).forEach((b, j) => { b.disabled = true; if (j === q.a) b.classList.add('right'); else if (j === ans[k]) b.classList.add('wrong'); }); }
       const fb = $('.sq-fb', box); fb.hidden = false; fb.innerHTML = (q.say ? `<span class="zh">${esc(q.say)}</span> · ` : '') + esc(q.why || '');
     });
-    const pct = Math.round(100 * ok / qs.length), max = /300/.test(X.score) ? 300 : 200, pass = 0.6;
-    const est = Math.round(max * pct / 100);
+    // every published pass mark is 60% of the total; levels without one use 60% as a yardstick
+    const pct = Math.round(100 * ok / qs.length), max = +(X.score.match(/^\d+/) || [0])[0], official = /^\d+ · lulus \d/.test(X.score), good60 = pct >= 60;
+    const verdict = official ? (good60 ? 'LULUS' : 'belum lulus') : (good60 ? 'di atas patokan' : 'di bawah patokan');
     const p = Progress.get('exam:' + X.id) || {}; Progress.mark('exam:' + X.id, { best: Math.max(p.best || 0, pct), last: pct });
     $('#score').innerHTML = `<div class="score-box"><h3>Hasil: ${ok} dari ${qs.length} benar (${pct}%)</h3>
-<p style="margin:0 0 8px">Perkiraan skor: <b>${est} / ${max}</b> · batas lulus ±${Math.round(max * pass)} → ${pct >= pass * 100 ? '<b style="color:var(--good)">LULUS</b> 🎉' : '<b style="color:var(--bad)">belum lulus</b>, terus berlatih!'}</p>
+<p style="margin:0 0 8px">${max ? `Perkiraan skor: <b>${Math.round(max * pct / 100)} / ${max}</b> · ` : ''}${official ? 'batas lulus' : 'patokan simulasi'} ${max ? '±' + max * 0.6 : '60%'} → ${good60 ? `<b style="color:var(--good)">${verdict}</b> 🎉` : `<b style="color:var(--bad)">${verdict}</b>, terus berlatih!`}</p>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Bagian</th><th class="c">Benar</th><th class="c">%</th></tr></thead><tbody>${Object.entries(per).map(([s, [a, b]]) => `<tr><td>${s} <span class="zh">${ZH_SEC[s] || ''}</span></td><td class="c">${a}/${b}</td><td class="c">${Math.round(100 * a / b)}%</td></tr>`).join('')}</tbody></table></div>
 <p class="muted" style="font-size:0.88rem;margin:8px 0 0">Skor ini hanya perkiraan dari simulasi, bukan konversi resmi. Gulir ke atas untuk melihat jawaban yang benar.</p>
 <div class="btn-row" style="margin-top:10px"><button class="btn btn-primary" type="button" data-again>Coba soal baru</button><a class="btn" href="#/ujian/${X.id}">Kembali ke panduan</a></div></div>`;
@@ -4626,7 +4668,7 @@ ${q.type === 'order' ? `<div class="tokens answer" data-ans></div><div class="to
 VIEWS.kartu = () => {
   const due = shuffle(SRS.due()), boxes = SRS.boxes(), total = boxes.reduce((a, b) => a + b, 0), mode = store.get('fcMode', 'zh');
   main.innerHTML = `<div class="page">${crumbs([['Beranda', '#'], ['Kartu hafalan']])}<header class="page-head"><p class="eyebrow">Pengulangan berjarak</p><h1>Kartu hafalan <span class="zh">生词卡</span></h1>
-<p class="lede">Kartu yang kamu ingat naik ke kotak berikutnya dan muncul lagi beberapa hari kemudian (1, 3, 7, 16, 40 hari). Kartu yang lupa kembali ke kotak 0.</p></header>
+<p class="lede">Kartu yang kamu ingat naik ke kotak berikutnya dan muncul lagi beberapa hari kemudian (1, 3, 7, 16, 40 hari). Kartu yang masih ragu diulang besok, dan kartu yang lupa kembali ke kotak 0.</p></header>
 <div class="boxes" style="margin-top:20px">${boxes.map((b, i) => `<span><b>${b}</b>kotak ${i}</span>`).join('')}</div>
 <div class="btn-row" style="margin:10px 0 0"><span class="muted">Sisi depan:</span><div class="view-tog"><button type="button" data-mode="zh" aria-pressed="${mode === 'zh'}">Hanzi → arti</button><button type="button" data-mode="id" aria-pressed="${mode === 'id'}">Arti → hanzi</button><button type="button" data-mode="au" aria-pressed="${mode === 'au'}">Dengar → arti</button></div></div>
 <div class="fc-wrap" id="fc"></div>

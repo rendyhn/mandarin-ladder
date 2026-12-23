@@ -382,6 +382,9 @@ select { font: 15px var(--f-body); color: var(--ink); background: var(--paper); 
 .subj-item span { display: flex; flex-direction: column; line-height: 1.25; }
 .subj-item b { font: 700 0.95rem var(--f-display); } .subj-item small { color: var(--ink-3); font-size: 0.8rem; }
 .set-menu { width: 300px; padding: 12px 14px; }
+/* on phones the menu hangs from the top bar, not from its button, so it never runs off the screen */
+.subj-menu { max-height: calc(100vh - 72px); overflow-y: auto; }
+@media (max-width: 560px) { .subj { position: static; } .subj-menu { inset-inline-end: 12px; max-width: calc(100vw - 24px); } }
 .set-row { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; font-size: 0.9rem; }
 .set-row label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
 .set-row input[type="range"] { width: 100%; accent-color: var(--accent); }

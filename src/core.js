@@ -127,8 +127,30 @@ function parseWords(src, ref) {
   return out;
 }
 const word = h => WMAP.get(h);
-/* greedy longest-match split of a sentence into known words (for the word-order exercises) */
-function segment(s) {
+/* split a sentence into words, for the word-order and fill-in exercises. The spacing of the pinyin says where words
+   end (雅加达 Yǎjiādá, 听懂 tīngdǒng), neighbours that form a known word are joined (没关系 méi guānxi), and so are a
+   surname and a given name (李月 Lǐ Yuè). Without matching pinyin: greedy longest match against the word list. */
+const isHan = c => (c >= '一' && c <= '鿿') || c === '〇';
+function segment(s, p) {
+  const chars = [], cut = new Set();   // cut: a punctuation mark stands before this character, never join across it
+  for (const c of s) { if (isHan(c)) chars.push(c); else cut.add(chars.length); }
+  const py = (p || '').split(/[^A-Za-zÀ-ɏ'’]+/).filter(t => /[A-Za-zÀ-ɏ]/.test(t));
+  const parts = [];
+  let n = 0;
+  for (const t of py) { const k = syllables(t).length; parts.push({ at: n, h: chars.slice(n, n + k).join(''), cap: t[0] !== t[0].toLowerCase() }); n += k; }
+  if (!parts.length || n !== chars.length || /[A-Za-z0-9]/.test(s)) return segmentByList(s);
+  const out = [];
+  for (let i = 0; i < parts.length;) {
+    let take = 1;
+    for (let j = i + 1, h = parts[i].h; j < parts.length && !cut.has(parts[j].at); j++) {
+      h += parts[j].h; if (h.length > 5) break;
+      if (WMAP.has(h) || (j === i + 1 && /^[李王张陈刘黄]$/.test(parts[i].h) && parts[i].cap && parts[j].cap)) take = j - i + 1;
+    }
+    out.push(parts.slice(i, i + take).map(x => x.h).join('')); i += take;
+  }
+  return out;
+}
+function segmentByList(s) {
   const out = []; const t = s.replace(/[，。！？、：；“”‘’（）《》…—,.!?\s]/g, ' ').trim();
   for (const chunk of t.split(/\s+/)) {
     let i = 0;
@@ -197,7 +219,7 @@ const SRS = {
   rate(w, r) {   // r: 0 = lupa, 1 = ragu, 2 = ingat
     const a = this.all(), c = a[w.id] || { b: 0, d: 0 };
     c.b = r === 0 ? 0 : r === 1 ? Math.max(1, c.b) : Math.min(5, c.b + 1);
-    c.d = Date.now() + (r === 0 ? 0 : this.GAPS[c.b] * 864e5 - 36e5);
+    c.d = Date.now() + (r === 0 ? 0 : (r === 1 ? 1 : this.GAPS[c.b]) * 864e5 - 36e5);   // ragu: tomorrow, whatever the box
     a[w.id] = c; store.set('srs', a);
   },
   due() { const a = this.all(), now = Date.now(); return Object.keys(a).filter(k => a[k].d <= now).map(k => WMAP.get(k)).filter(Boolean); },

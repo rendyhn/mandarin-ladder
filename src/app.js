@@ -118,23 +118,31 @@ function choiceQ(base, right, wrongs, why) {
 }
 const zhOpt = h => `<span class="zhc" lang="zh-CN">${esc(h)}</span>`;
 const emoOpt = e => `<span class="emo">${e}</span>`;
+/* two words that could both be right: they sound the same (坐/做) or share a meaning (年/岁 = tahun) */
+const glossesOf = w => w.gl || (w.gl = new Set(w.m.replace(/\([^)]*\)/g, '').toLowerCase().split(/[;,]/).map(t => t.trim()).filter(Boolean)));
+const soundOf = w => w.p.toLowerCase().replace(/[^a-zà-ɏ]/g, '');
+const clash = (a, b) => soundOf(a) === soundOf(b) || [...glossesOf(a)].some(g => glossesOf(b).has(g));
+/* the hanzi that must not be offered as a wrong answer for w; all readings count (长 cháng / zhǎng) */
+function rivals(w, pool) { const me = [w, ...pool.filter(x => x.h === w.h)]; return new Set(pool.filter(x => me.some(y => clash(y, x))).map(x => x.h)); }
 function distract(w, pool, key, n = 3) {
-  const others = shuffle(pool.filter(x => x.h !== w.h && x[key] && x[key] !== w[key]));
+  const no = rivals(w, pool), others = shuffle(pool.filter(x => x[key] && x[key] !== w[key] && !no.has(x.h)));
   return uniqBy(others, x => x[key]).slice(0, n);
 }
 function orderQ(s, why) {
-  const toks = segment(s.h);
+  if (/[。！？].*[一-鿿]/.test(s.h)) return null;   // two sentences: their order is anyone's guess
+  const toks = segment(s.h, s.p);
   if (toks.length < 3 || toks.length > 9) return null;
   return { type: 'order', q: 'Susun menjadi kalimat yang benar.', hint: s.m, tokens: shuffle(toks.map((t, i) => ({ t, i }))), answer: toks.join(''), full: s.h, p: s.p, why: `${s.h} (${s.p}) = ${s.m}` };
 }
 function fillQ(s, pool) {
-  const toks = segment(s.h), cands = toks.map((t, i) => [t, i]).filter(([t]) => t.length >= 1 && pool.some(w => w.h === t) && !/^[的了吗呢吧啊]$/.test(t));
+  const toks = segment(s.h, s.p), cands = toks.map((t, i) => [t, i]).filter(([t]) => t.length >= 1 && pool.some(w => w.h === t) && !/^[的了吗呢吧啊]$/.test(t));
   if (!cands.length) return null;
-  const [t] = rnd(cands), w = pool.find(x => x.h === t);
-  const sameLen = pool.filter(x => x.h !== t && [...x.h].length === [...t].length);
-  const wrongs = uniqBy(shuffle(sameLen.length >= 3 ? sameLen : pool.filter(x => x.h !== t)), x => x.h).slice(0, 3).map(x => zhOpt(x.h));
+  const [t, i] = rnd(cands), w = pool.find(x => x.h === t);
+  let at = 0; toks.forEach((x, k) => { if (k <= i) { at = s.h.indexOf(x, at) + (k < i ? x.length : 0); } });
+  const no = rivals(w, pool), rest = pool.filter(x => !no.has(x.h)), sameLen = rest.filter(x => [...x.h].length === [...t].length);
+  const wrongs = uniqBy(shuffle(sameLen.length >= 3 ? sameLen : rest), x => x.h).slice(0, 3).map(x => zhOpt(x.h));
   if (wrongs.length < 2) return null;
-  return choiceQ({ q: 'Pilih kata yang tepat untuk mengisi bagian kosong.', sent: s.h.replace(t, '＿＿'), hint: s.m }, zhOpt(t), wrongs, `${s.h} (${s.p}) = ${s.m}`);
+  return choiceQ({ q: 'Pilih kata yang tepat untuk mengisi bagian kosong.', sent: s.h.slice(0, at) + '＿＿' + s.h.slice(at + t.length), hint: s.m, needHint: true }, zhOpt(t), wrongs, `${s.h} (${s.p}) = ${s.m}`);
 }
 /* lesson / stage practice: about 12 mixed questions */
 function wordQuestions(words, pool, sents, n = 12) {
@@ -160,7 +168,7 @@ const fromCustom = list => list.map(x => { const right = x.o[x.a]; return choice
 function qBody(q, py) {
   return `${q.say ? `<div class="btn-row" style="margin:6px 0">${`<button class="btn btn-primary" type="button" data-say="${esc(q.say)}" data-rate="0.75">${SPK} Putar</button>`}</div>` : ''}
 ${q.big ? `<p class="qbig" lang="zh-CN">${esc(q.big)}</p>${py && q.py ? `<p class="py" style="margin:0">${toneHTML(q.py)}</p>` : ''}` : ''}
-${q.sent ? `<p class="qsent" lang="zh-CN">${esc(q.sent)}</p>${py && q.py && !q.sent.includes('＿') ? `<p class="py" style="margin:0">${toneHTML(q.py)}</p>` : ''}` : ''}${q.emoji ? `<p class="qemoji">${q.emoji}</p>` : ''}${q.hint && View.id ? `<p class="muted" style="margin:0">${esc(q.hint)}</p>` : ''}`;
+${q.sent ? `<p class="qsent" lang="zh-CN">${esc(q.sent)}</p>${py && q.py && !q.sent.includes('＿') ? `<p class="py" style="margin:0">${toneHTML(q.py)}</p>` : ''}` : ''}${q.emoji ? `<p class="qemoji">${q.emoji}</p>` : ''}${q.hint && (View.id || q.needHint) ? `<p class="muted" style="margin:0">${esc(q.hint)}</p>` : ''}`;
 }
 function runQuiz(el, qs, { title = 'Latihan', onDone } = {}) {
   qs = qs.filter(Boolean);
@@ -232,7 +240,7 @@ VIEWS.home = () => {
   const ex = sentencesWith(w.h, 1)[0];
   const last = store.get('last', '0-1'), lastL = lessonById(last) || LESSONS[0];
   const started = Object.keys(Progress.all()).length > 0, due = SRS.due().length;
-  const fam = [['YCT', 'YCT 1–4', 'Untuk pelajar SD dan SMP: 80 sampai 600 kata, dengan banyak gambar.', 'var(--lv1)', ['Anak & remaja', '4 level']], ['YCT Speaking', 'YCT Speaking', 'Tes berbicara Dasar dan Menengah: mengulang, menjawab, bercerita dari gambar.', 'var(--lv2)', ['Lisan', 'Dasar · Menengah']], ['HSK 2.0', 'HSK 1–6', 'Ujian standar internasional, 150 sampai 5.000+ kata. Syarat beasiswa dan kerja.', 'var(--lv5)', ['Remaja & dewasa', '6 level']], ['HSK 3.0', 'HSK 3.0 · 1–9', 'Format baru mulai 13 Desember 2026, termasuk level 7–9 dan bagian menerjemahkan.', 'var(--lv8)', ['Format baru', '9 level']]];
+  const fam = [['YCT', 'YCT 1–4', 'Untuk pelajar SD dan SMP: 80 sampai 600 kata, dengan banyak gambar.', 'var(--lv1)', ['Anak & remaja', '4 level']], ['YCT Speaking', 'YCT Speaking', 'Tes berbicara Dasar dan Menengah: mengulang, menjawab, bercerita dari gambar.', 'var(--lv2)', ['Lisan', 'Dasar · Menengah']], ['HSK 2.0', 'HSK 1–6', 'Format lama, 150 sampai 5.000+ kata. Tangga belajar yang masih banyak dipakai buku dan kursus.', 'var(--lv5)', ['Remaja & dewasa', '6 level']], ['HSK 3.0', 'HSK 3.0 · 1–9', 'Format ujian reguler sejak 13 Desember 2026, dengan berbicara mulai level 3 dan menerjemahkan di level 7–9.', 'var(--lv8)', ['Format baru', '9 level']]];
   main.innerHTML = `<section class="hero"><div><div class="hero-logo">${$('.brand-logo').outerHTML}</div>
 <h1>Belajar Mandarin dari nol sampai HSK 9 <span class="zh">从零开始学汉语</span></h1>
 <p class="lede">Tangga belajar yang runut untuk pemula sungguhan: mulai dari bunyi dan nada, lalu pelajaran bertahap dengan kosakata, tata bahasa, dialog, latihan dan kartu hafalan, sampai persiapan ujian YCT 1–4, YCT Speaking, HSK 1–6 dan HSK 3.0.</p>
@@ -369,7 +377,7 @@ ${words.length ? `<div class="btn-row" style="margin-top:20px"><button class="bt
 };
 
 /* ----- exams ----- */
-const FAMILIES = [['YCT', 'YCT (Youth Chinese Test) · untuk pelajar SD–SMP'], ['YCT Speaking', 'YCT Speaking · tes berbicara'], ['HSK 2.0', 'HSK 1–6 (format 2.0)'], ['HSK 3.0', 'HSK 3.0 · sembilan level (mulai Desember 2026)']];
+const FAMILIES = [['YCT', 'YCT (Youth Chinese Test) · untuk pelajar SD–SMP'], ['YCT Speaking', 'YCT Speaking · tes berbicara'], ['HSK 2.0', 'HSK 1–6 (format lama 2.0)'], ['HSK 3.0', 'HSK 3.0 · sembilan level (format sejak Desember 2026)']];
 VIEWS.exams = () => {
   main.innerHTML = `<div class="page-wide">${crumbs([['Beranda', '#'], ['Ujian']])}<header class="page-head"><p class="eyebrow">Peta ujian</p><h1>Ujian YCT dan HSK <span class="zh">考试</span></h1>
 <p class="lede">Semua ujian ini diselenggarakan oleh Chinese Testing International (CTI). Pilih ujian untuk melihat format, jumlah kata, tips persiapan, dan mengerjakan simulasi.</p></header>
@@ -391,7 +399,7 @@ VIEWS.exam = X => {
   main.innerHTML = `<div class="page" style="--lv:${X.lv}">${crumbs([['Beranda', '#'], ['Ujian', '#/ujian'], [X.name]])}
 <header class="page-head"><p class="eyebrow">${esc(X.family)}</p><h1>${esc(X.name)}</h1><p class="lede">${X.who}</p>
 <div class="chips" style="margin-top:12px"><span class="chip">${esc(X.words)}</span><span class="chip">${esc(X.time)}</span><span class="chip">skor ${esc(X.score)}</span></div></header>
-<div class="prose" style="margin-top:28px">
+<div class="prose" style="margin-top:28px">${X.note || ''}
 ${X.info ? X.html() : `<h2>Format ujian</h2><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Bagian</th>${X.sections.some(s => s[1]) ? '<th>Isi</th>' : ''}<th class="c">Soal</th><th class="c">± Menit</th></tr></thead><tbody>
 ${X.sections.map(([n, d, q, m]) => `<tr><td><b>${esc(n)}</b></td>${X.sections.some(s => s[1]) ? `<td>${esc(d)}</td>` : ''}<td class="c">${q}</td><td class="c">${m}</td></tr>`).join('')}</tbody>
 <tfoot><tr><td>Total</td>${X.sections.some(s => s[1]) ? '<td></td>' : ''}<td class="c">${total[0]}</td><td class="c">±${total[1]}</td></tr></tfoot></table></div>
@@ -430,14 +438,14 @@ function mockQ(type, P, py) {
       const s = rnd(S), others = uniqBy(shuffle(S.filter(x => x.m !== s.m)), x => x.m).slice(0, 3);
       return choiceQ({ listen: type === 'l-mean', q: type === 'l-mean' ? 'Dengarkan kalimatnya, lalu pilih artinya.' : 'Apa arti kalimat ini?', say: type === 'l-mean' ? s.h : null, sent: type === 'r-sent' ? s.h : null, py: s.p }, esc(s.m), others.map(x => esc(x.m)), `${s.h} (${s.p}) = ${s.m}`);
     }
-    case 'r-fill': { for (let k = 0; k < 8; k++) { const q = S.length && fillQ(rnd(S), W); if (q) return { ...q, hint: null }; } return mockQ('r-mean', P, py); }
+    case 'r-fill': { for (let k = 0; k < 8; k++) { const q = S.length && fillQ(rnd(S), W); if (q) return q; } return mockQ('r-mean', P, py); }
     case 'w-order': { for (let k = 0; k < 10; k++) { const q = S.length && orderQ(rnd(S)); if (q) return q; } return mockQ('r-mean', P, py); }
     case 'w-hanzi': {
       const s = rnd(S.filter(x => x.h.length < 20)) || null;
       if (!s) return mockQ('r-mean', P, py);
       const q = fillQ(s, W); if (!q) return mockQ('r-mean', P, py);
       const t = q.opts[q.a].replace(/<[^>]+>/g, ''), wt = W.find(x => x.h === t);
-      return { ...q, q: `Tulis hanzi yang tepat untuk pinyin ( ${wt ? wt.p : ''} ).`, hint: null };
+      return { ...q, q: `Tulis hanzi yang tepat untuk pinyin ( ${wt ? wt.p : ''} ).`, hint: null, needHint: false };
     }
   }
   return null;
@@ -447,12 +455,13 @@ VIEWS.mock = X => {
   const P = mockPool(X), used = new Set(), qs = [];
   m.parts.forEach(part => { for (let k = 0; k < part.n; k++) { let q = null; for (let t = 0; t < 6; t++) { q = mockQ(part.type, P, m.py); if (q && !used.has(q.q + (q.say || q.big || q.sent || q.full || ''))) break; } if (q) { used.add(q.q + (q.say || q.big || q.sent || q.full || '')); qs.push({ ...q, sec: part.sec, part: part.type }); } } });
   const secs = uniqBy(qs.map(q => q.sec), s => s);
+  const maxPlay = m.plays || 2;
   let n = 0, plays = {};
   main.innerHTML = `<div class="page" style="--lv:${X.lv}">${crumbs([['Beranda', '#'], ['Ujian', '#/ujian'], [X.name, '#/ujian/' + X.id], ['Simulasi']])}
 <div class="timer" id="timer"><span>Sisa waktu <b data-left>${m.minutes}:00</b></span><span data-count>0/${qs.length} dijawab</span><button class="btn btn-small btn-primary" type="button" data-finish style="margin-inline-start:auto">Selesai &amp; nilai</button></div>
 <div class="sheet"><div class="sheet-head"><div><p class="eyebrow" style="margin:0">${esc(X.family)} · simulasi</p><h2>${esc(X.name)}</h2></div><p class="muted" style="margin:0">${qs.length} soal · ${m.minutes} menit${m.py ? ' · dengan pinyin' : ''}</p></div>
-${secs.map(sec => `<h3 class="sec-h">${sec} <span class="zh">${ZH_SEC[sec] || ''}</span></h3>${sec === 'Menyimak' ? '<p class="part-h">Setiap audio boleh diputar <b>2 kali</b>, seperti di ujian asli.</p>' : ''}${qs.filter(q => q.sec === sec).map(q => { const k = n++; q.k = k; return `<div class="sq" data-q="${k}"><div class="sq-row"><span class="sq-n">${k + 1}</span><span>${esc(q.q)}</span>${q.say ? `<button class="btn btn-small" type="button" data-play="${k}">${SPK} Putar <span data-pl>(2)</span></button>` : ''}</div>
-${qBody({ ...q, say: null, hint: null }, m.py)}
+${secs.map(sec => `<h3 class="sec-h">${sec} <span class="zh">${ZH_SEC[sec] || ''}</span></h3>${sec === 'Menyimak' ? '<p class="part-h">Setiap audio boleh diputar <b>' + maxPlay + ' kali</b>' + (X.family === 'HSK 3.0' ? ' di simulasi ini.' : ', seperti di ujian asli.') + '</p>' : ''}${qs.filter(q => q.sec === sec).map(q => { const k = n++; q.k = k; return `<div class="sq" data-q="${k}"><div class="sq-row"><span class="sq-n">${k + 1}</span><span>${esc(q.q)}</span>${q.say ? `<button class="btn btn-small" type="button" data-play="${k}">${SPK} Putar <span data-pl>(${maxPlay})</span></button>` : ''}</div>
+${qBody({ ...q, say: null, hint: q.needHint ? q.hint : null }, m.py)}
 ${q.type === 'order' ? `<div class="tokens answer" data-ans></div><div class="tokens" data-pool>${q.tokens.map((t, j) => `<button class="tok" type="button" data-t="${j}">${esc(t.t)}</button>`).join('')}</div>`
     : `<div class="${q.judge ? 'judge' : `choices${q.opts.every(o => o.includes('class="emo"')) ? ' emoji-choices' : ''}`}">${q.opts.map((o, j) => `<button class="choice" type="button" data-c="${j}"${q.judge ? ` aria-label="${j ? 'Tidak sesuai' : 'Sesuai'}"` : ''}>${q.judge ? '' : `<span class="letter">${'ABCD'[j]}</span>`}${o}</button>`).join('')}</div>`}<p class="sq-fb" hidden></p></div>`; }).join('')}`).join('')}
 <div class="btn-row" style="margin-top:24px"><button class="btn btn-primary" type="button" data-finish>Selesai &amp; nilai</button><button class="btn" type="button" data-again>Soal baru</button></div><div id="score"></div></div></div>`;
@@ -462,7 +471,7 @@ ${q.type === 'order' ? `<div class="tokens answer" data-ans></div><div class="to
   sheet.addEventListener('click', e => {
     if (sheet.dataset.done) return;
     const p = e.target.closest('[data-play]');
-    if (p) { const k = +p.dataset.play; plays[k] = (plays[k] || 0) + 1; if (plays[k] <= 2) { Speech.say(qs[k].say, 0.8); $('[data-pl]', p).textContent = `(${2 - plays[k]})`; if (plays[k] === 2) p.disabled = true; } return; }
+    if (p) { const k = +p.dataset.play; plays[k] = (plays[k] || 0) + 1; if (plays[k] <= maxPlay) { Speech.say(qs[k].say, 0.8); $('[data-pl]', p).textContent = `(${maxPlay - plays[k]})`; if (plays[k] === maxPlay) p.disabled = true; } return; }
     const box = e.target.closest('.sq'); if (!box) return;
     const k = +box.dataset.q, q = qs[k];
     const c = e.target.closest('[data-c]');
@@ -497,11 +506,12 @@ ${q.type === 'order' ? `<div class="tokens answer" data-ans></div><div class="to
       if (q.type === 'choice') { $$('.choice', box).forEach((b, j) => { b.disabled = true; if (j === q.a) b.classList.add('right'); else if (j === ans[k]) b.classList.add('wrong'); }); }
       const fb = $('.sq-fb', box); fb.hidden = false; fb.innerHTML = (q.say ? `<span class="zh">${esc(q.say)}</span> · ` : '') + esc(q.why || '');
     });
-    const pct = Math.round(100 * ok / qs.length), max = /300/.test(X.score) ? 300 : 200, pass = 0.6;
-    const est = Math.round(max * pct / 100);
+    // every published pass mark is 60% of the total; levels without one use 60% as a yardstick
+    const pct = Math.round(100 * ok / qs.length), max = +(X.score.match(/^\d+/) || [0])[0], official = /^\d+ · lulus \d/.test(X.score), good60 = pct >= 60;
+    const verdict = official ? (good60 ? 'LULUS' : 'belum lulus') : (good60 ? 'di atas patokan' : 'di bawah patokan');
     const p = Progress.get('exam:' + X.id) || {}; Progress.mark('exam:' + X.id, { best: Math.max(p.best || 0, pct), last: pct });
     $('#score').innerHTML = `<div class="score-box"><h3>Hasil: ${ok} dari ${qs.length} benar (${pct}%)</h3>
-<p style="margin:0 0 8px">Perkiraan skor: <b>${est} / ${max}</b> · batas lulus ±${Math.round(max * pass)} → ${pct >= pass * 100 ? '<b style="color:var(--good)">LULUS</b> 🎉' : '<b style="color:var(--bad)">belum lulus</b>, terus berlatih!'}</p>
+<p style="margin:0 0 8px">${max ? `Perkiraan skor: <b>${Math.round(max * pct / 100)} / ${max}</b> · ` : ''}${official ? 'batas lulus' : 'patokan simulasi'} ${max ? '±' + max * 0.6 : '60%'} → ${good60 ? `<b style="color:var(--good)">${verdict}</b> 🎉` : `<b style="color:var(--bad)">${verdict}</b>, terus berlatih!`}</p>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Bagian</th><th class="c">Benar</th><th class="c">%</th></tr></thead><tbody>${Object.entries(per).map(([s, [a, b]]) => `<tr><td>${s} <span class="zh">${ZH_SEC[s] || ''}</span></td><td class="c">${a}/${b}</td><td class="c">${Math.round(100 * a / b)}%</td></tr>`).join('')}</tbody></table></div>
 <p class="muted" style="font-size:0.88rem;margin:8px 0 0">Skor ini hanya perkiraan dari simulasi, bukan konversi resmi. Gulir ke atas untuk melihat jawaban yang benar.</p>
 <div class="btn-row" style="margin-top:10px"><button class="btn btn-primary" type="button" data-again>Coba soal baru</button><a class="btn" href="#/ujian/${X.id}">Kembali ke panduan</a></div></div>`;
@@ -517,7 +527,7 @@ ${q.type === 'order' ? `<div class="tokens answer" data-ans></div><div class="to
 VIEWS.kartu = () => {
   const due = shuffle(SRS.due()), boxes = SRS.boxes(), total = boxes.reduce((a, b) => a + b, 0), mode = store.get('fcMode', 'zh');
   main.innerHTML = `<div class="page">${crumbs([['Beranda', '#'], ['Kartu hafalan']])}<header class="page-head"><p class="eyebrow">Pengulangan berjarak</p><h1>Kartu hafalan <span class="zh">生词卡</span></h1>
-<p class="lede">Kartu yang kamu ingat naik ke kotak berikutnya dan muncul lagi beberapa hari kemudian (1, 3, 7, 16, 40 hari). Kartu yang lupa kembali ke kotak 0.</p></header>
+<p class="lede">Kartu yang kamu ingat naik ke kotak berikutnya dan muncul lagi beberapa hari kemudian (1, 3, 7, 16, 40 hari). Kartu yang masih ragu diulang besok, dan kartu yang lupa kembali ke kotak 0.</p></header>
 <div class="boxes" style="margin-top:20px">${boxes.map((b, i) => `<span><b>${b}</b>kotak ${i}</span>`).join('')}</div>
 <div class="btn-row" style="margin:10px 0 0"><span class="muted">Sisi depan:</span><div class="view-tog"><button type="button" data-mode="zh" aria-pressed="${mode === 'zh'}">Hanzi → arti</button><button type="button" data-mode="id" aria-pressed="${mode === 'id'}">Arti → hanzi</button><button type="button" data-mode="au" aria-pressed="${mode === 'au'}">Dengar → arti</button></div></div>
 <div class="fc-wrap" id="fc"></div>
