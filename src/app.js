@@ -3,6 +3,7 @@ const main = $('#main');
 const lvStyle = s => `style="--lv:${s.lv}"`;
 /* a guide stage opens on its guide; one that also has lessons (Tahap 4) opens on the lesson list, with the guide in its own tab */
 const guideTab = s => s.lessons.length ? 'panduan' : '';
+const coreTab = s => s.coreList.length ? 'Kosakata inti' : 'Kosakata';   // no core list: the tab shows every lesson word
 const REG = STAGES.filter(s => s.lessons.length), GUIDE = STAGES.filter(s => s.guide);
 const ZH_SEC = { Menyimak: '听力', Membaca: '阅读', Menulis: '书写', Berbicara: '口语', Menerjemahkan: '翻译' };
 const levelChips = w => (w.yct ? `<span class="chip chip-y">YCT ${w.yct}</span>` : '') + (w.hsk ? `<span class="chip chip-h">${w.hsk === 7 ? 'HSK 7–9' : 'HSK ' + w.hsk}</span>` : '');
@@ -24,7 +25,7 @@ function buildNav() {
   $('#nav-levels').innerHTML = STAGES.map(s => `<div class="nav-level" ${lvStyle(s)}>
 <a class="nav-level-title" href="#/tahap/${s.id}"><span class="rung">${s.no}</span><span>${esc(s.name)}<small>${esc(s.targets.join(' · '))}</small></span></a>
 <ul class="nav-topics">${s.lessons.map(L => `<li><a href="${lessonHref(L)}" data-id="${L.id}" data-pg="${L.id}"><span class="num">${L.id}</span>${esc(L.title)}</a></li>`).join('')}${s.guide
-    ? [[guideTab(s), 'Panduan level'], ['tata-bahasa', 'Tata bahasa penting'], ['kosakata', 'Kosakata inti'], ['latihan', 'Latihan']].map(([t, n]) => `<li><a href="#/tahap/${s.id}${t ? '/' + t : ''}" data-id="${s.id}${t ? ':' + t : ''}"><span class="num">${s.no}</span>${n}</a></li>`).join('') : ''}</ul></div>`).join('');
+    ? [[guideTab(s), 'Panduan level'], ['tata-bahasa', 'Tata bahasa penting'], ['kosakata', coreTab(s)], ['latihan', 'Latihan']].map(([t, n]) => `<li><a href="#/tahap/${s.id}${t ? '/' + t : ''}" data-id="${s.id}${t ? ':' + t : ''}"><span class="num">${s.no}</span>${n}</a></li>`).join('') : ''}</ul></div>`).join('');
   markNav();
 }
 function markNav() {
@@ -251,7 +252,7 @@ ${ex ? `<p class="wotd-ex"><button class="say" type="button" data-say="${esc(ex.
 <div class="card"><p class="card-label">Jalur cepat</p><p style="margin:0">Anak SD–SMP: <b>Fondasi → Tahap 1–3 → YCT 1–4</b>.<br>Remaja &amp; dewasa: <b>Fondasi → Tahap 1–3 → HSK 1–3 → Tahap 4–7</b>.</p></div></div></section>
 <div class="section-title"><h2>Tangga belajar</h2><p>Kerjakan dari bawah ke atas. Satu pelajaran ±30–45 menit.</p></div>
 <div class="ladder">${STAGES.map(s => { const pg = stagePg(s); return `<a class="rungrow" href="#/tahap/${s.id}" ${lvStyle(s)}><span class="rung rung-lg">${s.no}</span><div><h3>${esc(s.name)} <span class="zh">${esc(s.zh)}</span></h3><p>${esc(s.blurb)}</p><div class="chips">${s.targets.map(t => `<span class="chip">${esc(t)}</span>`).join('')}</div></div>
-<div class="pg">${!s.lessons.length ? `<span class="pg-text">Panduan level · ${s.coreList ? s.coreList.length + ' kata inti' : ''}</span>` : `<div class="pg-track"><span style="width:${pg.pct}%"></span></div><span class="pg-text">${pg.done}/${pg.total} pelajaran${s.guide ? ' + panduan level' : ''}</span>`}</div></a>`; }).join('')}</div>
+<div class="pg">${!s.lessons.length ? `<span class="pg-text">Panduan level · ${s.coreList.length + ' kata inti'}</span>` : `<div class="pg-track"><span style="width:${pg.pct}%"></span></div><span class="pg-text">${pg.done}/${pg.total} pelajaran${s.guide ? ' + panduan level' : ''}</span>`}</div></a>`; }).join('')}</div>
 <div class="section-title"><h2>Ujian</h2><p>Format, tips dan simulasi.</p></div>
 <div class="grid3">${fam.map(([f, n, d, lv, ch]) => `<a class="tile" href="#/ujian" data-fam="${f}" style="--lv:${lv}"><h3>${n}</h3><p>${d}</p><div class="chips">${ch.map(c => `<span class="chip">${c}</span>`).join('')}</div></a>`).join('')}</div>
 <div class="section-title"><h2>Alat belajar</h2></div>
@@ -370,12 +371,16 @@ VIEWS.stage = (S, tab) => {
 ${words.length ? `<div class="btn-row" style="margin-top:20px"><button class="btn" type="button" data-srs="${words.map(w => w.id).join(',')}">+ Semua kosakata tahap ini ke kartu hafalan</button><a class="btn" href="#/kamus">Lihat di kamus</a></div>` : ''}</div>`;
   };
   if (!S.guide) { main.innerHTML = head + lessonList() + '</div>'; return stageLabel(S); }
-  const tabs = [...(S.lessons.length ? [['', 'Pelajaran']] : []), [guideTab(S), 'Panduan'], ['tata-bahasa', 'Tata bahasa'], ['kosakata', 'Kosakata inti'], ['latihan', 'Latihan']];
+  const tabs = [...(S.lessons.length ? [['', 'Pelajaran']] : []), [guideTab(S), 'Panduan'], ['tata-bahasa', 'Tata bahasa'], ['kosakata', coreTab(S)], ['latihan', 'Latihan']];
   main.innerHTML = head + `<nav class="tabs">${tabs.map(([t, n]) => `<a href="#/tahap/${S.id}${t ? '/' + t : ''}"${(tab || '') === t ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav><div id="panel"></div>
 <nav class="pager">${S.no > 0 ? `<a href="#/tahap/${STAGES[STAGES.indexOf(S) - 1].id}"><small>Sebelumnya</small>${esc(stageLabel(STAGES[STAGES.indexOf(S) - 1]))}</a>` : '<span></span>'}${STAGES[STAGES.indexOf(S) + 1] ? `<a class="pager-next" href="#/tahap/${STAGES[STAGES.indexOf(S) + 1].id}"><small>Berikutnya</small>${esc(stageLabel(STAGES[STAGES.indexOf(S) + 1]))}</a>` : `<a class="pager-next" href="#/ujian"><small>Berikutnya</small>Ujian YCT &amp; HSK</a>`}</nav></div>`;
   const panel = $('#panel');
   if (tab === 'tata-bahasa') { panel.innerHTML = `${togHTML()}` + S.grammarGuide.map(g => `<section class="gram"><h3>${esc(g.t)} <span class="zh">${esc(g.zh || '')}</span></h3>${g.p ? `<p>${g.p}</p>` : ''}${exHTML(g.exList)}</section>`).join(''); }
-  else if (tab === 'kosakata') {
+  else if (tab === 'kosakata' && !S.coreList.length) {
+    const words = S.lessons.flatMap(L => L.wordList);
+    panel.innerHTML = `<p>Semua <b>${words.length} kata</b> yang diajarkan di ${S.lessons.length} pelajaran tahap ini.</p>
+<div class="btn-row" style="margin:12px 0"><button class="btn btn-primary" type="button" data-srs="${words.map(w => w.id).join(',')}">+ Semua ke kartu hafalan</button>${togHTML()}</div>${S.lessons.map(L => `<h3 style="margin-top:28px"><a href="${lessonHref(L)}">${L.id} · ${esc(L.title)}</a></h3>${wordTable(L.wordList)}`).join('')}`;
+  } else if (tab === 'kosakata') {
     panel.innerHTML = `<p>${S.lessons.length ? `Selain ${S.lessons.reduce((a, L) => a + L.wordList.length, 0)} kata di tab Pelajaran, berikut <b>${S.coreList.length} kata inti pilihan</b> yang belum masuk pelajaran.` : `Daftar ini berisi <b>${S.coreList.length} kata inti pilihan</b> untuk level ini: kata penghubung, kata kerja dan kata benda yang paling sering muncul di ujian. Ini bukan daftar resmi lengkap; level ini mencakup ribuan kata, jadi lanjutkan dengan membaca bahan asli dan daftar resmi.`}</p>
 <div class="btn-row" style="margin:12px 0"><button class="btn btn-primary" type="button" data-srs="${S.coreList.map(w => w.id).join(',')}">+ Semua ke kartu hafalan</button>${togHTML()}</div>${wordTable(S.coreList)}`;
   } else if (tab === 'latihan') {
@@ -540,7 +545,7 @@ VIEWS.kartu = () => {
 <div class="boxes" style="margin-top:20px">${boxes.map((b, i) => `<span><b>${b}</b>kotak ${i}</span>`).join('')}</div>
 <div class="btn-row" style="margin:10px 0 0"><span class="muted">Sisi depan:</span><div class="view-tog"><button type="button" data-mode="zh" aria-pressed="${mode === 'zh'}">Hanzi → arti</button><button type="button" data-mode="id" aria-pressed="${mode === 'id'}">Arti → hanzi</button><button type="button" data-mode="au" aria-pressed="${mode === 'au'}">Dengar → arti</button></div></div>
 <div class="fc-wrap" id="fc"></div>
-<h2 style="margin-top:36px">Tambah kartu</h2><p>Pilih kosakata yang ingin dihafal:</p><div class="btn-row">${STAGES.map(s => { const ws = s.lessons.flatMap(L => L.wordList).concat(s.coreList || []); return ws.length ? `<button class="btn btn-small" type="button" data-srs="${ws.map(w => w.id).join(',')}">${esc(stageLabel(s))} (${ws.length})</button>` : ''; }).join('')}</div>
+<h2 style="margin-top:36px">Tambah kartu</h2><p>Pilih kosakata yang ingin dihafal:</p><div class="btn-row">${STAGES.map(s => { const ws = s.lessons.flatMap(L => L.wordList).concat(s.coreList); return ws.length ? `<button class="btn btn-small" type="button" data-srs="${ws.map(w => w.id).join(',')}">${esc(stageLabel(s))} (${ws.length})</button>` : ''; }).join('')}</div>
 <p class="muted" style="font-size:0.88rem">Total ${total} kartu. Data tersimpan di browser ini saja.</p></div>`;
   $$('[data-mode]').forEach(b => b.onclick = () => { store.set('fcMode', b.dataset.mode); route(); });
   const fc = $('#fc'); let i = 0;

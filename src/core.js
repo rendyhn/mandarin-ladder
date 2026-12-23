@@ -195,7 +195,7 @@ function stage(def) {
     if (L.reading) L.reading.list = parseLines(L.reading.lines);
     LESSONS.push(L);
   });
-  if (def.core) def.coreList = parseWords(def.core, def.id);
+  def.coreList = def.core ? parseWords(def.core, def.id) : [];
   (def.grammarGuide || []).forEach(g => { g.exList = parseLines(g.ex); });
 }
 function exam(def) { EXAMS.push(def); }

@@ -1,5 +1,5 @@
 /* Tahap 4–5: how to study the level, key grammar with examples, and a core word list (a selection, not the full official list).
-   Tahap 4 also has lessons (data/stage4.js); its core list holds only words that no lesson teaches yet. */
+   Tahap 4 also has lessons (data/stage4.js); they teach all of its words, so it has no core list. */
 stage({
   id: 's4', no: 4, guide: true, lessons: S4, name: 'Menengah', zh: '中级', lv: 'var(--lv4)',
   targets: ['HSK 4', 'HSK 3.0 · 3–4'],
@@ -21,8 +21,8 @@ ${BOX('key', 'Target kemampuan (can-do)', `<ul>
 <tr><td><b>Kosakata</b></td><td>±10 kata baru per hari di kartu hafalan, selalu dengan satu contoh kalimat.</td></tr>
 </tbody></table></div>
 <h3>Rencana 6 bulan (±45 menit/hari)</h3>
-<ol><li><b>Bulan 1–2:</b> tab <i>Pelajaran</i> (1–2 pelajaran per minggu) + pola di tab <i>Tata bahasa</i>, sampai 300 kata.</li>
-<li><b>Bulan 3–4:</b> 300 kata berikutnya; membaca cerita bergradasi (graded readers) level 600–1.200 kata.</li>
+<ol><li><b>Bulan 1–3:</b> tab <i>Pelajaran</i> (2 pelajaran, ±50 kata per minggu) + pola di tab <i>Tata bahasa</i>, sampai 24 pelajaran selesai.</li>
+<li><b>Bulan 4:</b> ulangi semua kata dengan kartu hafalan; membaca cerita bergradasi (graded readers) level 600–1.200 kata.</li>
 <li><b>Bulan 5:</b> latihan soal per bagian (menyimak, membaca, menulis), catat kesalahan.</li>
 <li><b>Bulan 6:</b> simulasi ujian lengkap dengan waktu, 1 kali per minggu.</li></ol>
 ${BOX('tip', 'Bahan belajar', '<p>Buku resmi <i>HSK Standard Course</i> (标准教程) level 4 mengikuti silabus ujian. Kamus ponsel seperti <i>Pleco</i> sangat membantu untuk membaca. Untuk menyimak, pilih acara anak atau drama dengan subtitel Mandarin.</p>')}
@@ -56,85 +56,7 @@ ${BOX('tip', 'Bahan belajar', '<p>Buku resmi <i>HSK Standard Course</i> (标准�
     { t: 'Makna lanjutan 起来/下去/出来', zh: '趋向补语引申', p: '看起来 = kelihatannya; 说下去 = terus berbicara; 想出来 = berhasil memikirkan; 想起来 = teringat.', ex: `这个菜看起来很好吃。|Zhège cài kàn qilai hěn hǎochī.|Masakan ini kelihatannya enak.
 我想起来了！|Wǒ xiǎng qilai le!|Saya ingat sekarang!
 请继续说下去。|Qǐng jìxù shuō xiaqu.|Silakan teruskan bicaranya.` }
-  ],
-  core: `
-按照|ànzhào|menurut, sesuai|4
-包括|bāokuò|termasuk, mencakup|5
-保护|bǎohù|melindungi|4
-表示|biǎoshì|menyatakan, menunjukkan|4
-表演|biǎoyǎn|pertunjukan; tampil|4|🎭
-不过|búguò|tetapi, hanya saja|4
-打扰|dǎrǎo|mengganggu|4
-戴|dài|memakai (aksesori: topi, kacamata)|4
-到底|dàodǐ|sebenarnya; akhirnya|4
-地球|dìqiú|bumi|4|🌍
-调查|diàochá|survei, menyelidiki|4
-丢|diū|hilang; membuang|4
-而|ér|sedangkan; dan|4
-发生|fāshēng|terjadi|4
-发展|fāzhǎn|berkembang; perkembangan|4|📈
-法律|fǎlǜ|hukum|4|⚖️
-烦恼|fánnǎo|risau; kerisauan|4
-反对|fǎnduì|menentang|4
-方面|fāngmiàn|aspek, segi|4
-放弃|fàngqì|menyerah, melepaskan|4
-放松|fàngsōng|santai, rileks|4|🧘
-丰富|fēngfù|kaya, berlimpah|4
-改变|gǎibiàn|mengubah|4
-敢|gǎn|berani|4
-感觉|gǎnjué|merasa; perasaan|4
-感谢|gǎnxiè|berterima kasih|4
-各|gè|masing-masing, setiap|4
-够|gòu|cukup|4
-故意|gùyì|sengaja|4
-关键|guānjiàn|kunci, penting|4|🔑
-规定|guīdìng|peraturan; menetapkan|4
-过程|guòchéng|proses|4
-好处|hǎochu|manfaat, keuntungan|4
-活动|huódòng|kegiatan|4
-积极|jījí|aktif, positif|4
-激动|jīdòng|bersemangat, terharu|4
-既然|jìrán|karena sudah|4
-技术|jìshù|teknologi, teknik|4
-继续|jìxù|melanjutkan|4
-建议|jiànyì|saran; menyarankan|4
-交流|jiāoliú|bertukar, berkomunikasi|4
-接受|jiēshòu|menerima|4
-节约|jiéyuē|menghemat|4
-结果|jiéguǒ|hasil; akhirnya|4
-紧张|jǐnzhāng|gugup, tegang|4
-经济|jīngjì|ekonomi|4
-经历|jīnglì|pengalaman (hidup); mengalami|4
-精彩|jīngcǎi|menarik, seru|4
-竟然|jìngrán|ternyata (di luar dugaan)|4
-考虑|kǎolǜ|mempertimbangkan|4
-可惜|kěxī|sayang sekali|4
-肯定|kěndìng|pasti; menegaskan|4
-困难|kùnnan|kesulitan|4
-理想|lǐxiǎng|cita-cita; ideal|4
-麻烦|máfan|merepotkan; repot|4
-难道|nándào|masa (pertanyaan retoris)|4
-排队|pái duì|antre|4
-其中|qízhōng|di antaranya|4
-情况|qíngkuàng|keadaan, situasi|4
-区别|qūbié|perbedaan|4
-确实|quèshí|memang benar|4
-热闹|rènao|ramai|4|🎊
-社会|shèhuì|masyarakat|4
-甚至|shènzhì|bahkan|4
-适应|shìyìng|beradaptasi|4
-随着|suízhe|seiring dengan|4
-完全|wánquán|sepenuhnya|4
-文章|wénzhāng|artikel, tulisan|4
-吸引|xīyǐn|menarik (perhatian)|4
-效果|xiàoguǒ|efek, hasil|4
-因此|yīncǐ|oleh karena itu|4
-勇敢|yǒnggǎn|berani|4|🦁
-由于|yóuyú|karena, disebabkan|4
-原因|yuányīn|alasan, sebab|4
-增加|zēngjiā|menambah|4
-支持|zhīchí|mendukung|4
-主意|zhǔyi|ide|4|💡`
+  ]
 });
 
 stage({
@@ -187,6 +109,7 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 爱护|àihù|menyayangi, merawat|5
 安慰|ānwèi|menghibur|5
 把握|bǎwò|keyakinan; memegang (kesempatan)|5
+包括|bāokuò|termasuk, mencakup|5
 保存|bǎocún|menyimpan|5
 背景|bèijǐng|latar belakang|5
 本领|běnlǐng|keahlian|5
@@ -282,7 +205,6 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 万一|wànyī|kalau-kalau|5
 未必|wèibì|belum tentu|5
 稳定|wěndìng|stabil|5
-无论|wúlùn|apa pun, bagaimanapun|4
 显然|xiǎnrán|jelas sekali|5
 现象|xiànxiàng|fenomena|5
 相对|xiāngduì|relatif|5
