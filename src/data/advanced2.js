@@ -119,7 +119,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 深远|shēnyuǎn|jangka panjang (pengaruh)|6
 实施|shíshī|menerapkan|6
 视野|shìyě|wawasan|6
-特色|tèsè|ciri khas|6
 提倡|tíchàng|menganjurkan|6
 统筹|tǒngchóu|mengoordinasikan|6
 挽救|wǎnjiù|menyelamatkan|6

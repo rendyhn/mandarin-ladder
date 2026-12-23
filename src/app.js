@@ -436,6 +436,8 @@ function mockPool(X) {
   const sents = uniqBy(ALL_SENT.filter(s => m.stages.includes(s.st) && goodSent(s)), s => s.h);
   return { words, sents };
 }
+/* the first sentence, in random order, that gives a question: many reading sentences are too long for word order */
+function firstQ(S, make) { for (const s of shuffle(S)) { const q = make(s); if (q) return q; } return null; }
 function mockQ(type, P, py) {
   const W = P.words, We = W.filter(w => w.e), S = P.sents;
   const w = rnd(type.includes('pic') || type.includes('judge') ? We : W);
@@ -452,12 +454,10 @@ function mockQ(type, P, py) {
       const s = rnd(S), others = uniqBy(shuffle(S.filter(x => x.m !== s.m)), x => x.m).slice(0, 3);
       return choiceQ({ listen: type === 'l-mean', q: type === 'l-mean' ? 'Dengarkan kalimatnya, lalu pilih artinya.' : 'Apa arti kalimat ini?', say: type === 'l-mean' ? s.h : null, sent: type === 'r-sent' ? s.h : null, py: s.p }, esc(s.m), others.map(x => esc(x.m)), `${s.h} (${s.p}) = ${s.m}`);
     }
-    case 'r-fill': { for (let k = 0; k < 8; k++) { const q = S.length && fillQ(rnd(S), W); if (q) return q; } return mockQ('r-mean', P, py); }
-    case 'w-order': { for (let k = 0; k < 10; k++) { const q = S.length && orderQ(rnd(S)); if (q) return q; } return mockQ('r-mean', P, py); }
+    case 'r-fill': return firstQ(S, s => fillQ(s, W)) || mockQ('r-mean', P, py);
+    case 'w-order': return firstQ(S, s => orderQ(s)) || mockQ('r-mean', P, py);
     case 'w-hanzi': {
-      const s = rnd(S.filter(x => x.h.length < 20)) || null;
-      if (!s) return mockQ('r-mean', P, py);
-      const q = fillQ(s, W); if (!q) return mockQ('r-mean', P, py);
+      const q = firstQ(S.filter(x => x.h.length < 20), s => fillQ(s, W)); if (!q) return mockQ('r-mean', P, py);
       const t = q.opts[q.a].replace(/<[^>]+>/g, ''), wt = W.find(x => x.h === t);
       return { ...q, q: `Tulis hanzi yang tepat untuk pinyin ( ${wt ? wt.p : ''} ).`, hint: null, needHint: false };
     }

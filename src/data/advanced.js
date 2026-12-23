@@ -60,7 +60,7 @@ ${BOX('tip', 'Bahan belajar', '<p>Buku resmi <i>HSK Standard Course</i> (标准�
 });
 
 stage({
-  id: 's5', no: 5, guide: true, lessons: S5, soon: 'Baru 20 dari 50 pelajaran Tahap 5 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Menengah atas', zh: '中高级', lv: 'var(--lv5)',
+  id: 's5', no: 5, guide: true, lessons: S5, soon: 'Baru 30 dari 50 pelajaran Tahap 5 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Menengah atas', zh: '中高级', lv: 'var(--lv5)',
   targets: ['HSK 5', 'HSK 3.0 · 4–5'],
   blurb: 'Dari ±1.200 ke ±2.500 kata. Membaca artikel dan koran, menonton film tanpa subtitel Indonesia, menulis paragraf 80 karakter, presentasi dan rapat.',
   html: () => `
@@ -106,15 +106,12 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
     { t: 'Kesimpulan: 总之, 可见', zh: '总之 · 可见', p: '总之 = singkatnya. 可见 = dari situ terlihat bahwa.', ex: `总之，学习语言需要耐心。|Zǒngzhī, xuéxí yǔyán xūyào nàixīn.|Singkatnya, belajar bahasa perlu kesabaran.` }
   ],
   core: `
-爱护|àihù|menyayangi, merawat|5
 把握|bǎwò|keyakinan; memegang (kesempatan)|5
 包括|bāokuò|termasuk, mencakup|5
-保存|bǎocún|menyimpan|5
 背景|bèijǐng|latar belakang|5
 比例|bǐlì|proporsi, rasio|5
 避免|bìmiǎn|menghindari|5
 表现|biǎoxiàn|menunjukkan; penampilan|5
-采取|cǎiqǔ|mengambil (tindakan)|5
 参考|cānkǎo|merujuk; referensi|5
 差距|chājù|kesenjangan, selisih|5
 产生|chǎnshēng|menimbulkan|5
@@ -123,38 +120,31 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 成熟|chéngshú|matang, dewasa|5
 程度|chéngdù|tingkat, derajat|5
 充分|chōngfèn|cukup, penuh|5
-传统|chuántǒng|tradisi; tradisional|5|🏮
-创造|chuàngzào|menciptakan|5
 存在|cúnzài|ada, eksis|5
 达到|dádào|mencapai|5
 代表|dàibiǎo|mewakili; wakil|5
 当地|dāngdì|setempat|5
-导致|dǎozhì|mengakibatkan|5
 发挥|fāhuī|mengembangkan (kemampuan)|5
 范围|fànwéi|lingkup|5
 方式|fāngshì|cara|5
 分析|fēnxī|menganalisis|5
-风格|fēnggé|gaya|5
 改善|gǎishàn|memperbaiki|5
 概念|gàiniàn|konsep|5
 根本|gēnběn|sama sekali; mendasar|5
 公平|gōngpíng|adil|5
 观念|guānniàn|pandangan, gagasan|5
 规律|guīlǜ|keteraturan, hukum (alam)|5
-话题|huàtí|topik pembicaraan|5
 记录|jìlù|mencatat; rekor|5
 角度|jiǎodù|sudut pandang|5
 结构|jiégòu|struktur|5
 精神|jīngshén|semangat; jiwa|5
 绝对|juéduì|mutlak|5
-控制|kòngzhì|mengendalikan|5
 利用|lìyòng|memanfaatkan|5
 逻辑|luójí|logika|5
 面对|miànduì|menghadapi|5
 明确|míngquè|jelas, tegas|5
 培养|péiyǎng|membina, memupuk|5
 平衡|pínghéng|seimbang|5
-气氛|qìfēn|suasana|5
 强调|qiángdiào|menekankan|5
 趋势|qūshì|tren, kecenderungan|5
 确定|quèdìng|memastikan|5
@@ -178,11 +168,9 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 一旦|yídàn|sekali (terjadi)|5
 意义|yìyì|makna, arti penting|5
 因素|yīnsù|faktor|5
-预防|yùfáng|mencegah|5
 制定|zhìdìng|menetapkan (rencana)|5
 主动|zhǔdòng|proaktif|5
 追求|zhuīqiú|mengejar|5
-资源|zīyuán|sumber daya|5
 总之|zǒngzhī|singkatnya|5
 作为|zuòwéi|sebagai|5`
 });

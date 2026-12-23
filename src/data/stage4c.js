@@ -223,7 +223,7 @@ B|京剧是中国最有特点的艺术之一，内容也很有趣。下次一起
         ['孩子们喜欢这个故事的什么？', '有趣的动作', '流行的音乐', '作者的生活', '漂亮的景色', 'Teks: 孩子喜欢有趣的动作.']
       ] },
     note: `<p><b>京剧</b> masuk daftar Warisan Budaya Takbenda UNESCO pada 2010. Warna riasan wajah umumnya punya makna: <b>merah</b> = setia, <b>hitam</b> = jujur dan tegas, <b>putih</b> = licik.</p>
-<p><b>作家 vs 作者:</b> 作家 adalah profesi; 作者 adalah orang yang menulis karya tertentu, walaupun bukan pengarang profesional. <b>演出 vs 表演:</b> 演出 = pementasan resmi di panggung; 表演 = tampil, menunjukkan kebolehan. 猴子 (hóuzi) = kera. Judul buku ditulis dengan tanda 《》.</p>`
+<p><b>作家 vs 作者:</b> 作家 adalah profesi; 作者 adalah orang yang menulis karya tertentu, walaupun bukan pengarang profesional. <b>演出 vs 表演:</b> 演出 = pementasan resmi di panggung; 表演 = tampil, menunjukkan kebolehan. <b>猴子</b> (hóuzi) = kera. Judul buku ditulis dengan tanda 《》.</p>`
   },
   {
     id: '4-20', title: 'Suka dan duka', zh: '难道它一直在家吗？',

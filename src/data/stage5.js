@@ -430,7 +430,7 @@ B|一位老奶奶，特别热情，常常给我送吃的。|Yí wèi lǎo nǎina
       { t: 'Sama sekali tidak: 什么都没…, 一点儿 … 也不', zh: '什么都 · 一点儿也不', p: 'Objek atau 一点儿 + benda pindah ke depan, lalu 都/也 + bentuk negatif.',
         ex: `冰箱里什么都没有，只剩一个梨。|Bīngxiāng li shénme dōu méiyǒu, zhǐ shèng yí ge lí.|Di kulkas tidak ada apa-apa, hanya tersisa satu pir.
 她一点儿零食也不吃。|Tā yìdiǎnr língshí yě bù chī.|Dia sama sekali tidak makan camilan.` },
-      { t: 'Memesan dan membeli: satuan', zh: '一壶 · 一块 · 一根', p: '<b>壶</b> untuk teh atau arak dalam teko, <b>块</b> untuk tahu dan roti, <b>公斤</b> untuk buah.',
+      { t: 'Memesan dan membeli: satuan', zh: '一壶 · 一块 · 一根', p: '<b>壶</b> untuk teh atau arak dalam teko, <b>块</b> untuk tahu dan roti, <b>根</b> (gēn) untuk benda panjang seperti sosis dan tali, <b>公斤</b> untuk buah.',
         ex: `请先来一壶茶。|Qǐng xiān lái yì hú chá.|Tolong satu poci teh dulu.
 我要两公斤桔子、一公斤桃。|Wǒ yào liǎng gōngjīn júzi, yì gōngjīn táo.|Saya mau dua kilo jeruk dan satu kilo persik.
 早饭我吃了两块香肠和一个鸡蛋。|Zǎofàn wǒ chī le liǎng kuài xiāngcháng hé yí ge jīdàn.|Sarapan saya makan dua potong sosis dan sebutir telur.` }
