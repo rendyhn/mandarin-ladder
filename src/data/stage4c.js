@@ -278,7 +278,7 @@ B|我伤心死了，我的猫不见了。|Wǒ shāngxīn sǐ le, wǒ de māo bú
 A|别紧张。你到底找过哪些地方？|Bié jǐnzhāng. Nǐ dàodǐ zhǎo guo nǎxiē dìfang?|Jangan panik. Sebenarnya kamu sudah mencari di mana saja?
 B|楼下、公园都找过了，可是没找到。它真可怜，外面那么冷。|Lóuxià, gōngyuán dōu zhǎo guo le, kěshì méi zhǎodào. Tā zhēn kělián, wàimiàn nàme lěng.|Di bawah, di taman, semua sudah, tetapi tidak ketemu. Kasihan, di luar begitu dingin.
 A|等一下，你看，沙发下面那是什么？|Děng yíxià, nǐ kàn, shāfā xiàmiàn nà shì shénme?|Tunggu, lihat, apa itu di bawah sofa?
-B|呀！它竟然在沙发下面睡觉！|Yā! Tā jìngrán zài shāfā xiàmiàn shuì jiào!|Ya ampun! Ternyata dia tidur di bawah sofa!
+B|呀！它竟然在沙发下面睡觉！|Yā! Tā jìngrán zài shāfā xiàmiàn shuìjiào!|Ya ampun! Ternyata dia tidur di bawah sofa!
 A|难道它一直在家吗？你看它多得意！|Nándào tā yìzhí zài jiā ma? Nǐ kàn tā duō déyì!|Jangan-jangan dia di rumah terus? Lihat betapa puasnya dia!
 B|我太开心了！不过，下次我一定先看看沙发下面。|Wǒ tài kāixīn le! Búguò, xià cì wǒ yídìng xiān kànkan shāfā xiàmiàn.|Saya senang sekali! Tapi lain kali saya pasti lihat bawah sofa dulu.` }
     ],

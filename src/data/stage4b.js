@@ -492,7 +492,7 @@ A|谢谢您的鼓励！毕业以后，我还想读博士呢！|Xièxie nín de g
 她今年四十岁左右。|Tā jīnnián sìshí suì zuǒyòu.|Dia tahun ini berusia sekitar empat puluh.
 他跑一百米大概要十五秒。|Tā pǎo yìbǎi mǐ dàgài yào shíwǔ miǎo.|Dia berlari seratus meter kira-kira lima belas detik.` },
       { t: 'Dugaan: 也许, 恐怕, 估计, 好像', zh: '也许 · 恐怕 · 估计 · 好像', p: '<b>也许</b> netral. <b>恐怕</b> untuk hal yang <i>tidak diinginkan</i>. <b>估计</b> berdasarkan perhitungan. <b>好像</b> berdasarkan kesan.',
-        ex: `他也许在睡觉。|Tā yěxǔ zài shuì jiào.|Mungkin dia sedang tidur.
+        ex: `他也许在睡觉。|Tā yěxǔ zài shuìjiào.|Mungkin dia sedang tidur.
 都九点了，恐怕商店已经关门了。|Dōu jiǔ diǎn le, kǒngpà shāngdiàn yǐjīng guān mén le.|Sudah jam sembilan, jangan-jangan tokonya sudah tutup.
 我估计他礼拜天能回来。|Wǒ gūjì tā lǐbàitiān néng huílai.|Saya perkirakan dia bisa pulang hari Minggu.` },
       { t: 'Lalu: 于是 vs 接着', zh: '于是 · 接着', p: '<b>于是</b> = maka (kejadian kedua adalah akibat yang pertama). <b>接着</b> = berikutnya, atau “melanjutkan” sebelum kata kerja.',

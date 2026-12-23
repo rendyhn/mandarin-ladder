@@ -1,5 +1,5 @@
 /* Tahap 4–5: how to study the level, key grammar with examples, and a core word list (a selection, not the full official list).
-   Tahap 4 also has lessons (data/stage4.js); they teach all of its words, so it has no core list. The lessons of Tahap 5 (data/stage5.js) are still being added: its core list holds words that no lesson teaches yet. */
+   Tahap 4 also has lessons (data/stage4.js); they teach all of its words, so it has no core list. The lessons of Tahap 5 (data/stage5*.js) are still being added: its core list holds words that no lesson teaches yet. */
 stage({
   id: 's4', no: 4, guide: true, lessons: S4, name: 'Menengah', zh: '中级', lv: 'var(--lv4)',
   targets: ['HSK 4', 'HSK 3.0 · 3–4'],
@@ -60,7 +60,7 @@ ${BOX('tip', 'Bahan belajar', '<p>Buku resmi <i>HSK Standard Course</i> (标准�
 });
 
 stage({
-  id: 's5', no: 5, guide: true, lessons: S5, soon: 'Baru 10 dari 50 pelajaran Tahap 5 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Menengah atas', zh: '中高级', lv: 'var(--lv5)',
+  id: 's5', no: 5, guide: true, lessons: S5, soon: 'Baru 20 dari 50 pelajaran Tahap 5 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Menengah atas', zh: '中高级', lv: 'var(--lv5)',
   targets: ['HSK 5', 'HSK 3.0 · 4–5'],
   blurb: 'Dari ±1.200 ke ±2.500 kata. Membaca artikel dan koran, menonton film tanpa subtitel Indonesia, menulis paragraf 80 karakter, presentasi dan rapat.',
   html: () => `
@@ -107,22 +107,16 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
   ],
   core: `
 爱护|àihù|menyayangi, merawat|5
-安慰|ānwèi|menghibur|5
 把握|bǎwò|keyakinan; memegang (kesempatan)|5
 包括|bāokuò|termasuk, mencakup|5
 保存|bǎocún|menyimpan|5
 背景|bèijǐng|latar belakang|5
-本领|běnlǐng|keahlian|5
 比例|bǐlì|proporsi, rasio|5
 避免|bìmiǎn|menghindari|5
-表达|biǎodá|mengungkapkan|5
 表现|biǎoxiàn|menunjukkan; penampilan|5
-不断|búduàn|terus-menerus|5
 采取|cǎiqǔ|mengambil (tindakan)|5
 参考|cānkǎo|merujuk; referensi|5
-曾经|céngjīng|pernah|5
 差距|chājù|kesenjangan, selisih|5
-产品|chǎnpǐn|produk|5
 产生|chǎnshēng|menimbulkan|5
 长期|chángqī|jangka panjang|5
 彻底|chèdǐ|tuntas|5
@@ -136,7 +130,6 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 代表|dàibiǎo|mewakili; wakil|5
 当地|dāngdì|setempat|5
 导致|dǎozhì|mengakibatkan|5
-对待|duìdài|memperlakukan|5
 发挥|fāhuī|mengembangkan (kemampuan)|5
 范围|fànwéi|lingkup|5
 方式|fāngshì|cara|5
@@ -144,27 +137,21 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 风格|fēnggé|gaya|5
 改善|gǎishàn|memperbaiki|5
 概念|gàiniàn|konsep|5
-感受|gǎnshòu|merasakan; perasaan|5
 根本|gēnběn|sama sekali; mendasar|5
 公平|gōngpíng|adil|5
-沟通|gōutōng|berkomunikasi|5
 观念|guānniàn|pandangan, gagasan|5
 规律|guīlǜ|keteraturan, hukum (alam)|5
-合作|hézuò|bekerja sama|5|🤝
 话题|huàtí|topik pembicaraan|5
 记录|jìlù|mencatat; rekor|5
 角度|jiǎodù|sudut pandang|5
 结构|jiégòu|struktur|5
 精神|jīngshén|semangat; jiwa|5
-具体|jùtǐ|konkret, spesifik|5
 绝对|juéduì|mutlak|5
 控制|kòngzhì|mengendalikan|5
 利用|lìyòng|memanfaatkan|5
 逻辑|luójí|logika|5
-矛盾|máodùn|kontradiksi; konflik|5
 面对|miànduì|menghadapi|5
 明确|míngquè|jelas, tegas|5
-宁可|nìngkě|lebih rela|5
 培养|péiyǎng|membina, memupuk|5
 平衡|pínghéng|seimbang|5
 气氛|qìfēn|suasana|5
@@ -176,15 +163,12 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 设计|shèjì|merancang; desain|5
 深刻|shēnkè|mendalam|5
 失去|shīqù|kehilangan|5
-时代|shídài|zaman|5
 实践|shíjiàn|praktik|5
-损失|sǔnshī|kerugian|5
 所谓|suǒwèi|yang disebut|5
 特殊|tèshū|khusus, istimewa|5
 体会|tǐhuì|memahami (dari pengalaman)|5
 体验|tǐyàn|mengalami langsung|5
 完善|wánshàn|menyempurnakan|5
-未必|wèibì|belum tentu|5
 稳定|wěndìng|stabil|5
 显然|xiǎnrán|jelas sekali|5
 现象|xiànxiàng|fenomena|5
@@ -192,14 +176,10 @@ ${EX(`去年我大学毕业了。为了找到一份好工作，我认真准备�
 形成|xíngchéng|membentuk|5
 宣传|xuānchuán|mempromosikan|5
 一旦|yídàn|sekali (terjadi)|5
-以及|yǐjí|serta|5
 意义|yìyì|makna, arti penting|5
 因素|yīnsù|faktor|5
-与其|yǔqí|daripada|5
 预防|yùfáng|mencegah|5
-至于|zhìyú|adapun|5
 制定|zhìdìng|menetapkan (rencana)|5
-逐渐|zhújiàn|berangsur-angsur|5
 主动|zhǔdòng|proaktif|5
 追求|zhuīqiú|mengejar|5
 资源|zīyuán|sumber daya|5

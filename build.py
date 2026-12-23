@@ -19,7 +19,7 @@ root = pathlib.Path(__file__).parent
 src = root / 'src'
 read = lambda name: (src / name).read_text(encoding='utf-8')
 
-DATA = ['data/foundation.js', 'data/stage1.js', 'data/stage2.js', 'data/stage3.js', 'data/stage3b.js', 'data/stage4.js', 'data/stage4b.js', 'data/stage4c.js', 'data/stage5.js', 'data/advanced.js', 'data/advanced2.js', 'data/exams.js', 'data/speaking.js']
+DATA = ['data/foundation.js', 'data/stage1.js', 'data/stage2.js', 'data/stage3.js', 'data/stage3b.js', 'data/stage4.js', 'data/stage4b.js', 'data/stage4c.js', 'data/stage5.js', 'data/stage5b.js', 'data/advanced.js', 'data/advanced2.js', 'data/exams.js', 'data/speaking.js']
 JS = ['core.js'] + DATA + ['subjects.js', 'widgets.js', 'app.js']
 
 
@@ -38,6 +38,8 @@ def bare(s):
 def split_word(w):
     """Same rule as splitSyl() in core.js: valid syllables, none starting with a/e/o inside a word."""
     b, n = bare(w), len(w)
+    if b == 'ng':   # 嗯
+        return (b,)
     from functools import lru_cache
 
     @lru_cache(None)

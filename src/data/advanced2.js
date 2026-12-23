@@ -73,7 +73,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 层出不穷|céng chū bù qióng|muncul terus-menerus|6
 倡导|chàngdǎo|menganjurkan|6
 沉思|chénsī|merenung|6
-承担|chéngdān|memikul (tanggung jawab)|6
 崇高|chónggāo|luhur|6
 筹备|chóubèi|mempersiapkan|6
 储存|chǔcún|menyimpan|6
@@ -129,7 +128,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 相辅相成|xiāng fǔ xiāng chéng|saling melengkapi|6
 协调|xiétiáo|mengoordinasikan; serasi|6
 欣慰|xīnwèi|lega dan senang|6
-迅速|xùnsù|cepat|6
 衍生|yǎnshēng|turunan|6
 意识|yìshi|kesadaran|6
 优化|yōuhuà|mengoptimalkan|6

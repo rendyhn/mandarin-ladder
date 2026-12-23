@@ -48,8 +48,8 @@ const Speech = {
 };
 
 /* ---------------- pinyin ---------------- */
-const MARKS = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ūúǔù', 'ü': 'ǖǘǚǜ' };
-const MARK2 = {}; for (const [v, m] of Object.entries(MARKS)) [...m].forEach((c, i) => { MARK2[c] = [v, i + 1]; });
+const MARKS = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ūúǔù', 'ü': 'ǖǘǚǜ', n: 'nńňǹ' };   // n: only for 嗯 (ǹg), which has no vowel
+const MARK2 = {}; for (const [v, m] of Object.entries(MARKS)) [...m].forEach((c, i) => { if (c !== v) MARK2[c] = [v, i + 1]; });
 /* tone of a single syllable: 1-4, or 5 for the neutral tone */
 function toneOf(syl) { for (const c of syl.toLowerCase()) if (MARK2[c]) return MARK2[c][1]; return 5; }
 /* put tone t on a bare syllable, following the usual rule (a/e first, then the o of ou, else the last vowel) */
@@ -97,7 +97,7 @@ function splitSyl(w) {
     }
     return (memo[i] = null);
   };
-  const lens = go(0); if (!lens) return [w];
+  const lens = b === 'ng' ? null : go(0); if (!lens) return [w];
   const out = []; let i = 0; for (const L of lens) { out.push(w.slice(i, i + L)); i += L; }
   return out;
 }
@@ -111,6 +111,7 @@ function toneHTML(p) {
 /* each word line: hanzi | pinyin | arti (Indonesian) | tags | emoji
    tags: 1-6 = HSK 2.0 level, 7 = HSK 7-9 (3.0), x = outside the HSK lists; y1-y4 = YCT level (else derived: HSK n -> YCT n+1) */
 const WORDS = [], WMAP = new Map();
+const pyTokens = p => (p || '').split(/[^A-Za-zÀ-ɏ'’]+/).filter(Boolean), JOINS = new Set();   // JOINS: 'hanzi|n', a word whose pinyin is written as n parts
 function parseWords(src, ref) {
   const out = [];
   for (const raw of (src || '').trim().split('\n')) {
@@ -120,6 +121,7 @@ function parseWords(src, ref) {
     const hsk = lv === 'x' ? 0 : +lv;
     const yct = yt ? +yt[1] : (hsk >= 1 && hsk <= 3 ? hsk + 1 : 0);
     const w = { h, p, m, hsk, yct, e, ref, id: h + '|' + p };
+    JOINS.add(h + '|' + pyTokens(p).length);
     out.push(w);
     if (!WMAP.has(w.id)) { WORDS.push(w); WMAP.set(w.id, w); }
     if (!WMAP.has(h)) WMAP.set(h, w);
@@ -128,13 +130,14 @@ function parseWords(src, ref) {
 }
 const word = h => WMAP.get(h);
 /* split a sentence into words, for the word-order and fill-in exercises. The spacing of the pinyin says where words
-   end (雅加达 Yǎjiādá, 听懂 tīngdǒng), neighbours that form a known word are joined (没关系 méi guānxi), and so are a
-   surname and a given name (李月 Lǐ Yuè). Without matching pinyin: greedy longest match against the word list. */
+   end (雅加达 Yǎjiādá, 听懂 tīngdǒng). Neighbours that form a known word written with the same spaces are joined (没关系
+   méi guānxi, but not the 人生 rénshēng in 一个人生气 yí ge rén shēng qì), and so are a surname and a given name (李月
+   Lǐ Yuè). Without matching pinyin: greedy longest match against the word list. */
 const isHan = c => (c >= '一' && c <= '鿿') || c === '〇';
 function segment(s, p) {
   const chars = [], cut = new Set();   // cut: a punctuation mark stands before this character, never join across it
   for (const c of s) { if (isHan(c)) chars.push(c); else cut.add(chars.length); }
-  const py = (p || '').split(/[^A-Za-zÀ-ɏ'’]+/).filter(t => /[A-Za-zÀ-ɏ]/.test(t));
+  const py = pyTokens(p).filter(t => /[A-Za-zÀ-ɏ]/.test(t));
   const parts = [];
   let n = 0;
   for (const t of py) { const k = syllables(t).length; parts.push({ at: n, h: chars.slice(n, n + k).join(''), cap: t[0] !== t[0].toLowerCase() }); n += k; }
@@ -144,7 +147,7 @@ function segment(s, p) {
     let take = 1;
     for (let j = i + 1, h = parts[i].h; j < parts.length && !cut.has(parts[j].at); j++) {
       h += parts[j].h; if (h.length > 5) break;
-      if (WMAP.has(h) || (j === i + 1 && /^[李王张陈刘黄]$/.test(parts[i].h) && parts[i].cap && parts[j].cap)) take = j - i + 1;
+      if (JOINS.has(h + '|' + (j - i + 1)) || (j === i + 1 && /^[李王张陈刘黄]$/.test(parts[i].h) && parts[i].cap && parts[j].cap)) take = j - i + 1;
     }
     out.push(parts.slice(i, i + take).map(x => x.h).join('')); i += take;
   }
