@@ -1,6 +1,6 @@
-/* Tahap 6–7: guide stages for HSK 6 and HSK 3.0 level 7–9. */
+/* Tahap 6–7: level guides for HSK 6 (the lessons are in stage6*.js) and HSK 3.0 level 7–9. */
 stage({
-  id: 's6', no: 6, guide: true, name: 'Mahir', zh: '高级', lv: 'var(--lv6)',
+  id: 's6', no: 6, guide: true, lessons: S6, soon: 'Baru 12 dari 50 pelajaran Tahap 6 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Mahir', zh: '高级', lv: 'var(--lv6)',
   targets: ['HSK 6', 'HSK 3.0 · 5–6'],
   blurb: 'Dari ±2.500 ke 5.000+ kata. Gaya bahasa formal, 成语 (idiom empat karakter), membaca cepat teks panjang, dan meringkas artikel 1.000 karakter.',
   html: () => `
@@ -75,18 +75,15 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 层出不穷|céng chū bù qióng|muncul terus-menerus|6
 倡导|chàngdǎo|menganjurkan|6
 沉思|chénsī|merenung|6
-崇高|chónggāo|luhur|6
 筹备|chóubèi|mempersiapkan|6
 储存|chǔcún|menyimpan|6
 传承|chuánchéng|mewariskan|6
 淡化|dànhuà|meredupkan|6
 颠覆|diānfù|menjungkirbalikkan|6
-端正|duānzhèng|lurus, benar (sikap)|6
 发扬|fāyáng|mengembangkan (tradisi)|6
 风气|fēngqì|kebiasaan masyarakat|6
 复兴|fùxīng|kebangkitan|6
 干预|gānyù|campur tangan|6
-高尚|gāoshàng|mulia|6
 格局|géjú|pola, tatanan|6
 公正|gōngzhèng|adil|6
 巩固|gǒnggù|memperkuat|6
@@ -122,7 +119,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 务必|wùbì|harus, mohon pastikan|6
 相辅相成|xiāng fǔ xiāng chéng|saling melengkapi|6
 协调|xiétiáo|mengoordinasikan; serasi|6
-欣慰|xīnwèi|lega dan senang|6
 衍生|yǎnshēng|turunan|6
 意识|yìshi|kesadaran|6
 优化|yōuhuà|mengoptimalkan|6
@@ -224,7 +220,6 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
 探讨|tàntǎo|membahas, menelaah|7
 推崇|tuīchóng|menjunjung|7
 妥协|tuǒxié|berkompromi|7
-惋惜|wǎnxī|menyayangkan|7
 微妙|wēimiào|halus, pelik|7
 相得益彰|xiāng dé yì zhāng|saling menonjolkan|7
 宣扬|xuānyáng|menyebarluaskan|7

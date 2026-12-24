@@ -156,7 +156,7 @@ exam({
 exam({
   id: 'hsk6', family: 'HSK 2.0', note: OLD20, name: 'HSK 6', lv: 'var(--lv6)', words: '5.000+ kata', time: '±140 menit', score: '300 · lulus 180',
   who: 'Pelajar mahir. Level tertinggi HSK 2.0.',
-  learn: [['s6', 'Tahap 6 · panduan HSK 6']],
+  learn: [['s6', 'Tahap 6 · pelajaran dan panduan HSK 6']],
   sections: [['Menyimak 听力', '3 bagian: memilih kalimat yang sesuai (15), wawancara (15), monolog panjang (20)', 50, 35], ['Membaca 阅读', '4 bagian: kalimat salah 病句 (10), isian (10), kalimat dalam teks (10), memahami teks (20)', 50, 50], ['Menulis 书写', 'Meringkas 缩写: baca ±1.000 karakter (10 menit), tulis ringkasan ±400 karakter (35 menit)', 1, 45]],
   cando: ['Memahami informasi lisan dan tulisan dengan mudah', 'Mengungkapkan pendapat dengan lancar, lisan maupun tulis'],
   prep: ['Ikuti strategi di Tahap 6', 'Latih 病句: kolokasi, kata berlebih, bagian kalimat hilang', 'Latih 缩写 setiap minggu dengan batas waktu'],

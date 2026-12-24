@@ -454,7 +454,7 @@ A|没问题，超级设计师马上开始工作！|Méi wèntí, chāojí shèj�
         ex: `医生说，你非戒烟不可。|Yīshēng shuō, nǐ fēi jiè yān bùkě.|Kata dokter, kamu harus berhenti merokok.
 外面那么冷，他非出去不可。|Wàimiàn nàme lěng, tā fēi chūqu bùkě.|Di luar sedingin itu, dia tetap ngotot keluar.` },
       { t: 'Sedikit pun tidak: 丝毫 + 不 / 没', zh: '丝毫不……', p: 'Selalu bersama bentuk negatif; lebih tertulis daripada 一点儿也不.',
-        ex: `对这个决定，我丝毫不后悔。|Duì zhège juédìng, wǒ sīháo bù hòuhuǐ.|Saya sedikit pun tidak menyesali keputusan ini.
+        ex: `对这个决定，我丝毫不后悔。|Duì zhège juédìng, wǒ sīháo bú hòuhuǐ.|Saya sedikit pun tidak menyesali keputusan ini.
 十年了，他丝毫没有变。|Shí nián le, tā sīháo méiyǒu biàn.|Sepuluh tahun berlalu, dia tidak berubah sedikit pun.` },
       { t: 'Menghadapi masalah: 针对, 面临, 逃避', zh: '针对 · 面临 · 逃避', p: '<span class="pattern">针对 + masalah, + tindakan</span>. <b>面临</b> + 风险/困难/选择 (hal yang datang).',
         ex: `针对这个问题，我们开了一个会。|Zhēnduì zhège wèntí, wǒmen kāi le yí ge huì.|Untuk membahas masalah ini, kami mengadakan rapat.

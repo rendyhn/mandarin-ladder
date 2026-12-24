@@ -381,7 +381,7 @@ A|好，祝你工作顺利！|Hǎo, zhù nǐ gōngzuò shùnlì!|Baik, semoga pe
 倍|bèi|kali lipat|4|✖️
 百分之|bǎi fēn zhī|… persen|4`,
     grammar: [
-      { t: 'Diskon: 打 … 折 dan 满', zh: '打……折', p: 'Angkanya adalah yang <b>dibayar</b>, bukan potongannya: 打<b>八</b>折 = bayar 80% (diskon 20%), 打七五折 = bayar 75%. <b>满</b> + jumlah = belanja minimal.',
+      { t: 'Diskon: 打 … 折 dan 满', zh: '打……折', p: '<b>折</b> (zhé) = potongan harga. Angkanya adalah yang <b>dibayar</b>, bukan potongannya: 打<b>八</b>折 = bayar 80% (diskon 20%), 打七五折 = bayar 75%. <b>满</b> + jumlah = belanja minimal.',
         ex: `这件衬衫打八折。|Zhè jiàn chènshān dǎ bā zhé.|Kemeja ini diskon 20 persen.
 买满两百块，送一条毛巾。|Mǎi mǎn liǎngbǎi kuài, sòng yì tiáo máojīn.|Belanja genap dua ratus yuan, dapat satu handuk.` },
       { t: 'Persen dan kelipatan: 百分之 … , … 倍', zh: '百分之 · 倍', p: 'Persen dibaca terbalik dari bahasa Indonesia: <span class="pattern">百分之 + angka</span> (80% = 百分之八十). Kelipatan: <span class="pattern">A 是 B 的 + angka + 倍</span>.',
