@@ -31,6 +31,8 @@ sub: 'Fisika'	sub: 'Physics'
 sub: 'Kimia'	sub: 'Chemistry'
 sub: 'Geografi'	sub: 'Geography'
 sub: 'Bahasa Mandarin'	sub: 'Mandarin Chinese'
+sub: 'Bahasa Korea'	sub: 'Korean'
+'https://rendyhn.github.io/korean-ladder/'	'https://rendyhn.github.io/korean-ladder/en/'
 @widgets.js
 'ibu · rami · kuda · memarahi'	'mother · hemp · horse · to scold'
 'delapan · mencabut · memegang · ayah'	'eight · to pull out · to hold · dad'
