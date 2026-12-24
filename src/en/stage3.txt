@@ -1,0 +1,364 @@
+个子|gèzi	height, build
+矮|ǎi	short (in height)
+胖|pàng	fat
+瘦|shòu	thin
+头发|tóufa	hair
+脸|liǎn	face
+鼻子|bízi	nose
+嘴|zuǐ	mouth
+耳朵|ěrduo	ear
+腿|tuǐ	leg
+脚|jiǎo	foot
+年轻|niánqīng	young
+老|lǎo	old
+可爱|kě'ài	cute, lovely
+聪明|cōngming	clever, smart
+像|xiàng	to look like; like, as
+一样|yíyàng	the same
+相同|xiāngtóng	identical, same
+叔叔|shūshu	uncle; (address for a man of one's parents' age)
+阿姨|āyí	aunt; (address for a woman of one's mother's age)
+奶奶|nǎinai	grandma (father's mother)
+爷爷|yéye	grandpa (father's father)
+Penampilan dan keluarga besar	Looks and the extended family
+Mendeskripsikan wajah, tubuh dan sifat	Describe someone's face, body and character
+Membandingkan dengan 跟 … 一样 dan 像	Compare with 跟 … 一样 and 像
+Menyebut kakek-nenek, om dan tante	Name grandparents, uncles and aunts
+Sama seperti: A 跟 B 一样 (+ adj)	The same as: A 跟 B 一样 (+ adj)
+<span class="pattern">A + 跟/和 + B + 一样 (+ kata sifat)</span>. Negatif: 不一样.	<span class="pattern">A + 跟/和 + B + 一样 (+ adjective)</span>. Negative: 不一样.
+Mirip: A 像 B	To look like: A 像 B
+<b>长得像</b> = wajahnya mirip. Juga dipakai untuk perumpamaan: 像 … 一样.	<b>长得像</b> = to look like someone. It is also used for comparisons: 像 … 一样 (as … as).
+Mendeskripsikan orang: 长得 + adj; 个子 + adj	Describing people: 长得 + adj; 个子 + adj
+<b>长得</b> (zhǎng de) = rupanya …. <b>个子高/矮</b> = posturnya tinggi/pendek.	<b>长得</b> (zhǎng de) = to look … by nature. <b>个子高/矮</b> = to be tall/short.
+Foto keluarga	A family photo
+<p><b>Kakek-nenek</b> dari pihak ayah: 爷爷 (yéye), 奶奶 (nǎinai). Dari pihak ibu: 外公 (wàigōng) / 姥爷 (lǎoye) dan 外婆 (wàipó) / 姥姥 (lǎolao).</p>	<p><b>Grandparents</b> on the father's side: 爷爷 (yéye), 奶奶 (nǎinai). On the mother's side: 外公 (wàigōng) / 姥爷 (lǎoye) and 外婆 (wàipó) / 姥姥 (lǎolao).</p>
+<p>Kata sifat yang diulang (高高的, 大大的) membuat deskripsi lebih hidup dan sering dipakai dalam bahasa lisan.</p>	<p>Repeated adjectives (高高的, 大大的) make a description livelier and are common in spoken Chinese.</p>
+我跟哥哥一样高。	I'm as tall as my brother.
+你的手机跟我的一样。	Your phone is the same as mine.
+中国菜跟印尼菜不一样。	Chinese food is different from Indonesian food.
+他长得很像他爸爸。	He looks a lot like his father.
+她的脸像苹果一样红。	Her face is as red as an apple.
+她长得很漂亮，个子不高。	She is pretty and not tall.
+我爷爷七十岁了，可是看起来很年轻。	My grandpa is seventy, but he looks young.
+这是你家的照片吗？这个可爱的孩子是谁？	Is this a photo of your family? Who is this cute child?
+是我！那时候我五岁。	It's me! I was five then.
+你长得很像你妈妈，眼睛一样大。	You look a lot like your mum; your eyes are just as big.
+大家都这么说。我哥哥像我爸爸，个子高高的，有点儿瘦。	Everyone says so. My older brother looks like my dad: tall and a bit thin.
+这两位老人是你的爷爷奶奶吧？	These two elderly people are your grandparents, aren't they?
+对，他们很聪明，也很热情。	Yes. They are very clever, and very warm too.
+搬|bān	to move (things; house)
+楼|lóu	building; floor
+层|céng	floor, storey
+邻居|línjū	neighbour
+冰箱|bīngxiāng	refrigerator
+空调|kōngtiáo	air conditioner
+灯|dēng	lamp, light
+打扫|dǎsǎo	to clean, to sweep
+干净|gānjìng	clean
+安静|ānjìng	quiet
+环境|huánjìng	environment, surroundings
+碗|wǎn	bowl
+盘子|pánzi	plate
+筷子|kuàizi	chopsticks
+瓶子|píngzi	bottle
+洗手间|xǐshǒujiān	toilet, washroom
+洗澡|xǐ zǎo	to take a bath or shower
+刷牙|shuā yá	to brush one's teeth
+关|guān	to close; to switch off
+把|bǎ	(preposition 把: moves the object before the verb); (measure word for things with a handle)
+Rumah dan pekerjaan rumah	Home and housework
+Bicara tentang rumah, pindahan dan tetangga	Talk about your home, moving house and neighbours
+Memakai kalimat 把	Use 把 sentences
+Menyebut perabot dan alat makan	Name furniture and tableware
+Kalimat 把: melakukan sesuatu terhadap benda	把 sentences: doing something to a thing
+<span class="pattern">subjek + 把 + objek + kata kerja + hasil/tempat</span>. Dipakai ketika benda tertentu <b>diperlakukan</b> dan berubah: dibersihkan, dipindah, ditaruh. Kata kerjanya tidak boleh sendirian; harus ada hasil (干净, 完), tempat (在桌子上), atau 了.	<span class="pattern">subject + 把 + object + verb + result/place</span>. Used when a specific thing is <b>dealt with</b> and changes: it is cleaned, moved, put somewhere. The verb can't stand alone; it needs a result (干净, 完), a place (在桌子上) or 了.
+Lantai berapa: 几层 / 几楼	Which floor: 几层 / 几楼
+<b>楼</b> = gedung dan juga lantai (我住三楼). <b>层</b> = jumlah lantai/tingkat (这个楼有二十层).	<b>楼</b> = building and also floor (我住三楼). <b>层</b> = the number of storeys (这个楼有二十层).
+Pindah rumah	Moving house
+<p><b>Etika makan dengan sumpit:</b> jangan menancapkan sumpit tegak di nasi (seperti dupa untuk orang meninggal), dan jangan mengetuk mangkuk dengan sumpit.</p>	<p><b>Chopstick manners:</b> don't stick your chopsticks upright in the rice (it looks like incense for the dead), and don't tap your bowl with them.</p>
+<p>Toilet: <b>洗手间</b> (sopan, “ruang cuci tangan”) atau 厕所 (cèsuǒ, lebih langsung). Bertanya: 请问，洗手间在哪儿？</p>	<p>Toilet: <b>洗手间</b> (polite, “hand-washing room”) or 厕所 (cèsuǒ, more direct). To ask: 请问，洗手间在哪儿？</p>
+请把门关上。	Please close the door.
+我把房间打扫干净了。	I've cleaned the room.
+你把碗放在哪儿了？	Where did you put the bowl?
+别把空调开得太冷。	Don't set the air conditioner too cold.
+你住几楼？	Which floor do you live on?
+我家在八层，有电梯。	My flat is on the eighth floor; there is a lift.
+听说你搬家了？新家怎么样？	I hear you've moved? What's the new place like?
+很好！环境很安静，邻居也很热情。	Very nice! The surroundings are quiet, and the neighbours are friendly.
+十二楼。今天我要把房间打扫干净，再把冰箱和空调搬进去。	The twelfth floor. Today I'm going to clean the rooms, then move in the fridge and the air conditioner.
+我来帮你吧！	Let me help you!
+城市|chéngshì	city
+街道|jiēdào	street
+地铁|dìtiě	underground, metro
+地图|dìtú	map
+附近|fùjìn	nearby, vicinity
+东|dōng	east
+西|xī	west
+南|nán	south
+北方|běifāng	north; northern region
+中间|zhōngjiān	middle, between
+银行|yínháng	bank
+超市|chāoshì	supermarket
+公园|gōngyuán	park
+图书馆|túshūguǎn	library
+电梯|diàntī	lift, elevator
+经过|jīngguò	to pass by; through
+向|xiàng	towards
+站|zhàn	to stand; stop, station
+地方|dìfang	place
+方便|fāngbiàn	convenient
+Kota dan arah mata angin	The city and the compass
+Menyebut tempat-tempat di kota	Name places in the city
+Memakai arah 东南西北	Use the directions 东南西北
+Memakai pelengkap arah: 上来, 下去, 回来, 过去	Use direction complements: 上来, 下去, 回来, 过去
+Arah mata angin	The points of the compass
+Bentuknya: <b>东边</b> (sebelah timur), <b>南边</b>, <b>西边</b>, <b>北边</b>. Gabungan: 东南 (tenggara), 西北 (barat laut); urutannya timur/barat dulu.	The forms are <b>东边</b> (the east side), <b>南边</b>, <b>西边</b>, <b>北边</b>. Combined: 东南 (southeast), 西北 (northwest); east/west comes first, the opposite of English.
+Pelengkap arah: V + 上/下/进/出/回/过 + 来/去	Direction complements: V + 上/下/进/出/回/过 + 来/去
+<b>来</b> = mendekat ke pembicara, <b>去</b> = menjauh. 走上来 (naik ke sini), 跑下去 (lari turun ke sana), 拿回来 (bawa kembali ke sini), 走过去 (berjalan menyeberang ke sana).	<b>来</b> = towards the speaker, <b>去</b> = away. 走上来 (walk up here), 跑下去 (run down there), 拿回来 (bring back here), 走过去 (walk over there).
+Di dekat sini ada apa?	What is there nearby?
+<p>Orang di Tiongkok utara (seperti Beijing) sering memberi arah dengan mata angin: 往东走 (jalan ke timur). Orang selatan lebih sering memakai kiri/kanan. Peta Beijing tersusun seperti papan catur sehingga mata angin sangat berguna.</p>	<p>People in northern China (Beijing, for example) often give directions by compass: 往东走 (walk east). Southerners more often use left and right. Beijing's streets are laid out like a chessboard, so the compass is very useful.</p>
+银行在超市东边。	The bank is on the east side of the supermarket.
+公园在学校和医院中间。	The park is between the school and the hospital.
+北京在中国北方。	Beijing is in the north of China.
+你快下来吧！	Come down here quickly!
+他从楼上走下来了。	He walked down from upstairs.
+经过银行，再向前走一百米。	Pass the bank, then go straight ahead for a hundred metres.
+我把书拿回来了。	I've brought the book back.
+请问，这附近有超市吗？	Excuse me, is there a supermarket near here?
+有。你看地图：我们在这儿，超市在公园西边。	Yes. Look at the map: we are here, and the supermarket is on the west side of the park.
+远吗？要坐地铁吗？	Is it far? Do I need to take the metro?
+不用，走过去十分钟。经过图书馆，向南走，就到了。	No need, it's a ten-minute walk. Pass the library, go south, and you're there.
+这个城市真方便！谢谢！	This city is so convenient! Thank you!
+衬衫|chènshān	shirt
+裤子|kùzi	trousers
+裙子|qúnzi	skirt
+帽子|màozi	hat, cap
+皮鞋|píxié	leather shoes
+伞|sǎn	umbrella
+包|bāo	bag; to wrap
+双|shuāng	pair (measure word)
+条|tiáo	(measure word for long things: trousers, skirts, fish, roads)
+张|zhāng	(measure word for flat things: paper, tables, photos)
+元|yuán	yuan (written)
+信用卡|xìnyòngkǎ	credit card
+角|jiǎo	1/10 yuan; corner
+一共|yígòng	altogether, in total
+选择|xuǎnzé	to choose; choice
+换|huàn	to change, to exchange
+试|shì	to try
+花|huā	flower; to spend (money, time)
+满意|mǎnyì	satisfied, pleased
+蓝|lán	blue
+绿|lǜ	green
+又|yòu	again (already happened); both … and …
+Pakaian dan berbelanja	Clothes and shopping
+Menyebut pakaian dan kata satuannya	Name clothes and their measure words
+Memakai 又 … 又 … dan 一共	Use 又 … 又 … and 一共
+Mencoba, menukar dan memilih barang	Try on, exchange and choose things
+Kata satuan pakaian	Measure words for clothes
+<b>件</b> baju atas (衬衫), <b>条</b> celana/rok, <b>双</b> sepasang (sepatu, sumpit, kaus kaki), <b>顶</b> (dǐng) topi, <b>张</b> kertas/foto/meja.	<b>件</b> tops (衬衫), <b>条</b> trousers/skirts, <b>双</b> a pair (shoes, chopsticks, socks), <b>顶</b> (dǐng) hats, <b>张</b> paper/photos/tables.
+Sekaligus: 又 + adj + 又 + adj	Both at once: 又 + adj + 又 + adj
+Dua sifat sekaligus: “sudah … juga …”.	Two qualities at the same time: “both … and …”.
+Mencoba: 试试 / V + 一下	Trying: 试试 / V + 一下
+Kata kerja yang diulang = “coba …”. Juga: 尝尝 (cobain rasanya), 看看.	Repeating the verb = “try …ing”. Also: 尝尝 (have a taste), 看看.
+又 vs 再	又 vs 再
+<b>又</b> = lagi untuk hal yang <i>sudah</i> terjadi; <b>再</b> = lagi untuk hal yang <i>akan</i> terjadi.	<b>又</b> = again for things that <i>have already</i> happened; <b>再</b> = again for things that <i>will</i> happen.
+Di toko pakaian	At the clothes shop
+<p><b>有点儿 + adj</b> (yǒudiǎnr) = agak … (biasanya hal yang tidak diinginkan): 有点儿小 (agak kecil). Bandingkan <b>adj + 一点儿</b> = sedikit lebih …: 大一点儿 (sedikit lebih besar).</p>	<p><b>有点儿 + adj</b> (yǒudiǎnr) = a bit … (usually something unwelcome): 有点儿小 (a bit too small). Compare <b>adj + 一点儿</b> = a little …er: 大一点儿 (a little bigger).</p>
+<p><b>花</b> punya dua arti: bunga (一朵花) dan menghabiskan (花钱 menghabiskan uang, 花时间 menghabiskan waktu).</p>	<p><b>花</b> has two meanings: flower (一朵花) and to spend (花钱 spend money, 花时间 spend time).</p>
+一件衬衫，一条裤子，一双皮鞋	a shirt, a pair of trousers, a pair of leather shoes
+我想买两张票。	I'd like to buy two tickets.
+这条裙子又便宜又漂亮。	This skirt is both cheap and pretty.
+他又高又瘦。	He is tall and thin.
+我能试试这条裙子吗？	May I try on this skirt?
+可以换一个大一点儿的吗？	Could I exchange it for a bigger one?
+一共多少钱？	How much is it altogether?
+他昨天来了，今天又来了。	He came yesterday, and today he came again.
+欢迎明天再来！	Do come again tomorrow!
+你好，我能试试这条蓝裙子吗？	Hello, may I try on this blue skirt?
+当然可以。	Of course.
+有点儿小，可以换一条大一点儿的吗？	It's a bit small. Could I change it for a bigger one?
+这条怎么样？还有绿的，您可以选择。	How about this one? There is a green one too; you can choose.
+这条又便宜又好看，我很满意。再要一顶帽子和一把伞，一共多少钱？	This one is cheap and looks good; I'm very happy with it. I'll also take a hat and an umbrella. How much is it altogether?
+一共三百五十元。	Three hundred and fifty yuan altogether.
+饿|è	hungry
+饱|bǎo	full (after eating)
+渴|kě	thirsty
+甜|tián	sweet
+蛋糕|dàngāo	cake
+面包|miànbāo	bread
+葡萄|pútao	grapes
+香蕉|xiāngjiāo	banana
+啤酒|píjiǔ	beer
+饮料|yǐnliào	drink, beverage
+果汁|guǒzhī	fruit juice
+新鲜|xīnxiān	fresh
+菜单|càidān	menu
+发烧|fā shāo	to have a fever
+感冒|gǎnmào	to have a cold
+疼|téng	to hurt, painful
+检查|jiǎnchá	to examine, to check
+舒服|shūfu	comfortable, well
+健康|jiànkāng	healthy; health
+锻炼|duànliàn	to exercise, to work out
+Makanan dan kesehatan	Food and health
+Menyatakan lapar, haus, kenyang	Say you are hungry, thirsty or full
+Menjelaskan gejala sakit kepada dokter	Describe symptoms to a doctor
+Membedakan 有点儿 dan 一点儿	Tell 有点儿 and 一点儿 apart
+有点儿 + adj (agak …, kurang enak)	有点儿 + adj (a bit …, unwelcome)
+<b>有点儿</b> sebelum kata sifat menunjukkan sesuatu yang <i>kurang diinginkan</i>: 有点儿累, 有点儿贵. <u>Jangan</u> dipakai untuk hal positif (salah: 有点儿漂亮).	<b>有点儿</b> before an adjective describes something <i>not quite welcome</i>: 有点儿累, 有点儿贵. <u>Don't</u> use it for positive things (wrong: 有点儿漂亮).
+Menjelaskan sakit: … 疼	Describing pain: … 疼
+<span class="pattern">bagian tubuh + 疼</span>: 头疼 (sakit kepala), 肚子疼 (sakit perut), 嗓子疼 (sakit tenggorokan).	<span class="pattern">body part + 疼</span>: 头疼 (headache), 肚子疼 (stomach ache), 嗓子疼 (sore throat).
+Keadaan baru dengan 了: 饿了, 饱了	New states with 了: 饿了, 饱了
+<b>了</b> menunjukkan keadaan sudah berubah: 我饱了 (saya sudah kenyang).	<b>了</b> shows that the state has changed: 我饱了 (I'm full now).
+Ke dokter	At the doctor's
+<p><b>你怎么了？</b> = “Kamu kenapa?”, dipakai saat melihat seseorang sakit atau sedih.</p>	<p><b>你怎么了？</b> = “What's the matter?”, used when someone looks ill or sad.</p>
+<p>Dalam budaya Tionghoa, minum air hangat (喝热水) dianggap obat untuk hampir semua penyakit, mirip “minum air hangat” dalam kebiasaan kita.</p>	<p>In Chinese culture, drinking hot water (喝热水) is considered good for almost any ailment.</p>
+我有点儿饿。	I'm a bit hungry.
+这个蛋糕有点儿甜。	This cake is a bit too sweet.
+我有点儿不舒服。	I don't feel very well.
+医生，我头疼，还有点儿发烧。	Doctor, I have a headache and a slight fever.
+你感冒了，要多喝水，多休息。	You have a cold; drink plenty of water and get plenty of rest.
+我吃饱了，谢谢！	I'm full, thank you!
+你渴了吧？喝点儿果汁。	You must be thirsty. Have some juice.
+你怎么了？哪儿不舒服？	What's the matter? Where does it hurt?
+医生，我头疼，有点儿发烧，也不想吃东西。	Doctor, I have a headache and a slight fever, and I don't feel like eating.
+我给你检查一下。……你感冒了，不要紧。	Let me examine you. … You have a cold; it's nothing serious.
+要吃药吗？	Do I need to take medicine?
+吃这个药，一天三次。多喝水，多吃新鲜水果，以后要多锻炼身体。	Take this medicine three times a day. Drink plenty of water, eat plenty of fresh fruit, and exercise more from now on.
+年级|niánjí	year, grade (at school)
+班|bān	class
+校长|xiàozhǎng	headteacher, principal
+数学|shùxué	mathematics
+历史|lìshǐ	history
+体育|tǐyù	physical education, sport
+黑板|hēibǎn	blackboard
+笔记本|bǐjìběn	notebook; laptop
+词典|cídiǎn	dictionary
+作业|zuòyè	homework
+复习|fùxí	to review
+练习|liànxí	to practise; exercise
+成绩|chéngjì	results, marks
+水平|shuǐpíng	level, standard
+提高|tígāo	to improve, to raise
+努力|nǔlì	hard-working; to work hard
+认真|rènzhēn	serious, conscientious
+简单|jiǎndān	simple
+容易|róngyì	easy
+难|nán	difficult
+句子|jùzi	sentence
+普通话|pǔtōnghuà	Mandarin, standard Chinese
+中文|Zhōngwén	Chinese (spoken and written)
+Sekolah dan cara belajar	School and ways of learning
+Bicara tentang mata pelajaran dan nilai	Talk about school subjects and marks
+Memakai 越来越	Use 越来越
+Memakai pelengkap kemampuan: 听得懂 / 听不懂	Use possibility complements: 听得懂 / 听不懂
+Makin lama makin …: 越来越 + adj	More and more …: 越来越 + adj
+<span class="pattern">越来越 + kata sifat / kata kerja perasaan</span>. Tidak boleh ditambah 很.	<span class="pattern">越来越 + adjective / verb of feeling</span>. 很 can't be added.
+Bisa/tidak bisa (hasilnya): V 得/不 + hasil	Can or can't (reach the result): V 得/不 + result
+Sisipkan <b>得</b> (bisa) atau <b>不</b> (tidak bisa) di antara kata kerja dan hasilnya: 听懂 → 听得懂 / 听不懂; 看见 → 看得见 / 看不见; 做完 → 做得完 / 做不完.	Put <b>得</b> (can) or <b>不</b> (can't) between the verb and its result: 听懂 → 听得懂 / 听不懂; 看见 → 看得见 / 看不见; 做完 → 做得完 / 做不完.
+Kelas berapa: 几年级	Which year: 几年级
+<b>年级</b> = tingkat kelas: 三年级 (kelas 3). <b>班</b> = kelompok kelas: 三年级二班 (kelas 3-2).	<b>年级</b> = school year: 三年级 (Year 3 / 3rd grade). <b>班</b> = class group: 三年级二班 (Year 3, Class 2).
+Nilai ujian	Exam results
+<p>Jenjang sekolah di Tiongkok: 小学 (SD, 6 tahun), 初中 (SMP, 3 tahun), 高中 (SMA, 3 tahun), 大学 (universitas). Ujian masuk universitas yang terkenal sulit bernama <b>高考</b> (gāokǎo).</p>	<p>Schools in China: 小学 (primary, 6 years), 初中 (lower secondary, 3 years), 高中 (upper secondary, 3 years), 大学 (university). The famously tough university entrance exam is called <b>高考</b> (gāokǎo).</p>
+我的汉语越来越好了。	My Chinese is getting better and better.
+天气越来越冷。	It's getting colder and colder.
+我越来越喜欢中国文化了。	I like Chinese culture more and more.
+你听得懂老师说的话吗？	Can you understand what the teacher says?
+黑板上的字太小，我看不见。	The writing on the blackboard is too small; I can't see it.
+作业太多了，今天做不完。	There is too much homework; I can't finish it today.
+你上几年级？	What year are you in at school?
+我上初中二年级。	I'm in the second year of lower secondary school.
+这次考试成绩怎么样？	How were your exam results this time?
+数学很好，历史不太好。历史题太难了，很多句子我看不懂。	Maths was very good, history not so good. The history questions were too hard; there were many sentences I couldn't understand.
+你可以用词典，多复习，多练习。	You can use a dictionary, and review and practise more.
+对，我要更努力。你的汉语越来越好了，你是怎么学习的？	Right, I should work harder. Your Chinese is getting better and better; how do you study?
+每天听半个小时普通话，认真写作业。其实不难，只要每天练习。	I listen to Mandarin for half an hour every day and do my homework carefully. It isn't hard really, as long as you practise every day.
+办公室|bàngōngshì	office
+经理|jīnglǐ	manager
+同事|tóngshì	colleague
+会议|huìyì	meeting
+结束|jiéshù	to end, to finish
+迟到|chídào	to be late
+请假|qǐng jià	to ask for leave
+电子邮件|diànzǐ yóujiàn	e-mail
+上网|shàng wǎng	to go online
+解决|jiějué	to solve
+办法|bànfǎ	way, method
+帮忙|bāng máng	to help, to do a favour
+需要|xūyào	to need
+要求|yāoqiú	to require, to ask; requirement
+决定|juédìng	to decide; decision
+打算|dǎsuàn	to plan; plan
+必须|bìxū	must
+应该|yīnggāi	should
+用|yòng	to use
+Kantor dan rencana kerja	The office and work plans
+Bicara tentang kegiatan kantor	Talk about office life
+Memakai 应该, 必须, 需要 dan 打算	Use 应该, 必须, 需要 and 打算
+Menyelesaikan masalah dan meminta bantuan	Solve problems and ask for help
+Keharusan: 必须, 应该, 需要	Obligation: 必须, 应该, 需要
+<b>必须</b> = wajib (paling kuat; negatifnya 不用/不必). <b>应该</b> = seharusnya (saran/kewajiban moral). <b>需要</b> = perlu (kebutuhan).	<b>必须</b> = must (the strongest; its negative is 不用/不必). <b>应该</b> = should (advice/moral duty). <b>需要</b> = need to (necessity).
+Rencana: 打算 + kata kerja	Plans: 打算 + verb
+<b>打算</b> = berencana. Juga kata benda: 你有什么打算？	<b>打算</b> = to plan to. It is also a noun: 你有什么打算？
+Memakai alat: 用 + alat + kata kerja	Using a tool: 用 + tool + verb
+<span class="pattern">用 + alat + kata kerja</span> = melakukan dengan memakai ….	<span class="pattern">用 + tool + verb</span> = to do something with ….
+帮忙 vs 帮助	帮忙 vs 帮助
+<b>帮助</b> bisa diikuti orang: 帮助我. <b>帮忙</b> tidak bisa langsung diikuti objek; pakai <b>帮 + orang + 个忙</b> atau <b>帮 + orang + kata kerja</b>.	<b>帮助</b> can be followed by a person: 帮助我. <b>帮忙</b> can't take an object directly; use <b>帮 + person + 个忙</b> or <b>帮 + person + verb</b>.
+Minta izin	Asking for time off
+<p><b>开会</b> = mengadakan/ikut rapat, <b>请假</b> = minta izin tidak masuk. Keduanya kata kerja yang bisa “dipisah”: 开完会, 请一天假. Kata kerja seperti ini disebut 离合词.</p>	<p><b>开会</b> = to hold/attend a meeting, <b>请假</b> = to ask for leave. Both are verbs that can be “split”: 开完会, 请一天假. Such verbs are called 离合词.</p>
+明天的会议你必须参加。	You must attend tomorrow's meeting.
+你应该早点儿睡觉。	You should go to bed earlier.
+你需要帮忙吗？	Do you need help?
+我打算明天请假。	I'm planning to take tomorrow off.
+周末你有什么打算？	What are your plans for the weekend?
+我们用电子邮件联系吧。	Let's keep in touch by e-mail.
+你会用筷子吗？	Can you use chopsticks?
+你能帮我一个忙吗？	Can you do me a favour?
+我帮你拿。	Let me carry it for you.
+经理，我明天能请一天假吗？	Could I take tomorrow off?
+明天上午有一个重要的会议，你必须参加。有什么事情吗？	There is an important meeting tomorrow morning, and you must attend. Is something the matter?
+我妈妈生病了，我需要带她去医院检查。	My mum is ill; I need to take her to the hospital for a check-up.
+这样吧，会议十点结束，你开完会再去。	How about this: the meeting ends at ten; go after the meeting.
+好的，这个办法很好。谢谢经理！	All right, that's a good solution. Thank you!
+春|chūn	spring
+夏|xià	summer
+秋|qiū	autumn
+冬|dōng	winter
+季节|jìjié	season
+刮风|guā fēng	windy, to blow (wind)
+太阳|tàiyáng	sun
+月亮|yuèliang	moon
+云|yún	cloud
+草|cǎo	grass
+树|shù	tree
+鸟|niǎo	bird
+动物|dòngwù	animal
+熊猫|xióngmāo	panda
+马|mǎ	horse
+河|hé	river
+半|bàn	half
+刻|kè	quarter (of an hour)
+差|chà	to be short of; poor, bad
+周末|zhōumò	weekend
+Alam, musim dan jam	Nature, seasons and the clock
+Menyebut empat musim dan alam sekitar	Name the four seasons and things in nature
+Membaca jam dengan 半, 刻 dan 差	Tell the time with 半, 刻 and 差
+Bicara tentang hewan	Talk about animals
+Jam lengkap: 半, 刻, 差	The full clock: 半, 刻, 差
+<b>半</b> = setengah (8.30 = 八点半). <b>刻</b> = seperempat (8.15 = 八点一刻, 8.45 = 八点三刻). <b>差</b> = kurang (7.55 = 差五分八点).	<b>半</b> = half (8:30 = 八点半). <b>刻</b> = quarter (8:15 = 八点一刻, 8:45 = 八点三刻). <b>差</b> = to (7:55 = 差五分八点).
+Musim: 春天, 夏天, 秋天, 冬天	Seasons: 春天, 夏天, 秋天, 冬天
+Dalam percakapan, musim memakai <b>天</b>: 春天 (musim semi). Untuk menyebut cuaca baru: <b>… 了</b>.	In conversation the seasons take <b>天</b>: 春天 (spring). For weather that has just changed: <b>… 了</b>.
+Ke kebun binatang	A trip to the zoo
+<p><b>Panda raksasa (大熊猫)</b> hanya hidup liar di Tiongkok, terutama di provinsi Sichuan. Indonesia juga punya sepasang panda di Taman Safari Bogor, bernama Cai Tao (彩陶) dan Hu Chun (湖春).</p>	<p>The <b>giant panda (大熊猫)</b> lives in the wild only in China, mainly in Sichuan province. A few pandas live in zoos abroad; Taman Safari Bogor in Indonesia, for example, has the pair Cai Tao (彩陶) and Hu Chun (湖春).</p>
+现在八点半。	It's half past eight now.
+我们九点一刻见面。	Let's meet at a quarter past nine.
+差五分十二点。	It's five to twelve.
+春天来了，草绿了。	Spring is here, and the grass has turned green.
+你最喜欢哪个季节？	Which season do you like best?
+北京的冬天经常刮风。	It's often windy in Beijing in winter.
+这个周末我们去动物园看熊猫，怎么样？	Shall we go to the zoo to see the pandas this weekend?
+好啊！现在是秋天，天气不冷不热。几点去？	Great! It's autumn now, and the weather is neither cold nor hot. What time?
+八点半在地铁站见面吧。	Let's meet at the metro station at half past eight.
+好。我还想看马和鸟。	OK. I'd like to see the horses and birds too.
+动物园旁边有一条河，河边有很多树，我们可以在那儿吃饭。	There is a river next to the zoo with lots of trees along it; we can eat there.

@@ -1,0 +1,757 @@
+游览|yóulǎn	to go sightseeing, to visit
+预订|yùdìng	to book, to reserve
+证件|zhèngjiàn	identity document, papers
+海关|hǎiguān	customs (border)
+冒险|màoxiǎn	to take a risk; adventure
+时差|shíchā	time difference
+包裹|bāoguǒ	parcel, package
+日用品|rìyòngpǐn	daily necessities
+好奇|hàoqí	curious
+体验|tǐyàn	to experience; experience
+当地|dāngdì	local
+出示|chūshì	to show (a document)
+合影|héyǐng	to take a photo together; group photo
+欧洲|Ōuzhōu	Europe
+咨询|zīxún	to consult, to ask for advice
+询问|xúnwèn	to inquire, to ask (formal)
+打听|dǎting	to ask around, to find out
+位于|wèiyú	to be located in
+位置|wèizhi	position, location; seat
+中心|zhōngxīn	centre
+地区|dìqū	region, area
+幸运|xìngyùn	lucky
+奇迹|qíjì	miracle, wonder
+随身|suíshēn	(carried) on one's person
+趁|chèn	while, taking advantage of
+一旦|yídàn	once, as soon as (it happens)
+Perjalanan jauh	A long journey
+Mengurus perjalanan: memesan, bertanya, melewati bea cukai	Organise a trip: book, ask, go through customs
+Memakai 趁 dan 一旦	Use 趁 and 一旦
+Membedakan 打听, 询问 dan 咨询	Tell 打听, 询问 and 咨询 apart
+Mumpung: 趁	While you can: 趁
+<span class="pattern">趁 + keadaan / waktu + kalimat</span>: memakai kesempatan selagi masih ada.	<span class="pattern">趁 + circumstance / time + sentence</span>: using an opportunity while it lasts.
+Sekali terjadi, langsung: 一旦 … 就 …	Once it happens: 一旦 … 就 …
+Untuk hal yang belum terjadi, dengan akibat yang tidak bisa dihindari. Lebih tegas daripada 如果.	For things that haven't happened yet, with an unavoidable result. Firmer than 如果.
+Letak: 位于, 位置, 中心, 地区	Location: 位于, 位置, 中心, 地区
+<span class="pattern">tempat + 位于 + lokasi</span> (gaya tulis; lisan: 在). <b>位置</b> kata benda.	<span class="pattern">place + 位于 + location</span> (written style; spoken: 在). <b>位置</b> is a noun.
+Bertanya: 打听, 询问, 咨询	Asking: 打听, 询问, 咨询
+<b>打听</b> = mencari tahu kabar atau jalan (lisan, 向/跟 + orang). <b>询问</b> = menanyakan dengan resmi. <b>咨询</b> = meminta saran ahli.	<b>打听</b> = to ask around for news or directions (spoken, 向/跟 + person). <b>询问</b> = to inquire formally. <b>咨询</b> = to ask an expert for advice.
+Di perjalanan: 出示, 随身	On the road: 出示, 随身
+<b>出示</b> + 证件/护照/票. <b>随身</b> + 带/携带.	<b>出示</b> + 证件/护照/票. <b>随身</b> + 带/携带.
+Akan ke Eropa	Off to Europe
+Armada Zheng He	Zheng He's fleet
+<p>Kelenteng itu adalah <b>Sam Poo Kong</b> (三宝公) di Semarang. Kunjungan Zheng He ke Jawa tercatat, tetapi persinggahannya di Semarang berasal dari <b>cerita turun-temurun</b>; catatan Tiongkok sezaman tidak menyebut kota ini.</p>	<p>The temple is <b>Sam Poo Kong</b> (三宝公) in Semarang. Zheng He's visits to Java are recorded, but the stop in Semarang comes from <b>local tradition</b>; Chinese records of the time don't mention the city.</p>
+<p>Kosakata bantu: <b>航海家</b> (hánghǎijiā) pelaut penjelajah, <b>船队</b> (chuánduì) armada, <b>庙</b> (miào) kelenteng, <b>据</b> (jù) menurut, <b>非洲</b> (Fēizhōu) Afrika. <b>好奇</b> dibaca <b>hào</b>qí, bukan hǎoqí.</p>	<p>Helper words: <b>航海家</b> (hánghǎijiā) seafarer, explorer, <b>船队</b> (chuánduì) fleet, <b>庙</b> (miào) temple, <b>据</b> (jù) according to, <b>非洲</b> (Fēizhōu) Africa. <b>好奇</b> is read <b>hào</b>qí, not hǎoqí.</p>
+趁天气好，咱们去游览故宫吧。	While the weather is good, let's go and visit the Forbidden City.
+他想趁年轻去世界各地冒险。	He wants to go on adventures all over the world while he's young.
+一旦丢了证件，就要马上报警。	Once you lose your papers, you have to report it to the police at once.
+机票一旦预订，就不能改了。	Once a plane ticket is booked, it can't be changed.
+这家宾馆位于市中心，位置很好。	This hotel is in the city centre, in a very good location.
+印尼位于亚洲的东南部。	Indonesia is located in the southeast of Asia.
+我向当地人打听车站在哪儿。	I asked the locals where the station was.
+医生询问了他的身体情况。	The doctor inquired about his health.
+签证的事，你可以咨询旅行社。	For visa matters you can consult a travel agency.
+过海关的时候，请出示证件。	When you go through customs, please show your papers.
+日用品放在箱子里，护照要随身带着。	Put your daily necessities in the suitcase, but carry your passport on you.
+我下个月要去欧洲旅行！	I'm going travelling in Europe next month!
+真幸运！机票和宾馆都预订了吗？	Lucky you! Have you booked your flight and hotel?
+都预订好了。宾馆在老城中心，离车站很近。	All booked. The hotel is in the centre of the old town, close to the station.
+那儿跟这儿有几个小时的时差？	What's the time difference between there and here?
+六个小时。我还打算去当地人家里做客，体验一下他们的生活。	Six hours. I also plan to stay with local people to experience their life.
+听起来真有意思！别忘了跟他们合影。	That sounds really interesting! Don't forget to take a photo with them.
+一定！你有什么建议吗？	Definitely! Do you have any advice?
+证件要随身带着，一旦丢了会很麻烦。	Carry your papers on you; once they're lost, it's a lot of trouble.
+放心吧。我会给你寄一个包裹，里面有礼物！	Don't worry. I'll send you a parcel with a present inside!
+六百多年前，中国有一位伟大的航海家，叫郑和。	More than six hundred years ago China had a great seafarer called Zheng He.
+从一四〇五年到一四三三年，他带着船队出海，一共去了七次。	From 1405 to 1433 he took his fleet to sea seven times in all.
+船上有两万七千多人，这在当时简直是一个奇迹。	There were more than twenty-seven thousand people on board, truly a wonder at the time.
+那时候出海非常冒险，一旦遇到大风，就可能回不了家。	Going to sea was very risky in those days; once a storm came, you might never get home.
+船队到过亚洲和非洲的三十多个国家和地区。	The fleet reached more than thirty countries and regions in Asia and Africa.
+每到一个地方，他们都送给当地人礼物，也跟他们做生意。	Wherever they went, they gave the local people gifts and also traded with them.
+他们也来过印尼的爪哇岛。	They came to the island of Java in Indonesia too.
+今天，在爪哇岛的三宝垄，有一座纪念郑和的庙。据当地传说，他在那儿停过船。	Today there is a temple in Semarang, on Java, that commemorates Zheng He. Local legend says that he anchored there.
+很多游客好奇地打听他的故事，还在庙前合影。	Many visitors ask curiously about his story and take photos together in front of the temple.
+健身|jiànshēn	to work out, to keep fit
+冠军|guànjūn	champion
+决赛|juésài	final (match)
+对手|duìshǒu	opponent
+教练|jiàoliàn	coach
+训练|xùnliàn	to train; training
+球迷|qiúmí	fan (of ball games)
+挑战|tiǎozhàn	challenge; to challenge
+争取|zhēngqǔ	to strive for
+激烈|jīliè	fierce, intense
+疯狂|fēngkuáng	crazy, wild
+精神|jīngshén	spirit
+纪录|jìlù	record
+成就|chéngjiù	achievement
+出色|chūsè	outstanding
+表现|biǎoxiàn	to perform; performance
+坚决|jiānjué	firm, resolute
+决心|juéxīn	determination; to be determined
+勇气|yǒngqì	courage
+克服|kèfú	to overcome
+了不起|liǎobuqǐ	amazing, terrific
+鼓舞|gǔwǔ	to inspire, to encourage
+弱|ruò	weak
+退步|tuìbù	to fall back, to get worse
+进步|jìnbù	to improve; progress
+哪怕|nǎpà	even if
+Pertandingan dan latihan	Matches and training
+Membicarakan pertandingan, lawan dan prestasi	Talk about matches, opponents and achievements
+Memakai 哪怕…也…	Use 哪怕…也…
+Menyatakan tekad dengan 决心 dan 坚决	Express determination with 决心 and 坚决
+Sekalipun: 哪怕 … 也 / 都 …	Even if: 哪怕 … 也 / 都 …
+Sama artinya dengan 即使, tetapi lebih lisan dan lebih kuat. Isinya sering keadaan yang ekstrem.	The same meaning as 即使, but more colloquial and stronger. It often introduces an extreme situation.
+Maju dan mundur: 进步 ↔ 退步, 强 ↔ 弱	Forward and back: 进步 ↔ 退步, 强 ↔ 弱
+Bisa kata kerja (进步了) atau kata benda (很大的进步).	They can be verbs (进步了) or nouns (很大的进步).
+Tekad: 决心, 坚决, 勇气	Determination: 决心, 坚决, 勇气
+<b>下决心</b> + kata kerja = membulatkan tekad. <b>坚决</b> + 反对/不同意. <b>有勇气</b> + kata kerja.	<b>下决心</b> + verb = to make up one's mind firmly. <b>坚决</b> + 反对/不同意. <b>有勇气</b> + verb.
+Menghadapi tantangan: 克服, 挑战, 争取	Facing challenges: 克服, 挑战, 争取
+<b>克服</b> + 困难/缺点. <b>挑战</b> bisa kata benda atau kata kerja. <b>争取</b> + kata kerja / 机会.	<b>克服</b> + 困难/缺点. <b>挑战</b> can be a noun or a verb. <b>争取</b> + verb / 机会.
+Memuji penampilan: 表现, 出色, 了不起	Praising a performance: 表现, 出色, 了不起
+<span class="pattern">表现得 + sifat</span>. <b>出色</b> untuk pekerjaan atau penampilan, <b>了不起</b> untuk orang dan prestasi.	<span class="pattern">表现得 + adjective</span>. <b>出色</b> for work or performance, <b>了不起</b> for people and achievements.
+Setelah menonton final	After the final
+Medali emas pertama	The first gold medal
+<p><b>王莲香</b> adalah nama Tionghoa <b>Susi Susanti</b>. Skor final Barcelona 1992: 5–11, 11–5, 11–3. Pada Olimpiade yang sama Alan Budikusuma merebut emas tunggal putra.</p>	<p><b>王莲香</b> is the Chinese name of <b>Susi Susanti</b>. The score of the Barcelona 1992 final: 5–11, 11–5, 11–3. At the same Olympics Alan Budikusuma won the men's singles gold.</p>
+<p>Kosakata bantu: <b>金牌</b> (jīnpái) medali emas, <b>奥运会</b> (Àoyùnhuì) Olimpiade, <b>局</b> (jú) gim/babak. <b>精神</b> dibaca <b>jīngshén</b> untuk “semangat, jiwa” dan <b>jīngshen</b> untuk “segar, bersemangat” (他今天很精神).</p>	<p>Helper words: <b>金牌</b> (jīnpái) gold medal, <b>奥运会</b> (Àoyùnhuì) the Olympic Games, <b>局</b> (jú) game, set. <b>精神</b> is read <b>jīngshén</b> for “spirit” and <b>jīngshen</b> for “lively, full of energy” (他今天很精神).</p>
+哪怕下大雨，他也坚持训练。	Even if it pours, he keeps training.
+哪怕只有一点儿希望，我们也要争取。	Even if there's only a little hope, we must fight for it.
+你的汉语进步真大！	Your Chinese has improved so much!
+几天不练，就会退步。	If you don't practise for a few days, you'll get worse.
+虽然对手比较弱，我们也不能骄傲。	Although our opponents are fairly weak, we mustn't be arrogant.
+他下决心减肥，每天都去健身。	He is determined to lose weight and works out every day.
+我坚决反对这个决定。	I firmly oppose this decision.
+她终于有勇气说出自己的想法了。	She finally had the courage to say what she thought.
+只要努力，就能克服困难。	If you work hard, you can overcome the difficulties.
+这次比赛对我来说是一个挑战。	This competition is a challenge for me.
+你在决赛里表现得很出色！	You performed brilliantly in the final!
+他打破了世界纪录，真了不起！	He broke the world record; amazing!
+球迷们疯狂地喊着冠军的名字。	The fans wildly shouted the champion's name.
+昨天的决赛你看了吗？太激烈了！	Did you watch the final yesterday? It was so intense!
+看了！我是老球迷了，怎么会不看？	Of course! I'm an old fan; how could I miss it?
+没想到小林能赢，对手比他高，也比他有经验。	I didn't expect Xiao Lin to win; the opponent was taller and more experienced.
+是啊，开始的时候他有点儿弱，后来越打越好。	Yes, Xiao Lin was a bit weak at the start but played better and better.
+听说他每天训练八个小时，哪怕生病也不休息。	I hear the training is eight hours a day, without a rest even when ill.
+生病还训练？教练应该坚决反对！	Training while ill? The coach should firmly forbid it!
+也对。不过，这种精神真鼓舞人。	True. Still, that spirit is really inspiring.
+我下决心了：从明天开始健身！	I've made up my mind: from tomorrow I'm going to work out!
+你上个月也是这么说的。	You said the same thing last month.
+在印尼，几乎人人都听说过王莲香的名字。	In Indonesia almost everyone has heard the name of Susi Susanti (Wáng Liánxiāng).
+她一九七一年出生在西爪哇，从小就喜欢打羽毛球。	She was born in West Java in 1971 and loved badminton from an early age.
+十几岁的时候，她离开父母，到雅加达参加训练。	As a teenager she left her parents and went to Jakarta to train.
+训练非常辛苦，哪怕再累，她也坚持到最后。	The training was very hard, but however tired she was, she kept going to the end.
+一九九二年，羽毛球第一次成为奥运会的正式比赛。	In 1992 badminton became an official Olympic sport for the first time.
+在决赛中，她的对手是一位出色的韩国运动员，比赛非常激烈。	In the final her opponent was an outstanding South Korean player, and the match was very intense.
+第一局她输了，可是她克服了紧张，后来连续赢了两局，得了冠军。	She lost the first game, but she overcame her nerves, won the next two in a row and became champion.
+这是印尼历史上第一块奥运会金牌！	It was the first Olympic gold medal in Indonesian history!
+她的成就和精神，一直鼓舞着后来的年轻人。	Her achievement and her spirit have inspired young people ever since.
+梦想|mèngxiǎng	dream; to dream of
+奋斗|fèndòu	to struggle, to strive
+前途|qiántú	prospects, future
+命运|mìngyùn	fate, destiny
+目标|mùbiāo	goal, target
+实现|shíxiàn	to realise, to achieve
+愿望|yuànwàng	wish
+人生|rénshēng	(human) life
+追求|zhuīqiú	to pursue; to court
+把握|bǎwò	certainty of success; to seize (an opportunity)
+发挥|fāhuī	to bring into play
+成果|chéngguǒ	result, fruit (of work)
+收获|shōuhuò	to harvest; gain
+艰苦|jiānkǔ	hard, tough (conditions)
+艰巨|jiānjù	formidable, arduous (task)
+青春|qīngchūn	youth
+智慧|zhìhuì	wisdom
+失去|shīqù	to lose
+面对|miànduì	to face
+灰心|huīxīn	to lose heart
+运气|yùnqi	luck
+倒霉|dǎoméi	unlucky
+投入|tóurù	to throw oneself into; to invest
+光明|guāngmíng	bright
+成熟|chéngshú	mature
+专心|zhuānxīn	to concentrate; attentive
+Perjuangan hidup	Life's struggle
+Bicara tentang cita-cita, nasib dan perjuangan	Talk about dreams, fate and hard work
+Menghibur orang yang gagal	Comfort someone who has failed
+Membedakan 艰苦 dan 艰巨, serta dua arti 把握	Tell 艰苦 from 艰巨, and the two meanings of 把握
+Dua arti 把握	Two meanings of 把握
+Kata benda: <b>有把握</b> = yakin berhasil. Kata kerja: <b>把握</b> + 机会/时间 = memanfaatkan baik-baik.	Noun: <b>有把握</b> = confident of success. Verb: <b>把握</b> + 机会/时间 = to make good use of.
+Mewujudkan dan berjuang: 实现, 为 … 奋斗	Realising and striving: 实现, 为 … 奋斗
+<b>实现</b> + 梦想/愿望/目标. <span class="pattern">为 + tujuan + 奋斗</span>.	<b>实现</b> + 梦想/愿望/目标. <span class="pattern">为 + goal + 奋斗</span>.
+Berat: 艰苦 vs 艰巨	Hard: 艰苦 vs 艰巨
+<b>艰苦</b> + 生活/条件/环境. <b>艰巨</b> + 任务/工作.	<b>艰苦</b> + 生活/条件/环境. <b>艰巨</b> + 任务/工作.
+Menghadapi kegagalan: 面对, 失去, 灰心	Facing failure: 面对, 失去, 灰心
+<b>面对</b> + kesulitan. <b>别灰心</b> = jangan patah semangat. <b>失去</b> + hal abstrak atau orang; barang yang hilang: 丢.	<b>面对</b> + difficulty. <b>别灰心</b> = don't lose heart. <b>失去</b> + something abstract or a person; for a lost object: 丢.
+Usaha dan keberuntungan	Effort and luck
+<b>发挥</b> + 水平/作用. <b>投入</b> + 时间/工作. <b>收获</b> = hasil yang didapat.	<b>发挥</b> + 水平/作用. <b>投入</b> + 时间/工作. <b>收获</b> = what you gain.
+Jangan patah semangat	Don't lose heart
+Musim dingin 1977	The winter of 1977
+<p>Ujian masuk universitas (<b>高考</b>, gāokǎo) berhenti sejak 1966 dan dibuka lagi pada akhir 1977. Kini 高考 diadakan setiap bulan Juni.</p>	<p>The university entrance exam (<b>高考</b>, gāokǎo) was stopped in 1966 and resumed at the end of 1977. Today the 高考 is held every June.</p>
+<p>Ungkapan penyemangat: <b>加油！</b> (Jiā yóu!) dan peribahasa <b>失败是成功之母</b> (shībài shì chénggōng zhī mǔ), “kegagalan adalah ibu dari keberhasilan”.</p>	<p>Words of encouragement: <b>加油！</b> (Jiā yóu!) and the proverb <b>失败是成功之母</b> (shībài shì chénggōng zhī mǔ), “failure is the mother of success”.</p>
+这次考试我很有把握。	I'm confident about this exam.
+年轻人应该把握机会。	Young people should seize their opportunities.
+她终于实现了小时候的愿望。	She has finally fulfilled her childhood wish.
+他为自己的梦想奋斗了十年。	He struggled for his dream for ten years.
+青春很短，要追求真正喜欢的事。	Youth is short; pursue what you really love.
+他们在艰苦的条件下工作。	They work under tough conditions.
+这是一个非常艰巨的任务。	This is a very arduous task.
+面对困难，千万别灰心。	When you face difficulties, never lose heart.
+失去健康以后，才知道健康的宝贵。	Only after losing your health do you know how precious it is.
+他赢了不只是因为运气，也因为发挥得好。	He won not only through luck but also because he played well.
+她专心投入研究，收获了很多成果。	She threw herself into her research and achieved a great deal.
+老人的话里有人生的智慧。	Old people's words contain the wisdom of life.
+王教授，我没考上研究生，真倒霉。	Professor Wang, I didn't get into graduate school; what bad luck.
+别灰心。一次考试决定不了你的命运。	Don't lose heart. One exam can't decide your fate.
+可是我觉得自己失去了目标。	But I feel I've lost my goal.
+你还年轻，前途是光明的。你最大的愿望是什么？	You're still young, and your future is bright. What is your greatest wish?
+当一名老师，这是我从小的梦想。	To be a teacher; that's been my dream since I was little.
+那就为它奋斗吧！先去学校实习，明年再考。	Then fight for it! Do an internship at a school first and take the exam again next year.
+您觉得我明年能考上吗？	Do you think I can pass next year?
+有了经验，再专心准备，就更有把握了。	With some experience and focused preparation, your chances will be better.
+谢谢您！听了您的话，我觉得自己成熟了不少。	Thank you! After listening to you I feel a good deal more mature.
+一九七七年十月，中国宣布了一个重要的消息：停了十一年的高考恢复了！	In October 1977 China announced important news: the university entrance exam, stopped for eleven years, was back!
+那时候，很多年轻人在农村或者工厂工作，以为自己再也没有机会上大学了。	At that time many young people were working in the countryside or in factories and thought they would never again have a chance to go to university.
+听到这个消息，他们激动得睡不着觉。	When they heard the news, they were too excited to sleep.
+可是，面对他们的是一个艰巨的任务：考试就在冬天，时间很短，书也不够。	But they faced an arduous task: the exam was that very winter, time was short, and there weren't enough books.
+白天，他们还要工作；晚上，就在灯下专心复习。	By day they still had to work; at night they studied with full concentration by lamplight.
+那年冬天，全国有五百七十万人参加了考试，有的人已经三十多岁了。	That winter 5.7 million people across the country took the exam, some of them already in their thirties.
+最后，只有二十七万人考上了大学。	In the end only 270,000 got into university.
+很多没考上的人没有灰心，第二年又参加了考试。	Many of those who failed didn't lose heart and took the exam again the next year.
+后来，不少人说，那个冬天改变了他们的命运。	Many later said that that winter had changed their fate.
+政府|zhèngfǔ	government
+政治|zhèngzhì	politics
+总统|zǒngtǒng	president (of a republic)
+总理|zǒnglǐ	prime minister, premier
+主席|zhǔxí	chairperson; president (China)
+官|guān	official
+制度|zhìdù	system, institution
+制定|zhìdìng	to draw up, to formulate
+权利|quánlì	right
+权力|quánlì	power, authority
+公布|gōngbù	to announce, to make public
+批准|pīzhǔn	to approve
+改革|gǎigé	reform; to reform
+开放|kāifàng	to open up; open
+建设|jiànshè	to build; construction
+人口|rénkǒu	population
+公平|gōngpíng	fair
+平等|píngděng	equal
+自由|zìyóu	free; freedom
+移民|yímín	to emigrate; immigrant
+外交|wàijiāo	diplomacy
+义务|yìwù	duty, obligation
+发达|fādá	developed
+落后|luòhòu	backward, underdeveloped
+繁荣|fánróng	prosperous
+县|xiàn	county
+Negara dan pemerintahan	The state and government
+Menyebut lembaga dan jabatan negara	Name institutions and offices of state
+Membedakan 权利 dan 权力	Tell 权利 and 权力 apart
+Menceritakan perkembangan sebuah daerah	Describe how a region developed
+Bunyi sama: 权利 vs 权力	Same sound: 权利 vs 权力
+Keduanya quánlì. <b>权利</b> = hak (lawannya 义务). <b>权力</b> = kekuasaan.	Both are quánlì. <b>权利</b> = right (the opposite of 义务). <b>权力</b> = power.
+Keputusan resmi: 制定, 批准, 公布	Official decisions: 制定, 批准, 公布
+<b>制定</b> + 计划/规定/制度. <b>批准</b> = atasan menyetujui. <b>公布</b> = hasil atau aturan diumumkan.	<b>制定</b> + 计划/规定/制度. <b>批准</b> = a superior approves. <b>公布</b> = results or rules are announced.
+Jabatan: 总统, 总理, 主席, 官	Offices: 总统, 总理, 主席, 官
+Kepala negara Tiongkok disebut <b>国家主席</b>; kepala pemerintahannya <b>总理</b>. <b>外交官</b> = diplomat.	China's head of state is called <b>国家主席</b>; the head of government is the <b>总理</b>. <b>外交官</b> = diplomat.
+Maju dan tertinggal: 发达 ↔ 落后	Developed and backward: 发达 ↔ 落后
+<b>发达</b> + 国家/工业/交通. <b>繁荣</b> untuk ekonomi dan kota.	<b>发达</b> + 国家/工业/交通. <b>繁荣</b> is for economies and cities.
+Adil, setara, bebas: 公平, 平等, 自由	Fair, equal, free: 公平, 平等, 自由
+<b>公平</b> = perlakuan yang adil. <b>平等</b> = kedudukan yang sama. <b>自由</b> bisa sifat atau benda.	<b>公平</b> = fair treatment. <b>平等</b> = equal status. <b>自由</b> can be an adjective or a noun.
+Mengenalkan Indonesia	Introducing Indonesia
+Dari kabupaten kecil menjadi “supermarket dunia”	From a small county to the “world's supermarket”
+<p>Menukar gula dengan bulu ayam disebut <b>鸡毛换糖</b> (jīmáo huàn táng), dan menjadi lambang semangat dagang orang Yiwu. <b>改革开放</b> adalah kebijakan ekonomi yang dimulai pada 1978.</p>	<p>Trading sugar for chicken feathers was called <b>鸡毛换糖</b> (jīmáo huàn táng) and has become a symbol of the business spirit of the people of Yiwu. <b>改革开放</b> (reform and opening up) is the economic policy begun in 1978.</p>
+<p>Pembagian wilayah: <b>省</b> (shěng) provinsi → <b>市</b> (shì) kota → <b>县</b> (xiàn) kabupaten. Di alamat Mandarin urutannya selalu dari yang besar ke yang kecil. <b>印尼语</b> (Yìnníyǔ) = bahasa Indonesia.</p>	<p>Administrative levels: <b>省</b> (shěng) province → <b>市</b> (shì) city → <b>县</b> (xiàn) county. Chinese addresses always go from large to small. <b>印尼语</b> (Yìnníyǔ) = the Indonesian language.</p>
+每个孩子都有上学的权利。	Every child has the right to go to school.
+保护环境是每个人的义务。	Protecting the environment is everyone's duty.
+他是总经理，权力很大。	He is the general manager and has a lot of power.
+政府制定了新的交通规则。	The government has drawn up new traffic rules.
+经理批准了我的计划。	The manager has approved my plan.
+考试成绩明天公布。	The exam results will be announced tomorrow.
+印尼有总统，没有总理。	Indonesia has a president but no prime minister.
+中国有国家主席，也有总理。	China has a president and also a premier.
+她学习外交，以后想当外交官。	She is studying diplomacy and wants to be a diplomat.
+这个地区以前很落后，现在工业很发达。	This region used to be very backward; now its industry is highly developed.
+一九七八年，中国开始了改革开放。	In 1978 China began its reform and opening up.
+他做得最多，拿得最少，这不公平！	He does the most and gets the least; that's not fair!
+在法律面前，人人平等。	Everyone is equal before the law.
+他对政治不感兴趣，只想自由地生活。	He isn't interested in politics; he just wants to live freely.
+他们全家移民到了加拿大。	His whole family emigrated to Canada.
+安迪，给我介绍一下印尼吧。首都是哪儿？	Andi, tell me about Indonesia. What's the capital?
+雅加达，不过政府正在建设新的首都。	Jakarta, but the government is building a new capital.
+你们的总统是怎么选出来的？	How is your president chosen?
+老百姓自己选，每五年一次。十七岁以上的人都有这个权利。	The people vote for themselves, every five years. Everyone aged seventeen and over has this right.
+印尼的人口多吗？	Does Indonesia have a large population?
+非常多，在世界上是第四。	Very large, the fourth largest in the world.
+那么多民族，说什么语言呢？	With so many ethnic groups, what language do people speak?
+每个民族都有自己的语言，不过大家都会说印尼语。	Each group has its own language, but everyone can speak Indonesian.
+真有意思，我一定要去看看！	How interesting; I must go and see it!
+义乌位于中国东部的浙江省，以前是一个落后的小县。	Yiwu, in Zhejiang Province in eastern China, used to be a small, backward county.
+那里土地少，人口多，农民的生活很艰苦。	There was little land and many people, and the farmers' life was hard.
+冬天，很多人带着糖走很远的路，用糖换别人家的鸡毛，再把鸡毛卖掉赚钱。	In winter many of them walked long distances carrying sugar, traded it for people's chicken feathers, and then sold the feathers to earn money.
+后来，有人开始在街上卖小商品，可是当时的制度不允许。	Later some people began selling small goods in the street, but the system of the time didn't allow it.
+他们去找县里的领导，希望能自由地做生意。	They went to the county leaders, hoping to be able to do business freely.
+经过讨论，县政府同意了。一九八二年九月五日，小商品市场开放了。	After discussion the county government agreed. On 5 September 1982 the small-goods market opened.
+最初，那里只有七百多个卖东西的地方；如今，已经有七万五千多个了。	At first there were only just over seven hundred stalls; now there are more than seventy-five thousand.
+今天的义乌非常繁荣，世界各地的商人都来这儿买东西，人们叫它“世界超市”。	Today Yiwu is very prosperous; traders from all over the world come to buy here, and people call it the “world's supermarket”.
+法院|fǎyuàn	court (of law)
+合法|héfǎ	legal, lawful
+证据|zhèngjù	evidence, proof
+杀|shā	to kill
+逃|táo	to flee, to escape
+承认|chéngrèn	to admit
+否认|fǒurèn	to deny
+否定|fǒudìng	to negate; negative
+秘密|mìmì	secret
+上当|shàng dàng	to be fooled, to be taken in
+吃亏|chī kuī	to lose out, to come off badly
+真实|zhēnshí	real, true
+事实|shìshí	fact
+命令|mìnglìng	order; to order
+纪律|jìlǜ	discipline, rules
+严肃|yánsù	serious, solemn
+公开|gōngkāi	public; to make public
+限制|xiànzhì	to limit; limit
+取消|qǔxiāo	to cancel
+私人|sīrén	private, personal
+身份|shēnfen	identity, status
+行为|xíngwéi	act, behaviour
+道德|dàodé	morality; moral
+偷|tōu	to steal
+抢|qiǎng	to snatch, to grab
+不然|bùrán	otherwise
+Hukum dan kejujuran	Law and honesty
+Melapor ke polisi dan menceritakan kejadian	Report to the police and describe what happened
+Memperingatkan dengan 不然	Give a warning with 不然
+Membedakan 承认, 否认 dan 否定	Tell 承认, 否认 and 否定 apart
+Kalau tidak: 不然	Otherwise: 不然
+Sama dengan 否则, tetapi lebih lisan. Diletakkan di awal bagian kedua.	The same as 否则, but more colloquial. It goes at the start of the second part.
+Mengakui dan menyangkal: 承认, 否认, 否定	Admitting and denying: 承认, 否认, 否定
+<b>承认</b> ↔ <b>否认</b>: soal fakta. <b>否定</b> (lawan 肯定): menilai tidak benar atau tidak baik.	<b>承认</b> ↔ <b>否认</b>: about facts. <b>否定</b> (opposite 肯定): to judge something wrong or bad.
+Kata yang bisa dipisah: 上当, 吃亏	Separable words: 上当, 吃亏
+Kata kerja + objek: <b>上了他的当</b> (tertipu olehnya), <b>吃了大亏</b> (rugi besar).	Verb + object: <b>上了他的当</b> (to be fooled by him), <b>吃了大亏</b> (to lose out badly).
+Benar dan terbukti: 真实, 事实, 证据	True and proven: 真实, 事实, 证据
+<b>真实</b> sifat; <b>事实</b> benda (事实上 = kenyataannya); <b>证据</b> bukti di pengadilan.	<b>真实</b> is an adjective; <b>事实</b> a noun (事实上 = in fact); <b>证据</b> is evidence in court.
+Aturan dan perilaku	Rules and behaviour
+<b>限制</b> + jumlah/waktu. <b>取消</b> + acara. <b>公开</b> ↔ <b>秘密</b>; <b>私人</b> ↔ 公共.	<b>限制</b> + number/time. <b>取消</b> + event. <b>公开</b> ↔ <b>秘密</b>; <b>私人</b> ↔ 公共.
+Dompet dicuri	The stolen wallet
+Telepon yang aneh	A strange phone call
+<p>Di Tiongkok nomor khusus pencegahan penipuan adalah <b>96110</b>; polisi tetap <b>110</b>. Polisi, jaksa dan pengadilan tidak meminta transfer lewat telepon, dan “rekening aman” (安全账户) tidak pernah ada.</p>	<p>China's special anti-fraud number is <b>96110</b>; the police are still <b>110</b>. Police, prosecutors and courts never ask for transfers by phone, and there is no such thing as a “safe account” (安全账户).</p>
+<p><b>身份</b> diucapkan shēnfen, tetapi dalam <b>身份证</b> (KTP) dibaca shēnfènzhèng. <b>转钱</b> (zhuǎn qián) = memindahkan uang, transfer.</p>	<p><b>身份</b> is pronounced shēnfen, but in <b>身份证</b> (identity card) it is read shēnfènzhèng. <b>转钱</b> (zhuǎn qián) = to transfer money.</p>
+快走吧，不然就迟到了。	Let's go quickly, otherwise we'll be late.
+你得说出事实，不然谁也帮不了你。	You have to tell the facts, otherwise nobody can help you.
+他承认自己错了。	He admitted that he was wrong.
+那个人否认偷了东西。	That person denied having stolen anything.
+哪怕别人否定你，你也要相信自己。	Even if others reject you, you must believe in yourself.
+我上了他的当，买了一块假手表。	I was fooled by him and bought a fake watch.
+不看清楚就签合同，很容易吃亏。	If you sign a contract without reading it properly, you can easily lose out.
+这部电影讲的是一个真实的故事。	This film tells a true story.
+没有证据，法院不能做决定。	Without evidence the court can't decide.
+电影里，坏人杀了人，逃到了国外。	In the film the villain killed someone and fled abroad.
+这是私人的事，请不要公开。	This is a private matter; please don't make it public.
+因为下雨，比赛取消了。	The match was cancelled because of rain.
+考试限制时间，还要遵守纪律。	The exam has a time limit, and you also have to keep to the rules.
+抢别人的东西是不道德的，也是不合法的行为。	Snatching other people's things is immoral and also illegal.
+您好，我的钱包被偷了！	Hello, my wallet has been stolen!
+别着急，请先出示您的身份证。	Don't worry; first show me your identity card, please.
+身份证也在钱包里！怎么办？	My identity card is in the wallet too! What shall I do?
+没关系，告诉我姓名和号码就行。当时是什么情况？	Never mind, your name and number will do. What happened?
+在车站，有个人向我问路，他的朋友趁我不注意，拿走了我的钱包。	At the station someone asked me the way, and while I wasn't looking his friend took my wallet.
+您看清楚他们的样子了吗？	Did you get a good look at them?
+没有，他们马上就逃了。我真不应该上当！	No, they ran off at once. I should never have fallen for it!
+车站有录像，那就是证据。我们会尽快处理。	The station has video recordings; that's evidence. We'll deal with it as soon as possible.
+太感谢了！以后我得小心，不然还会吃亏。	Thank you so much! I must be careful in future, or I'll lose out again.
+一天上午，刘奶奶接到一个电话。一个男人严肃地说：“我是警察，您的银行账户有问题！”	One morning Grandma Liu got a phone call. A man said solemnly: “I'm a policeman; there's a problem with your bank account!”
+刘奶奶吓了一跳，赶紧否认：“我没做过坏事！”	Grandma Liu was startled and quickly denied it: “I've done nothing wrong!”
+那个人说：“这是秘密，不能告诉任何人，不然您会有大麻烦。”	The man said: “This is a secret; you mustn't tell anyone, otherwise you'll be in big trouble.”
+接着，他命令刘奶奶马上去银行，把所有的钱转到一个“安全账户”。	Then he ordered Grandma Liu to go to the bank at once and transfer all her money to a “safe account”.
+刘奶奶慌慌张张地来到银行。在银行工作的小王看她很紧张，就询问发生了什么事。	Grandma Liu came to the bank in a panic. Xiao Wang, who worked there, saw how nervous she was and asked what had happened.
+听完以后，小王说：“奶奶，您差点儿上当了！警察不会在电话里让您转钱。”	After listening, Xiao Wang said: “Granny, you were nearly fooled! The police never ask you to transfer money on the phone.”
+事实上，世界上没有什么“安全账户”，那个人的身份也是假的。	In fact there is no “safe account” in the world, and the man's identity was false too.
+从那以后，刘奶奶常常提醒邻居：不让您告诉家人，又让您马上转钱的电话，都是假的！	Since then Grandma Liu often reminds her neighbours: calls that tell you not to inform your family and to transfer money at once are all fake!
+物理|wùlǐ	physics
+化学|huàxué	chemistry
+物质|wùzhì	matter, substance
+发明|fāmíng	to invent; invention
+实践|shíjiàn	practice; to put into practice
+理论|lǐlùn	theory
+现象|xiànxiàng	phenomenon
+规律|guīlǜ	regular pattern, law
+性质|xìngzhì	nature, property (of things)
+特征|tèzhēng	characteristic, feature
+成分|chéngfèn	component, ingredient
+构成|gòuchéng	to form, to make up
+组成|zǔchéng	to be composed of
+结构|jiégòu	structure
+分析|fēnxī	to analyse; analysis
+观察|guānchá	to observe
+利用|lìyòng	to make use of
+吸收|xīshōu	to absorb
+因素|yīnsù	factor
+振动|zhèndòng	to vibrate
+概念|gàiniàn	concept
+逻辑|luójí	logic
+计算|jìsuàn	to calculate
+显示|xiǎnshì	to show, to display
+因而|yīn'ér	therefore, thus
+从而|cóng'ér	thereby, and so
+Ilmu pengetahuan	Science
+Menjelaskan gejala alam dan percobaan sederhana	Explain natural phenomena and simple experiments
+Menyatakan akibat dengan 因而 dan 从而	Express results with 因而 and 从而
+Memakai 由…组成	Use 由…组成
+Akibat dalam gaya tulis: 因而 vs 从而	Results in written style: 因而 vs 从而
+<b>因而</b> = 因此. <b>从而</b> = tindakan di depan membuka jalan untuk hasil di belakang; subjeknya sama dan tidak diulang.	<b>因而</b> = 因此. <b>从而</b> = the action in front opens the way for the result behind; the subject is the same and isn't repeated.
+Terdiri dari: 由 … 组成 / 构成	Composed of: 由 … 组成 / 构成
+<span class="pattern">keseluruhan + 由 + bagian + 组成</span>. <b>构成</b> juga bisa langsung: bagian + 构成 + keseluruhan.	<span class="pattern">whole + 由 + parts + 组成</span>. <b>构成</b> can also be used directly: parts + 构成 + whole.
+Memanfaatkan dan menyerap: 利用, 吸收	Using and absorbing: 利用, 吸收
+<b>利用</b> + 时间/机会/阳光 (kepada orang berarti “memperalat”). <b>吸收</b> + 水/知识/经验.	<b>利用</b> + 时间/机会/阳光 (of a person it means “to exploit”). <b>吸收</b> + 水/知识/经验.
+Cara kerja ilmuwan: 观察, 分析, 计算, 显示	How scientists work: 观察, 分析, 计算, 显示
+<b>研究显示</b> + kalimat = penelitian menunjukkan bahwa….	<b>研究显示</b> + sentence = research shows that ….
+Istilah ilmu	Scientific terms
+<b>理论</b> ↔ <b>实践</b>. <b>有规律</b> = teratur. <b>性质</b> untuk zat dan masalah; sifat orang: 性格.	<b>理论</b> ↔ <b>实践</b>. <b>有规律</b> = regular. <b>性质</b> for substances and problems; a person's character: 性格.
+Mengapa langit biru?	Why is the sky blue?
+Sebatang rumput dan Hadiah Nobel	A blade of grass and the Nobel Prize
+<p>Obatnya bernama <b>青蒿素</b> (qīnghāosù, artemisinin). Tu Youyou berbagi Nobel Kedokteran 2015 dengan William Campbell dan Satoshi Ōmura. Buku kunonya karya Ge Hong (葛洪), yang menyuruh merendam lalu memeras qinghao.</p>	<p>The medicine is called <b>青蒿素</b> (qīnghāosù, artemisinin). Tu Youyou shared the 2015 Nobel Prize in Physiology or Medicine with William Campbell and Satoshi Ōmura. The ancient book is by Ge Hong (葛洪), who says to soak the qinghao and then wring it out.</p>
+<p><b>发现</b> = menemukan yang sudah ada; <b>发明</b> = menciptakan yang belum ada. Kosakata bantu: <b>喉咙</b> (hóulong) tenggorokan, <b>散开</b> (sànkāi) menyebar, <b>诺贝尔奖</b> (Nuòbèi'ěr Jiǎng) Hadiah Nobel.</p>	<p><b>发现</b> = to discover what already exists; <b>发明</b> = to create what didn't exist. Helper words: <b>喉咙</b> (hóulong) throat, <b>散开</b> (sànkāi) to scatter, <b>诺贝尔奖</b> (Nuòbèi'ěr Jiǎng) Nobel Prize.</p>
+他坚持锻炼，因而很少生病。	He exercises regularly and therefore is rarely ill.
+他们换了一种方法，从而解决了问题。	They changed their method and thereby solved the problem.
+我们班由二十个学生组成。	Our class is made up of twenty students.
+一万多个岛屿构成了这个国家。	More than ten thousand islands make up this country.
+植物利用阳光生长，用根吸收水。	Plants use sunlight to grow and absorb water through their roots.
+他利用假期学会了开车。	He used the holidays to learn to drive.
+请先观察这个现象，再分析原因。	Please observe this phenomenon first and then analyse the causes.
+研究显示，运动对心脏有好处。	Research shows that exercise is good for the heart.
+电脑计算得又快又准确。	Computers calculate fast and accurately.
+光有理论不够，还要多实践。	Theory alone isn't enough; you also need plenty of practice.
+化学研究物质的成分和性质。	Chemistry studies the composition and properties of substances.
+早睡早起，生活很有规律。	Early to bed and early to rise: a very regular life.
+竹子的结构很特别，又轻又结实。	The structure of bamboo is special: light and strong.
+长鼻子是大象的主要特征。	The long trunk is the elephant's main characteristic.
+他的话没有逻辑，我听不懂。	What he says has no logic; I don't understand it.
+爸爸，天空为什么是蓝色的？	Dad, why is the sky blue?
+这是一个物理现象。太阳光由很多种颜色组成。	That's a physical phenomenon. Sunlight is made up of many colours.
+那为什么我们只看见蓝色？	Then why do we only see blue?
+光经过空气的时候，蓝光更容易向各个方向散开。	When light passes through the air, blue light scatters more easily in all directions.
+声音呢？声音也是光吗？	And sound? Is sound light too?
+不是，声音是振动。你摸一摸喉咙，再说话。	No, sound is vibration. Touch your throat and say something.
+真的在动！物理比书上的概念好玩儿多了。	It really moves! Physics is much more fun than the concepts in books.
+多观察，多实践，你也能当科学家。	Observe a lot, practise a lot, and you can be a scientist too.
+我要发明一种会飞的鞋！	I'm going to invent shoes that can fly!
+疟疾是一种可怕的病，曾经让很多人失去生命。	Malaria is a terrible disease that once cost many people their lives.
+一九六九年，科学家屠呦呦接受了一个艰巨的任务：研究治疗疟疾的新药。	In 1969 the scientist Tu Youyou took on an arduous task: finding a new medicine for malaria.
+她和同事们读了很多古代的书，发现一种叫青蒿的小草可能有用。	She and her colleagues read many ancient books and found that a small plant called qinghao might be useful.
+可是，实验的结果有时候好，有时候坏。是什么因素影响了结果呢？	But the results of the experiments were sometimes good, sometimes bad. What factor was affecting them?
+屠呦呦又读到一本一千六百多年前的书，上面没有说要煮青蒿。	Tu Youyou read again in a book more than sixteen hundred years old, which said nothing about boiling the qinghao.
+她分析：也许温度太高，会破坏药的成分。	She reasoned: perhaps too high a temperature destroys the active ingredient.
+于是，他们利用温度比较低的方法，终于在一九七一年十月取得了成功。	So they used a method with a lower temperature, and in October 1971 they finally succeeded.
+为了证明药是安全的，她和同事先自己吃了药。	To prove that the medicine was safe, she and her colleagues took it themselves first.
+这种药后来救了很多很多人。二〇一五年，屠呦呦得到了诺贝尔奖。	This medicine went on to save a great many people. In 2015 Tu Youyou received the Nobel Prize.
+厘米|límǐ	centimetre
+克|kè	gram
+吨|dūn	tonne
+平方|píngfāng	square (area)
+亿|yì	hundred million
+甲|jiǎ	A, first (in order)
+乙|yǐ	B, second (in order)
+册|cè	(measure word for volumes of a book)
+项|xiàng	(measure word for tasks, items)
+幅|fú	(measure word for paintings)
+堆|duī	pile, heap; to pile up
+片|piàn	(measure word for slices, flat pieces)
+圈|quān	circle; (measure word) lap
+比例|bǐlì	proportion, ratio
+等于|děngyú	to equal
+平均|píngjūn	average
+整个|zhěnggè	whole, entire
+总共|zǒnggòng	altogether
+数|shǔ	to count
+均匀|jūnyún	even
+规模|guīmó	scale, size
+重量|zhòngliàng	weight
+占|zhàn	to make up, to account for
+不足|bùzú	insufficient, less than
+缺乏|quēfá	to lack (something abstract)
+涨|zhǎng	to rise (prices, water)
+Angka dan ukuran	Numbers and measures
+Menyebut ukuran, berat, luas dan persentase	Give sizes, weights, areas and percentages
+Menghitung rata-rata dan jumlah	Work out averages and totals
+Memakai satuan 幅, 堆, 片, 圈, 项, 册	Use the measure words 幅, 堆, 片, 圈, 项, 册
+Menyamakan ukuran: 等于	Equal to: 等于
+A 等于 B	A 等于 B
+Dipakai untuk hitungan dan konversi. Luas: <b>平方米</b> (m²), <b>平方公里</b> (km²).	Used for calculations and conversions. Area: <b>平方米</b> (m²), <b>平方公里</b> (km²).
+Persentase: 占 + jumlah	Percentages: 占 + amount
+A 占 B 的百分之……	A 占 B 的百分之……
+<span class="pattern">bagian + 占 + keseluruhan + 的 + 百分之 + angka</span>. <b>比例</b> = perbandingan.	<span class="pattern">part + 占 + whole + 的 + 百分之 + number</span>. <b>比例</b> = ratio.
+Rata-rata dan total: 平均, 总共	Averages and totals: 平均, 总共
+<span class="pattern">平均每 + satuan + jumlah</span>. <b>总共</b> = 一共.	<span class="pattern">平均每 + unit + amount</span>. <b>总共</b> = 一共.
+Kurang: 不足 vs 缺乏	Lacking: 不足 vs 缺乏
+<b>不足</b> di belakang kata benda (时间不足) atau di depan angka (不足十人). <b>缺乏</b> + 经验/信心/营养.	<b>不足</b> goes after a noun (时间不足) or before a number (不足十人). <b>缺乏</b> + 经验/信心/营养.
+Satuan: 幅, 堆, 片, 圈, 项, 册	Measure words: 幅, 堆, 片, 圈, 项, 册
+Juga: 一<b>片</b>药/云, 一<b>项</b>任务/运动, 走一<b>圈</b>.	Also: 一<b>片</b>药/云, 一<b>项</b>任务/运动, 走一<b>圈</b>.
+Membeli apel untuk kantor	Buying apples for the office
+Seberapa berat gajah itu?	How heavy is the elephant?
+<p>Kisah <b>曹冲称象</b> (Cáo Chōng chēng xiàng, “Cao Chong menimbang gajah”) tercatat dalam <b>《三国志》</b>. Sebagian ahli menduga ceritanya dipengaruhi kisah serupa dari India. Caranya memakai prinsip gaya apung: beban yang sama membuat kapal terbenam sama dalam.</p>	<p>The story <b>曹冲称象</b> (Cáo Chōng chēng xiàng, “Cao Chong weighs the elephant”) is recorded in <b>《三国志》</b>. Some scholars think it was influenced by a similar story from India. It uses the principle of buoyancy: equal loads make a boat sink equally deep.</p>
+<p>Belanja sehari-hari memakai <b>斤</b> (jīn) = 500 gram, jadi 一公斤 = 两斤. Angka besar dihitung per <b>万</b> (10.000) dan <b>亿</b> (100.000.000). <b>秤</b> (chèng) = timbangan. <b>数</b> dibaca shǔ (menghitung) atau shù (angka).</p>	<p>Everyday shopping uses the <b>斤</b> (jīn) = 500 grams, so 一公斤 = 两斤. Large numbers are counted in <b>万</b> (10,000) and <b>亿</b> (100,000,000). <b>秤</b> (chèng) = scales. <b>数</b> is read shǔ (to count) or shù (number).</p>
+一百厘米等于一米。	A hundred centimetres equal one metre.
+一吨等于一千公斤。	One tonne equals a thousand kilograms.
+这个房间有二十平方米。	This room is twenty square metres.
+海洋大约占地球面积的百分之七十一。	The oceans make up about seventy-one per cent of the Earth's surface.
+这个班男女的比例是一比二。	The ratio of men to women in this class is one to two.
+全世界有八十多亿人。	There are more than eight billion people in the world.
+他平均每天走一万步。	He walks ten thousand steps a day on average.
+我们总共花了三百块，平均每人五十。	We spent three hundred yuan altogether, fifty per person on average.
+睡觉的时间不足，对身体不好。	Not getting enough sleep is bad for your health.
+他很努力，但是缺乏经验。	He works hard but lacks experience.
+墙上挂着一幅画儿，桌子上有一堆书。	There is a picture on the wall and a pile of books on the table.
+她早上只吃了两片面包。	She only had two slices of bread this morning.
+爷爷每天在公园里走三圈。	Grandpa walks three laps of the park every day.
+经理给了我一项新任务。	The manager gave me a new task.
+这本词典分上下两册。	This dictionary has two volumes.
+甲队比乙队多得了十分。	Team A scored ten points more than Team B.
+老板，苹果怎么卖？	How much are the apples?
+五百克六块钱。最近涨价了。	Six yuan for five hundred grams. The price has gone up lately.
+能便宜点儿吗？我要买一大堆，整个公司的人都要吃。	Could you make it a bit cheaper? I want to buy a whole pile; everyone in the company wants some.
+你们公司规模多大？	How big is your company?
+总共八十个人，平均每人两个。	Eighty people altogether, two apples each on average.
+那得买三十多公斤。我给你算便宜一点儿。	Then you'll need over thirty kilos. I'll give you a better price.
+请您数一数，够不够一百六十个？	Could you count them to see if there are a hundred and sixty?
+放心，大小很均匀，重量也不会不足。	Don't worry, they're all about the same size, and I won't give you short weight.
+一千八百多年前，孙权送给曹操一头大象。	More than 1,800 years ago Sun Quan gave Cao Cao an elephant.
+曹操很高兴，带着儿子曹冲和很多人一起去看。	Cao Cao was delighted and went to see it with his son Cao Chong and many others.
+大象又高又大，曹操问：“谁有办法知道它的重量？”	The elephant was tall and huge. Cao Cao asked: “Who can find out how heavy it is?”
+有人说：“做一个很大的秤吧。”有人说：“把大象杀了，一块一块地算。”曹操听了直摇头。	Someone said: “Let's make a huge pair of scales.” Another said: “Let's kill the elephant and weigh it piece by piece.” Cao Cao just shook his head.
+这时，才五六岁的曹冲说：“我有办法！”	Then Cao Chong, only five or six years old, said: “I know how!”
+“先让大象站到一条大船上，看看水到了船的什么位置，在那儿画一条线。”	“First have the elephant stand on a big boat, see how high the water comes, and draw a line there.”
+“再让大象上岸，把石头放到船上，一直放到水到达那条线。”	“Then take the elephant ashore and put stones into the boat until the water reaches the line.”
+“最后算一算，这些石头总共有多重，就等于大象的重量。”	“Finally work out how heavy the stones are altogether; that equals the weight of the elephant.”
+大家听了，都称赞这个聪明的孩子。	When they heard this, everyone praised the clever child.
+相似|xiāngsì	similar
+相当|xiāngdāng	quite, fairly; equivalent
+相对|xiāngduì	relatively; relative
+相关|xiāngguān	related, relevant
+对比|duìbǐ	to compare; contrast
+一致|yízhì	the same, unanimous
+类型|lèixíng	type
+种类|zhǒnglèi	kind, sort
+形状|xíngzhuàng	shape
+单调|dāndiào	monotonous
+单纯|dānchún	simple, pure
+完整|wánzhěng	complete, intact
+完美|wánměi	perfect
+豪华|háohuá	luxurious
+巨大|jùdà	huge
+高级|gāojí	advanced, high-level
+高档|gāodàng	high-end, top-quality
+良好|liánghǎo	good, fine
+特殊|tèshū	special
+次要|cìyào	secondary, less important
+差距|chājù	gap, difference
+方式|fāngshì	way, manner
+形式|xíngshì	form
+个别|gèbié	very few, one or two
+轻视|qīngshì	to belittle, to underrate
+明显|míngxiǎn	obvious, clear
+Membandingkan	Making comparisons
+Membandingkan dua hal secara rinci	Compare two things in detail
+Memakai 跟…相似, 相当 dan 相对来说	Use 跟…相似, 相当 and 相对来说
+Membedakan 完整 dan 完美, 单调 dan 单纯	Tell 完整 from 完美 and 单调 from 单纯
+Mirip dan sama: 跟 … 相似 / 一致	Similar and the same: 跟 … 相似 / 一致
+<span class="pattern">A 跟 B + 相似</span>. <b>一致</b> untuk pendapat: 意见一致, 一致同意.	<span class="pattern">A 跟 B + 相似</span>. <b>一致</b> is for opinions: 意见一致, 一致同意.
+Cukup dan setara: 相当, 相当于	Quite and equivalent: 相当, 相当于
+相当 + sifat · 相当于	相当 + adjective · 相当于
+<b>相当</b> + sifat = “cukup, lumayan” (lebih kuat dari 比较). <b>相当于</b> = kira-kira sama dengan.	<b>相当</b> + adjective = “quite, fairly” (stronger than 比较). <b>相当于</b> = roughly equal to.
+Secara relatif: 相对来说	Relatively speaking: 相对来说
+<b>相对</b> + sifat atau <b>相对来说，…</b>. <b>相关</b> + kata benda = terkait. <b>对比</b> = membandingkan dua hal.	<b>相对</b> + adjective or <b>相对来说，…</b>. <b>相关</b> + noun = related. <b>对比</b> = to compare two things.
+Cara, bentuk, jenis: 方式, 形式, 种类, 类型	Way, form, kind: 方式, 形式, 种类, 类型
+<b>方式</b> = cara melakukan. <b>形式</b> = bentuk luar kegiatan. <b>种类</b> dihitung, <b>类型</b> dikelompokkan. <b>形状</b> = bentuk benda.	<b>方式</b> = the way of doing something. <b>形式</b> = the outer form of an activity. <b>种类</b> is counted, <b>类型</b> is grouped. <b>形状</b> = the shape of an object.
+Sifat yang mirip: 完整/完美, 单调/单纯	Similar adjectives: 完整/完美, 单调/单纯
+<b>完整</b> = utuh, <b>完美</b> = tanpa cela. <b>单调</b> = membosankan, <b>单纯</b> = polos (orang). <b>高级</b> untuk tingkat, <b>高档</b> untuk barang mahal.	<b>完整</b> = complete, <b>完美</b> = flawless. <b>单调</b> = boring, <b>单纯</b> = innocent (people). <b>高级</b> for levels, <b>高档</b> for expensive goods.
+Memilih hotel	Choosing a hotel
+Tiga pasang sumpit	Three pairs of chopsticks
+<p>Ini gambaran umum; panjang dan bahan sumpit berbeda-beda di tiap rumah. Sopan santun yang sama di ketiga negara: jangan menancapkan sumpit tegak lurus di nasi, karena mirip dupa untuk orang meninggal.</p>	<p>This is a general picture; the length and material of chopsticks vary from home to home. One rule of manners is the same in all three countries: don't stick your chopsticks upright in the rice, because it looks like incense for the dead.</p>
+<p>Kosakata bantu: <b>尖</b> (jiān) runcing, <b>扁</b> (biǎn) pipih. <b>个别</b> = hanya satu-dua, jangan dikira “individual”.</p>	<p>Helper words: <b>尖</b> (jiān) pointed, <b>扁</b> (biǎn) flat. <b>个别</b> = only one or two; don't take it for “individual”.</p>
+她的性格跟妈妈很相似。	Her personality is very similar to her mother's.
+大家的意见很一致。	Everyone's opinions are the same.
+这家宾馆相当豪华。	This hotel is quite luxurious.
+他一个月的工资相当于我两个月的。	His monthly salary is equivalent to two months of mine.
+相对来说，坐地铁更快。	Relatively speaking, the metro is faster.
+请准备好相关的材料。	Please prepare the relevant materials.
+对比一下，就能看出明显的差距。	If you compare them, you can see a clear gap.
+每个人的学习方式都不同。	Everyone's way of learning is different.
+考试有两种形式：说和写。	The exam has two forms: speaking and writing.
+超市里水果的种类很多。	There are many kinds of fruit in the supermarket.
+你喜欢什么类型的电影？	What type of films do you like?
+没有人是完美的。	Nobody is perfect.
+请用完整的句子回答。	Please answer in complete sentences.
+天天吃一样的菜，太单调了。	Eating the same food every day is too monotonous.
+她很单纯，容易相信别人。	She is innocent and trusts people easily.
+早睡是良好的习惯，别轻视它的作用。	Going to bed early is a good habit; don't underrate what it does for you.
+他在高级班学习，进步巨大。	He is studying in the advanced class and has made huge progress.
+你看这两家宾馆，哪家好？	Look at these two hotels; which one is better?
+第一家相当豪华，不过贵得多。	The first is quite luxurious but much more expensive.
+第二家的房间跟它很相似，价格只有一半。	The rooms in the second are very similar, and the price is only half.
+差距这么大？我们再对比一下。	Such a big difference? Let's compare them again.
+第一家有高档餐厅，第二家只有早饭。	The first has a high-end restaurant; the second only does breakfast.
+吃饭是次要的，我们整天都在外面玩儿。	Food is secondary; we'll be out all day.
+客人的评价怎么样？	What do the guests say?
+除了个别人觉得声音有点儿大，大部分人都很满意。	Apart from one or two who found it a bit noisy, most are very satisfied.
+那就选第二家！相对来说更合适。	Then the second it is! Relatively speaking, it suits us better.
+中国人、日本人和韩国人都用筷子。这些筷子看起来很相似，其实有明显的区别。	The Chinese, the Japanese and the Koreans all use chopsticks. They look very similar, but there are clear differences.
+中国的筷子最长，一般在二十五厘米左右，头比较圆。	Chinese chopsticks are the longest, usually about twenty-five centimetres, with fairly round tips.
+中国人喜欢把菜放在桌子中间，大家一起吃，筷子长一点儿才方便。	The Chinese like to put the dishes in the middle of the table and eat together, so longer chopsticks are handy.
+日本的筷子相对短一些，头很尖。有人认为，这种形状更适合吃鱼。	Japanese chopsticks are relatively short, with very pointed tips. Some people think this shape is better for eating fish.
+韩国的筷子最特殊，常常是用金属做的，而且是扁的。	Korean chopsticks are the most unusual: they are often made of metal, and they're flat.
+金属筷子很结实，也容易洗干净，不过刚开始用的时候相当难。	Metal chopsticks are strong and easy to clean, but quite difficult when you first use them.
+还有，韩国人吃米饭的时候，常常用勺子。	Also, Koreans often eat rice with a spoon.
+三种筷子，没有哪一种是最完美的，只是人们吃饭的方式不一样。	None of the three is the most perfect; people simply have different ways of eating.
+观点|guāndiǎn	view, point of view
+观念|guānniàn	idea, mindset
+主张|zhǔzhāng	to advocate; position
+赞成|zànchéng	to be in favour
+争论|zhēnglùn	to argue, to dispute
+辩论|biànlùn	to debate; debate
+议论|yìlùn	to talk about, to gossip
+强调|qiángdiào	to emphasise, to stress
+理由|lǐyóu	reason
+提倡|tíchàng	to encourage, to promote
+主观|zhǔguān	subjective
+客观|kèguān	objective
+片面|piànmiàn	one-sided
+全面|quánmiàn	comprehensive, all-round
+角度|jiǎodù	angle, perspective
+本质|běnzhì	essence, nature
+绝对|juéduì	absolute; absolutely
+围绕|wéirào	to centre on; to surround
+发言|fāyán	to speak (at a meeting)
+演讲|yǎnjiǎng	to give a speech; speech
+征求|zhēngqiú	to seek, to ask for (opinions)
+结论|jiélùn	conclusion
+思考|sīkǎo	to think deeply, to ponder
+疑问|yíwèn	doubt, question
+可见|kějiàn	it is clear that
+总之|zǒngzhī	in short
+Debat dan pidato	Debates and speeches
+Menyampaikan dan membantah pendapat dengan sopan	Put forward and refute opinions politely
+Menyimpulkan dengan 总之 dan 可见	Draw conclusions with 总之 and 可见
+Melihat masalah 从…角度	Look at a problem 从…角度
+Menyimpulkan: 总之 vs 可见	Concluding: 总之 vs 可见
+<b>总之</b> = merangkum yang sudah disebut. <b>可见</b> = menarik kesimpulan dari bukti di depannya.	<b>总之</b> = summing up what has been said. <b>可见</b> = drawing a conclusion from the evidence before it.
+Dari sudut pandang: 从 … 角度	From the perspective of: 从 … 角度
+<span class="pattern">从 + orang/bidang + 的角度 + 看/想/说</span>.	<span class="pattern">从 + person/field + 的角度 + 看/想/说</span>.
+Lawan kata: 主观 ↔ 客观, 片面 ↔ 全面	Opposites: 主观 ↔ 客观, 片面 ↔ 全面
+Keempatnya bisa sifat atau keterangan (客观地说, 全面地看).	All four can be adjectives or adverbials (客观地说, 全面地看).
+Sikap: 赞成, 主张, 提倡, 强调	Attitudes: 赞成, 主张, 提倡, 强调
+<b>赞成</b> ↔ 反对. <b>主张</b> + tindakan. <b>提倡</b> = mengajak masyarakat. <b>强调</b> + poin penting.	<b>赞成</b> ↔ 反对. <b>主张</b> + action. <b>提倡</b> = to call on the public. <b>强调</b> + an important point.
+Berbicara di depan umum: 辩论, 争论, 议论, 发言	Speaking in public: 辩论, 争论, 议论, 发言
+<span class="pattern">围绕 + topik + 辩论/讨论</span>. <b>征求</b> + 意见. <b>议论</b> sering bernada bergunjing.	<span class="pattern">围绕 + topic + 辩论/讨论</span>. <b>征求</b> + 意见. <b>议论</b> often sounds like gossip.
+Ponsel untuk anak SD?	Phones for primary-school pupils?
+Pertanyaan dua anak	Two children's question
+<p>Kisah ini dari <b>《列子》</b>, bab 汤问. Jawaban ilmu sekarang: jarak matahari pagi dan siang praktis sama. Matahari di ufuk tampak besar karena <b>ilusi mata</b>, dan siang lebih panas karena sinarnya jatuh lebih tegak. <b>要命</b> (yào mìng) = setengah mati, sangat: 热得要命.</p>	<p>This story comes from <b>《列子》</b>, chapter 汤问. Today's scientific answer: the distance to the sun is practically the same in the morning and at noon. The sun near the horizon looks big because of an <b>optical illusion</b>, and noon is hotter because the rays fall more steeply. <b>要命</b> (yào mìng) = terribly: 热得要命.</p>
+<p>Membantah dengan sopan: <b>我不太同意你的看法</b>, <b>我理解你的意思，不过……</b>, <b>换个角度想……</b>. Bedakan <b>观点</b> (pendapat tentang satu hal) dan <b>观念</b> (cara pandang yang mengakar).</p>	<p>Disagreeing politely: <b>我不太同意你的看法</b>, <b>我理解你的意思，不过……</b>, <b>换个角度想……</b>. Note the difference between <b>观点</b> (an opinion on one matter) and <b>观念</b> (a deep-rooted way of thinking).</p>
+苹果、香蕉、西瓜，总之，水果我都喜欢。	Apples, bananas, watermelon: in short, I like all fruit.
+他连饭都忘了吃，可见有多忙。	He even forgot to eat; that shows how busy he is.
+从孩子的角度想一想，你就明白了。	If you think about it from the child's perspective, you'll understand.
+从本质上说，这两个问题是一样的。	In essence, these two questions are the same.
+你的看法太主观了，应该客观一点儿。	Your view is too subjective; you should be a bit more objective.
+只听一个人的话，结论容易片面。	If you only listen to one person, your conclusion can easily be one-sided.
+我们要全面地思考这个问题。	We have to think about this problem from every side.
+他主张先调查，再下结论。	He advocates investigating first and then drawing conclusions.
+学校提倡大家骑自行车上学。	The school encourages everyone to cycle to school.
+医生再三强调，要按时吃药。	The doctor stressed again and again that the medicine must be taken on time.
+别随便议论别人。	Don't gossip about other people.
+开会以前，经理征求了大家的意见。	Before the meeting the manager asked everyone for their opinions.
+他在会上第一个发言。	He was the first to speak at the meeting.
+她的演讲改变了很多人的观念。	Her speech changed many people's way of thinking.
+今天的辩论围绕一个问题：该不该给小学生买手机？	Today's debate centres on one question: should primary-school pupils be given phones?
+我赞成。有了手机，父母随时能联系到孩子，这就是最好的理由。	I'm in favour. With a phone, parents can reach their child at any time; that's the best reason.
+我反对。很多孩子一玩儿手机，就忘了写作业。	I'm against it. As soon as many children start playing with a phone, they forget their homework.
+这个观点太片面了。手机也可以用来学习。	That view is too one-sided. Phones can also be used for learning.
+客观地说，孩子用手机，学习的时间多还是玩儿的时间多？	Objectively speaking, do children spend more time on the phone learning or playing?
+嗯，玩儿的时间多。不过，父母可以限制时间。	Mm, playing. But parents can limit the time.
+从老师的角度看，上课的时候手机绝对是个麻烦。	From the teacher's perspective, phones are absolutely a nuisance in class.
+那就规定上课不能用。总之，手机没有错，要看人怎么用。	Then make a rule: no phones in class. In short, the phone isn't to blame; it depends on how people use it.
+好，这个结论我同意！	Good, I agree with that conclusion!
+有一天，孔子在路上看见两个孩子在争论，就问他们在争什么。	One day Confucius saw two children arguing on the road and asked what they were arguing about.
+一个孩子说：“我认为，太阳早上离我们近，中午离我们远。”	One child said: “I think the sun is near us in the morning and far away at noon.”
+另一个孩子的观点正好相反：“不对，早上远，中午近！”	The other child's view was exactly the opposite: “No, it's far in the morning and near at noon!”
+第一个孩子说出了理由：“早上的太阳很大，到了中午，就只有盘子那么大。近的东西看起来大，远的看起来小，不是吗？”	The first gave a reason: “In the morning the sun is big; by noon it's only as big as a plate. Near things look big, far things look small, don't they?”
+第二个孩子马上说：“早上很凉快，中午却热得要命。近的热，远的凉，不是吗？”	The second said at once: “In the morning it's cool, but at noon it's terribly hot. Near is hot and far is cool, isn't it?”
+孔子思考了很久，也没有得出结论。	Confucius pondered for a long time but couldn't reach a conclusion.
+两个孩子笑着说：“谁说您什么都知道呢？”	The two children laughed: “Who says you know everything?”
+可见，再有学问的人，也有不知道的事。有了疑问，就应该继续学习。	So even the most learned person doesn't know everything. When we have doubts, we should go on learning.
+促进|cùjìn	to promote, to further
+促使|cùshǐ	to prompt, to spur (someone) to
+形成|xíngchéng	to take shape, to form
+形势|xíngshì	situation (economic, political)
+趋势|qūshì	trend
+改善|gǎishàn	to improve (conditions)
+改进|gǎijìn	to improve (methods)
+扩大|kuòdà	to expand
+成立|chénglì	to be founded
+组织|zǔzhī	organisation; to organise
+产生|chǎnshēng	to give rise to, to arise
+达到|dádào	to reach, to attain
+稳定|wěndìng	stable
+平衡|pínghéng	balance; balanced
+具备|jùbèi	to possess, to have (qualities)
+价值|jiàzhí	value
+利益|lìyì	interests, benefit
+有利|yǒulì	advantageous, favourable
+承受|chéngshòu	to bear, to withstand
+分布|fēnbù	to be distributed
+综合|zōnghé	to combine; comprehensive
+开发|kāifā	to develop, to open up
+领域|lǐngyù	field, area
+状况|zhuàngkuàng	condition, state
+重大|zhòngdà	major, significant
+此外|cǐwài	in addition
+Perkembangan ekonomi	Economic development
+Membicarakan perusahaan, tren dan perubahan ekonomi	Talk about companies, trends and economic change
+Membedakan 促进 dan 促使, 改善 dan 改进	Tell 促进 from 促使 and 改善 from 改进
+Menambah informasi dengan 此外	Add information with 此外
+Mendorong: 促进 vs 促使	Driving: 促进 vs 促使
+<b>促进</b> + kata benda (健康, 发展). <span class="pattern">促使 + orang + kata kerja</span>.	<b>促进</b> + noun (健康, 发展). <span class="pattern">促使 + person + verb</span>.
+Memperbaiki: 改善 vs 改进	Improving: 改善 vs 改进
+<b>改善</b> + 生活/条件/关系. <b>改进</b> + 方法/技术/工作.	<b>改善</b> + 生活/条件/关系. <b>改进</b> + 方法/技术/工作.
+Hasil perubahan: 达到, 产生, 形成	Results of change: 达到, 产生, 形成
+<b>达到</b> + 水平/目标/angka. <b>产生</b> + 兴趣/影响. <b>形成</b> = terbentuk perlahan.	<b>达到</b> + 水平/目标/number. <b>产生</b> + 兴趣/影响. <b>形成</b> = to take shape slowly.
+Menguntungkan bagi: 对 … 有利	Favourable to: 对 … 有利
+<span class="pattern">对 + pihak + 有利 / 不利</span>. <b>具备</b> + 能力/条件/资格.	<span class="pattern">对 + party + 有利 / 不利</span>. <b>具备</b> + 能力/条件/资格.
+Selain itu: 此外	In addition: 此外
+Menambahkan informasi di awal kalimat; gaya tulis dari 另外, 还有.	Adds information at the start of a sentence; the written version of 另外, 还有.
+Wawancara dengan pengusaha	Interview with an entrepreneur
+Kopi dari Yunnan	Coffee from Yunnan
+<p>Yunnan menghasilkan sekitar 97–98 persen kopi Tiongkok (data 2025, berbeda sedikit menurut sumber). Daerah utamanya antara lain Pu'er (普洱), yang juga terkenal dengan tehnya.</p>	<p>Yunnan produces about 97–98 per cent of China's coffee (2025 data; sources differ slightly). The main areas include Pu'er (普洱), which is also famous for its tea.</p>
+<p>Jangan tertukar: <b>形势</b> (xíngshì) situasi dan <b>形式</b> (xíngshì) bentuk berbunyi sama; <b>促进</b> diikuti hal, <b>促使</b> diikuti orang.</p>	<p>Don't confuse: <b>形势</b> (xíngshì) situation and <b>形式</b> (xíngshì) form sound the same; <b>促进</b> is followed by a thing, <b>促使</b> by a person.</p>
+运动能促进健康。	Exercise promotes good health.
+这次失败促使他更加努力。	This failure spurred him to work even harder.
+人们的生活条件改善了。	People's living conditions have improved.
+我们要改进工作方法。	We have to improve our working methods.
+他的汉语达到了五级水平。	His Chinese has reached level five.
+我对中国历史产生了兴趣。	I've developed an interest in Chinese history.
+习惯是慢慢形成的。	Habits form slowly.
+现在的形势对我们很有利。	The present situation is very favourable for us.
+她具备当经理的能力。	She has what it takes to be a manager.
+他会说英语和汉语。此外，还会一点儿日语。	He speaks English and Chinese. In addition, he knows a little Japanese.
+学校常常组织学生参观工厂。	The school often organises factory visits for its students.
+综合大家的意见，我们做了一个重大的决定。	Taking everyone's opinions together, we made a major decision.
+医生说，爷爷的身体状况很稳定。	The doctor says grandpa's condition is stable.
+李经理，您的公司是什么时候成立的？	Manager Li, when was your company founded?
+五年前。当时只有三个人，现在规模扩大了很多。	Five years ago. There were only three of us then; now we've grown a lot.
+您为什么选择新能源这个领域？	Why did you choose the field of new energy?
+因为这是未来的趋势，对环境也有利。	Because it's the trend of the future, and it's good for the environment.
+压力大不大？	Is there a lot of pressure?
+当然大。不过，我慢慢学会了承受压力，也学会了平衡工作和生活。	Of course. But I've slowly learned to bear pressure and to balance work and life.
+您觉得一个好领导应该具备什么？	What qualities do you think a good leader should have?
+不能只看自己的利益。此外，还要不断改进自己。	You can't only look after your own interests. In addition, you have to keep improving yourself.
+谢谢您！您的话很有价值。	Thank you! What you say is very valuable.
+说到云南，人们常常先想到茶。其实，中国百分之九十以上的咖啡也来自云南。	When people talk about Yunnan, they often think of tea first. In fact, more than ninety per cent of China's coffee also comes from Yunnan.
+一百多年前，那儿就有人种咖啡了，可是很长时间里，很少有人知道它的价值。	People were already growing coffee there more than a hundred years ago, but for a long time few knew its value.
+云南的咖啡主要分布在南部和西部的山里，那儿的气候对咖啡生长很有利。	Yunnan's coffee is grown mainly in the mountains of the south and west, where the climate is favourable.
+以前，农民只卖原料，价格很低，收入也不稳定。	In the past farmers only sold the raw material; prices were low and incomes unstable.
+后来，专家帮助他们改进技术，咖啡的质量越来越好。	Later experts helped them improve their techniques, and the coffee got better and better.
+年轻人喜欢喝咖啡，这种趋势也促进了市场的扩大。	Young people like drinking coffee, and this trend has also helped the market to grow.
+现在，有些地方还开发了咖啡旅游：游客可以自己摘咖啡果，喝新鲜的咖啡。	Now some places have developed coffee tourism: visitors can pick coffee cherries themselves and drink fresh coffee.
+这样，不但改善了农民的生活，也让更多的人认识了云南咖啡。	This has not only improved the farmers' lives but also introduced Yunnan coffee to more people.

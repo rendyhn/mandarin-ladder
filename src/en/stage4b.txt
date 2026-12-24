@@ -1,0 +1,570 @@
+交通|jiāotōng	traffic, transport
+堵车|dǔ chē	traffic jam
+加油站|jiāyóuzhàn	petrol station
+高速公路|gāosù gōnglù	motorway, expressway
+公里|gōnglǐ	kilometre
+速度|sùdù	speed
+座位|zuòwèi	seat
+乘坐|chéngzuò	to travel by, to take (transport)
+警察|jǐngchá	police officer
+师傅|shīfu	(polite address for a driver or craftsman)
+趟|tàng	(measure word for round trips)
+停|tíng	to stop; to park
+出发|chūfā	to set off
+距离|jùlí	distance
+方向|fāngxiàng	direction
+危险|wēixiǎn	dangerous
+安全|ānquán	safe; safety
+禁止|jìnzhǐ	forbidden
+允许|yǔnxǔ	to allow
+桥|qiáo	bridge
+转|zhuǎn	to turn
+掉|diào	to fall, to drop; (after a verb) away, off
+及时|jíshí	in time, just when needed
+来得及|láidejí	there is still time
+来不及|láibují	there isn't enough time
+Di jalan	On the road
+Bicara tentang lalu lintas, jarak dan arah	Talk about traffic, distance and direction
+Memahami larangan dan izin: 禁止, 允许	Understand prohibitions and permission: 禁止, 允许
+Memakai 来得及 / 来不及, 掉 dan 趟	Use 来得及 / 来不及, 掉 and 趟
+Masih sempat / tidak sempat: 来得及 · 来不及	Still time / no time left: 来得及 · 来不及
+<span class="pattern">来得及 / 来不及 + kata kerja</span>. Sering memakai 还 (还来得及) dan 了 (来不及了).	<span class="pattern">来得及 / 来不及 + verb</span>. Often with 还 (还来得及) and 了 (来不及了).
+Sampai hilang atau habis: kata kerja + 掉	Until it's gone: verb + 掉
+<b>掉</b> sendiri berarti “jatuh”. Setelah kata kerja lain, artinya “sampai hilang, habis, atau lepas”.	On its own <b>掉</b> means “to fall”. After another verb it means “until it is gone, used up or off”.
+Larangan dan izin: 禁止 · 允许	Prohibition and permission: 禁止 · 允许
+<b>禁止</b> + kata kerja: umum di papan pengumuman. <span class="pattern">(不)允许 + (orang) + kata kerja</span> = (tidak) mengizinkan.	<b>禁止</b> + verb: common on signs. <span class="pattern">(不)允许 + (person) + verb</span> = (not) to allow.
+Satuan perjalanan: 趟 (bandingkan 次)	Counting trips: 趟 (compare 次)
+<b>趟</b> menghitung perjalanan pergi-pulang, juga jadwal kereta atau bus. <b>次</b> menghitung kejadian apa pun.	<b>趟</b> counts round trips, and also scheduled trains or buses. <b>次</b> counts any event.
+Jarak dan arah: 从 A 到 B 的距离, 往 … 转	Distance and direction: 从 A 到 B 的距离, 往 … 转
+<span class="pattern">从 A 到 B 的距离是 …</span>. Arah: <span class="pattern">往 + 左/右 + 转</span>.	<span class="pattern">从 A 到 B 的距离是 …</span>. Direction: <span class="pattern">往 + 左/右 + 转</span>.
+Naik taksi ke bandara	A taxi to the airport
+Ke rumah kakek	Going to grandpa's
+<p><b>师傅</b> adalah sapaan sopan untuk sopir, tukang, atau teknisi. Nomor darurat di Tiongkok: polisi <b>110</b>, kecelakaan lalu lintas <b>122</b>, ambulans <b>120</b>. Kendaraan di Tiongkok daratan berjalan di sisi <b>kanan</b>, kebalikan dari Indonesia, jadi hati-hati saat menyeberang.</p>	<p><b>师傅</b> is the polite way to address a driver, craftsman or technician. Emergency numbers in China: police <b>110</b>, traffic accidents <b>122</b>, ambulance <b>120</b>. In mainland China traffic drives on the <b>right</b>, so take care when crossing if you come from a country that drives on the left.</p>
+<p><b>Tiga “tepat waktu”:</b> 准时 = tidak terlambat, 按时 = sesuai jadwal, <b>及时</b> = datang tepat ketika dibutuhkan (警察来得很及时). Kata 油 (yóu) = minyak, bensin.</p>	<p><b>Three ways to be “on time”:</b> 准时 = punctual, 按时 = on schedule, <b>及时</b> = just when it's needed (警察来得很及时). The word 油 (yóu) = oil, petrol.</p>
+别着急，还来得及。	Don't worry, there's still time.
+路上堵车，来不及了。	There's a traffic jam; we won't make it in time.
+我起晚了，来不及吃早饭。	I got up late and have no time for breakfast.
+你的帽子掉了。	Your hat has fallen off.
+开车的时候，请把手机关掉。	When you drive, please switch off your phone.
+弟弟把蛋糕都吃掉了。	My little brother ate up the whole cake.
+这儿禁止停车。	No parking here.
+飞机上不允许抽烟。	Smoking isn't allowed on planes.
+父亲允许我骑自行车去学校。	Dad lets me ride my bicycle to school.
+我想去一趟银行。	I want to go to the bank.
+他上个月去了三趟上海。	Last month he made three trips to Shanghai.
+这趟火车还有座位吗？	Are there any seats left on this train?
+从我家到公司的距离是十公里。	The distance from my home to the office is ten kilometres.
+过了桥往右转，就能看见加油站。	Cross the bridge and turn right, and you'll see the petrol station.
+乘坐地铁又快又安全。	Taking the metro is both fast and safe.
+师傅，去机场。我的飞机十点起飞，还来得及吗？	To the airport, please. My plane leaves at ten; will I make it?
+现在才八点。如果不堵车，四十分钟就能到。	It's only eight now. If there's no traffic jam, we'll be there in forty minutes.
+前面怎么停了这么多车？	Why have so many cars stopped ahead?
+那儿有交通警察。没关系，我们走高速公路。	There are traffic police there. Never mind, we'll take the motorway.
+您能开快一点儿吗？	Could you drive a bit faster?
+不可以，速度太快很危险。安全最重要！	No. Going too fast is dangerous. Safety comes first!
+您说得对。还有多远？	You're right. How far is it still?
+过了桥，再往右转，就是机场了。	Over the bridge, then turn right, and there's the airport.
+上个周末，我们一家人开车去爷爷家。	Last weekend our family drove to grandpa's house.
+爷爷家离我们很远，距离差不多两百公里。	Grandpa lives far from us, almost two hundred kilometres away.
+早上七点我们就出发了，高速公路上车不多，速度很快。	We set off at seven in the morning; there weren't many cars on the motorway and we went fast.
+走了一半，父亲发现车快没油了，我们不得不去找加油站。	Halfway there, my father found that the car was running out of petrol, and we had to look for a petrol station.
+后来我们走错了方向，一位警察及时告诉我们应该往左转。	Later we went the wrong way, and just in time a policeman told us to turn left.
+中午十二点我们终于到了，正好来得及吃午饭。	At twelve noon we finally arrived, just in time for lunch.
+爷爷说：“慢一点儿没关系，安全到家最重要。”	Grandpa said: “It doesn't matter if you're a bit slow; getting home safely is what counts.”
+旅行|lǚxíng	to travel
+导游|dǎoyóu	tour guide
+航班|hángbān	flight
+登机牌|dēngjīpái	boarding pass
+降落|jiàngluò	to land
+签证|qiānzhèng	visa
+大使馆|dàshǐguǎn	embassy
+长城|Chángchéng	the Great Wall
+长江|Cháng Jiāng	the Yangtze River
+参观|cānguān	to visit (a place)
+景色|jǐngsè	scenery
+美丽|měilì	beautiful
+海洋|hǎiyáng	ocean
+民族|mínzú	ethnic group, nation
+亚洲|Yàzhōu	Asia
+国际|guójì	international
+国籍|guójí	nationality
+首都|shǒudū	capital city
+著名|zhùmíng	famous, renowned
+到处|dàochù	everywhere
+顺便|shùnbiàn	on the way, while at it
+提前|tíqián	ahead of time, in advance
+放暑假|fàng shǔjià	to be on summer holiday
+寒假|hánjià	winter holiday
+当|dāng	when; to work as
+Bepergian ke luar negeri	Travelling abroad
+Mengurus visa, tiket dan penerbangan	Arrange visas, tickets and flights
+Bicara tentang tempat terkenal dan pemandangan	Talk about famous places and scenery
+Memakai 当…的时候, 顺便 dan 提前	Use 当…的时候, 顺便 and 提前
+Ketika …: 当 … 的时候	When …: 当 … 的时候
+<span class="pattern">当 + kejadian + 的时候, …</span>. Lebih resmi daripada …的时候 saja. <b>当</b> juga berarti “menjadi (profesi)”: 当老师.	<span class="pattern">当 + event + 的时候, …</span>. More formal than …的时候 alone. <b>当</b> also means “to work as”: 当老师.
+Sekalian: 顺便	While you're at it: 顺便
+Melakukan hal kedua karena kebetulan searah atau sambil lalu. Letaknya sebelum kata kerja kedua.	Doing a second thing because it's on the way or convenient. It goes before the second verb.
+Lebih awal: 提前 + lama waktu	Ahead of time: 提前 + length of time
+<span class="pattern">提前 + lama waktu + kata kerja</span>. Lawannya 推迟 (menunda).	<span class="pattern">提前 + length of time + verb</span>. The opposite is 推迟 (to postpone).
+Di mana-mana: 到处都 …	Everywhere: 到处都 …
+到处 hampir selalu diikuti 都: <span class="pattern">(tempat) + 到处都是 + benda</span>.	到处 is almost always followed by 都: <span class="pattern">(place) + 到处都是 + thing</span>.
+旅行 / 参观: mana yang punya objek?	旅行 / 参观: which one takes an object?
+<b>旅行</b> tidak punya objek tempat: 去中国旅行, bukan 旅行中国. <b>参观</b> langsung diikuti tempat (museum, sekolah, pabrik), bukan orang.	<b>旅行</b> can't take a place as its object: 去中国旅行, not 旅行中国. <b>参观</b> is followed directly by a place (museum, school, factory), not a person.
+Di kedutaan besar	At the embassy
+Li Yue ke Yunnan	Li Yue goes to Yunnan
+<p><b>长城</b> bukan satu tembok, melainkan banyak tembok dari berbagai dinasti; menurut survei resmi 2012, panjang seluruhnya sekitar 21.196 km. <b>长江</b> (±6.300 km) adalah sungai terpanjang di Asia dan ketiga di dunia. Tiongkok mengakui <b>56 民族</b>.</p>	<p>The <b>长城</b> isn't one wall but many walls from different dynasties; according to an official survey of 2012 their total length is about 21,196 km. The <b>长江</b> (±6,300 km) is the longest river in Asia and the third longest in the world. China recognises <b>56 民族</b>.</p>
+<p><b>办</b> (bàn) = mengurus: 办签证, 办护照. <b>有名 vs 著名:</b> artinya sama; 著名 lebih resmi dan biasanya dipakai untuk pujian.</p>	<p><b>办</b> (bàn) = to arrange, to apply for: 办签证, 办护照. <b>有名 vs 著名:</b> the meaning is the same; 著名 is more formal and usually a compliment.</p>
+当飞机降落的时候，请不要站起来。	Please don't stand up while the plane is landing.
+当我第一次看到长城的时候，我非常感动。	When I saw the Great Wall for the first time, I was deeply moved.
+她想当导游。	She wants to be a tour guide.
+我去北京出差，顺便参观了长城。	I went to Beijing on business and visited the Great Wall while I was there.
+你去超市的时候，顺便帮我买点儿水果吧。	When you go to the supermarket, could you get me some fruit?
+坐国际航班，最好提前三个小时到机场。	For an international flight, it's best to be at the airport three hours early.
+我们提前完成了任务。	We finished the task ahead of time.
+放暑假的时候，长城上到处都是人。	In the summer holidays there are people everywhere on the Great Wall.
+春天，公园里到处都是花。	In spring there are flowers everywhere in the park.
+我寒假想去亚洲别的国家旅行。	In the winter holidays I want to travel to another country in Asia.
+我们参观了首都一家著名的公司。	We visited a famous company in the capital.
+您好，这儿是中国大使馆吗？我想办签证。	Hello, is this the Chinese embassy? I'd like to apply for a visa.
+是的。请先填一下这张表格。您的国籍是？	Yes. Please fill in this form first. What is your nationality?
+印尼。我寒假想去中国旅行。	Indonesian. I want to travel to China in the winter holidays.
+您打算去哪些地方？	Which places do you plan to visit?
+先去首都北京参观长城，然后坐船看看长江的景色。	First the capital, Beijing, to see the Great Wall, and then a boat trip to see the scenery along the Yangtze.
+有导游吗？	Do you have a guide?
+有，是朋友介绍的。签证什么时候能拿到？	Yes, a friend recommended one. When can I collect the visa?
+四天以后。最好提前看看国际航班的价格。	In four days. It's best to check the prices of international flights in advance.
+李月最喜欢旅行，每次放暑假都要去一个新地方。	Li Yue loves travelling, and every summer holiday she goes somewhere new.
+今年她去了中国的云南。	This year she went to Yunnan in China.
+当飞机降落的时候，她看到到处都是山和树，景色十分美丽。	As the plane landed, she saw mountains and trees everywhere; the scenery was very beautiful.
+导游告诉她，云南有二十多个民族，每个民族都有自己的文化和节日。	The guide told her that Yunnan has more than twenty ethnic groups, each with its own culture and festivals.
+云南离海洋很远，但是长江从这儿经过。	Yunnan is far from the ocean, but the Yangtze flows through it.
+回家那天，她提前两个小时到了机场，很快就拿到了登机牌。	On the day she went home, she got to the airport two hours early and soon had her boarding pass.
+她还顺便在机场给朋友们买了礼物。	While she was at the airport, she also bought presents for her friends.
+租|zū	to rent
+房东|fángdōng	landlord, landlady
+家具|jiājù	furniture
+沙发|shāfā	sofa
+客厅|kètīng	living room
+厨房|chúfáng	kitchen
+卫生间|wèishēngjiān	bathroom
+厕所|cèsuǒ	toilet
+窗户|chuānghu	window
+地址|dìzhǐ	address
+地点|dìdiǎn	place, venue
+入口|rùkǒu	entrance
+对面|duìmiàn	opposite
+周围|zhōuwéi	surroundings, around
+郊区|jiāoqū	suburbs, outskirts
+底|dǐ	bottom; end (of the month, year)
+座|zuò	(measure word: buildings, mountains, bridges)
+迷路|mí lù	to get lost
+收拾|shōushi	to tidy up
+整理|zhěnglǐ	to put in order, to arrange
+脏|zāng	dirty
+乱|luàn	messy
+弄|nòng	to make (it …), to do
+修理|xiūlǐ	to repair
+挂|guà	to hang
+敲|qiāo	to knock
+响|xiǎng	to ring, to sound
+Menyewa rumah	Renting a home
+Mencari dan menyewa tempat tinggal	Look for and rent a place to live
+Menyebut bagian rumah dan lokasinya	Name the parts of a home and where they are
+Memakai 弄 + hasil, 把, dan kalimat keberadaan …着…	Use 弄 + result, 把, and sentences with …着…
+Membuat jadi …: 弄 + hasil	To make it …: 弄 + result
+<b>弄</b> adalah kata kerja serbaguna. Hampir selalu diikuti hasil dan sering bersama 把: <span class="pattern">把 + benda + 弄 + 脏/乱/坏 + 了</span>.	<b>弄</b> is an all-purpose verb. It is almost always followed by a result, often with 把: <span class="pattern">把 + thing + 弄 + 脏/乱/坏 + 了</span>.
+Membereskan: 收拾 vs 整理	Tidying: 收拾 vs 整理
+<b>收拾</b> = membereskan yang kotor atau berantakan (收拾房间). <b>整理</b> = menata supaya teratur (整理书, 整理材料).	<b>收拾</b> = to clear up what is dirty or messy (收拾房间). <b>整理</b> = to put things in good order (整理书, 整理材料).
+Ada apa di mana: tempat + kata kerja + 着 + benda	What is where: place + verb + 着 + thing
+Menggambarkan keadaan suatu tempat: <span class="pattern">tempat + 挂/放/站/坐 + 着 + jumlah + benda</span>.	Describes what a place looks like: <span class="pattern">place + 挂/放/站/坐 + 着 + quantity + thing</span>.
+Lokasi: 对面, 周围; akhir waktu: 底	Location: 对面, 周围; the end of a period: 底
+<span class="pattern">A 在 B (的) 对面 / 周围</span>. <b>座</b> adalah satuan untuk benda besar yang tidak berpindah. <b>底</b>: 月底 akhir bulan, 年底 akhir tahun.	<span class="pattern">A 在 B (的) 对面 / 周围</span>. <b>座</b> is the measure word for large things that don't move. <b>底</b>: 月底 the end of the month, 年底 the end of the year.
+Ada yang …: 有人 + kata kerja	Someone …: 有人 + verb
+<b>有人</b> = seseorang yang tidak diketahui. Kebalikannya <b>没有人</b>.	<b>有人</b> = someone unknown. The opposite is <b>没有人</b>.
+Melihat rumah sewa	Viewing a flat
+Hari pindahan	Moving day
+<p><b>Tiga kata untuk toilet:</b> 洗手间 paling sopan, 卫生间 = kamar mandi (di rumah atau hotel), 厕所 paling langsung dan lazim di papan 公共厕所 (toilet umum).</p>	<p><b>Three words for toilet:</b> 洗手间 is the most polite, 卫生间 = bathroom (at home or in a hotel), 厕所 is the most direct and common on signs: 公共厕所 (public toilet).</p>
+<p><b>Alamat ditulis dari besar ke kecil:</b> kota → distrik → jalan → nomor gedung → nomor unit. Saat menyewa di Tiongkok kamu mungkin mendengar <b>押一付三</b> (yā yī fù sān): deposit satu bulan, bayar di muka tiga bulan. <b>房子</b> (fángzi) = rumah sebagai bangunan; 家 = rumah sebagai tempat tinggal keluarga.</p>	<p><b>Addresses go from big to small:</b> city → district → street → building number → unit number. When renting in China you may hear <b>押一付三</b> (yā yī fù sān): one month's deposit, three months' rent in advance. <b>房子</b> (fángzi) = a house or flat as a building; 家 = the home where a family lives.</p>
+孩子把沙发弄脏了。	The child made the sofa dirty.
+别把我的东西弄乱。	Don't mess up my things.
+谁把窗户弄坏了？	Who broke the window?
+请把厨房收拾干净。	Please clean up the kitchen.
+她把家具和书都整理好了。	She has arranged the furniture and the books neatly.
+我去打扫厕所，你收拾客厅吧。	I'll clean the toilet; you tidy the living room.
+客厅里挂着一张照片。	There is a photo hanging in the living room.
+窗户下面放着一个沙发。	Under the window there is a sofa.
+入口那儿站着一个警察。	There is a policeman standing at the entrance.
+聚会的地点在那座楼的对面。	The party is in the place opposite that building.
+学校周围很安静。	It's quiet around the school.
+房东让我月底付款。	The landlord wants me to pay at the end of the month.
+有人在敲门。	Someone is knocking at the door.
+手机响了三次，没有人接。	The phone rang three times, but nobody answered.
+您好，我是来看房子的。您是房东吗？	Hello, I've come to see the flat. Are you the landlady?
+是的，请进。这是客厅，沙发和别的家具都是新的。	Yes, please come in. This is the living room; the sofa and the other furniture are all new.
+厨房和卫生间在哪儿？	Where are the kitchen and the bathroom?
+厨房在左边，卫生间在厨房对面。	The kitchen is on the left, and the bathroom is opposite the kitchen.
+周围安静吗？	Is it quiet around here?
+很安静，窗户外面就是公园。地铁站的入口也很近。	Very quiet; right outside the window is a park. The metro entrance is close too.
+东西坏了，谁修理？	Who repairs things when they break?
+给我打电话，我来修理。一个月三千块。	Call me and I'll come and fix it. Three thousand yuan a month.
+好，我租了！我月底就搬过来。	Good, I'll take it! I'll move in at the end of the month.
+上个月，安迪在郊区租了一个房子。	Last month Andi rented a flat in the suburbs.
+那儿的房子便宜，周围的环境也很好，但是离公司有点儿远。	Flats are cheap there and the surroundings are lovely, but it's a bit far from the office.
+搬家那天，客厅里到处都是东西，又脏又乱。	On moving day there were things everywhere in the living room, dirty and messy.
+他先收拾厨房，再整理书和衣服，忙了一天。	First he cleaned the kitchen, then he sorted his books and clothes; he was busy all day.
+晚上九点，有人敲门，是李月来了。	At nine in the evening someone knocked at the door: it was Li Yue.
+她笑着说：“你给我的地址不对，我迷路了，敲了三个邻居的门！”	She said with a laugh: “The address you gave me was wrong; I got lost and knocked on three neighbours' doors!”
+李月送给他一张画，现在那张画就挂在沙发上面。	Li Yue gave him a picture, and now it hangs above the sofa.
+互联网|hùliánwǎng	the internet
+网站|wǎngzhàn	website
+信息|xìnxī	information
+短信|duǎnxìn	text message
+号码|hàomǎ	number
+密码|mìmǎ	password
+占线|zhànxiàn	(line is) busy, engaged
+邮局|yóujú	post office
+信封|xìnfēng	envelope
+寄|jì	to send (by post)
+广告|guǎnggào	advertisement
+广播|guǎngbō	(radio) broadcast
+消息|xiāoxi	news, message
+台|tái	(measure word for machines); (broadcasting) station
+使用|shǐyòng	to use
+使|shǐ	to make, to cause (written)
+随便|suíbiàn	as you like; carelessly, at random
+骗|piàn	to cheat, to deceive
+猜|cāi	to guess
+连|lián	even (连 … 也/都)
+是否|shìfǒu	whether (written)
+要是|yàoshi	if (spoken)
+呀|ya	(exclamation particle, like 啊)
+垃圾桶|lājītǒng	rubbish bin
+钥匙|yàoshi	key
+Internet dan kabar	The internet and news
+Bicara tentang internet, pesan dan surat	Talk about the internet, messages and letters
+Waspada terhadap penipuan	Watch out for scams
+Memakai 连…也/都, 要是…就, 是否 dan 使	Use 连…也/都, 要是…就, 是否 and 使
+Bahkan …: 连 … 也/都 …	Even …: 连 … 也/都 …
+Menonjolkan contoh yang paling ekstrem: <span class="pattern">(subjek) + 连 + contoh + 也/都 + kata kerja</span>.	Singles out the most extreme example: <span class="pattern">(subject) + 连 + example + 也/都 + verb</span>.
+Kalau … maka …: 要是 … 就 …	If … then …: 要是 … 就 …
+Sama dengan 如果…就…, tetapi lebih lisan.	The same as 如果…就…, but more colloquial.
+Apakah (resmi): 是否	Whether (formal): 是否
+Sama dengan pola 是不是 atau V不V, dipakai dalam tulisan. Tidak bersama 吗.	The same as the patterns 是不是 or V不V, used in writing. Not combined with 吗.
+Membuat, menyebabkan: 使 vs 让	To make, to cause: 使 vs 让
+<b>使</b> hanya untuk “menyebabkan suatu keadaan” dan terasa tertulis. <b>让</b> bisa juga berarti “menyuruh”: 老师<b>让</b>我写, bukan 使.	<b>使</b> only means “to bring about a state” and sounds written. <b>让</b> can also mean “to tell someone to”: 老师<b>让</b>我写, not 使.
+Terserah, sembarangan: 随便	As you like, carelessly: 随便
+Sebelum kata kerja: “bebas” (undangan) atau “sembarangan” (larangan). Sebagai jawaban: “terserah”.	Before a verb: “freely” (an invitation) or “carelessly” (a prohibition). As an answer: “whatever, up to you”.
+SMS yang mencurigakan	A suspicious text message
+Nenek berinternet	Grandma goes online
+<p><b>Bunyinya sama:</b> 要是 (kalau) dan 钥匙 (kunci) sama-sama dibaca <b>yàoshi</b>. Dalam soal menyimak, artinya hanya bisa ditebak dari konteks.</p>	<p><b>Same sound:</b> 要是 (if) and 钥匙 (key) are both read <b>yàoshi</b>. In listening questions only the context tells you which one it is.</p>
+<p>Sehari-hari orang Tiongkok mengobrol lewat <b>微信</b> (Wēixìn, WeChat); 短信 kini lebih banyak untuk kode verifikasi dan pemberitahuan. Kata <b>占线</b> dan <b>邮局</b> tetap sering muncul di soal HSK 4. <b>台</b> dipakai untuk mesin: 一台电脑, 一台空调; juga untuk stasiun: 电视台.</p>	<p>In daily life Chinese people chat on <b>微信</b> (Wēixìn, WeChat); 短信 are now mostly for verification codes and notices. The words <b>占线</b> and <b>邮局</b> still turn up in HSK 4 questions. <b>台</b> is used for machines: 一台电脑, 一台空调; and for stations: 电视台.</p>
+他连自己的手机号码都忘记了。	He has even forgotten his own phone number.
+爷爷连短信也不会发。	Grandpa can't even send a text message.
+要是电话占线，就给我发短信吧。	If the line is busy, send me a text message.
+要是找不到钥匙，就看看垃圾桶里有没有。	If you can't find the key, check whether it's in the bin.
+请检查一下信封上是否有地址。	Please check whether there is an address on the envelope.
+他是否同意，我还不知道。	I don't know yet whether he agrees.
+互联网使我们的生活更方便。	The internet makes our lives more convenient.
+这个消息使大家很高兴。	This news made everyone very happy.
+别客气，随便坐。	Make yourself at home; sit wherever you like.
+别随便使用别人的电脑。	Don't use other people's computers without asking.
+你猜，谁给我发短信了？	Guess who sent me a text message?
+猜不到，快说呀！	I can't guess; tell me!
+一个网站！他们说要送给我一万块奖金。	A website! They say they'll give me a prize of ten thousand yuan.
+你相信呀？这一定是骗人的。	You believe that? It must be a scam.
+但是他们连我的名字都知道。	But they even know my name.
+你是不是在广告上随便写过自己的信息？	Have you ever carelessly put your details in an online advert?
+写过。他们还想知道我的银行卡密码。	I have. They also want to know my bank card password.
+千万别说！要是说了，你的钱就没了。	Don't tell them, whatever you do! If you do, your money will be gone.
+谢谢你及时提醒我！	Thank you for warning me in time!
+以前，奶奶总是去邮局给我们寄信。	In the past grandma always went to the post office to send us letters.
+她把信放进信封，写上地址，一个星期以后我们才能收到。	She put the letter in an envelope and wrote the address, and we only got it a week later.
+去年，父亲给她买了一台电脑，教她使用互联网。	Last year my father bought her a computer and taught her how to use the internet.
+开始的时候，她连怎么开电脑都不知道，密码也常常忘记。	At first she didn't even know how to switch it on, and she often forgot the password.
+现在她每天上网看新闻、听广播，还会给我发消息。	Now she goes online every day to read the news and listen to the radio, and she even sends me messages.
+昨天她问我：“你猜我在哪儿？”还发来一张照片。	Yesterday she asked me: “Guess where I am?” and sent me a photo.
+她正在公园里跟朋友们跳舞呢！	She was dancing in the park with her friends!
+语言|yǔyán	language
+语法|yǔfǎ	grammar
+词语|cíyǔ	word, expression
+阅读|yuèdú	to read (with understanding)
+流利|liúlì	fluent
+翻译|fānyì	to translate; translator
+预习|yùxí	to prepare before class
+填空|tiánkòng	to fill in the blanks
+基础|jīchǔ	basis, foundation
+积累|jīlěi	to accumulate, to build up
+复杂|fùzá	complicated
+正确|zhèngquè	correct
+错误|cuòwù	mistake; wrong
+准确|zhǔnquè	accurate, exact
+标准|biāozhǔn	standard
+篇|piān	(measure word for articles)
+页|yè	page
+遍|biàn	time (from beginning to end)
+橡皮|xiàngpí	eraser, rubber
+数字|shùzì	number, figure
+顺序|shùnxù	order, sequence
+知识|zhīshi	knowledge
+对话|duìhuà	dialogue
+学期|xuéqī	term, semester
+重新|chóngxīn	again, from the beginning
+Belajar bahasa	Learning languages
+Bicara tentang cara belajar bahasa	Talk about ways of learning a language
+Membedakan 正确, 准确 dan 标准	Tell 正确, 准确 and 标准 apart
+Memakai 遍, 重新 dan 把 A 翻译成 B	Use 遍, 重新 and 把 A 翻译成 B
+Kali: 遍 vs 次	Times: 遍 vs 次
+<b>遍</b> menekankan proses utuh dari awal sampai akhir (membaca, mendengar, menulis). <b>次</b> hanya menghitung kejadian.	<b>遍</b> stresses the whole process from beginning to end (reading, listening, writing). <b>次</b> simply counts occurrences.
+Dari awal lagi: 重新 + kata kerja	All over again: 重新 + verb
+Mengulang karena yang pertama kurang baik atau sudah lama. Ingat: di sini 重 dibaca <b>chóng</b>, bukan zhòng.	Doing it again because the first time wasn't good enough or was long ago. Remember: here 重 is read <b>chóng</b>, not zhòng.
+Menjadi: 把 A + kata kerja + 成 + B	Into: 把 A + verb + 成 + B
+<b>成</b> setelah kata kerja = “menjadi”: 翻译成, 写成, 看成, 换成.	<b>成</b> after a verb = “into, as”: 翻译成, 写成, 看成, 换成.
+Benar, tepat, baku: 正确 · 准确 · 标准	Right, exact, standard: 正确 · 准确 · 标准
+<b>正确</b> = benar (lawannya 错误). <b>准确</b> = tepat, tidak meleset. <b>标准</b> = sesuai standar, misalnya lafal.	<b>正确</b> = correct (the opposite of 错误). <b>准确</b> = exact, on target. <b>标准</b> = up to the standard, such as pronunciation.
+Bermanfaat bagi …: 对 … 有帮助	Helpful for …: 对 … 有帮助
+<span class="pattern">A 对 B (很) 有帮助</span> = A membantu B.	<span class="pattern">A 对 B (很) 有帮助</span> = A is a (great) help for B.
+Rahasia lancar berbahasa	The secret of fluency
+Guru bahasa Mandarin saya	My Chinese teacher
+<p><b>Peribahasa untuk pelajar:</b> 好记性不如烂笔头 (hǎo jìxing bùrú làn bǐtóu) = ingatan yang bagus kalah dari ujung pena yang usang. Artinya: catatlah!</p>	<p><b>A proverb for learners:</b> 好记性不如烂笔头 (hǎo jìxing bùrú làn bǐtóu) = a good memory is no match for a worn-out pen. In other words: write it down!</p>
+<p><b>Urutan kata</b> yang diuji di HSK 4 bagian menulis: <b>siapa + kapan + di mana + bagaimana + kata kerja + objek</b>. Contoh: 他 | 昨天 | 在学校 | 认真地 | 写 | 作业.</p>	<p><b>Word order</b> tested in the HSK 4 writing section: <b>who + when + where + how + verb + object</b>. Example: 他 | 昨天 | 在学校 | 认真地 | 写 | 作业.</p>
+请再读一遍。	Please read it once more.
+这段对话我听了三遍。	I've listened to this dialogue three times.
+这篇故事我读了两遍才明白。	I had to read this story twice before I understood it.
+这个句子错了，请重新写。	This sentence is wrong; please write it again.
+我想重新开始学汉语。	I want to start learning Chinese all over again.
+请把这个句子翻译成汉语。	Please translate this sentence into Chinese.
+他把“大”写成了“太”。	He wrote 大 as 太.
+哪个顺序是正确的？	Which order is correct?
+他翻译得很准确。	He translates very accurately.
+你的普通话很标准。	Your Mandarin is very standard.
+每天阅读对学习语言很有帮助。	Reading every day is very helpful for learning a language.
+预习对听课很有帮助。	Preparing before class is a great help in lessons.
+你的汉语说得真流利！学了几年了？	You speak Chinese so fluently! How many years have you studied?
+两年。其实我的语法还有很多错误。	Two years. Actually, I still make many grammar mistakes.
+你是怎么学的？	How did you learn?
+我每天预习新词语，再听一段对话，至少听三遍。	Every day I prepare new words, then listen to a dialogue, at least three times.
+我觉得填空最难，词语的顺序也常常弄错。	I find filling in the blanks the hardest, and I often get the word order wrong.
+别着急，语言要慢慢积累。先打好基础，再看复杂的句子。	Don't worry, you build up a language slowly. Lay a good foundation first, then look at complicated sentences.
+你说得对。这个学期我要重新开始！	You're right. This term I'm going to start afresh!
+我的汉语老师姓王，他会说四种语言，普通话非常标准。	My Chinese teacher's surname is Wang. He speaks four languages, and his Mandarin is very standard.
+上课的时候，他的桌子上总是放着一本词典和一块橡皮。	In class there is always a dictionary and an eraser on his desk.
+他说：“写错了没关系，重新写一遍就好了。”	He says: “It doesn't matter if you write it wrong; just write it once more.”
+每天上课以前，我们要预习两页书；下课以后，要阅读一篇小故事。	Before every class we have to prepare two pages of the book; after class we have to read a short story.
+我们也练习数字：他说一个电话号码，我们要准确地写下来。	We also practise numbers: he says a phone number, and we have to write it down accurately.
+一个学期以后，我积累了五百多个词语，能看懂很多复杂的句子了。	After one term I had built up more than five hundred words and could understand many complicated sentences.
+王老师说，学习知识就像爬山，要一步一步地走。	Teacher Wang says that gaining knowledge is like climbing a mountain: you go step by step.
+教授|jiàoshòu	professor
+教育|jiàoyù	education
+硕士|shuòshì	master's degree
+博士|bóshì	doctorate, PhD
+毕业|bì yè	to graduate
+申请|shēnqǐng	to apply for
+研究|yánjiū	to research; research
+科学|kēxué	science; scientific
+报名|bào míng	to sign up, to register
+成功|chénggōng	to succeed; success
+失败|shībài	to fail; failure
+获得|huòdé	to obtain, to gain
+目的|mùdì	purpose, aim
+方法|fāngfǎ	method
+解释|jiěshì	to explain (meaning, reason)
+说明|shuōmíng	to explain; to show that
+详细|xiángxì	detailed
+批评|pīpíng	to criticise
+表扬|biǎoyáng	to praise (publicly)
+鼓励|gǔlì	to encourage
+笑话|xiàohua	joke
+严格|yángé	strict
+通过|tōngguò	to pass; through
+只要|zhǐyào	as long as
+得|děi	must, have to (spoken)
+Kuliah dan keberhasilan	University and success
+Bicara tentang kuliah, gelar dan penelitian	Talk about university, degrees and research
+Memberi semangat setelah kegagalan	Encourage someone after a failure
+Memakai 只要…就, 通过 dan 得 (děi)	Use 只要…就, 通过 and 得 (děi)
+Asalkan … pasti …: 只要 … 就 …	As long as …: 只要 … 就 …
+Syarat yang <i>cukup</i>: jika itu terpenuhi, hasilnya terjadi. Bandingkan <b>只有…才…</b>: syarat <i>mutlak</i>, tanpa itu tidak mungkin.	A <i>sufficient</i> condition: if it is met, the result follows. Compare <b>只有…才…</b>: an <i>absolute</i> condition, without which it is impossible.
+Melalui / lulus: 通过	Through / to pass: 通过
+Sebagai preposisi: “melalui (cara)”. Sebagai kata kerja: “lulus (ujian)” atau “melewati”.	As a preposition: “through, by means of”. As a verb: “to pass (an exam)” or “to go through”.
+Harus: 得 (děi) + kata kerja	Must: 得 (děi) + verb
+Lebih lisan daripada 应该 atau 必须. “Tidak perlu” = <b>不用</b>, bukan 不得. Hanzi 得 punya tiga bacaan: <b>de</b> (说得好), <b>dé</b> (获得), <b>děi</b> (harus).	More colloquial than 应该 or 必须. “No need” = <b>不用</b>, not 不得. The character 得 has three readings: <b>de</b> (说得好), <b>dé</b> (获得), <b>děi</b> (must).
+Menjelaskan: 解释 vs 说明	To explain: 解释 vs 说明
+<b>解释</b> = menjelaskan arti atau alasan. <b>说明</b> = menerangkan cara atau isi; juga “menunjukkan bahwa …”.	<b>解释</b> = to explain a meaning or reason. <b>说明</b> = to explain how something works or what it contains; also “to show that …”.
+Tujuannya adalah …: … 的目的是 …	The purpose is …: … 的目的是 …
+<span class="pattern">A 的目的是 + kata kerja</span>. Jangan tertukar dengan 目标 (sasaran) yang baru muncul di HSK 5.	<span class="pattern">A 的目的是 + verb</span>. Not to be confused with 目标 (target), which comes in HSK 5.
+Bertanya kepada profesor	Asking the professor
+Profesor Wang yang tegas	Strict Professor Wang
+<p><b>Jenjang kuliah:</b> 本科 (běnkē, S1) → <b>硕士</b> (S2) → <b>博士</b> (S3). Kata kerjanya 读: 读硕士, 读博士.</p>	<p><b>University degrees:</b> 本科 (běnkē, bachelor's) → <b>硕士</b> (master's) → <b>博士</b> (PhD). The verb is 读: 读硕士, 读博士.</p>
+<p><b>高考</b> (gāokǎo) adalah ujian masuk universitas nasional di Tiongkok, diadakan setiap bulan Juni dan diikuti lebih dari sepuluh juta siswa. Ucapan untuk teman yang akan ujian: <b>加油！</b> (Jiāyóu! Semangat!).</p>	<p><b>高考</b> (gāokǎo) is China's national university entrance exam, held every June and taken by more than ten million students. What to say to a friend before an exam: <b>加油！</b> (Jiāyóu! Go for it!).</p>
+只要坚持，就会成功。	As long as you persist, you will succeed.
+只要通过考试，你就能毕业。	As long as you pass the exam, you can graduate.
+通过阅读，我学到了很多科学知识。	Through reading I've learned a lot about science.
+他通过了硕士考试。	He passed the master's entrance exam.
+时间不早了，我得走了。	It's getting late; I have to go.
+报名得提前两个星期。	You have to register two weeks in advance.
+教授详细地解释了这个词语。	The professor explained this word in detail.
+请说明一下你的研究方法。	Please explain your research method.
+成绩提高了，说明你的方法是对的。	Your marks have improved, which shows that your method is right.
+他来这儿的目的是申请读博士。	He has come here in order to apply for a PhD.
+批评的目的是帮助，不是让人难过。	The purpose of criticism is to help, not to make people sad.
+教授，我想申请读硕士，但是有点儿担心。	Professor, I'd like to apply for a master's degree, but I'm a bit worried.
+你担心什么？	What are you worried about?
+去年我报名参加了考试，但是失败了。	Last year I signed up for the exam, but I failed.
+失败一次没关系。只要方法对，就一定能成功。	Failing once doesn't matter. As long as your method is right, you will certainly succeed.
+那我得怎么准备？	Then how do I have to prepare?
+首先，你得详细地说明你想研究什么；其次，每天都要阅读。	First, you have to explain in detail what you want to research; second, you must read every day.
+谢谢您的鼓励！毕业以后，我还想读博士呢！	Thank you for your encouragement! After I graduate I even want to do a PhD!
+王教授研究海洋科学，他对学生非常严格。	Professor Wang researches ocean science, and he is very strict with his students.
+学生做得好，他马上表扬；做得不好，他也不随便批评。	When a student does well, he praises them at once; when they don't, he doesn't criticise lightly.
+他常常先讲一个笑话，然后详细地解释应该怎么做。	He often tells a joke first and then explains in detail what should be done.
+有一次，一个学生的研究失败了，她难过得哭了。	Once a student's research failed, and she was so sad that she cried.
+王教授说：“我年轻的时候失败过一百多次，这样才找到了正确的方法。”	Professor Wang said: “When I was young I failed more than a hundred times; that's how I found the right method.”
+两年以后，这个学生顺利毕业，还获得了学校的奖金。	Two years later this student graduated smoothly and even won a university prize.
+她说：“教育的目的是鼓励人，这是王教授教会我的。”	She says: “The purpose of education is to encourage people. That is what Professor Wang taught me.”
+世纪|shìjì	century
+秒|miǎo	second (time)
+礼拜天|lǐbàitiān	Sunday
+平时|píngshí	normally, on ordinary days
+当时|dāngshí	at that time
+将来|jiānglái	the future; in future
+永远|yǒngyuǎn	forever
+偶尔|ǒu'ěr	occasionally
+往往|wǎngwǎng	tend to, more often than not
+日记|rìjì	diary
+回忆|huíyì	to recall; memory
+梦|mèng	dream
+后悔|hòuhuǐ	to regret
+本来|běnlái	originally
+原来|yuánlái	so it turns out; originally
+好像|hǎoxiàng	to seem, as if
+大概|dàgài	probably; approximately
+大约|dàyuē	approximately (number)
+左右|zuǒyòu	around, or so (after a number)
+估计|gūjì	to estimate, to reckon
+也许|yěxǔ	perhaps, maybe
+恐怕|kǒngpà	I'm afraid that
+仍然|réngrán	still (as before)
+于是|yúshì	so, thereupon
+接着|jiēzhe	then, next; to carry on
+Waktu dan kenangan	Time and memories
+Bercerita tentang masa lalu dan masa depan	Talk about the past and the future
+Menyatakan perkiraan dan dugaan	Express estimates and guesses
+Membedakan 本来 dan 原来, serta memakai 于是 dan 接着	Tell 本来 and 原来 apart, and use 于是 and 接着
+Tadinya / ternyata: 本来 vs 原来	Originally / it turns out: 本来 vs 原来
+<b>本来</b> = tadinya (rencana yang kemudian berubah). <b>原来</b> = “ternyata!” saat baru menyadari sesuatu, atau “dulunya”.	<b>本来</b> = originally (a plan that then changed). <b>原来</b> = “so that's it!” when you suddenly realise something, or “formerly”.
+Perkiraan angka: 大约 / 大概 + angka; angka + 左右	Estimating numbers: 大约 / 大概 + number; number + 左右
+<b>大约, 大概</b> di <i>depan</i> angka; <b>左右</b> di <i>belakang</i> satuan. Pilih salah satu saja. 大概 juga berarti “mungkin”.	<b>大约, 大概</b> go <i>before</i> the number; <b>左右</b> goes <i>after</i> the unit. Use only one of them. 大概 also means “probably”.
+Dugaan: 也许, 恐怕, 估计, 好像	Guessing: 也许, 恐怕, 估计, 好像
+<b>也许</b> netral. <b>恐怕</b> untuk hal yang <i>tidak diinginkan</i>. <b>估计</b> berdasarkan perhitungan. <b>好像</b> berdasarkan kesan.	<b>也许</b> is neutral. <b>恐怕</b> is for something <i>unwelcome</i>. <b>估计</b> is based on calculation. <b>好像</b> is based on an impression.
+Lalu: 于是 vs 接着	Then: 于是 vs 接着
+<b>于是</b> = maka (kejadian kedua adalah akibat yang pertama). <b>接着</b> = berikutnya, atau “melanjutkan” sebelum kata kerja.	<b>于是</b> = and so (the second event results from the first). <b>接着</b> = next, or “to carry on” before a verb.
+Kebiasaan: 平时, 往往, 偶尔; tetap: 仍然	Habits: 平时, 往往, 偶尔; still: 仍然
+<b>往往</b> = cenderung begitu dalam keadaan tertentu; tidak dipakai untuk rencana masa depan. <b>仍然</b> = tetap, tidak berubah (lebih resmi daripada 还).	<b>往往</b> = tends to be so in certain circumstances; not used for future plans. <b>仍然</b> = still, unchanged (more formal than 还).
+Buku harian lama	An old diary
+Jam tangan yang mati	The stopped watch
+<p><b>Hari Minggu</b> punya tiga nama: 星期天, 礼拜天 (lisan), 周日 (tulisan). Sama halnya 星期一 = 礼拜一 = 周一.</p>	<p><b>Sunday</b> has three names: 星期天, 礼拜天 (spoken), 周日 (written). In the same way 星期一 = 礼拜一 = 周一.</p>
+<p><b>Kata kunci menyimak HSK 4:</b> setelah <b>本来</b> biasanya ada 但是, dan jawaban yang benar ada <i>sesudahnya</i>. Setelah <b>原来</b> muncul fakta yang sebenarnya. Setelah <b>恐怕</b> datang kabar yang kurang baik.</p>	<p><b>HSK 4 listening keywords:</b> after <b>本来</b> there is usually a 但是, and the right answer comes <i>after it</i>. After <b>原来</b> comes what is really the case. After <b>恐怕</b> comes bad news.</p>
+我本来想去爬山，但是下雨了。	I originally wanted to go hiking, but it rained.
+原来是你呀！我没认出来。	Oh, it's you! I didn't recognise you.
+他原来住在上海。	He used to live in Shanghai.
+大约有两百人参加了比赛。	About two hundred people took part in the competition.
+她今年四十岁左右。	She is around forty this year.
+他跑一百米大概要十五秒。	It takes him about fifteen seconds to run a hundred metres.
+他也许在睡觉。	Perhaps he is sleeping.
+都九点了，恐怕商店已经关门了。	It's already nine; I'm afraid the shop has closed.
+我估计他礼拜天能回来。	I reckon he can be back on Sunday.
+雨停了，于是我们出发了。	The rain stopped, so we set off.
+他先唱了一会儿歌，接着又跳了舞。	He sang for a while and then danced.
+休息十分钟，我们接着讨论。	Let's take a ten-minute break and then carry on with the discussion.
+我平时喝茶，偶尔喝咖啡。	I normally drink tea and occasionally coffee.
+天气冷的时候，人们往往不想起床。	When it's cold, people tend not to want to get up.
+二十年过去了，他仍然记得当时的事。	Twenty years have passed, and he still remembers what happened then.
+你在看什么呢？	What are you reading?
+我小时候的日记，大约是三十年以前写的。	My childhood diary, written about thirty years ago.
+那是上个世纪的日记了！写了什么？	So a diary from the last century! What did you write?
+你听：“礼拜天，我做了一个梦，在梦里我会飞。”	Listen: “Sunday. I had a dream; in the dream I could fly.”
+真有意思！你当时几岁？	How funny! How old were you then?
+七岁左右吧。我当时想，将来一定要开飞机。	Around seven. At the time I thought I'd definitely fly planes in the future.
+原来你想开飞机！那你后悔当老师吗？	So you wanted to be a pilot! Do you regret becoming a teacher?
+不后悔。这些回忆永远是美丽的，但是我喜欢现在的生活。	No. These memories will always be beautiful, but I like my life now.
+上个礼拜天，我本来打算早点儿起床，跟朋友们去爬山。	Last Sunday I had originally planned to get up early and go hiking with friends.
+我醒了，看了一下手表，好像才六点，于是接着睡。	I woke up and looked at my watch; it seemed to be only six, so I went on sleeping.
+我做了一个梦，在梦里大家都在山上等我。	I had a dream in which everyone was waiting for me on the mountain.
+后来手机响了，朋友问：“你在哪儿？我们等了你一个小时左右了！”	Later my phone rang, and a friend asked: “Where are you? We've been waiting for you for about an hour!”
+原来我的手表停了，当时已经九点了！	It turned out my watch had stopped; it was already nine o'clock!
+我想，朋友们恐怕要生气了，但是他们只是笑着说：“你平时从来不迟到，也许是太累了。”	I thought my friends would be angry, but they just laughed and said: “You're normally never late; maybe you were too tired.”
+从那天开始，我的手表永远比别人的快五分钟。	Since that day my watch has always been five minutes faster than everyone else's.
+自然|zìrán	nature; natural
+气候|qìhòu	climate
+温度|wēndù	temperature
+空气|kōngqì	air
+凉快|liángkuai	pleasantly cool
+暖和|nuǎnhuo	warm
+阳光|yángguāng	sunshine
+森林|sēnlín	forest
+植物|zhíwù	plant
+叶子|yèzi	leaf
+棵|kē	(measure word for trees, plants)
+深|shēn	deep; dark (colour)
+低|dī	low
+厚|hòu	thick
+重|zhòng	heavy
+轻|qīng	light; gentle
+火|huǒ	fire
+老虎|lǎohǔ	tiger
+毛|máo	hair, fur, feather; 0.1 yuan (spoken)
+照|zhào	to shine on; to take (a photo); to look in (a mirror)
+引起|yǐnqǐ	to cause, to give rise to
+出现|chūxiàn	to appear
+来自|láizì	to come from
+普遍|pǔbiàn	common, widespread
+Alam dan iklim	Nature and climate
+Menggambarkan alam, cuaca dan iklim	Describe nature, weather and climate
+Menyebut ukuran: 三米深, 两百公斤重	Give measurements: 三米深, 两百公斤重
+Memakai 来自, 引起, 出现 dan pengulangan kata sifat	Use 来自, 引起, 出现 and repeated adjectives
+Berasal dari: 来自	Coming from: 来自
+<span class="pattern">A 来自 + tempat</span>. Lebih resmi daripada 从…来. Bisa menerangkan kata benda: 来自中国的茶.	<span class="pattern">A 来自 + place</span>. More formal than 从…来. It can describe a noun: 来自中国的茶.
+Ukuran: 有 + angka + satuan + kata sifat	Measurements: 有 + number + unit + adjective
+<span class="pattern">A 有 + angka + satuan + 深/高/厚/重</span>. Untuk perbandingan: <span class="pattern">A 比 B + sifat + selisih</span>.	<span class="pattern">A 有 + number + unit + 深/高/厚/重</span>. For comparisons: <span class="pattern">A 比 B + adjective + difference</span>.
+Menimbulkan dan muncul: 引起 · 出现	Causing and appearing: 引起 · 出现
+<b>引起</b> + akibat (masalah, minat, perhatian). <b>出现</b>: <span class="pattern">tempat + 出现了 + sesuatu</span>.	<b>引起</b> + effect (a problem, interest, attention). <b>出现</b>: <span class="pattern">place + 出现了 + something</span>.
+Kata sifat diulang: 厚厚的, 轻轻地	Repeated adjectives: 厚厚的, 轻轻地
+Satu suku kata: <b>AA的</b> + kata benda, atau <b>AA地</b> + kata kerja. Dua suku kata: <b>AABB</b> (干干净净). Karena maknanya sudah kuat, jangan tambah 很.	One syllable: <b>AA的</b> + noun, or <b>AA地</b> + verb. Two syllables: <b>AABB</b> (干干净净). The meaning is already strong, so don't add 很.
+Tiga arti 照	Three meanings of 照
+<b>照</b> = menyinari (阳光照在…), memotret (照照片 atau 照相), dan becermin (照镜子).	<b>照</b> = to shine on (阳光照在…), to take a photo (照照片 or 照相), and to look in a mirror (照镜子).
+Lari dari udara panas	Escaping the heat
+Kunming, kota musim semi	Kunming, city of spring
+<p>Burung dalam bacaan itu nyata: sejak 1985, <b>红嘴鸥</b> (hóngzuǐ'ōu, camar kepala hitam) datang ke Kunming setiap musim dingin, kini puluhan ribu ekor. Bulu badannya putih dengan sayap abu-abu.</p>	<p>The birds in the reading are real: since 1985 <b>红嘴鸥</b> (hóngzuǐ'ōu, black-headed gulls) have come to Kunming every winter, now by the tens of thousands. Their bodies are white with grey wings.</p>
+<p><b>Harimau:</b> harimau Sumatra (苏门答腊虎) adalah satu-satunya harimau yang masih hidup liar di Indonesia; harimau Bali dan Jawa sudah dinyatakan punah. Di Tiongkok, harimau liar terutama berada di timur laut (<b>东北虎</b>). Dalam uang, <b>一毛</b> = 一角 = 0,1 yuan.</p>	<p><b>Tigers:</b> wild tigers in China live mainly in the northeast (<b>东北虎</b>, the Siberian or Amur tiger). The Sumatran tiger (苏门答腊虎) is the only tiger still living wild in Indonesia; the Bali and Javan tigers have been declared extinct. With money, <b>一毛</b> = 一角 = 0.1 yuan.</p>
+我来自印尼。	I come from Indonesia.
+这些植物来自不同的国家。	These plants come from different countries.
+这条河有三米深。	This river is three metres deep.
+这棵树有二十米高。	This tree is twenty metres tall.
+今天的温度比昨天低五度。	Today's temperature is five degrees lower than yesterday's.
+在森林里抽烟很容易引起大火。	Smoking in a forest can easily cause a big fire.
+这件事引起了大家的注意。	This matter caught everyone's attention.
+前面突然出现了一只老虎。	A tiger suddenly appeared ahead.
+她穿着厚厚的衣服。	She is wearing thick clothes.
+请轻轻地关门。	Please close the door gently.
+雨后，叶子干干净净的。	After the rain the leaves are perfectly clean.
+阳光照在身上，很暖和。	The sunshine on your body feels warm.
+我们在森林里照了很多照片。	We took a lot of photos in the forest.
+最近太热了，温度差不多每天都是三十五度。	It's been too hot lately; the temperature is thirty-five degrees almost every day.
+那咱们去山上玩儿两天吧。那儿的温度低十度，很凉快。	Then let's spend two days in the mountains. It's ten degrees cooler there, very pleasant.
+太好了！那儿有森林吗？	Great! Is there a forest?
+有，到处都是又高又大的树，空气特别新鲜。	Yes, there are tall trees everywhere, and the air is really fresh.
+会不会出现老虎？我害怕！	Might a tiger appear? I'm scared!
+放心吧，那儿没有老虎。但是森林里禁止用火。	Relax, there are no tigers there. But making fire in the forest is forbidden.
+要带厚衣服吗？	Should I bring thick clothes?
+带一件吧，晚上有点儿冷。行李箱别太重，轻一点儿好。	Bring one; it's a bit cold in the evening. Don't make your suitcase too heavy; lighter is better.
+昆明是云南最大的城市，人们叫它“春城”。	Kunming is the largest city in Yunnan, and people call it the “Spring City”.
+那儿的气候非常好，冬天暖和，夏天凉快。	The climate there is wonderful: warm in winter and cool in summer.
+昆明的阳光很好，植物长得很快，一年四季都能看到花。	Kunming has lots of sunshine, plants grow fast, and you can see flowers all year round.
+在昆明，买花送朋友十分普遍，因为花的价格很低。	In Kunming it's very common to give friends flowers, because flowers are cheap.
+每年冬天，很多来自北方的鸟会飞到这儿。	Every winter many birds from the north fly here.
+它们的毛很白，嘴是红色的，引起了很多孩子的兴趣。	Their feathers are white and their beaks red, and they delight many children.
+要是你喜欢自然，就去昆明看看吧！	If you like nature, go and see Kunming!
+Teks: 距离差不多两百公里. Angka 七 dan 十二 adalah jam.	Text: 距离差不多两百公里. The numbers 七 and 十二 are times of day.
+Teks: 那儿的房子便宜，周围的环境也很好. Yang berantakan hanya ruang tamunya.	Text: 那儿的房子便宜，周围的环境也很好. Only the living room is a mess.
+Teks: 上课以前，我们要预习两页书. Membaca cerita dilakukan sesudah kelas.	Text: 上课以前，我们要预习两页书. The story is read after class.
+Teks: 他们只是笑着说…, jadi mereka tidak marah.	Text: 他们只是笑着说…, so they were not angry.

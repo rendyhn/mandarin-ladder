@@ -1,0 +1,561 @@
+地球|dìqiú	the Earth
+污染|wūrǎn	pollution; to pollute
+保护|bǎohù	to protect
+减少|jiǎnshǎo	to reduce, to decrease
+增加|zēngjiā	to increase
+塑料袋|sùliàodài	plastic bag
+扔|rēng	to throw (away)
+节约|jiéyuē	to save, to economise
+原因|yuányīn	reason, cause
+数量|shùliàng	quantity, number
+效果|xiàoguǒ	effect, result
+降低|jiàngdī	to lower, to drop
+超过|chāoguò	to exceed
+全部|quánbù	all, entire
+部分|bùfen	part
+所有|suǒyǒu	all (there are)
+一切|yíqiè	everything
+任何|rènhé	any, whichever
+由于|yóuyú	because of, due to
+因此|yīncǐ	therefore
+随着|suízhe	along with, as
+对于|duìyú	regarding, for
+按照|ànzhào	according to
+Menjaga bumi	Protecting the Earth
+Bicara tentang polusi dan lingkungan	Talk about pollution and the environment
+Menjelaskan sebab dan akibat: 由于…因此…	Explain cause and effect: 由于…因此…
+Membedakan 所有, 一切, 全部 dan 任何	Tell 所有, 一切, 全部 and 任何 apart
+Karena …, oleh karena itu …: 由于 … 因此 …	Because …, therefore …: 由于 … 因此 …
+Versi resmi dari 因为…所以…. Boleh dipakai salah satunya saja. 因此 selalu di awal anak kalimat kedua.	The formal version of 因为…所以…. You may use only one of the two. 因此 always starts the second clause.
+Seiring dengan …: 随着	As …: 随着
+<span class="pattern">随着 + perubahan, akibatnya …</span>. Setelah 随着 harus ada hal yang <i>berubah</i>.	<span class="pattern">随着 + change, the result …</span>. What follows 随着 must be something that <i>changes</i>.
+Semua: 所有, 一切, 全部, 任何	All: 所有, 一切, 全部, 任何
+<b>所有(的)</b> + benda. <b>一切</b> = segalanya, sering berdiri sendiri. <b>全部</b> bisa di depan kata kerja. <b>任何</b> = yang mana pun, tanpa kecuali. Keempatnya sering bersama 都.	<b>所有(的)</b> + noun. <b>一切</b> = everything, often on its own. <b>全部</b> can stand before a verb. <b>任何</b> = any at all, without exception. All four often go with 都.
+Naik dan turun: 增加, 减少, 降低, 超过	Up and down: 增加, 减少, 降低, 超过
+Perhatikan bedanya: 减少<b>了</b>十个 = berkurang <i>sebanyak</i> sepuluh; 减少<b>到</b>十个 = berkurang <i>menjadi</i> sepuluh. <b>降低</b> untuk tingkat: suhu, harga, tekanan.	Mind the difference: 减少<b>了</b>十个 = to fall <i>by</i> ten; 减少<b>到</b>十个 = to fall <i>to</i> ten. <b>降低</b> is for levels: temperature, prices, pressure.
+Menurut … / bagi …: 按照 · 对于	According to … / as regards …: 按照 · 对于
+<b>按照</b> + aturan, rencana, urutan = “sesuai dengan”. <b>对于</b> + topik = “bagi, terhadap”; lebih resmi daripada 对.	<b>按照</b> + rule, plan, order = “in accordance with”. <b>对于</b> + topic = “for, as regards”; more formal than 对.
+Membawa tas sendiri	Bringing your own bag
+Langit biru kembali	The sky is blue again
+<p>Di Tiongkok, toko dan supermarket dilarang memberi kantong plastik gratis sejak <b>1 Juni 2008</b>. Shanghai mewajibkan pemilahan sampah (<b>垃圾分类</b>, lājī fēnlèi) sejak <b>1 Juli 2019</b>.</p>	<p>In China, shops and supermarkets haven't been allowed to give away plastic bags since <b>1 June 2008</b>. Shanghai has required household waste sorting (<b>垃圾分类</b>, lājī fēnlèi) since <b>1 July 2019</b>.</p>
+<p><b>由于 vs 因为:</b> 因为 boleh di anak kalimat kedua (他没来，因为他病了), sedangkan 由于 umumnya di anak kalimat pertama. 由于 berpasangan dengan 因此 atau 所以. <b>垃圾</b> (lājī) = sampah.</p>	<p><b>由于 vs 因为:</b> 因为 can stand in the second clause (他没来，因为他病了), whereas 由于 usually stands in the first. 由于 pairs with 因此 or 所以. <b>垃圾</b> (lājī) = rubbish.</p>
+由于污染严重，河里的鱼越来越少。	Because of the heavy pollution, there are fewer and fewer fish in the river.
+超市不提供塑料袋，因此大家都自己带包。	The supermarket doesn't provide plastic bags, so everyone brings their own.
+随着城市越来越大，车的数量也增加了。	As the city grows, the number of cars has increased too.
+随着温度的降低，叶子慢慢变黄了。	As the temperature drops, the leaves slowly turn yellow.
+所有的学生都来了。	All the students have come.
+一切都很顺利。	Everything is going smoothly.
+他把蛋糕全部吃完了。	He ate the whole cake.
+任何人都不能在这儿扔垃圾。	Nobody is allowed to throw rubbish here.
+塑料袋的数量从三十个减少到十个。	The number of plastic bags fell from thirty to ten.
+今年的顾客增加了一倍。	The number of customers has doubled this year.
+来参观的人超过了一千。	More than a thousand people came to visit.
+请按照顺序回答问题。	Please answer the questions in order.
+对于保护地球，每个人都有责任。	Everyone has a responsibility to protect the Earth.
+你怎么自己带包来超市？	Why do you bring your own bag to the supermarket?
+为了少用塑料袋，保护地球呀！	To use fewer plastic bags and protect the Earth!
+一个塑料袋那么小，能有多大的污染？	One plastic bag is so small; how much pollution can it cause?
+你想，如果每个人每天扔一个，数量就太大了！	Just think: if everyone threw one away every day, there would be far too many!
+你说得对。那我们还能做什么？	You're right. What else can we do?
+节约用水，少开车，多坐地铁。	Save water, drive less and take the metro more.
+好，从今天开始，任何东西我都不随便扔了。	Good, from today on I won't throw anything away carelessly.
+太好了！一切都要从小事开始。	Great! Everything starts with small things.
+十年以前，我们城市的空气污染很严重，冬天常常看不见太阳。	Ten years ago the air pollution in our city was serious; in winter we often couldn't see the sun.
+原因主要有两个：一是车的数量太多，二是树太少。	There were two main reasons: first, too many cars; second, too few trees.
+由于空气影响健康，城市开始想办法。	Because the air affects people's health, the city began to look for solutions.
+首先，地铁增加了三条；其次，郊区多了很多公园。	First, three metro lines were added; second, many parks were built in the suburbs.
+按照新的要求，超市也不能免费提供塑料袋。	Under the new rules, supermarkets can't give away plastic bags either.
+几年以后，效果非常好：污染减少了一半，一年里有超过三百天能看见蓝天。	A few years later the results were excellent: pollution had fallen by half, and you could see blue sky on more than three hundred days a year.
+大部分人都说，住在这儿比以前舒服多了。	Most people say that living here is much more comfortable than before.
+乒乓球|pīngpāngqiú	table tennis
+羽毛球|yǔmáoqiú	badminton
+网球|wǎngqiú	tennis
+赢|yíng	to win
+输|shū	to lose
+棒|bàng	great (spoken)
+动作|dòngzuò	movement, action
+活动|huódòng	activity, event
+功夫|gōngfu	kung fu; time and effort
+激动|jīdòng	excited, moved
+兴奋|xīngfèn	excited, thrilled
+场|chǎng	(measure word for matches, shows)
+举办|jǔbàn	to hold, to organise
+举|jǔ	to lift, to raise
+弹钢琴|tán gāngqín	to play the piano
+抬|tái	to lift (something heavy), to raise (one's head)
+推|tuī	to push
+拉|lā	to pull
+擦|cā	to wipe
+脱|tuō	to take off (clothes, shoes)
+倒|dào	to pour; upside down
+戴|dài	to wear (hat, glasses, watch)
+赶|gǎn	to rush, to hurry
+剩|shèng	to be left over
+存|cún	to store, to deposit
+取|qǔ	to fetch, to withdraw
+Olahraga dan kegiatan	Sport and activities
+Bicara tentang pertandingan, menang dan kalah	Talk about matches, winning and losing
+Menyebut gerakan tubuh dengan pelengkap arah	Describe body movements with direction complements
+Memakai 场, 剩 dan 赶	Use 场, 剩 and 赶
+Bermain: 打, 踢, 弹	Playing: 打, 踢, 弹
+<b>打</b> untuk olahraga dengan tangan atau raket, <b>踢</b> untuk sepak bola, <b>弹</b> untuk alat musik yang dipetik atau ditekan. Penilaian memakai 得: 打得很棒.	<b>打</b> for sports played with the hands or a racket, <b>踢</b> for football, <b>弹</b> for instruments that are plucked or pressed. To judge how well, use 得: 打得很棒.
+Satuan acara: 场	Measure word for events: 场
+<b>场</b> (chǎng) untuk pertandingan, film, dan pertunjukan. Untuk hujan atau sakit dibaca <b>cháng</b>: 一场大雨.	<b>场</b> (chǎng) for matches, films and shows. For rain or illness it is read <b>cháng</b>: 一场大雨.
+Gerakan + arah: 举起来, 推开, 脱下来	Movement + direction: 举起来, 推开, 脱下来
+<b>起来</b> = ke atas, <b>下来</b> = turun atau lepas, <b>开</b> = terbuka atau menjauh. Benda biasanya diletakkan dengan 把.	<b>起来</b> = up, <b>下来</b> = down or off, <b>开</b> = open or away. The object usually comes with 把.
+Tersisa: 剩	Left over: 剩
+<span class="pattern">(tempat/waktu) + (还/只) + 剩 + jumlah</span>.	<span class="pattern">(place/time) + (还/只) + 剩 + quantity</span>.
+Mengejar waktu: 赶	Racing against time: 赶
+<b>赶到</b> = bergegas tiba, <b>赶上</b> = sempat (mengejar), <b>赶不上</b> = tidak terkejar.	<b>赶到</b> = to get there in a hurry, <b>赶上</b> = to catch, to make it, <b>赶不上</b> = to miss.
+Menonton tenis meja	Watching table tennis
+Kungfu kakek	Grandpa's kung fu
+<p><b>推 dan 拉</b> tertulis di pintu toko dan kantor: 推 = dorong, 拉 = tarik. Sorakan penonton: <b>加油！</b></p>	<p><b>推 and 拉</b> are written on the doors of shops and offices: 推 = push, 拉 = pull. What spectators shout: <b>加油！</b></p>
+<p><b>穿 vs 戴:</b> 穿 untuk baju, celana, sepatu; 戴 untuk topi, kacamata, jam tangan, cincin. <b>举 vs 抬:</b> 举 = mengangkat ke atas kepala; 抬 = mengangkat dari bawah, sering berdua. <b>倒</b> juga punya bacaan dǎo = jatuh, roboh.</p>	<p><b>穿 vs 戴:</b> 穿 for tops, trousers and shoes; 戴 for hats, glasses, watches and rings. <b>举 vs 抬:</b> 举 = to raise above the head; 抬 = to lift from below, often by two people. <b>倒</b> also has the reading dǎo = to fall over.</p>
+他乒乓球打得很棒，网球打得一般。	He is great at table tennis and average at tennis.
+妹妹每天弹一个小时钢琴。	My younger sister plays the piano for an hour every day.
+这场羽毛球比赛我们赢了。	We won this badminton match.
+上一场他们输了两个球。	In the last match they lost by two goals.
+学校要举办一场篮球比赛。	The school is going to hold a basketball match.
+请把手举起来。	Please raise your hand.
+两个人才能把桌子抬起来。	It takes two people to lift the table.
+这个门要推开，不是拉开。	You have to push this door open, not pull it.
+太热了，把厚衣服脱下来吧。	It's too hot; take off your thick clothes.
+离比赛开始只剩十分钟了。	Only ten minutes are left before the match starts.
+瓶子里还剩一点儿水。	There's still a little water left in the bottle.
+他赶到机场的时候，飞机已经起飞了。	When he rushed to the airport, the plane had already taken off.
+快点儿，要赶不上火车了！	Hurry up, we're going to miss the train!
+快点儿！离比赛开始只剩二十分钟了。	Hurry! There are only twenty minutes left before the match.
+等一下，我先去存包，再取票。	Wait, I'll leave my bag first and then collect the tickets.
+你看，戴蓝帽子的那个人打得最好。	Look, the one in the blue cap plays best.
+他的动作真快！太棒了！	He moves so fast! Fantastic!
+上一场他输了，这一场一定能赢。	He lost the last match; he's sure to win this one.
+赢了！赢了！大家都兴奋得站起来了。	He's won! He's won! Everyone is so excited they've jumped to their feet.
+我也很激动，手都举累了！	I'm excited too; my arms are tired from cheering!
+下个月这儿还要举办羽毛球比赛，咱们再来吧。	Next month there'll be a badminton tournament here; let's come again.
+我爷爷今年七十岁，每天早上都在公园里练习功夫。	My grandpa is seventy this year, and he practises kung fu in the park every morning.
+他的动作很慢，但是很有力气。	His movements are slow but powerful.
+练习完，他擦擦汗，坐下来给朋友们倒茶。	After practising he wipes off the sweat, sits down and pours tea for his friends.
+上个月，公园举办了一场活动，邀请爷爷教大家功夫。	Last month the park held an event and invited grandpa to teach everyone kung fu.
+开始只有十个人，后来人越来越多，连孩子们也来了。	At first there were only ten people, then more and more came, even children.
+爷爷把手慢慢地举起来，又轻轻地推出去，大家都跟着他做。	Grandpa slowly raised his hands and gently pushed them out, and everyone followed him.
+奶奶也不输给爷爷：她会弹钢琴，网球也打得很好！	Grandma isn't outdone by grandpa: she can play the piano, and she's very good at tennis too!
+艺术|yìshù	art
+京剧|jīngjù	Peking opera
+演出|yǎnchū	performance; to put on a show
+表演|biǎoyǎn	to perform; performance
+演员|yǎnyuán	actor, performer
+观众|guānzhòng	audience
+作家|zuòjiā	writer (by profession)
+作者|zuòzhě	author (of a particular work)
+小说|xiǎoshuō	novel
+杂志|zázhì	magazine
+精彩|jīngcǎi	wonderful, brilliant
+流行|liúxíng	popular, in fashion
+有趣|yǒuqù	interesting, amusing
+丰富|fēngfù	rich, abundant
+特点|tèdiǎn	characteristic, feature
+比如|bǐrú	for example (spoken)
+例如|lìrú	for instance (written)
+内容|nèiróng	content
+内|nèi	inside, within (written)
+其中|qízhōng	among them
+各|gè	each, every
+以|yǐ	with, by means of (written)
+与|yǔ	and, with (written)
+之|zhī	(like 的, in writing): … 之一
+而|ér	whereas; and (written)
+Seni dan cerita	Art and stories
+Bicara tentang pertunjukan, novel dan majalah	Talk about performances, novels and magazines
+Memberi contoh: 比如, 例如 … 等	Give examples: 比如, 例如 … 等
+Mengenal kata tulisan: 与, 以, 之, 而, 内	Recognise written words: 与, 以, 之, 而, 内
+Memberi contoh: 比如 / 例如 … 等	Giving examples: 比如 / 例如 … 等
+<b>比如</b> lisan, <b>例如</b> lebih tertulis. Di akhir daftar boleh ada <b>等</b> (děng) = “dan lain-lain”.	<b>比如</b> is spoken, <b>例如</b> more written. A list can end with <b>等</b> (děng) = “etc., and so on”.
+Di antaranya; salah satu: 其中 · … 之一	Among them; one of: 其中 · … 之一
+<b>其中</b> merujuk pada kelompok yang baru disebut. <span class="pattern">最 … 的 + benda + 之一</span> = salah satu yang paling ….	<b>其中</b> refers to the group just mentioned. <span class="pattern">最 … 的 + noun + 之一</span> = one of the most ….
+Sedangkan: 而	Whereas: 而
+Menghubungkan dua hal yang dikontraskan. Beda dengan 却: 而 di <i>awal</i> anak kalimat, 却 <i>setelah</i> subjek.	Links two contrasting things. Unlike 却, 而 stands at the <i>start</i> of the clause, 却 <i>after</i> the subject.
+Bahasa tulisan: 与, 以, 内	Written Chinese: 与, 以, 内
+<b>与</b> = 和 / 跟. <b>以</b> = 用, “dengan”; <span class="pattern">以 … 著名</span> = terkenal karena …. <b>内</b> = 里, juga untuk batas waktu: 三天内.	<b>与</b> = 和 / 跟. <b>以</b> = 用, “with”; <span class="pattern">以 … 著名</span> = famous for …. <b>内</b> = 里, also for time limits: 三天内.
+Masing-masing: 各	Each: 各
+<b>各</b> + benda (sering tanpa satuan): 各国, 各地, 各种. Bandingkan 每 yang butuh satuan: 每<b>个</b>国家.	<b>各</b> + noun (often without a measure word): 各国, 各地, 各种. Compare 每, which needs one: 每<b>个</b>国家.
+Setelah menonton opera	After the opera
+Perjalanan ke Barat	Journey to the West
+<p><b>京剧</b> masuk daftar Warisan Budaya Takbenda UNESCO pada 2010. Warna riasan wajah umumnya punya makna: <b>merah</b> = setia, <b>hitam</b> = jujur dan tegas, <b>putih</b> = licik.</p>	<p><b>京剧</b> joined UNESCO's list of Intangible Cultural Heritage in 2010. The colours of the painted faces usually have a meaning: <b>red</b> = loyal, <b>black</b> = honest and stern, <b>white</b> = cunning.</p>
+<p><b>作家 vs 作者:</b> 作家 adalah profesi; 作者 adalah orang yang menulis karya tertentu, walaupun bukan pengarang profesional. <b>演出 vs 表演:</b> 演出 = pementasan resmi di panggung; 表演 = tampil, menunjukkan kebolehan. <b>猴子</b> (hóuzi) = kera. Judul buku ditulis dengan tanda 《》.</p>	<p><b>作家 vs 作者:</b> 作家 is a profession; 作者 is whoever wrote a particular work, even if they aren't a professional writer. <b>演出 vs 表演:</b> 演出 = a formal stage performance; 表演 = to perform, to show one's skills. <b>猴子</b> (hóuzi) = monkey. Book titles are written in the marks 《》.</p>
+他会很多运动，比如网球、乒乓球。	He plays many sports, such as tennis and table tennis.
+亚洲有很多国家，例如中国、印尼等。	There are many countries in Asia, for instance China and Indonesia.
+他写了五本小说，其中两本非常流行。	He has written five novels, two of which are very popular.
+长城是世界上最著名的地方之一。	The Great Wall is one of the most famous places in the world.
+哥哥喜欢京剧，而我喜欢流行音乐。	My brother likes Peking opera, whereas I like pop music.
+北方冬天很冷，而南方很暖和。	Winters are cold in the north, whereas the south is warm.
+艺术与生活有很大的关系。	Art and life are closely connected.
+这个城市以小吃著名。	This city is famous for its street food.
+请在三天内完成这篇总结。	Please finish this summary within three days.
+各国的艺术都有自己的特点。	Each country's art has its own characteristics.
+图书馆里有各种杂志和小说。	There are all kinds of magazines and novels in the library.
+昨天的京剧演出怎么样？	How was the Peking opera yesterday?
+太精彩了！演员的表演非常棒，声音也很美。	Brilliant! The actors performed superbly, and their voices were beautiful.
+你能听懂吗？	Could you understand it?
+有的地方听不懂，但是我看过一本介绍京剧的杂志，了解故事的内容。	Not all of it, but I'd read a magazine about Peking opera, so I knew the story.
+观众多吗？	Was there a big audience?
+很多，其中还有不少年轻人。	Yes, including quite a few young people.
+我平时只看流行的电影，对京剧不太了解。	I normally only watch popular films and don't know much about Peking opera.
+京剧是中国最有特点的艺术之一，内容也很有趣。下次一起去吧！	Peking opera is one of China's most distinctive arts, and the stories are fun too. Let's go together next time!
+《西游记》是中国最著名的小说之一，内容十分丰富。	“Journey to the West” is one of China's most famous novels, and its content is extremely rich.
+很多人认为，作者是四百多年以前的作家吴承恩。	Many people believe the author was Wu Cheng'en, a writer who lived over four hundred years ago.
+小说写的是一位老师和三个学生去西方取书的故事。	The novel tells of a master and his three disciples who travel west to fetch sacred books.
+其中最有名的学生是一只猴子，叫孙悟空。	The most famous of the disciples is a monkey called Sun Wukong.
+他又聪明又幽默，还会各种功夫。	He is clever and funny, and knows all kinds of kung fu.
+现在，很多电影、京剧和电视节目都在讲这个故事。	Nowadays many films, Peking operas and TV shows tell this story.
+孩子喜欢有趣的动作，而大人往往能从故事里学到很多东西。	Children like the amusing action, while grown-ups often learn a great deal from the story.
+开心|kāixīn	happy, cheerful
+伤心|shāngxīn	sad, heartbroken
+失望|shīwàng	disappointed
+烦恼|fánnǎo	troubled; worry
+紧张|jǐnzhāng	nervous, tense
+无聊|wúliáo	bored, boring
+心情|xīnqíng	mood
+感觉|gǎnjué	to feel; feeling
+得意|déyì	pleased with oneself
+怀疑|huáiyí	to doubt, to suspect
+吃惊|chī jīng	surprised, shocked
+可怜|kělián	pitiful, poor
+可惜|kěxī	what a pity
+讨厌|tǎoyàn	to dislike; annoying
+受不了|shòubuliǎo	can't stand
+难道|nándào	don't tell me … ? (rhetorical)
+竟然|jìngrán	unexpectedly
+到底|dàodǐ	on earth (in questions); to the end
+究竟|jiūjìng	on earth, exactly (more formal)
+不过|búguò	but, only
+可是|kěshì	but (spoken)
+然而|rán'ér	however, yet (written)
+Suka dan duka	Joys and sorrows
+Mengungkapkan berbagai perasaan	Express all kinds of feelings
+Menyatakan keheranan: 竟然, 难道…吗	Show surprise: 竟然, 难道…吗
+Bertanya dengan tegas: 到底, 究竟	Ask insistently: 到底, 究竟
+Masa …?: 难道 … 吗	Don't tell me …?: 难道 … 吗
+Pertanyaan retoris: pembicara merasa jawabannya sudah jelas atau tidak percaya. 难道 boleh sebelum atau sesudah subjek.	A rhetorical question: the speaker thinks the answer is obvious or can't believe it. 难道 can go before or after the subject.
+Sebenarnya …?: 到底 / 究竟	… on earth …?: 到底 / 究竟
+Mendesak jawaban yang jelas. Dipakai dengan kata tanya atau V不V, <b>tidak</b> dengan 吗. 究竟 lebih resmi.	Presses for a clear answer. Used with question words or V不V, <b>not</b> with 吗. 究竟 is more formal.
+Di luar dugaan: 竟然	Unexpectedly: 竟然
+Diletakkan setelah subjek, sebelum kata kerja.	Goes after the subject, before the verb.
+Tetapi: 不过, 可是, 然而	But: 不过, 可是, 然而
+<b>可是</b> = 但是 yang lebih lisan. <b>不过</b> paling lembut: “hanya saja”. <b>然而</b> hanya dalam tulisan.	<b>可是</b> = a more colloquial 但是. <b>不过</b> is the gentlest: “only, though”. <b>然而</b> is only for writing.
+Perasaan: 可惜, 讨厌, 无聊, 受不了	Feelings: 可惜, 讨厌, 无聊, 受不了
+<b>可惜</b> untuk keadaan yang disayangkan; <b>可怜</b> untuk orang atau hewan. <b>讨厌</b> dan <b>受不了</b> boleh langsung diikuti objek.	<b>可惜</b> is for regrettable situations; <b>可怜</b> for people or animals. <b>讨厌</b> and <b>受不了</b> can take an object directly.
+Kucing yang hilang	The missing cat
+Pertama kali naik panggung	First time on stage
+<p><b>高兴, 开心, 愉快:</b> 开心 paling santai; 高兴 umum; 愉快 lebih resmi, misalnya dalam ucapan 周末愉快！ <b>难过 vs 伤心:</b> 伤心 lebih dalam, biasanya karena dilukai atau kehilangan.</p>	<p><b>高兴, 开心, 愉快:</b> 开心 is the most casual; 高兴 is general; 愉快 is more formal, as in the wish 周末愉快！ <b>难过 vs 伤心:</b> 伤心 goes deeper, usually because of being hurt or losing something.</p>
+<p><b>到底 punya dua arti:</b> dalam pertanyaan = “sebenarnya”; setelah kata kerja = “sampai akhir” (坚持到底). Jawaban soal menyimak sering bergantung pada nada bicara, jadi latih juga mendengar perasaan pembicara.</p>	<p><b>到底 has two meanings:</b> in questions = “on earth”; after a verb = “to the end” (坚持到底). The answer to a listening question often depends on tone, so practise hearing how the speaker feels too.</p>
+难道你不知道今天有考试吗？	Don't tell me you didn't know there's an exam today?
+他还没来，难道他迷路了吗？	He still isn't here; could he have got lost?
+你到底去不去？	Are you going or not?
+究竟是谁打的电话？	Who on earth phoned?
+他竟然忘记了自己的生日！	He even forgot his own birthday!
+这么难的题，她竟然都做对了，大家都很吃惊。	Such hard questions, and she got them all right! Everyone was amazed.
+这件衣服很漂亮，不过有点儿贵。	These clothes are pretty, but a bit expensive.
+我很想去，可是没有时间。	I'd love to go, but I have no time.
+他非常努力，然而还是失败了。	He worked extremely hard, yet he still failed.
+真可惜，我们没赶上最后一趟车。	What a pity, we missed the last bus.
+我最讨厌无聊的广告。	I hate boring adverts the most.
+我受不了他的脾气。	I can't stand his temper.
+每个人都有自己的烦恼。	Everyone has their own worries.
+你今天心情不好吗？	Are you in a bad mood today?
+我伤心死了，我的猫不见了。	I'm heartbroken; my cat has disappeared.
+别紧张。你到底找过哪些地方？	Don't panic. Where exactly have you looked?
+楼下、公园都找过了，可是没找到。它真可怜，外面那么冷。	Downstairs, in the park, everywhere, but I couldn't find it. Poor thing, it's so cold outside.
+等一下，你看，沙发下面那是什么？	Wait, look, what's that under the sofa?
+呀！它竟然在沙发下面睡觉！	Oh! It's sleeping under the sofa!
+难道它一直在家吗？你看它多得意！	Has it been at home all along? Look how pleased with itself it is!
+我太开心了！不过，下次我一定先看看沙发下面。	I'm so happy! But next time I'll definitely check under the sofa first.
+上个星期，李月第一次在很多观众前面弹钢琴。	Last week Li Yue played the piano in front of a big audience for the first time.
+演出以前，她非常紧张，感觉手都不是自己的了。	Before the performance she was so nervous that her hands didn't feel like her own.
+她怀疑自己能不能弹好，心情越来越不好。	She doubted whether she could play well, and her mood got worse and worse.
+开始的时候她弹得很好，不过中间弹错了一个地方。	At first she played very well, but in the middle she played a wrong note.
+她想，观众一定很失望。	She thought the audience must be disappointed.
+然而，让她吃惊的是，演出结束以后，大家都站起来祝贺她。	However, to her surprise, after the performance everyone stood up to congratulate her.
+弟弟得意地说：“我听出来了，不过我没告诉别人！”	Her younger brother said smugly: “I heard it, but I didn't tell anyone!”
+社会|shèhuì	society
+经济|jīngjì	economy
+法律|fǎlǜ	law
+律师|lǜshī	lawyer
+记者|jìzhě	reporter, journalist
+规定|guīdìng	rule, regulation; to stipulate
+发展|fāzhǎn	to develop; development
+发生|fāshēng	to happen
+情况|qíngkuàng	situation, circumstances
+方面|fāngmiàn	aspect, side
+重视|zhòngshì	to attach importance to
+重点|zhòngdiǎn	main point, focus
+技术|jìshù	technology, skill
+穷|qióng	poor
+富|fù	rich
+区别|qūbié	difference
+关键|guānjiàn	key, crux
+实际|shíjì	actual; reality
+直接|zhíjiē	direct, directly
+受到|shòudào	to receive, to be subject to (influence, praise)
+吸引|xīyǐn	to attract
+许多|xǔduō	many, a great deal of
+结果|jiéguǒ	result; as a result
+证明|zhèngmíng	to prove; certificate
+调查|diàochá	to investigate; survey
+Berita dan masyarakat	News and society
+Membaca berita singkat tentang masyarakat	Read short news items about society
+Bicara tentang aturan, hukum dan penyelidikan	Talk about rules, laws and investigations
+Memakai 在…方面, 受到 dan 结果	Use 在…方面, 受到 and 结果
+Dalam hal …: 在 … 方面	As regards …: 在 … 方面
+<span class="pattern">在 + bidang + 方面</span>, di awal kalimat atau sebelum kata kerja.	<span class="pattern">在 + field + 方面</span>, at the start of the sentence or before the verb.
+Mendapat …: 受到 + kata benda abstrak	To receive …: 受到 + abstract noun
+Diikuti 影响, 欢迎, 表扬, 批评, 重视, 保护. Untuk benda nyata (surat, uang) pakai 收到.	Followed by 影响, 欢迎, 表扬, 批评, 重视, 保护. For concrete things (a letter, money) use 收到.
+Pokok dan kunci: 重视, 重点, 关键	Main points and keys: 重视, 重点, 关键
+<b>重视</b> kata kerja: mementingkan. <b>重点</b> = bagian terpenting dari isi. <b>关键</b> = faktor yang menentukan berhasil atau tidaknya.	<b>重视</b> is a verb: to take seriously. <b>重点</b> = the most important part of the content. <b>关键</b> = the factor that decides success or failure.
+Perbedaan: A 和 B 有什么区别	Difference: A 和 B 有什么区别
+<span class="pattern">A 和 B (没)有区别</span>; <span class="pattern">A 和 B 的区别是 …</span>.	<span class="pattern">A 和 B (没)有区别</span>; <span class="pattern">A 和 B 的区别是 …</span>.
+Akibatnya, kenyataannya: 结果 · 实际上	As a result, in reality: 结果 · 实际上
+<b>结果</b> sebagai kata benda = hasil; di awal anak kalimat = “akhirnya, akibatnya”. <b>实际上</b> = kenyataannya, berlawanan dengan dugaan.	<b>结果</b> as a noun = result; at the start of a clause = “in the end, as a result”. <b>实际上</b> = in reality, contrary to what one might think.
+Wartawan dan pengacara	The reporter and the lawyer
+Kecepatan Shenzhen	Shenzhen speed
+<p>Shenzhen menjadi zona ekonomi khusus pada <b>1980</b>. Istilah 深圳速度 berasal dari pembangunan gedung 国贸大厦 pada awal 1980-an, ketika satu lantai selesai dalam tiga hari.</p>	<p>Shenzhen became a special economic zone in <b>1980</b>. The term 深圳速度 comes from the construction of the 国贸大厦 tower in the early 1980s, when a floor was finished every three days.</p>
+<p><b>证明</b> juga berarti surat keterangan: 收入证明 (keterangan penghasilan) sering diminta saat mengurus visa. <b>收到 vs 受到</b> terdengar mirip (shōudào / shòudào): 收到礼物 (menerima hadiah), 受到表扬 (mendapat pujian).</p>	<p><b>证明</b> also means a certificate: 收入证明 (proof of income) is often requested for a visa. <b>收到 vs 受到</b> sound alike (shōudào / shòudào): 收到礼物 (to receive a present), 受到表扬 (to be praised).</p>
+他在技术方面很有经验。	He is very experienced in technology.
+在教育方面，这个城市做得很好。	This city does very well in education.
+她受到了经理的表扬。	She was praised by the manager.
+这儿的经济受到了很大的影响。	The economy here has been greatly affected.
+社会越来越重视儿童的安全。	Society pays more and more attention to children's safety.
+今天会议的重点是什么？	What is the main point of today's meeting?
+成功的关键是坚持。	The key to success is perseverance.
+这两个词有什么区别？	What's the difference between these two words?
+穷和富的区别不只是钱。	The difference between poor and rich isn't just money.
+他没带伞，结果感冒了。	He didn't bring an umbrella, and as a result he caught a cold.
+调查结果证明，运动能降低压力。	The survey shows that exercise can reduce stress.
+他看起来很穷，实际上很富。	He looks poor, but in reality he is rich.
+有问题可以直接问我。	If you have questions, you can ask me directly.
+您好！我是记者，想了解一下这儿的情况。昨天究竟发生了什么？	Hello! I'm a reporter and I'd like to know about the situation here. What exactly happened yesterday?
+有一家公司没有按照规定发工资。	A company didn't pay its wages according to the rules.
+受到影响的人多吗？	Were many people affected?
+许多，大约五十个。我是他们的律师。	A lot, about fifty. I'm their lawyer.
+法律在这方面是怎么规定的？	What does the law say about this?
+法律规定，公司必须按时发工资。现在的关键是调查清楚。	The law says that companies must pay wages on time. The key now is to investigate thoroughly.
+什么时候会有结果？	When will there be a result?
+大概下个月。有新情况，我会直接联系您。	Probably next month. If there's any news, I'll contact you directly.
+四十多年以前，深圳还是一个又小又穷的地方。	More than forty years ago Shenzhen was still a small, poor place.
+从一九八〇年开始，那儿的经济发展得非常快。	From 1980 on its economy developed very fast.
+新的工作机会吸引了许多年轻人，他们从各地来到深圳。	New job opportunities attracted many young people, who came to Shenzhen from all over the country.
+这个城市特别重视技术，许多著名的技术公司都在那儿。	The city attaches great importance to technology, and many famous technology companies are there.
+现在，住在深圳的人超过一千七百万。	Today more than seventeen million people live in Shenzhen.
+人们常常说“深圳速度”，意思就是发展得特别快。	People often speak of “Shenzhen speed”, meaning especially fast development.
+不过，城市富了，房子的价格也高了，这是一个很实际的问题。	But as the city has grown rich, house prices have risen too, and that is a very real problem.
+主意|zhǔyi	idea
+建议|jiànyì	to suggest; suggestion
+考虑|kǎolǜ	to consider
+商量|shāngliang	to talk over, to consult
+判断|pànduàn	to judge
+看法|kànfǎ	view, opinion
+表示|biǎoshì	to express, to show
+支持|zhīchí	to support
+反对|fǎnduì	to oppose
+接受|jiēshòu	to accept
+肯定|kěndìng	definitely; to affirm
+确实|quèshí	indeed
+相反|xiāngfǎn	on the contrary
+既然|jìrán	since, now that
+不管|bùguǎn	no matter
+无论|wúlùn	no matter (more formal)
+只好|zhǐhǎo	have to (no other way)
+放弃|fàngqì	to give up
+改变|gǎibiàn	to change
+保证|bǎozhèng	to guarantee
+答案|dá'àn	answer
+故意|gùyì	on purpose
+指|zhǐ	to point at; to refer to
+提|tí	to raise, to mention; to carry (in the hand)
+Berpendapat dan memutuskan	Opinions and decisions
+Memberi saran, menyetujui dan menentang	Make suggestions, agree and disagree
+Berunding sampai mengambil keputusan	Talk things over until you reach a decision
+Memakai 既然…就, 不管/无论…都 dan 只好	Use 既然…就, 不管/无论…都 and 只好
+Karena sudah …, maka …: 既然 … 就 …	Since …, then …: 既然 … 就 …
+Alasannya sudah <i>diketahui bersama</i>. Berbeda dengan 因为 yang memberi tahu alasan baru. Anak kalimat kedua sering berupa saran.	The reason is <i>already known</i> to both sides. Unlike 因为, which gives a new reason. The second clause is often a suggestion.
+Apa pun yang terjadi: 不管 / 无论 … 都 …	Whatever happens: 不管 / 无论 … 都 …
+Setelah 不管 atau 无论 harus ada <b>kata tanya</b> atau <b>pilihan</b> (谁, 怎么, 多, V不V, A还是B).	不管 or 无论 must be followed by a <b>question word</b> or a <b>choice</b> (谁, 怎么, 多, V不V, A还是B).
+Terpaksa: 只好 (bandingkan 不得不)	Having to: 只好 (compare 不得不)
+<b>只好</b> = memilih jalan yang tersisa. <b>不得不</b> lebih kuat dan lebih resmi. 只好 tidak dipakai dalam bentuk negatif 不只好.	<b>只好</b> = to take the only option left. <b>不得不</b> is stronger and more formal. 只好 has no negative form 不只好.
+Menyatakan pendapat: 对 … 的看法, 表示, 提	Giving an opinion: 对 … 的看法, 表示, 提
+<span class="pattern">对 + hal + 的看法</span>. <b>表示</b> + 同意/反对/感谢. <b>提</b> + 建议/意见/问题 = mengajukan.	<span class="pattern">对 + matter + 的看法</span>. <b>表示</b> + 同意/反对/感谢. <b>提</b> + 建议/意见/问题 = to put forward.
+Kata penegas: 肯定, 确实, 故意, 相反	Emphasis: 肯定, 确实, 故意, 相反
+<b>肯定</b> = pasti (dugaan yakin). <b>确实</b> = memang benar (mengakui fakta). <b>相反</b> = sebaliknya.	<b>肯定</b> = surely (a confident guess). <b>确实</b> = indeed (admitting a fact). <b>相反</b> = on the contrary.
+Liburan ke mana?	Where to go on holiday?
+Ayah, anak dan kuda	Father, son and horse
+<p><b>提</b> dipakai untuk mengajukan: 提问题, 提意见, 提建议. Ungkapan <b>别提了！</b> (Bié tí le!) = “jangan ditanya!”, dipakai saat ada pengalaman buruk.</p>	<p><b>提</b> is used for putting something forward: 提问题, 提意见, 提建议. The phrase <b>别提了！</b> (Bié tí le!) = “don't ask!”, used after a bad experience.</p>
+<p><b>不管 vs 尽管</b> sering tertukar di ujian: 尽管 + <i>fakta</i> (尽管下雨，我还是去), 不管 + <i>pertanyaan</i> (不管下不下雨，我都去). Perhatikan pasangannya: 尽管…还是/但是, 不管…都.</p>	<p><b>不管 vs 尽管</b> are often mixed up in exams: 尽管 + <i>fact</i> (尽管下雨，我还是去), 不管 + <i>question</i> (不管下不下雨，我都去). Look at the partner word: 尽管…还是/但是, 不管…都.</p>
+既然你已经决定了，我就支持你。	Since you have already decided, I'll support you.
+既然不舒服，就早点儿休息吧。	Since you don't feel well, get some rest early.
+不管天气怎么样，我都去跑步。	Whatever the weather is like, I go running.
+无论谁反对，他都不改变主意。	No matter who objects, he won't change his mind.
+没有车了，我们只好走回家。	There are no more buses, so we have to walk home.
+商店关门了，我只好放弃。	The shop is closed, so I have to give up.
+大家对这个问题的看法不一样。	Everyone has a different view of this question.
+经理表示同意，不过提了两个建议。	The manager agreed but made two suggestions.
+别只看样子就判断一个人。	Don't judge a person by looks alone.
+这个答案肯定不对。	This answer is definitely wrong.
+对不起，我不是故意的。	Sorry, I didn't do it on purpose.
+我以为他会生气，相反，他笑了。	I thought he would be angry; on the contrary, he laughed.
+“春城”指的是昆明。	“Spring City” refers to Kunming.
+既然大家都有时间，咱们就商量一下寒假去哪儿吧。	Since we all have time, let's talk about where to go in the winter holidays.
+我建议去北方看雪。	I suggest going north to see the snow.
+我不反对，不过母亲受不了冷天气。	I don't object, but mum can't stand cold weather.
+那你有什么好主意？	So what's your bright idea?
+去昆明怎么样？无论什么时候去，那儿都不太冷。	How about Kunming? Whenever you go, it's never too cold there.
+这个主意确实不错！但是飞机票肯定很贵。	That really is a good idea! But plane tickets must be expensive.
+我考虑过了，提前一个月买，可以打五折。	I've thought about it: if we buy a month in advance, we can get them at half price.
+好，我支持你！你保证能买到吗？	Good, I'm with you! Can you guarantee you'll get them?
+要是买不到，我们就只好坐火车了。	If I can't, we'll just have to take the train.
+有一天，父亲和儿子带着他们的马去城里。	One day a father and son were taking their horse into town.
+路上有人说：“有马不骑，真笨！”父亲接受了这个看法，让儿子骑马。	On the way someone said: “You have a horse and don't ride it? How silly!” The father accepted this view and let his son ride.
+过了一会儿，又有人批评儿子不尊重父亲，儿子只好下来，让父亲骑。	After a while someone else scolded the son for not respecting his father, so the son had to get down and let his father ride.
+后来有人说父亲不关心孩子，于是两个人一起骑。	Later someone said the father didn't care about his child, so the two of them rode together.
+接着，又有人表示反对：“两个人骑，马太可怜了！”	Then someone else objected: “Two people riding? The poor horse!”
+父亲笑了：“不管我们怎么做，都有人反对。”	The father laughed: “Whatever we do, someone objects.”
+所以，可以听别人的建议，但是最后要自己判断。	So you can listen to other people's advice, but in the end you must judge for yourself.
+理想|lǐxiǎng	ideal, dream
+积极|jījí	active, positive
+继续|jìxù	to continue
+困难|kùnnan	difficulty; difficult
+勇敢|yǒnggǎn	brave
+敢|gǎn	to dare
+适应|shìyìng	to adapt to, to get used to
+适合|shìhé	to suit (takes an object)
+过程|guòchéng	process
+经历|jīnglì	experience (in life); to go through
+好处|hǎochu	benefit, advantage
+实在|shízài	really, honestly
+完全|wánquán	completely
+甚至|shènzhì	even
+排列|páiliè	to put in order, to line up
+交流|jiāoliú	to exchange (ideas), to communicate
+小伙子|xiǎohuǒzi	young man, lad
+够|gòu	enough
+感谢|gǎnxiè	to thank
+文章|wénzhāng	article, essay
+厉害|lìhai	amazing; severe
+节|jié	(measure word for lessons); festival
+行|xíng	OK, all right; capable
+无|wú	nothing, without (written)
+Mengejar cita-cita	Following your dream
+Bercerita tentang pengalaman dan kesulitan	Talk about experiences and difficulties
+Memberi semangat dan berterima kasih	Encourage and thank people
+Memakai 甚至, 够, 敢 dan membedakan 适合/合适	Use 甚至, 够, 敢 and tell 适合/合适 apart
+Bahkan: 甚至	Even: 甚至
+Menambahkan hal yang lebih jauh lagi. Sering bersama 都 atau 也.	Adds something that goes even further. Often with 都 or 也.
+Berani: 敢 vs 勇敢	Brave: 敢 vs 勇敢
+<b>敢</b> + kata kerja. <b>勇敢</b> adalah kata sifat.	<b>敢</b> + verb. <b>勇敢</b> is an adjective.
+Cocok: 适合 vs 合适; beradaptasi: 适应	Suitable: 适合 vs 合适; to adapt: 适应
+<b>适合</b> kata kerja, punya objek: 适合<b>你</b>. <b>合适</b> kata sifat, tanpa objek: 很合适. <b>适应</b> = menyesuaikan diri dengan lingkungan.	<b>适合</b> is a verb and takes an object: 适合<b>你</b>. <b>合适</b> is an adjective, with no object: 很合适. <b>适应</b> = to adjust to one's surroundings.
+Cukup: 够; boleh: 行; tanpa: 无	Enough: 够; all right: 行; without: 无
+<b>够</b> setelah kata kerja atau sebelum sifat: 吃够了, 够大了. <b>行</b> = oke, boleh; negatifnya 不行. <b>无</b> = 没有 dalam bahasa tulisan dan papan pengumuman.	<b>够</b> goes after a verb or before an adjective: 吃够了, 够大了. <b>行</b> = OK, all right; negative 不行. <b>无</b> = 没有 in written language and on signs.
+Bermanfaat; sungguh; sepenuhnya: 对…有好处, 实在, 完全	Good for; really; completely: 对…有好处, 实在, 完全
+<span class="pattern">A 对 B 有好处</span>. <b>实在</b> menekankan kesungguhan (实在对不起). <b>完全</b> = seratus persen.	<span class="pattern">A 对 B 有好处</span>. <b>实在</b> stresses sincerity (实在对不起). <b>完全</b> = one hundred per cent.
+Wawancara dengan pelajar asing	Interview with an international student
+Tulisan Andi	Andi's article
+<p><b>经历 vs 经验:</b> 经历 = kejadian yang pernah dialami; <b>经验</b> = keahlian yang didapat dari pengalaman (工作经验). <b>厉害</b> bisa berarti “hebat” (你真厉害) atau “parah” (他病得很厉害).</p>	<p><b>经历 vs 经验:</b> 经历 = something you have lived through; <b>经验</b> = know-how gained from experience (工作经验). <b>厉害</b> can mean “amazing” (你真厉害) or “severely” (他病得很厉害).</p>
+<p><b>节</b> dipakai untuk jam pelajaran (一节课) dan hari raya: 春节 (Imlek), 中秋节 (Festival Pertengahan Musim Gugur). <b>无</b> banyak muncul di papan: <b>无烟</b> (tanpa rokok), 无人 (tanpa penjaga).</p>	<p><b>节</b> is used for lessons (一节课) and festivals: 春节 (Chinese New Year), 中秋节 (Mid-Autumn Festival). <b>无</b> appears on many signs: <b>无烟</b> (no smoking), 无人 (unstaffed).</p>
+他忙得甚至没有时间吃饭。	He is so busy that he doesn't even have time to eat.
+这个字很难，甚至老师也会写错。	This character is hard; even teachers sometimes write it wrong.
+你敢一个人去吗？	Do you dare to go alone?
+我不敢在很多人前面说话。	I don't dare to speak in front of many people.
+她是一个勇敢的孩子。	She is a brave child.
+这份工作很适合你。	This job suits you well.
+这双鞋大小很合适。	These shoes are just the right size.
+他已经适应了这儿的气候。	He has already got used to the climate here.
+时间不够，我们明天继续吧。	There isn't enough time; let's continue tomorrow.
+你的房间已经够大了。	Your room is already big enough.
+行，没问题！	OK, no problem!
+这是无烟餐厅，不能抽烟。	This is a non-smoking restaurant; you can't smoke here.
+多交流对学习语言有好处。	Talking with people a lot is good for learning a language.
+实在对不起，我来晚了。	I'm really sorry I'm late.
+我完全同意你的看法。	I completely agree with you.
+请按照顺序排列这些句子。	Please put these sentences in order.
+小伙子，你的汉语真厉害！	Young man, your Chinese is amazing!
+谢谢，还不够好，我得继续努力。	Thank you, but it isn't good enough yet; I must keep working at it.
+刚来的时候，你适应这儿的生活吗？	When you first arrived, did you get used to life here?
+困难很多，我甚至不敢跟别人说话。	There were many difficulties; I didn't even dare to speak to people.
+后来呢？	And later?
+后来我积极地跟邻居交流，每天聊半个小时。	Later I made a point of talking to my neighbours, half an hour every day.
+这样的经历对你肯定很有好处。你的理想是什么？	An experience like that must have done you a lot of good. What's your dream?
+当汉语老师。我觉得这个职业很适合我。	To be a Chinese teacher. I think that job would suit me well.
+行，我要写一篇文章介绍你！	Great, I'm going to write an article about you!
+三年以前，安迪一个人来北京留学。	Three years ago Andi came to Beijing alone to study.
+第一节课，老师说的话他完全听不懂，心里实在难受。	In his first lesson he didn't understand a word the teacher said, and he felt really miserable.
+有一天他迷路了，一个小伙子带他走到了学校。	One day he got lost, and a young man walked him to the school.
+安迪想感谢他，却紧张得一句话也说不出来。	Andi wanted to thank him but was so nervous that he couldn't say a word.
+从那天开始，他每天去公园跟人聊天，遇到困难也不放弃。	From that day on he went to the park every day to chat with people, and he didn't give up when it was difficult.
+半年以后，他不仅适应了北京的生活，甚至敢在几百人前面讲笑话了。	Half a year later he had not only got used to life in Beijing, he even dared to tell jokes in front of several hundred people.
+他在文章里写：“学习的过程很长，但是每一步都有好处。”	In his article he wrote: “The process of learning is long, but every step does you good.”
+热闹|rènao	lively, bustling
+排队|pái duì	to queue
+理发|lǐ fà	to have a haircut
+打扮|dǎban	to dress up
+正式|zhèngshì	formal, official
+正常|zhèngcháng	normal
+麻烦|máfan	to trouble; troublesome
+打扰|dǎrǎo	to disturb
+放松|fàngsōng	to relax
+谈|tán	to talk about
+干|gàn	to do (spoken)
+交|jiāo	to hand in; to make (friends)
+留|liú	to leave (for someone); to stay
+省|shěng	to save; province
+缺少|quēshǎo	to lack
+空|kōng	empty
+假|jiǎ	fake, false
+破|pò	broken, torn
+丢|diū	to lose; to throw away
+盒子|hézi	box
+眼镜|yǎnjìng	glasses, spectacles
+Menyambut tahun baru	Welcoming the New Year
+Bicara tentang suasana hari raya	Talk about the festive atmosphere
+Meminta tolong dengan sopan: 麻烦您, 打扰一下	Ask for help politely: 麻烦您, 打扰一下
+Membedakan dua bacaan 干, 空 dan 假	Tell the two readings of 干, 空 and 假 apart
+Meminta dengan sopan: 麻烦您 … · 打扰一下	Asking politely: 麻烦您 … · 打扰一下
+<span class="pattern">麻烦您 + kata kerja</span> = tolong (maaf merepotkan). <b>打扰一下</b> dipakai sebelum bertanya kepada orang yang sedang sibuk.	<span class="pattern">麻烦您 + verb</span> = please … (sorry to trouble you). <b>打扰一下</b> is said before asking someone who is busy.
+Satu hanzi, dua bacaan: 干, 空, 假	One character, two readings: 干, 空, 假
+<b>干</b> gàn = mengerjakan; gān = kering. <b>空</b> kōng = kosong; kòng = waktu luang (有空). <b>假</b> jiǎ = palsu; jià = libur (寒假, 请假).	<b>干</b> gàn = to do; gān = dry. <b>空</b> kōng = empty; kòng = free time (有空). <b>假</b> jiǎ = fake; jià = holiday (寒假, 请假).
+Meninggalkan, menyerahkan, menghemat: 留, 交, 省	Leaving, handing over, saving: 留, 交, 省
+<b>留给</b> + orang = ditinggalkan untuk; <b>交给</b> + orang = diserahkan kepada. <b>省</b> + 钱/时间 = menghemat.	<b>留给</b> + person = to leave for; <b>交给</b> + person = to hand to. <b>省</b> + 钱/时间 = to save.
+Hilang dan rusak: 丢了, 破了	Lost and broken: 丢了, 破了
+Hal yang sudah terjadi memakai 了. <b>丢</b> = hilang karena kelalaian; <b>破</b> = robek, pecah, atau usang; <b>坏</b> = rusak, tidak berfungsi.	Things that have already happened take 了. <b>丢</b> = lost through carelessness; <b>破</b> = torn, cracked or worn out; <b>坏</b> = broken, not working.
+Wajar, resmi, kurang: 正常, 正式, 缺少	Normal, formal, lacking: 正常, 正式, 缺少
+<b>正常</b> = normal; <b>正式</b> = resmi. <b>缺少</b> + kata benda; biasanya untuk hal yang diperlukan.	<b>正常</b> = normal; <b>正式</b> = formal. <b>缺少</b> + noun; usually something that is needed.
+Menjelang Imlek	Before Chinese New Year
+Kotak milik nenek	Grandma's box
+<p><b>春节</b> (Imlek) adalah hari raya terbesar di Tiongkok. Ucapannya: <b>新年快乐！</b> dan <b>恭喜发财！</b> (Gōngxǐ fācái!, semoga makmur). Kebiasaan <b>正月不理发</b> (tidak potong rambut di bulan pertama kalender lunar) masih diikuti sebagian orang.</p>	<p><b>春节</b> (Chinese New Year) is the biggest festival in China. The greetings are <b>新年快乐！</b> and <b>恭喜发财！</b> (Gōngxǐ fācái!, wishing you prosperity). Some people still follow the custom <b>正月不理发</b> (no haircuts in the first lunar month).</p>
+<p><b>Selamat, Tahap 4 selesai!</b> Seluruh 600 kata HSK 4 sudah kamu pelajari, dan bersama Tahap 1–3 kosakatamu sekitar 1.200 kata. Coba <a href="#/ujian/hsk4">simulasi HSK 4</a>, ulangi kosakata dengan <a href="#/kartu">kartu hafalan</a>, lalu lanjut ke <a href="#/tahap/s5">Tahap 5 · HSK 5</a>.</p>	<p><b>Congratulations, you have finished Stage 4!</b> You have learned all 600 HSK 4 words, and together with Stages 1–3 you know about 1,200 words. Try the <a href="#/ujian/hsk4">HSK 4 mock test</a>, review the vocabulary with your <a href="#/kartu">flashcards</a>, then go on to <a href="#/tahap/s5">Stage 5 · HSK 5</a>.</p>
+麻烦您帮我拿一下眼镜。	Could you please pass me my glasses?
+打扰一下，请问在哪儿排队？	Excuse me, where do I queue?
+你在干什么呢？	What are you doing?
+盒子是空的，里面什么也没有。	The box is empty; there's nothing in it.
+这张一百块是假的。	This hundred-yuan note is fake.
+请留下您的电话号码。	Please leave your phone number.
+请把表格交给我。	Please hand the form to me.
+坐地铁能省很多时间。	Taking the metro saves a lot of time.
+我的眼镜丢了，看不清楚。	I've lost my glasses; I can't see clearly.
+袜子破了，买一双新的吧。	Your socks have holes in them; buy a new pair.
+第一天上班，紧张是很正常的。	It's perfectly normal to be nervous on your first day at work.
+参加正式的聚会，要打扮一下。	You should dress up for a formal party.
+生活里不能缺少朋友。	You can't do without friends in life.
+春节快到了，街上真热闹！你在干什么呢？	It's almost Chinese New Year; the streets are so lively! What are you doing?
+我在排队理发，前面还有十个人。	I'm queueing for a haircut; there are ten people ahead of me.
+为什么大家都现在理发？	Why is everyone having their hair cut now?
+按照老习惯，春节以后一个月内不理发。	By an old custom, people don't cut their hair for a month after New Year.
+原来是这样！晚上来我家吃饺子吧。	So that's why! Come to my place this evening to eat dumplings.
+会不会太麻烦你们？	Won't it be too much trouble for you?
+一点儿也不麻烦！大家放松一下，谈谈这一年的事。	No trouble at all! Let's all relax and talk about the past year.
+好，那我打扮一下，再带一盒巧克力。	Good, then I'll dress up a bit and bring a box of chocolates.
+奶奶有一个旧盒子，已经破了，可是她从来不让别人扔。	Grandma has an old box; it's already broken, but she never lets anyone throw it away.
+搬家的时候，我以为盒子是空的，就把它放在了垃圾桶旁边。	When we moved house, I thought the box was empty and put it next to the rubbish bin.
+奶奶找不到盒子，着急得哭了。我马上跑下楼，还好，盒子没丢。	Grandma couldn't find the box and cried with worry. I ran downstairs at once; luckily the box was still there.
+盒子里有爷爷的旧眼镜和一张照片。	In the box were grandpa's old glasses and a photo.
+奶奶说：“那时候我们很穷，什么都缺少。你爷爷省了三个月的钱，才照了这张照片。”	Grandma said: “We were very poor then and lacked everything. Your grandpa saved up for three months to have this photo taken.”
+我明白了：有的东西又旧又破，却比什么都重要。	I understood: some things are old and worn, and yet more important than anything.
+Teks: 每天早上都在公园里练习功夫. Tenis dan piano adalah keahlian nenek.	Text: 每天早上都在公园里练习功夫. Tennis and the piano are what Grandma is good at.

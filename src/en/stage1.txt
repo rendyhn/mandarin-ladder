@@ -1,0 +1,525 @@
+Pemula	Beginner
+YCT 1	YCT 1
+YCT 2	YCT 2
+HSK 1	HSK 1
+HSK 3.0 · 1 (bagian 1)	HSK 3.0 · 1 (part 1)
+Salam, nama, keluarga, makanan, waktu, belanja, tempat, sekolah dan cuaca. Kalimat pendek yang langsung bisa dipakai.	Greetings, names, family, food, time, shopping, places, school and weather. Short sentences you can use right away.
+你|nǐ	you
+好|hǎo	good, well
+我|wǒ	I, me
+他|tā	he, him
+她|tā	she, her
+是|shì	to be; yes
+不|bù	not, no
+吗|ma	(yes/no question particle)
+老师|lǎoshī	teacher
+学生|xuésheng	student, pupil
+谢谢|xièxie	thank you
+不客气|bú kèqi	you're welcome
+再见|zàijiàn	goodbye
+对不起|duìbuqǐ	sorry
+没关系|méi guānxi	it's all right, never mind
+请|qǐng	please; to invite; to treat
+Halo! Salam pertama	Hello! First greetings
+Menyapa, berterima kasih dan minta maaf	Greet people, say thank you and sorry
+Membuat kalimat “A adalah B” dengan 是	Make “A is B” sentences with 是
+Bertanya ya/tidak dengan 吗 dan menyangkal dengan 不	Ask yes/no questions with 吗 and say no with 不
+Kalimat “adalah”: A 是 B	“To be” sentences: A 是 B
+Pola <span class="pattern">A + 是 + B</span> menghubungkan dua kata benda: “A adalah B”. Kata kerja tidak berubah untuk “saya/kamu/dia”.	The pattern <span class="pattern">A + 是 + B</span> links two nouns: “A is B”. The verb never changes: I am, you are and he is are all <b>是</b>.
+Pertanyaan ya/tidak dengan 吗	Yes/no questions with 吗
+Tambahkan <b>吗</b> di akhir kalimat pernyataan, maka jadilah pertanyaan. Jawab dengan mengulang kata kerjanya: <b>是</b> (ya) / <b>不是</b> (bukan).	Add <b>吗</b> to the end of a statement and it becomes a question; the word order stays the same. Answer by repeating the verb: <b>是</b> (yes) / <b>不是</b> (no).
+Menyangkal dengan 不	Negation with 不
+<b>不</b> diletakkan <i>sebelum</i> kata kerja atau kata sifat. Ingat: 不 sebelum nada 4 diucapkan <b>bú</b> (不是 bú shì).	<b>不</b> goes <i>before</i> the verb or adjective. Remember: before a 4th tone, 不 is pronounced <b>bú</b> (不是 bú shì).
+Di kelas	In class
+Terima kasih dan maaf	Thank you and sorry
+<p><b>他 dan 她</b> sama-sama dibaca <i>tā</i>. Bedanya hanya tulisan: 他 untuk laki-laki (radikal 亻 orang), 她 untuk perempuan (radikal 女).</p>	<p><b>他 and 她</b> are both read <i>tā</i>. Only the writing differs: 他 for a man (radical 亻 person), 她 for a woman (radical 女).</p>
+<p><b>Menyapa guru:</b> murid di Tiongkok menyapa guru dengan <b>老师好！</b> (Lǎoshī hǎo!), bukan 你好. Nama guru diletakkan di depan: 王老师 = Guru Wang.</p>	<p><b>Greeting a teacher:</b> pupils in China greet their teacher with <b>老师好！</b> (Lǎoshī hǎo!) rather than 你好. The surname goes in front: 王老师 = Teacher Wang.</p>
+<p><b>你好吗？</b> memang benar secara tata bahasa, tetapi jarang dipakai sebagai salam sehari-hari. Cukup 你好！</p>	<p><b>你好吗？</b> is correct grammar, but it is rarely used as an everyday greeting. A simple 你好！ is enough.</p>
+我是学生。	I am a student.
+她是老师。	She is a teacher.
+他是我老师。	He is my teacher.
+你是学生吗？	Are you a student?
+是，我是学生。	Yes, I am a student.
+她是老师吗？	Is she a teacher?
+我不是老师。	I am not a teacher.
+他不是学生。	He is not a student.
+你好！	Hello!
+是，我是学生。你是老师吗？	Yes, I am a student. Are you a teacher?
+不是，我不是老师，我是学生。	No, I'm not a teacher, I'm a student.
+谢谢！	Thank you!
+不客气。	You're welcome.
+对不起！	Sorry!
+没关系。	It's all right.
+老师，再见！	Goodbye, teacher!
+再见！	Goodbye!
+叫|jiào	to be called; to call
+什么|shénme	what
+名字|míngzi	name
+人|rén	person, people
+中国|Zhōngguó	China
+印度尼西亚|Yìndùníxīyà	Indonesia
+哪|nǎ	which
+呢|ne	(particle: “what about …?”)
+认识|rènshi	to know (a person), to be acquainted with
+高兴|gāoxìng	happy, glad
+很|hěn	very
+也|yě	also, too
+我们|wǒmen	we, us
+同学|tóngxué	classmate
+朋友|péngyou	friend
+Nama dan asal negara	Names and countries
+Menanyakan dan menyebut nama	Ask for and give a name
+Menyebut asal negara	Say which country you come from
+Memakai 呢, 也 dan 很	Use 呢, 也 and 很
+Menyebut nama dengan 叫	Giving your name with 叫
+<span class="pattern">我叫 + nama</span> = Nama saya …. Untuk bertanya: <b>你叫什么名字？</b> Perhatikan: kata tanya 什么 berada di <i>posisi jawabannya</i>, tidak dipindah ke depan.	<span class="pattern">我叫 + name</span> = My name is …. To ask: <b>你叫什么名字？</b> Notice that the question word 什么 stays <i>where the answer will be</i>; it doesn't move to the front as in English.
+Orang mana? 哪国人	Which nationality? 哪国人
+Nama negara + <b>人</b> = orang negara itu. Pertanyaannya <b>你是哪国人？</b> (harfiah: kamu orang negara yang mana?).	Country + <b>人</b> = a person from that country. The question is <b>你是哪国人？</b> (literally: you are which-country person?).
+Bertanya balik dengan 呢	Asking back with 呢
+Setelah menjawab, tanyakan balik dengan <span class="pattern">kata ganti + 呢？</span> = “Kalau kamu?”	After answering, ask the same thing back with <span class="pattern">pronoun + 呢？</span> = “And you?”
+很 + kata sifat, dan 也 (juga)	很 + adjective, and 也 (also)
+Kata sifat bisa langsung menjadi predikat <b>tanpa 是</b>, biasanya diberi <b>很</b>: 我很高兴 (bukan 我是高兴). <b>也</b> selalu diletakkan <i>sebelum</i> kata kerja/kata sifat, tidak di akhir kalimat seperti “juga”.	An adjective can be the predicate by itself, <b>without 是</b>, and usually takes <b>很</b>: 我很高兴 (not 我是高兴). <b>也</b> always goes <i>before</i> the verb or adjective, never at the end like English “too”.
+Bentuk jamak dengan 们	Plurals with 们
+Tambahkan 们 (men, nada netral) pada kata ganti orang: 我们 (kami/kita), 你们 (kalian), 他们 (mereka), 她们 (mereka, semua perempuan).	Add 们 (men, neutral tone) to a personal pronoun: 我们 (we), 你们 (you, plural), 他们 (they), 她们 (they, all female).
+Berkenalan	Getting to know each other
+Teman sekelas	Classmates
+<p><b>Nama Tionghoa</b> ditulis marga dulu, baru nama: 李月 = marga 李 (Lǐ) + nama 月 (Yuè). Marga paling umum: 王 Wáng, 李 Lǐ, 张 Zhāng, 刘 Liú, 陈 Chén.</p>	<p><b>Chinese names</b> put the surname first, then the given name: 李月 = surname 李 (Lǐ) + given name 月 (Yuè). The most common surnames: 王 Wáng, 李 Lǐ, 张 Zhāng, 刘 Liú, 陈 Chén.</p>
+<p><b>Nama dan tempat Indonesia</b> biasanya ditulis dengan hanzi yang bunyinya mirip: Andi = 安迪 Āndí, Budi = 布迪 Bùdí, Jakarta = 雅加达 Yǎjiādá, Bali = 巴厘岛 Bālí Dǎo. Bentuk singkat Indonesia: <b>印尼</b> Yìnní.</p>	<p><b>Foreign names and places</b> are usually written with characters that sound similar: Andi = 安迪 Āndí, Budi = 布迪 Bùdí, Jakarta = 雅加达 Yǎjiādá, London = 伦敦 Lúndūn. Some countries: 美国 Měiguó (USA), 英国 Yīngguó (UK), 澳大利亚 Àodàlìyà (Australia). The short form for Indonesia is <b>印尼</b> Yìnní.</p>
+你叫什么名字？	What's your name?
+我叫安迪。	My name is Andi.
+他叫什么名字？	What's his name?
+你是哪国人？	What country are you from?
+我是印度尼西亚人。	I'm Indonesian.
+她是中国人。	She is Chinese.
+我是学生，你呢？	I'm a student, and you?
+我叫李月，你呢？	My name is Li Yue, and yours?
+我很高兴。	I'm happy.
+认识你很高兴。	Nice to meet you.
+我也是学生。	I'm a student too.
+我们是同学。	We are classmates.
+他们是我的朋友。	They are my friends.
+你好！我叫李月。你叫什么名字？	Hello! My name is Li Yue. What's your name?
+我是印度尼西亚人。你呢？	I'm Indonesian. And you?
+我是中国人。认识你很高兴！	I'm Chinese. Nice to meet you!
+认识你，我也很高兴！	Nice to meet you too!
+他是你的朋友吗？	Is he your friend?
+是，他是我的同学，也是我的朋友。	Yes, he is my classmate and also my friend.
+他是中国人吗？	Is he Chinese?
+不是，他也是印度尼西亚人。	No, he is Indonesian too.
+家|jiā	home; family
+有|yǒu	to have; there is/are
+没有|méiyǒu	not have; there isn't/aren't
+爸爸|bàba	dad, father
+妈妈|māma	mum, mother
+儿子|érzi	son
+女儿|nǚ'ér	daughter
+几|jǐ	how many (small number)
+岁|suì	years old
+多少|duōshao	how many, how much
+个|gè	(general measure word)
+口|kǒu	mouth; (measure word for family members)
+和|hé	and
+都|dōu	all, both
+Keluargaku	My family
+Menyebut anggota keluarga dan umur	Name family members and say how old they are
+Memakai 有/没有 dan kata satuan 个	Use 有/没有 and the measure word 个
+Membedakan 几 dan 多少	Tell 几 and 多少 apart
+有 dan 没有	有 and 没有
+<b>有</b> = punya/ada. Bentuk negatifnya selalu <b>没有</b>, <u>bukan</u> 不有.	<b>有</b> = to have / there is. The negative is always <b>没有</b>, <u>never</u> 不有.
+Kata satuan: angka + 个 + benda	Measure words: number + 个 + noun
+Dalam Mandarin, angka tidak boleh langsung di depan benda. Harus ada <b>kata satuan</b> (seperti “seekor”, “sebuah”). <b>个</b> adalah yang paling umum. Untuk anggota keluarga dipakai <b>口</b>.	In Chinese a number can't stand directly before a noun. There must be a <b>measure word</b> in between (a bit like “a <i>piece</i> of paper”). <b>个</b> is the most common one. For family members use <b>口</b>.
+几 atau 多少?	几 or 多少?
+<b>几</b> untuk jumlah kecil (biasanya di bawah 10) dan <i>harus</i> diikuti kata satuan. <b>多少</b> untuk jumlah berapa saja, kata satuan boleh dihilangkan.	<b>几</b> is for small numbers (usually under 10) and <i>must</i> be followed by a measure word. <b>多少</b> is for any number, and the measure word can be left out.
+Menyebut umur	Saying your age
+Umur langsung: <span class="pattern">我 + angka + 岁</span>, tanpa 是. Bertanya pada anak: <b>你几岁？</b> Pada orang dewasa: <b>你多大？</b>	Just say <span class="pattern">我 + number + 岁</span>, without 是. To ask a child: <b>你几岁？</b> To ask an adult: <b>你多大？</b>
+和 dan 都	和 and 都
+<b>和</b> hanya menghubungkan kata benda (A 和 B), tidak menghubungkan dua kalimat. <b>都</b> (semua) diletakkan sebelum kata kerja, setelah semua subjeknya disebut.	<b>和</b> only links nouns (A 和 B), not two clauses. <b>都</b> (all, both) goes before the verb, after everyone it refers to has been mentioned.
+Berapa orang di keluargamu?	How many people are in your family?
+Anak-anak	Children
+<p>Kata <b>弟弟</b> (dìdi, adik laki-laki) di dialog akan dipelajari lengkap di Tahap 2 bersama 哥哥 (kakak laki-laki), 姐姐 (kakak perempuan) dan 妹妹 (adik perempuan). Bahasa Mandarin membedakan kakak/adik dan laki-laki/perempuan.</p>	<p>The word <b>弟弟</b> (dìdi, younger brother) in the dialogue is taught in Stage 2 together with 哥哥 (older brother), 姐姐 (older sister) and 妹妹 (younger sister). Chinese has separate words for older and younger brothers and sisters.</p>
+<p>Saat menyebut keluarga sendiri, 的 biasanya dihilangkan: <b>我妈妈</b> (ibu saya), bukan 我的妈妈. Keduanya benar, tetapi yang pertama lebih alami.</p>	<p>When you talk about your own family, 的 is usually dropped: <b>我妈妈</b> (my mum), not 我的妈妈. Both are correct, but the first is more natural.</p>
+我有一个儿子。	I have one son.
+我没有女儿。	I don't have a daughter.
+你有中国朋友吗？	Do you have any Chinese friends?
+一个人	one person
+两个朋友	two friends
+我家有三口人。	There are three people in my family.
+你有几个儿子？	How many sons do you have?
+你们学校有多少学生？	How many students does your school have?
+你几岁？	How old are you? (to a child)
+我八岁。	I'm eight years old.
+我妈妈四十岁。	My mum is forty years old.
+爸爸和妈妈都是老师。	Dad and mum are both teachers.
+我们都是学生。	We are all students.
+你家有几口人？	How many people are there in your family?
+我家有四口人：爸爸、妈妈、我和一个弟弟。	Four: my dad, my mum, me and a younger brother.
+你爸爸妈妈都是老师吗？	Are your dad and mum both teachers?
+不是。我爸爸是老师，我妈妈不是。	No. My dad is a teacher; my mum isn't.
+你有儿子吗？	Do you have a son?
+有，我有两个儿子。	Yes, I have two sons.
+他们几岁？	How old are they?
+一个八岁，一个五岁。	One is eight, the other is five.
+你有女儿吗？	Do you have a daughter?
+没有。	No, I don't.
+吃|chī	to eat
+喝|hē	to drink
+茶|chá	tea
+水|shuǐ	water
+米饭|mǐfàn	cooked rice
+菜|cài	vegetable; dish
+苹果|píngguǒ	apple
+水果|shuǐguǒ	fruit
+杯子|bēizi	cup, glass
+想|xiǎng	to want; to think; to miss
+一点儿|yìdiǎnr	a little
+些|xiē	some
+饭店|fàndiàn	restaurant; hotel
+好吃|hǎochī	tasty, delicious
+Makan dan minum	Eating and drinking
+Mengatakan apa yang ingin dimakan/diminum	Say what you want to eat or drink
+Memesan dengan sopan	Order politely
+Memakai 想, 一点儿 dan 些	Use 想, 一点儿 and 些
+想 + kata kerja: ingin	想 + verb: to want to
+<span class="pattern">想 + kata kerja</span> = ingin melakukan sesuatu. Negatifnya <b>不想</b>.	<span class="pattern">想 + verb</span> = to want to do something. The negative is <b>不想</b>.
+Satuan untuk minuman: 杯	Measure word for drinks: 杯
+Minuman dihitung dengan <b>杯</b> (gelas/cangkir): <span class="pattern">angka + 杯 + minuman</span>.	Drinks are counted with <b>杯</b> (cup/glass): <span class="pattern">number + 杯 + drink</span>.
+一点儿 (sedikit) dan 些 (beberapa)	一点儿 (a little) and 些 (some)
+<b>一点儿</b> diletakkan setelah kata kerja: 吃一点儿. <b>这些/那些</b> = ini-ini/itu-itu (jamak).	<b>一点儿</b> goes after the verb: 吃一点儿. <b>这些/那些</b> = these/those.
+Di restoran	At the restaurant
+<p><b>吃饭</b> harfiahnya “makan nasi”, tetapi artinya “makan” secara umum, seperti “makan” dalam bahasa Indonesia. Orang Tiongkok sering menyapa dengan <b>你吃饭了吗？</b> (“Sudah makan?”) seperti kita bertanya “Sudah makan?”.</p>	<p><b>吃饭</b> literally means “eat rice”, but it is used for having a meal in general. Chinese people often greet each other with <b>你吃饭了吗？</b> (“Have you eaten?”), a friendly hello rather than an invitation.</p>
+<p><b>饭店</b> bisa berarti restoran atau hotel besar. Restoran kecil sering disebut 饭馆 (fànguǎn).</p>	<p><b>饭店</b> can mean a restaurant or a large hotel. A small restaurant is often called 饭馆 (fànguǎn).</p>
+我想喝水。	I want to drink water.
+你想吃什么？	What do you want to eat?
+我不想吃米饭。	I don't want to eat rice.
+一杯茶	a cup of tea
+两杯水	two glasses of water
+我想喝一杯茶。	I want to drink a cup of tea.
+你喝一点儿水吧。	Have a little water.
+这些苹果很好吃。	These apples are delicious.
+我想吃米饭和菜。你呢？	I want to eat rice and some dishes. And you?
+我不想吃米饭，我想吃一点儿水果。	I don't want rice; I want to eat a little fruit.
+你想喝什么？喝茶吗？	What do you want to drink? Tea?
+我想喝一杯水。	I want a glass of water.
+这个饭店的菜很好吃！	The food at this restaurant is delicious!
+今天|jīntiān	today
+明天|míngtiān	tomorrow
+昨天|zuótiān	yesterday
+年|nián	year
+月|yuè	month
+号|hào	date; number
+星期|xīngqī	week; day of the week
+现在|xiànzài	now
+点|diǎn	o'clock; point
+分钟|fēnzhōng	minute
+上午|shàngwǔ	morning (before noon)
+中午|zhōngwǔ	noon
+下午|xiàwǔ	afternoon
+时候|shíhou	time, moment
+Hari, tanggal dan jam	Days, dates and time
+Menyebut hari, tanggal dan tahun	Say the day, date and year
+Menanyakan dan menyebut jam	Ask and tell the time
+Meletakkan keterangan waktu di posisi yang benar	Put time words in the right place
+Tanggal: dari besar ke kecil	Dates: from big to small
+Urutan tanggal kebalikan bahasa Indonesia: <span class="pattern">tahun + bulan + tanggal + hari</span>. Bulan cukup angka + 月: 一月 (Januari) … 十二月 (Desember).	Dates run from the largest unit to the smallest: <span class="pattern">year + month + date + weekday</span>. Months are simply number + 月: 一月 (January) … 十二月 (December).
+Nama hari: 星期 + angka	Weekdays: 星期 + number
+Senin = 星期一, Selasa = 星期二, … Sabtu = 星期六, Minggu = <b>星期天</b> atau 星期日. Pertanyaannya: <b>今天星期几？</b>	Monday = 星期一, Tuesday = 星期二, … Saturday = 星期六, Sunday = <b>星期天</b> or 星期日. The question is <b>今天星期几？</b>
+Jam: 点 dan 分	Clock time: 点 and 分
+<b>点</b> = jam, <b>分</b> = menit. Jam 2 memakai 两: 两点. Pagi/sore diletakkan di depan: 下午三点.	<b>点</b> = o'clock, <b>分</b> = minutes. Two o'clock uses 两: 两点. Morning or afternoon comes first: 下午三点.
+Posisi keterangan waktu	Where time words go
+Keterangan waktu diletakkan <b>sebelum kata kerja</b>, boleh di awal kalimat atau setelah subjek, tetapi <u>tidak</u> di akhir kalimat seperti bahasa Indonesia.	Time words go <b>before the verb</b>, either at the start of the sentence or right after the subject, but <u>not</u> at the end as they often do in English.
+Hari apa sekarang?	What day is it today?
+<p><b>Ulang tahun dan tanggal penting:</b> 17 Agustus = 八月十七号. Tahun dibaca angka per angka: 1945年 = yī jiǔ sì wǔ nián.</p>	<p><b>Birthdays and special dates:</b> 1 October (China's National Day) = 十月一号. Years are read digit by digit: 1949年 = yī jiǔ sì jiǔ nián.</p>
+<p>Di tulisan resmi, tanggal memakai 日 (rì) sebagai ganti 号: 12月15日.</p>	<p>In formal writing dates use 日 (rì) instead of 号: 12月15日.</p>
+二〇二六年十二月十五号	15 December 2026
+今天几号？	What's the date today?
+今天十二月十五号，星期二。	Today is Tuesday, 15 December.
+今天星期几？	What day is it today?
+明天星期六。	Tomorrow is Saturday.
+昨天是星期天。	Yesterday was Sunday.
+现在几点？	What time is it now?
+现在八点十分。	It's ten past eight.
+下午两点	two o'clock in the afternoon
+我明天吃中国菜。	I'm having Chinese food tomorrow.
+中午十二点我们吃饭。	We eat at twelve noon.
+你什么时候吃饭？	When do you eat?
+今天十二月十五号。	Today is 15 December.
+星期二。	Tuesday.
+现在上午十点二十分。	It's 10:20 in the morning.
+我中午十二点吃饭。	I eat at twelve noon.
+买|mǎi	to buy
+东西|dōngxi	thing, stuff
+钱|qián	money
+块|kuài	(currency unit: yuan, spoken); piece
+商店|shāngdiàn	shop
+本|běn	(measure word for books)
+书|shū	book
+衣服|yīfu	clothes
+漂亮|piàoliang	pretty, beautiful
+太|tài	too, excessively
+多|duō	many, much
+少|shǎo	few, little
+大|dà	big
+小|xiǎo	small
+Belanja	Shopping
+Menanyakan harga	Ask how much things cost
+Memakai 太…了 dan kata sifat sebagai predikat	Use 太…了 and adjectives as predicates
+Memakai kata satuan 本 dan 块	Use the measure words 本 and 块
+Menanyakan harga: 多少钱？	Asking the price: 多少钱？
+<span class="pattern">(benda) + 多少钱？</span> Jawaban: angka + <b>块</b> (yuan). Dalam tulisan, yuan ditulis 元.	<span class="pattern">(thing) + 多少钱？</span> Answer: number + <b>块</b> (yuan). In writing, yuan is 元.
+Ini dan itu: 这/那 + kata satuan	This and that: 这/那 + measure word
+Sebelum benda, 这/那 biasanya memerlukan kata satuan: <b>这本书</b> (buku ini), <b>那个商店</b> (toko itu).	Before a noun, 这/那 usually need a measure word: <b>这本书</b> (this book), <b>那个商店</b> (that shop).
+Terlalu …: 太 + kata sifat + 了	Too …: 太 + adjective + 了
+<span class="pattern">太 + kata sifat + 了</span> = terlalu …, atau “… sekali!” saat memuji.	<span class="pattern">太 + adjective + 了</span> = too …, or “so …!” when you are praising something.
+Kata sifat tanpa 是	Adjectives without 是
+很 + adj	很 + adj
+Ingat: <b>衣服很漂亮</b>, bukan 衣服是漂亮. Jika tanpa 很, kalimatnya terdengar seperti membandingkan: 这个大，那个小 (yang ini besar, yang itu kecil).	Remember: <b>衣服很漂亮</b>, not 衣服是漂亮. Without 很 the sentence sounds like a comparison: 这个大，那个小 (this one is big, that one is small).
+Di toko buku	At the bookshop
+Membeli baju	Buying clothes
+<p><b>Uang Tiongkok</b> bernama 人民币 (rénmínbì). Satuannya: 元/块 (yuan), 角/毛 (1/10 yuan). Dalam percakapan orang berkata 块 dan 毛; dalam tulisan 元 dan 角.</p>	<p><b>Chinese money</b> is called 人民币 (rénmínbì). The units are 元/块 (yuan) and 角/毛 (1/10 yuan). In conversation people say 块 and 毛; in writing 元 and 角.</p>
+<p>Di dialog ada 可是 (kěshì, tetapi) dan 贵 (guì, mahal). 贵 dipelajari di Tahap 2.</p>	<p>The dialogue uses 可是 (kěshì, but) and 贵 (guì, expensive). 贵 is taught in Stage 2.</p>
+这本书多少钱？	How much is this book?
+三十块。	Thirty yuan.
+苹果多少钱？	How much are the apples?
+这本书很好。	This book is good.
+那个商店很大。	That shop is big.
+太贵了！	Too expensive!
+太漂亮了！	So beautiful!
+这个太小了。	This one is too small.
+你的衣服很漂亮。	Your clothes are pretty.
+这个商店的东西很多。	This shop has a lot of things.
+你好！这本书多少钱？	Hello! How much is this book?
+五十块。	Fifty yuan.
+太多了！那本呢？	That's too much! What about that one?
+那本二十块。	That one is twenty yuan.
+好，我买那本。	OK, I'll buy that one.
+你想买什么东西？	What would you like to buy?
+我想买衣服。	I want to buy clothes.
+这个商店的衣服很漂亮。	The clothes in this shop are pretty.
+可是太大了！	But they're too big!
+在|zài	to be at, in, on
+这|zhè	this
+那|nà	that
+这儿|zhèr	here
+那儿|nàr	there
+哪儿|nǎr	where
+里|lǐ	inside
+上|shàng	on, above; to go up, to get on
+下|xià	under, below; to go down, to get off
+前面|qiánmiàn	in front
+后面|hòumiàn	behind
+桌子|zhuōzi	table, desk
+椅子|yǐzi	chair
+猫|māo	cat
+狗|gǒu	dog
+鱼|yú	fish
+Di mana?	Where is it?
+Menyebut letak benda dan orang	Say where things and people are
+Memakai kata posisi 上/下/里/前面/后面	Use the position words 上/下/里/前面/后面
+Membedakan 在 dan 有	Tell 在 and 有 apart
+Letak: A 在 + tempat	Location: A 在 + place
+<span class="pattern">orang/benda + 在 + tempat</span>. Pertanyaannya: <b>… 在哪儿？</b>	<span class="pattern">person/thing + 在 + place</span>. The question is <b>… 在哪儿？</b>
+Kata posisi setelah benda	Position words follow the noun
+Kata posisi diletakkan <b>setelah</b> kata benda (kebalikan bahasa Indonesia): <b>桌子上</b> = di atas meja (harfiah: meja-atas). Bentuk panjangnya: 上面, 下面, 里面.	Position words go <b>after</b> the noun, the opposite of English: <b>桌子上</b> = on the table (literally: table-on). The longer forms are 上面, 下面, 里面.
+在 atau 有?	在 or 有?
+<b>在</b>: benda tertentu berada di tempat (猫在家里). <b>有</b>: di suatu tempat ada sesuatu, <span class="pattern">tempat + 有 + benda</span>.	<b>在</b>: a specific thing is at a place (猫在家里). <b>有</b>: at a place there is something, <span class="pattern">place + 有 + thing</span>.
+Mencari kucing	Looking for the cat
+<p>Hewan dihitung dengan kata satuan <b>只</b> (zhī): 一只猫, 两只狗. Ikan memakai <b>条</b> (tiáo): 一条鱼.</p>	<p>Animals are counted with the measure word <b>只</b> (zhī): 一只猫, 两只狗. Fish use <b>条</b> (tiáo): 一条鱼.</p>
+<p><b>这儿/那儿/哪儿</b> = gaya utara. Bentuk 这里/那里/哪里 lebih umum di selatan, Taiwan dan Asia Tenggara. Artinya sama.</p>	<p><b>这儿/那儿/哪儿</b> is the northern style. The forms 这里/那里/哪里 are more common in the south, in Taiwan and in Southeast Asia. The meaning is the same.</p>
+猫在哪儿？	Where is the cat?
+猫在椅子下。	The cat is under the chair.
+老师在学校。	The teacher is at school.
+书在桌子上。	The book is on the table.
+鱼在水里。	The fish is in the water.
+商店在学校前面。	The shop is in front of the school.
+桌子上有一本书。	There is a book on the table.
+家里有一只猫。	There is a cat in the house.
+我的书在桌子上。	My book is on the table.
+妈妈，我的猫在哪儿？	Mum, where is my cat?
+在桌子下。	Under the table.
+桌子下没有猫。	There is no cat under the table.
+那，在椅子上吗？	Then is it on the chair?
+啊，在那儿！它在椅子上睡觉。	Ah, over there! It's sleeping on the chair.
+学校|xuéxiào	school
+学习|xuéxí	to study, to learn
+汉语|Hànyǔ	Chinese (language)
+字|zì	character, word
+读|dú	to read (aloud)
+写|xiě	to write
+听|tīng	to listen, to hear
+说|shuō	to speak, to say
+看|kàn	to look; to read; to watch
+会|huì	can (a learned skill); will
+能|néng	can, to be able to; may
+的|de	(particle for possession: 's)
+Sekolah dan bahasa	School and languages
+Bicara tentang kemampuan bahasa	Talk about your language skills
+Memakai 会 dan 能	Use 会 and 能
+Memakai 的 untuk kepemilikan	Use 的 for possession
+Kepemilikan dengan 的	Possession with 的
+<span class="pattern">pemilik + 的 + benda</span>: 我的书 = buku saya. Urutannya kebalikan bahasa Indonesia. 的 juga menghubungkan sifat dengan benda: 漂亮的衣服 = baju yang cantik.	<span class="pattern">owner + 的 + thing</span>: 我的书 = my book. It works like 's in English: 老师的书 = the teacher's book. 的 also links a description to a noun: 漂亮的衣服 = pretty clothes.
+会: bisa karena belajar	会: can, because you have learned it
+<span class="pattern">会 + kata kerja</span> untuk kemampuan yang dipelajari: bahasa, berenang, menyetir.	<span class="pattern">会 + verb</span> is for skills you have learned: languages, swimming, driving.
+能: bisa karena kondisi/izin	能: can, because the situation allows it
+<b>能</b> = mampu atau diizinkan karena keadaan: waktu, kesehatan, aturan.	<b>能</b> = to be able or allowed to because of circumstances: time, health, rules.
+Mengulang kata kerja: 看看, 听听	Repeating the verb: 看看, 听听
+V+V	V+V
+Kata kerja yang diulang membuatnya lebih santai: “coba lihat”, “sebentar”.	Repeating a verb makes it sound more casual: “have a look”, “for a moment”.
+Bisa bahasa Mandarin?	Do you speak Chinese?
+<p><b>汉语, 中文, 普通话</b>: ketiganya sering berarti “bahasa Mandarin”. 汉语 (bahasa orang Han) dipakai di buku pelajaran dan ujian; 中文 (bahasa Tionghoa) sering dipakai untuk bahasa tertulis; 普通话 (bahasa umum) menekankan pengucapan standar.</p>	<p><b>汉语, 中文, 普通话</b>: all three often mean “Chinese”. 汉语 (the language of the Han) is used in textbooks and exams; 中文 often refers to the written language; 普通话 (common speech) stresses the standard pronunciation.</p>
+<p><b>汉字</b> (Hànzì) = hanzi, huruf Tionghoa.</p>	<p><b>汉字</b> (Hànzì) = Chinese characters.</p>
+这是我的书。	This is my book.
+老师的名字	the teacher's name
+她是我们学校的老师。	She is a teacher at our school.
+你会说汉语吗？	Can you speak Chinese?
+我会说一点儿。	I can speak a little.
+我不会写这个字。	I can't write this character.
+你能看见吗？	Can you see it?
+我能看看吗？	May I have a look?
+今天我不能去学校。	I can't go to school today.
+你看看这本书。	Have a look at this book.
+我们听听。	Let's have a listen.
+我会说一点儿。我在学校学习汉语。	A little. I study Chinese at school.
+你会写汉字吗？	Can you write Chinese characters?
+会写一些。你看，这是我的名字。	Some of them. Look, this is my name.
+太漂亮了！我能读吗？	Beautiful! May I read it?
+工作|gōngzuò	to work; job, work
+医生|yīshēng	doctor
+医院|yīyuàn	hospital
+住|zhù	to live, to stay
+做|zuò	to do; to make
+去|qù	to go
+来|lái	to come
+回|huí	to return, to go back
+北京|Běijīng	Beijing
+先生|xiānsheng	Mr; gentleman; husband
+小姐|xiǎojiě	Miss
+谁|shéi	who
+Pekerjaan dan tempat tinggal	Jobs and homes
+Bertanya pekerjaan dan tempat tinggal	Ask about jobs and where people live
+Memakai 在 + tempat + kata kerja	Use 在 + place + verb
+Memakai 去/来/回 dan 谁	Use 去/来/回 and 谁
+Melakukan sesuatu di suatu tempat	Doing something somewhere
+在 + tempat + V	在 + place + V
+<span class="pattern">subjek + 在 + tempat + kata kerja</span>. Tempat diletakkan <b>sebelum</b> kata kerja: 我在医院工作 (bukan 我工作在医院).	<span class="pattern">subject + 在 + place + verb</span>. The place goes <b>before</b> the verb: 我在医院工作 (not 我工作在医院).
+Pergi, datang, pulang: 去/来/回 + tempat	Go, come, return: 去/来/回 + place
+Tempat tujuan langsung setelah kata kerja, tanpa kata “ke”: <b>去学校</b> = pergi ke sekolah. 住 bisa dua cara: 住在北京 / 在北京住.	The destination follows the verb directly, with no word for “to”: <b>去学校</b> = go to school. 住 works both ways: 住在北京 / 在北京住.
+Siapa: 谁	Who: 谁
+<b>谁</b> (shéi, juga dibaca shuí) diletakkan di posisi jawabannya.	<b>谁</b> (shéi, also read shuí) stays where the answer will be.
+Menanyakan pekerjaan	Asking about jobs
+<b>你做什么工作？</b> = Apa pekerjaanmu? Jawab dengan 是 + profesi.	<b>你做什么工作？</b> = What do you do? Answer with 是 + your job.
+Kerja di mana?	Where do you work?
+<p><b>先生</b> dipakai seperti “Bapak/Tuan” setelah marga: 王先生. <b>小姐</b> = “Nona”, tetapi di beberapa tempat terdengar kurang sopan untuk pelayan; lebih aman memanggil pelayan dengan 服务员 (Tahap 2). Untuk perempuan dewasa yang sudah menikah dipakai 女士 (nǚshì).</p>	<p><b>先生</b> is used like “Mr” after the surname: 王先生. <b>小姐</b> = “Miss”, but in some places it sounds impolite when used for a waitress; it is safer to call staff 服务员 (Stage 2). For a grown woman use 女士 (nǚshì).</p>
+我在医院工作。	I work in a hospital.
+你在哪儿工作？	Where do you work?
+他在家看书。	He is reading at home.
+我明天去北京。	I'm going to Beijing tomorrow.
+你什么时候回家？	When are you going home?
+你来我家吃饭吧。	Come and eat at my place.
+她住在北京。	She lives in Beijing.
+他是谁？	Who is he?
+谁是你的老师？	Who is your teacher?
+这是谁的书？	Whose book is this?
+你做什么工作？	What do you do?
+我是医生。	I'm a doctor.
+王先生，你做什么工作？	Mr Wang, what do you do?
+我在北京的一个医院工作。你呢？	I work at a hospital in Beijing. And you?
+我是老师。我住在雅加达。	I'm a teacher. I live in Jakarta.
+你什么时候回雅加达？	When are you going back to Jakarta?
+星期五。	On Friday.
+坐|zuò	to sit; to take (a vehicle)
+出租车|chūzūchē	taxi
+飞机|fēijī	aeroplane
+打电话|dǎ diànhuà	to make a phone call
+喂|wéi	hello (on the phone)
+怎么|zěnme	how (in what way)
+开|kāi	to open; to drive; to switch on
+电脑|diànnǎo	computer
+Kendaraan dan telepon	Transport and phone calls
+Menyebut cara pergi ke suatu tempat	Say how you get somewhere
+Bertanya “bagaimana caranya” dengan 怎么	Ask “how” with 怎么
+Bertelepon dengan 喂	Make a phone call with 喂
+Naik kendaraan: 坐 + kendaraan + 去 + tempat	Taking transport: 坐 + vehicle + 去 + place
+Urutannya: cara dulu, baru tujuan. <span class="pattern">坐 + kendaraan + 去 + tempat</span>.	The order is: the way first, then the destination. <span class="pattern">坐 + vehicle + 去 + place</span>.
+Bagaimana caranya: 怎么 + kata kerja	How: 怎么 + verb
+<b>怎么</b> sebelum kata kerja menanyakan caranya.	<b>怎么</b> before a verb asks how something is done.
+Bertelepon	On the phone
+Mengangkat telepon: <b>喂？</b> (biasa diucapkan wéi). Menanyakan siapa: <b>你是谁？</b> atau sopan: <b>请问，您是哪位？</b>	Answering the phone: <b>喂？</b> (usually pronounced wéi). To ask who it is: <b>你是谁？</b> or, politely: <b>请问，您是哪位？</b>
+Telepon dari teman	A call from a friend
+<p><b>给 … 打电话</b> = menelepon seseorang. 给 (gěi) dipelajari di Tahap 2, tetapi pola ini sangat sering dipakai.</p>	<p><b>给 … 打电话</b> = to phone someone. 给 (gěi) is taught in Stage 2, but this pattern is used all the time.</p>
+<p>Naik sepeda/motor memakai 骑 (qí): 骑自行车. Menyetir mobil: 开车 (kāi chē).</p>	<p>For riding a bicycle or motorbike use 骑 (qí): 骑自行车. To drive a car: 开车 (kāi chē).</p>
+我坐飞机去北京。	I'm going to Beijing by plane.
+我们坐出租车去医院吧。	Let's take a taxi to the hospital.
+你怎么去学校？	How do you get to school?
+这个字怎么读？	How do you read this character?
+这个电脑怎么开？	How do you switch on this computer?
+喂，你好！	Hello!
+我给妈妈打电话。	I'm phoning my mum.
+喂，你好！我是李月。	Hello! This is Li Yue.
+李月，你好！你在哪儿？	Hello, Li Yue! Where are you?
+我在北京。我明天回家。	I'm in Beijing. I'm going home tomorrow.
+你怎么回来？坐飞机吗？	How are you getting back? By plane?
+是。下午三点我坐出租车去机场。	Yes. At three in the afternoon I'll take a taxi to the airport.
+喜欢|xǐhuan	to like
+爱|ài	to love
+看见|kànjiàn	to see
+电影|diànyǐng	film, movie
+电视|diànshì	television
+睡觉|shuìjiào	to sleep
+Hobi dan waktu luang	Hobbies and free time
+Menyebut hal yang disukai	Say what you like
+Membedakan 看 dan 看见	Tell 看 and 看见 apart
+Memakai … 的时候 (ketika …)	Use … 的时候 (when …)
+喜欢 + benda / kata kerja	喜欢 + noun / verb
+<b>喜欢</b> bisa diikuti kata benda atau kegiatan. <b>爱</b> lebih kuat (cinta, sangat suka).	<b>喜欢</b> can be followed by a noun or an activity. <b>爱</b> is stronger (to love).
+看 atau 看见?	看 or 看见?
+<b>看</b> = melihat/menonton (kegiatan). <b>看见</b> = berhasil melihat, tampak oleh mata (hasil). Begitu juga 听 (mendengarkan) dan 听见 (terdengar).	<b>看</b> = to look, to watch (the activity). <b>看见</b> = to see (the result). In the same way 听 is to listen and 听见 is to hear.
+Ketika …: … 的时候	When …: … 的时候
+<span class="pattern">kegiatan + 的时候</span> = ketika/saat melakukan kegiatan itu. Diletakkan di depan.	<span class="pattern">activity + 的时候</span> = when/while doing that activity. It goes at the front, before the main clause.
+Akhir pekan	The weekend
+<p>Tips belajar: tonton film atau video pendek berbahasa Mandarin dengan subtitel Mandarin (bukan Indonesia). Mulai dari film anak atau kartun karena bahasanya sederhana.</p>	<p>Study tip: watch films or short videos in Chinese with Chinese subtitles (not English ones). Start with children's films or cartoons, because the language is simple.</p>
+我喜欢猫。	I like cats.
+你喜欢做什么？	What do you like doing?
+我喜欢看电影。	I like watching films.
+我爱我的家。	I love my family.
+你看见我的猫了吗？	Have you seen my cat?
+我没看见。	I haven't seen it.
+看电视的时候，我喜欢吃水果。	When I watch TV, I like to eat fruit.
+睡觉的时候，不要看手机。	Don't look at your phone when it's time to sleep.
+星期六你喜欢做什么？	What do you like to do on Saturdays?
+我喜欢在家看电影。你呢？	I like watching films at home. And you?
+我喜欢睡觉！	I like sleeping!
+哈哈。你喜欢看中国电影吗？	Haha. Do you like watching Chinese films?
+很喜欢！看电影的时候，我能学习汉语。	Very much! When I watch films, I can learn Chinese.
+天气|tiānqì	weather
+冷|lěng	cold
+热|rè	hot
+下雨|xià yǔ	to rain
+怎么样|zěnmeyàng	how is it, how about
+了|le	(particle: completed action; change of state)
+Cuaca dan perubahan	Weather and change
+Bicara tentang cuaca	Talk about the weather
+Bertanya keadaan dengan 怎么样	Ask what something is like with 怎么样
+Memakai 了 untuk perubahan dan hal yang sudah terjadi	Use 了 for changes and for things that have happened
+Bagaimana? 怎么样	How is it? 怎么样
+<b>怎么样</b> di akhir kalimat menanyakan keadaan atau pendapat. Juga dipakai untuk mengajak: “… bagaimana?”	<b>怎么样</b> at the end of a sentence asks about a state or an opinion. It is also used for suggestions: “…, how about it?”
+了 di akhir kalimat: keadaan berubah	了 at the end of a sentence: a change
+<b>了</b> di akhir kalimat menunjukkan <i>situasi baru</i>: sebelumnya tidak, sekarang ya.	<b>了</b> at the end of a sentence shows a <i>new situation</i>: it wasn't so before, now it is.
+了 setelah kata kerja: sudah terjadi	了 after a verb: completed
+<span class="pattern">kata kerja + 了</span> = tindakan sudah selesai. Negatifnya <b>没 + kata kerja</b>, <u>tanpa</u> 了.	<span class="pattern">verb + 了</span> = the action is completed. The negative is <b>没 + verb</b>, <u>without</u> 了.
+Hujan!	It's raining!
+<p><b>不太 + kata sifat</b> = kurang …, tidak terlalu …: 不太好 (kurang bagus), 不太冷 (tidak terlalu dingin).</p>	<p><b>不太 + adjective</b> = not very …: 不太好 (not very good), 不太冷 (not too cold).</p>
+<p><b>Selamat, Tahap 1 selesai!</b> Kamu sudah mengenal sekitar 150 kata, setara HSK 1 dan YCT 2. Coba simulasi ujian <a href="#/ujian/hsk1">HSK 1</a> atau <a href="#/ujian/yct2">YCT 2</a> untuk mengecek kemampuanmu.</p>	<p><b>Congratulations, you have finished Stage 1!</b> You now know about 150 words, equal to HSK 1 and YCT 2. Try the <a href="#/ujian/hsk1">HSK 1</a> or <a href="#/ujian/yct2">YCT 2</a> mock test to check your level.</p>
+今天天气怎么样？	What's the weather like today?
+这个电影怎么样？	How is this film?
+我们明天去，怎么样？	Shall we go tomorrow?
+下雨了！	It's raining! (it wasn't before)
+天气冷了。	The weather has turned cold.
+我二十岁了。	I'm twenty now.
+我买了一本书。	I bought a book.
+你吃饭了吗？	Have you eaten?
+我没吃。	I haven't eaten.
+不太好。下雨了！	Not very good. It's raining!
+冷吗？	Is it cold?
+有一点儿冷。北京十二月很冷。	A little. Beijing is very cold in December.
+雅加达不冷，很热！	Jakarta isn't cold, it's hot!
+我想去雅加达了！	Now I want to go to Jakarta!

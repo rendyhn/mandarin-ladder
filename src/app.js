@@ -74,6 +74,11 @@ $('#set-menu').addEventListener('input', e => {
   if (e.target.matches('[data-voice]')) { store.set('voice', e.target.value); Speech.voice = Speech.voices.find(v => v.name === e.target.value) || Speech.voice; Speech.say('你好'); }
   if (e.target.matches('[data-set]')) View.toggle(e.target.dataset.set);
 });
+/* the other language: same address, same progress; the choice is remembered (the Indonesian page forwards to it, see build.py) */
+const LANG = document.documentElement.lang;
+document.addEventListener('click', e => { const a = e.target.closest('#lang-btn, [data-lang]'); if (!a) return; store.set('lang', LANG === 'en' ? 'id' : 'en'); if (!e.ctrlKey && !e.metaKey) { e.preventDefault(); location.href = a.getAttribute('href') + location.hash; } });
+/* on the home page, for a first visit with a browser set to another language */
+const langHint = () => store.get('lang', '') || /^(id|ms|jv|su)\b/.test(navigator.language) === (LANG === 'id') ? '' : `<p class="lang-hint">${LANG === 'id' ? 'This course is also available in English: <a href="en/" lang="en" data-lang>open the English version</a>.' : 'Situs ini tersedia juga: <a href="../" lang="id" data-lang>versi bahasa Indonesia</a>.'}</p>`;
 window.onVoices = () => { if (!$('#set-menu').hidden) renderSettings(); };
 
 /* ---------------- modal ---------------- */
@@ -120,8 +125,8 @@ function choiceQ(base, right, wrongs, why) {
 }
 const zhOpt = h => `<span class="zhc" lang="zh-CN">${esc(h)}</span>`;
 const emoOpt = e => `<span class="emo">${e}</span>`;
-/* two words that could both be right: they sound the same (坐/做) or share a meaning (年/岁 = tahun) */
-const glossesOf = w => w.gl || (w.gl = new Set(w.m.replace(/\([^)]*\)/g, '').toLowerCase().split(/[;,]/).map(t => t.trim()).filter(Boolean)));
+/* two words that could both be right: they sound the same (坐/做) or share a meaning (年/岁 = tahun; English glosses are compared without 'to' and 'a') */
+const glossesOf = w => w.gl || (w.gl = new Set(w.m.replace(/\([^)]*\)/g, '').toLowerCase().split(/[;,]/).map(t => t.trim().replace(/^(?:to|a|an|the) (?=.)/, '')).filter(Boolean)));
 const soundOf = w => w.p.toLowerCase().replace(/[^a-zà-ɏ]/g, '');
 const clash = (a, b) => soundOf(a) === soundOf(b) || [...glossesOf(a)].some(g => glossesOf(b).has(g));
 /* the hanzi that must not be offered as a wrong answer for w; all readings count (长 cháng / zhǎng) */
@@ -246,7 +251,7 @@ VIEWS.home = () => {
   main.innerHTML = `<section class="hero"><div><div class="hero-logo">${$('.brand-logo').outerHTML}</div>
 <h1>Belajar Mandarin dari nol sampai HSK 9 <span class="zh">从零开始学汉语</span></h1>
 <p class="lede">Tangga belajar yang runut untuk pemula sungguhan: mulai dari bunyi dan nada, lalu pelajaran bertahap dengan kosakata, tata bahasa, dialog, latihan dan kartu hafalan, sampai persiapan ujian YCT 1–4, YCT Speaking, HSK 1–6 dan HSK 3.0.</p>
-<div class="hero-cta">${started ? `<a class="btn btn-primary" href="${lessonHref(lastL)}">Lanjutkan ${esc(lastL.id)} · ${esc(lastL.title)} ${ARROW}</a><a class="btn" href="#/mulai">Panduan belajar</a>` : `<a class="btn btn-primary" href="#/mulai">Mulai dari nol ${ARROW}</a><a class="btn" href="#/ujian">Peta ujian YCT &amp; HSK</a>`}${due ? `<a class="btn" href="#/kartu">${due} kartu menunggu</a>` : ''}</div></div>
+<div class="hero-cta">${started ? `<a class="btn btn-primary" href="${lessonHref(lastL)}">Lanjutkan ${esc(lastL.id)} · ${esc(lastL.title)} ${ARROW}</a><a class="btn" href="#/mulai">Panduan belajar</a>` : `<a class="btn btn-primary" href="#/mulai">Mulai dari nol ${ARROW}</a><a class="btn" href="#/ujian">Peta ujian YCT &amp; HSK</a>`}${due ? `<a class="btn" href="#/kartu">${due} kartu menunggu</a>` : ''}</div>${langHint()}</div>
 <div class="hero-side"><div class="card"><p class="card-label">Kata hari ini · 今日一词</p><div class="wotd"><button class="wotd-h" type="button" data-say="${esc(w.h)}" lang="zh-CN" style="background:none;border:0;padding:0;cursor:pointer;color:inherit">${esc(w.h)}</button><span class="wotd-p">${toneHTML(w.p)} ${w.e}</span><span class="wotd-m">${esc(w.m)}</span><span class="chips">${levelChips(w)}</span>
 ${ex ? `<p class="wotd-ex"><button class="say" type="button" data-say="${esc(ex.h)}" lang="zh-CN">${esc(ex.h)}</button><br><span class="muted">${esc(ex.m)}</span></p>` : ''}</div></div>
 <div class="card"><p class="card-label">Jalur cepat</p><p style="margin:0">Anak SD–SMP: <b>Fondasi → Tahap 1–3 → YCT 1–4</b>.<br>Remaja &amp; dewasa: <b>Fondasi → Tahap 1–3 → HSK 1–3 → Tahap 4–7</b>.</p></div></div></section>
@@ -572,7 +577,7 @@ VIEWS.kamus = () => {
 <div class="dict-ctrl"><input type="search" id="dq" placeholder="Cari: 学习, xuexi, belajar" aria-label="Cari kata" autocomplete="off">
 <select id="dl" aria-label="Level"><option value="">Semua level</option>${[1, 2, 3, 4].map(n => `<option value="y${n}">YCT ${n}</option>`).join('')}${[1, 2, 3, 4, 5, 6].map(n => `<option value="h${n}">HSK ${n}</option>`).join('')}<option value="h7">HSK 7–9</option></select>
 <span class="dict-count" id="dc"></span><button class="btn btn-small" type="button" id="dadd">+ Hasil ke kartu</button>${togHTML()}</div><div id="dt"></div>
-<p class="muted" style="font-size:0.88rem">Level YCT ditentukan dari kesetaraan YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), dengan penyesuaian untuk kata anak-anak; daftar resmi YCT bisa sedikit berbeda. Kata level 4–9 adalah pilihan kata inti, bukan daftar lengkap.</p></div>`;
+<p class="muted" style="font-size:0.88rem">Level YCT ditentukan dari kesetaraan YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), dengan penyesuaian untuk kata anak-anak; daftar resmi YCT bisa sedikit berbeda. Kata HSK 7–9 adalah pilihan kata inti, bukan daftar lengkap.</p></div>`;
   let res = [];
   const run = () => {
     const q = $('#dq').value.trim().toLowerCase(), lv = $('#dl').value, k = pyKey(q);

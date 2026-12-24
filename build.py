@@ -1,6 +1,6 @@
 """Inline src/ into a single page and check the course data.
 
-   python build.py           -> index.html + sw.js (open index.html directly, or host on GitHub Pages)
+   python build.py           -> index.html (Indonesian), en/index.html (English, texts from src/en/) and sw.js
    python build.py --check   -> only the data checks, no files written
 
 The checks read every word list in src/data/*.js (the `words:` blocks) and report:
@@ -168,21 +168,45 @@ ok = check()
 if '--check' in sys.argv:
     sys.exit(0 if ok else 1)
 
-# ---------------------------------------------------------------- page
-js = '\n'.join(read(f) for f in JS)
-assert '</script' not in js.lower(), 'script body must not contain a closing script tag'
-head = read('head.html').replace('/*CSS*/', read('style.css'))
-body = read('body.html')
-page = ('<!doctype html>\n<html lang="id">\n<head>\n<meta charset="utf-8">\n'
-        '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-        + head + '</head>\n<body>\n' + body + '<script>\n' + js + '\n</script>\n</body>\n</html>\n')
-(root / 'index.html').write_text(page, encoding='utf-8')
-print(f'index.html  {len(page.encode()) / 1024:.0f} KB')
+# ---------------------------------------------------------------- pages: index.html (Indonesian), en/index.html (English)
+URL = 'https://rendyhn.github.io/mandarinladder/'
+LANGS = f'<link rel="alternate" hreflang="id" href="{URL}">\n<link rel="alternate" hreflang="en" href="{URL}en/">\n<link rel="alternate" hreflang="x-default" href="{URL}en/">'
+# the reader chose English before: go there, to the same lesson
+FORWARD = """<script>try { if (localStorage.getItem('mandarinladder:lang') === '"en"') location.replace('en/' + location.hash); } catch (e) { /* storage unavailable */ }</script>"""
+
+
+def page(lang, text):
+    """The single page of one language; text(name) gives the source file in that language."""
+    js = '\n'.join(text(f) for f in JS)
+    assert '</script' not in js.lower(), 'script body must not contain a closing script tag'
+    head = text('head.html').replace('/*CSS*/', read('style.css')).replace('<!--LANGS-->', LANGS + ('\n' + FORWARD if lang == 'id' else ''))
+    return (f'<!doctype html>\n<html lang="{lang}">\n<head>\n<meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+            + head + '</head>\n<body>\n' + text('body.html') + '<script>\n' + js + '\n</script>\n</body>\n</html>\n')
+
+
+import i18n
+
+todo, pairs = [], i18n.ui()
+english = page('en', lambda f: i18n.data_en(f, read(f), todo) if f in DATA else i18n.ui_en(f, read(f), pairs, todo))
+manifest = json.loads((root / 'manifest.webmanifest').read_text(encoding='utf-8'))
+manifest.update(lang='en', scope='../', description=re.search(r'name="description" content="([^"]*)"', english)[1])
+for x in manifest['icons']:
+    x['src'] = '../' + x['src']
+(root / 'en').mkdir(exist_ok=True)
+for name, text in (('index.html', page('id', read)), ('en/index.html', english),
+                   ('en/manifest.webmanifest', json.dumps(manifest, ensure_ascii=False, indent=2) + '\n')):
+    (root / name).write_text(text, encoding='utf-8')
+    print(f'{name}  {len(text.encode()) / 1024:.0f} KB')
+for p in todo:
+    print('! English:', p)
+for p in i18n.leftovers(english):
+    print('! Indonesian text in the English page:', p)
 
 # offline support: the cache name changes with every build
-sw_files = ['index.html', 'manifest.webmanifest'] + [f'icons/{p.name}' for p in sorted((root / 'icons').glob('*.png'))]
-version = hashlib.sha256(b''.join((root / f).read_bytes() for f in sw_files)).hexdigest()[:10]
+sw_files = ['manifest.webmanifest', 'en/manifest.webmanifest'] + [f'icons/{p.name}' for p in sorted((root / 'icons').glob('*.png'))]
+version = hashlib.sha256(b''.join((root / f).read_bytes() for f in ['index.html', 'en/index.html'] + sw_files)).hexdigest()[:10]
 warm = re.findall(r'https://(?:cdn\.jsdelivr\.net|fonts\.googleapis\.com/css2)[^"\']*', read('head.html'))
-(root / 'sw.js').write_text(read('sw.js').replace('__VERSION__', version).replace('__FILES__', json.dumps(['./'] + sw_files))
+(root / 'sw.js').write_text(read('sw.js').replace('__VERSION__', version).replace('__FILES__', json.dumps(sw_files))
                             .replace('__WARM__', json.dumps(warm)), encoding='utf-8')
 print(f'sw.js       cache {version}')

@@ -272,7 +272,7 @@ ${BOX('id', 'Budaya', '<p>Angka <b>8 (八 bā)</b> dianggap membawa keberuntunga
 <tr><td>5</td><td>Ulangi kata lama</td><td><a href="#/kartu">Kartu hafalan</a></td></tr>
 <tr><td>10</td><td>Pelajaran baru: dengar dulu, lalu baca pinyin, lalu lihat hanzi</td><td>Tab <i>Pelajaran</i></td></tr>
 <tr><td>5</td><td>Tirukan audio keras-keras (<i>shadowing</i>)</td><td>Tombol speaker dan <a href="#/bicara">Latihan berbicara</a></td></tr>
-<tr><td>5</td><td>Tulis 3–5 hanzi baru</td><td>Tombol ✍ di daftar kosakata</td></tr>
+<tr><td>5</td><td>Tulis 3–5 hanzi baru</td><td>Di kertas, mengikuti aturan urutan goresan di <a href="#/l/0-6">pelajaran 0-6</a></td></tr>
 <tr><td>5</td><td>Kuis</td><td>Tab <i>Latihan</i> (lulus ≥ 80%)</td></tr>
 </tbody></table></div>
 <h3>Tujuh kebiasaan pembelajar yang berhasil</h3>

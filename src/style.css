@@ -159,6 +159,7 @@ svg { flex: none; }
 .crumbs { display: flex; flex-wrap: wrap; gap: 8px; font: 0.8rem var(--f-mono); color: var(--ink-3); margin-bottom: 18px; }
 .crumbs a { color: var(--ink-3); }
 .page-head h1 { font-size: clamp(1.9rem, 1.3rem + 2.2vw, 2.9rem); font-weight: 800; letter-spacing: -0.02em; }
+.page-head .chip { white-space: normal; }
 .page-head h1 .zh { display: block; font-size: 0.55em; font-weight: 500; color: var(--ink-3); letter-spacing: 0; margin-top: 6px; }
 .tabs { display: flex; gap: 4px; margin-top: 26px; border-bottom: 1px solid var(--rule); overflow-x: auto; scrollbar-width: none; }
 .tabs a { padding: 10px 16px; font: 700 0.98rem var(--f-display); color: var(--ink-3); text-decoration: none; border-bottom: 3px solid transparent; margin-bottom: -1px; white-space: nowrap; }
@@ -393,6 +394,8 @@ select { font: 15px var(--f-body); color: var(--ink); background: var(--paper); 
 .set-menu { width: 300px; padding: 12px 14px; }
 /* on phones the menu hangs from the top bar, not from its button, so it never runs off the screen */
 .subj-menu { max-height: calc(100vh - 72px); overflow-y: auto; }
+.lang-btn { flex: none; font: 600 0.8rem var(--f-mono); letter-spacing: 0.03em; text-decoration: none; }
+.lang-hint { margin: 14px 0 0; color: var(--ink-3); font-size: 0.92rem; }
 @media (max-width: 560px) { .subj { position: static; } .subj-menu { inset-inline-end: 12px; max-width: calc(100vw - 24px); } }
 .set-row { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; font-size: 0.9rem; }
 .set-row label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
@@ -435,6 +438,11 @@ select { font: 15px var(--f-body); color: var(--ink); background: var(--paper); 
   .topbar { gap: 6px; padding-inline: 12px; }
   .subj-btn, .theme-btn, .menu-btn { width: 34px; height: 34px; }
   .brand { font-size: 1rem; }
+}
+@media (max-width: 380px) {   /* five buttons in the bar: the name takes two lines */
+  .topbar { gap: 5px; }
+  .brand { min-width: 0; font-size: 0.92rem; line-height: 1.05; white-space: normal; }
+  .brand span { width: min-content; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 @media print {

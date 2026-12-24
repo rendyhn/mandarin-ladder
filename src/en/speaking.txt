@@ -1,0 +1,120 @@
+Dasar	Basic
+Setara YCT Speaking Dasar dan HSKK 初级. Kalimat pendek, jawaban sederhana, gambar dengan satu-dua kalimat.	Equal to YCT Speaking Basic and HSKK 初级. Short sentences, simple answers, and pictures described in one or two sentences.
+Siapa dan sedang apa?	Who is it and what is happening?
+Di mana kucingnya?	Where is the cat?
+Berapa banyak?	How many?
+Sedang apa?	What is happening?
+Cuaca?	What's the weather?
+Bagaimana pergi ke sekolah?	How do you get to school?
+Ada acara apa?	What's the occasion?
+Menengah	Intermediate
+Setara YCT Speaking Menengah, HSKK 中级 dan bagian berbicara HSK 3.0 level 3–4. Kalimat lebih panjang, bercerita dari gambar, menjawab dengan alasan.	Equal to YCT Speaking Intermediate, HSKK 中级 and the speaking part of HSK 3.0 levels 3–4. Longer sentences, telling a story from pictures, answering with reasons.
+Ceritakan: siapa, di mana, sedang apa, bagaimana perasaannya.	Tell the story: who, where, what they are doing, how they feel.
+Ceritakan apa yang terjadi.	Tell what happened.
+Ceritakan dengan urutan 先…然后…最后.	Tell it in the order 先…然后…最后.
+Ceritakan lombanya.	Describe the race.
+Ceritakan pengalaman berbelanja.	Describe a shopping trip.
+Ceritakan rencana perjalanan.	Describe a travel plan.
+\n	\n
+你好，我叫小明。	Hello, my name is Xiaoming.
+我今年八岁。	I am eight years old this year.
+这是我的妈妈。	This is my mum.
+我喜欢吃苹果。	I like eating apples.
+今天很热。	It's hot today.
+我家有四口人。	There are four people in my family.
+他是我的好朋友。	He is my good friend.
+我们去学校吧。	Let's go to school.
+小猫在椅子下面。	The kitten is under the chair.
+现在三点。	It's three o'clock now.
+我会说一点儿汉语。	I can speak a little Chinese.
+明天星期六。	Tomorrow is Saturday.
+妈妈在做饭。	Mum is cooking.
+这个多少钱？	How much is this?
+谢谢你，再见！	Thank you, goodbye!
+你叫什么名字？	What's your name?
+我叫安迪。	My name is Andi.
+你几岁了？	How old are you?
+我十岁了。	I'm ten years old.
+你是哪国人？	What country are you from?
+我是印度尼西亚人。	I'm from Indonesia.
+你家有几口人？	How many people are there in your family?
+我家有五口人：爸爸、妈妈、两个姐姐和我。	There are five people in my family: my dad, my mum, two older sisters and me.
+你喜欢什么颜色？	What colour do you like?
+我喜欢红色。	I like red.
+你每天几点起床？	What time do you get up every day?
+我每天六点起床。	I get up at six every day.
+你喜欢喝什么？	What do you like to drink?
+我喜欢喝牛奶。	I like drinking milk.
+今天天气怎么样？	What's the weather like today?
+今天天气很好，不冷也不热。	The weather is lovely today, neither cold nor hot.
+你的老师是谁？	Who is your teacher?
+我的老师是王老师。	My teacher is Teacher Wang.
+你周末做什么？	What do you do at the weekend?
+我周末跟朋友踢足球。	At the weekend I play football with my friends.
+他在看书。	He is reading a book.
+小猫在床上。	The kitten is on the bed.
+这儿有三个苹果。	There are three apples here.
+妈妈在做面条。	Mum is making noodles.
+今天下雨了，我要带伞。	It's raining today; I need to take an umbrella.
+我坐公共汽车去学校。	I go to school by bus.
+今天是她的生日，她很高兴。	Today is her birthday, and she is very happy.
+小狗在玩儿足球。	The puppy is playing with a football.
+我每天早上七点起床，然后去学校。	Every morning I get up at seven, then go to school.
+虽然汉语很难，但是我很喜欢学。	Although Chinese is hard, I really like learning it.
+如果明天不下雨，我们就去公园。	If it doesn't rain tomorrow, we'll go to the park.
+他比我高，可是没有我跑得快。	He is taller than me, but he can't run as fast as I can.
+我把作业做完了才看电视。	I only watched TV after I had finished my homework.
+你去过中国吗？我去过一次。	Have you ever been to China? I've been once.
+我的汉语越来越好了。	My Chinese is getting better and better.
+因为感冒了，所以他今天没来上课。	He didn't come to class today because he has a cold.
+妈妈让我多喝水，早点儿睡觉。	Mum tells me to drink more water and go to bed early.
+除了数学以外，我还喜欢体育。	Besides maths, I also like PE.
+我的自行车被弟弟骑走了。	My bicycle was taken by my little brother.
+这家饭店的菜不但好吃，而且很便宜。	The food at this restaurant is not only tasty but also cheap.
+星期天，天气很好。	It's Sunday, and the weather is lovely.
+爸爸、妈妈和女儿一起去公园玩儿。	Dad, mum and their daughter go to the park together.
+他们坐在草地上，一边吃东西一边聊天。	They sit on the grass, eating and chatting.
+大家都很高兴。	Everyone is very happy.
+小明昨天晚上发烧了，头也很疼。	Last night Xiaoming had a fever, and his head hurt too.
+今天早上，妈妈带他去医院。	This morning his mum took him to the hospital.
+医生说他感冒了，让他多休息，多喝水。	The doctor said he had a cold and told him to rest more and drink more water.
+晚上，她先做数学作业，然后复习汉语。	In the evening she does her maths homework first, then reviews Chinese.
+作业很多，她做了两个小时。	There was a lot of homework; it took her two hours.
+最后，她十点才睡觉。	In the end she didn't go to bed until ten.
+今天学校举行了跑步比赛。	Today the school held a running race.
+我的同学跑得最快，得了第一名。	My classmate ran the fastest and came first.
+老师和同学们都为他高兴。	The teachers and classmates were all happy for him.
+周末我和姐姐去商店买衣服。	At the weekend my older sister and I went to the shop to buy clothes.
+姐姐试了一条蓝裙子，又便宜又漂亮。	My sister tried on a blue skirt that was both cheap and pretty.
+她很满意，就买了。	She was very pleased, so she bought it.
+放假的时候，我打算跟家人去北京旅游。	In the holidays I plan to travel to Beijing with my family.
+我们要坐飞机去，大概要六个小时。	We'll go by plane; it takes about six hours.
+我最想去看长城和熊猫。	What I most want to see is the Great Wall and the pandas.
+你最喜欢的季节是什么？为什么？	Which season do you like best? Why?
+我最喜欢秋天。	I like autumn best.
+因为秋天不冷也不热，天气很舒服。	Because autumn is neither cold nor hot, and the weather is pleasant.
+比如周末我可以跟朋友去爬山、照相。	For example, at the weekend I can go hiking and take photos with friends.
+所以秋天是我最喜欢的季节。	So autumn is my favourite season.
+你是怎么学习汉语的？	How do you learn Chinese?
+我是在网上学习汉语的。	I learn Chinese online.
+我每天先复习生词，然后听课文，最后练习说话。	Every day I first review the vocabulary, then listen to the text, and finally practise speaking.
+我觉得每天练习最重要。	I think practising every day is the most important thing.
+你的好朋友是谁？请介绍一下。	Who is your good friend? Please introduce him or her.
+我的好朋友叫丽丽，我们是同学。	My good friend is called Lili; we are classmates.
+她个子不高，长得很可爱。	She isn't tall, and she looks very cute.
+她很聪明，也很热情，经常帮助别人。	She is clever and warm-hearted, and often helps other people.
+我们常常一起做作业、打篮球。	We often do homework and play basketball together.
+你觉得看电视对孩子好不好？	Do you think watching TV is good for children?
+我觉得看电视有好处，也有坏处。	I think watching TV has advantages and disadvantages.
+一方面，孩子可以学到很多新知识。	On the one hand, children can learn a lot of new things.
+另一方面，看得太多对眼睛不好。	On the other hand, watching too much is bad for the eyes.
+所以每天看一个小时就够了。	So one hour a day is enough.
+说说你最难忘的一次旅行。	Tell me about your most unforgettable trip.
+去年放假的时候，我和家人去了巴厘岛。	In last year's holidays my family and I went to Bali.
+在那儿，我们每天去海边游泳、看日落。	There we went to the beach every day to swim and watch the sunset.
+最难忘的是我第一次学会了冲浪。	The most unforgettable thing was learning to surf for the first time.
+这次旅行让我非常开心。	This trip made me very happy.
+你长大以后想做什么工作？为什么？	What job do you want to do when you grow up? Why?
+我长大以后想当医生。	When I grow up I want to be a doctor.
+因为医生可以帮助很多生病的人。	Because doctors can help many sick people.
+为了这个理想，我现在要努力学习。	For this dream, I must study hard now.

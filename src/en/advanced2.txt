@@ -1,0 +1,170 @@
+长期|chángqī	long-term
+所谓|suǒwèi	so-called
+摒弃|bìngqì	to abandon, to discard
+传承|chuánchéng	to pass on, to inherit
+淡化|dànhuà	to water down, to play down
+颠覆|diānfù	to overturn, to subvert
+机制|jīzhì	mechanism
+可持续|kě chíxù	sustainable
+理念|lǐniàn	idea, philosophy
+权益|quányì	rights and interests
+融合|rónghé	to blend, to integrate
+深远|shēnyuǎn	far-reaching
+统筹|tǒngchóu	to coordinate overall
+衍生|yǎnshēng	to derive, spin-off
+优化|yōuhuà	to optimise
+Mahir	Advanced
+HSK 6	HSK 6
+HSK 3.0 · 5–6	HSK 3.0 · 5–6
+Dari ±2.500 ke 5.000+ kata. Gaya bahasa formal, 成语 (idiom empat karakter), membaca cepat teks panjang, dan meringkas artikel 1.000 karakter.	From ±2,500 to 5,000+ words. Formal style, 成语 (four-character idioms), fast reading of long texts, and summarising a 1,000-character story.
+<h2>Gambaran level</h2>	<h2>The level at a glance</h2>
+<p>HSK 6 (2.0) menguji <b>5.000+ kata</b>, level tertinggi di format lama. Di HSK 3.0 kemampuan ini setara level 5 (3.600 kata) sampai level 6 (5.400 kata). Kamu sudah bisa membaca berita, novel populer dan dokumen kerja, serta mengikuti kuliah dalam bahasa Mandarin.</p>	<p>HSK 6 (2.0) tests <b>5,000+ words</b>, the highest level of the old format. In HSK 3.0 this ability equals level 5 (3,600 words) to level 6 (5,400 words). You can already read news, popular novels and work documents, and follow university lectures in Chinese.</p>
+${BOX('key', 'Target kemampuan', `<ul>	${BOX('key', 'What you will be able to do', `<ul>
+<li>Memahami ceramah, debat dan siaran berita dengan kecepatan asli.</li>	<li>Understand lectures, debates and news broadcasts at natural speed.</li>
+<li>Membaca artikel panjang dengan cepat dan menemukan kesalahan tata bahasa dalam kalimat (bagian 病句 di HSK 6).</li>	<li>Read long articles quickly and spot grammar mistakes in sentences (the 病句 part of HSK 6).</li>
+<li>Meringkas (缩写) teks naratif ±1.000 karakter menjadi ±400 karakter dalam 35 menit, tanpa melihat teks aslinya lagi.</li>	<li>Summarise (缩写) a narrative of ±1,000 characters in ±400 characters within 35 minutes, without looking at the original again.</li>
+<li>Memakai 成语 dan kosakata tulis secara tepat.</li></ul>`)}	<li>Use 成语 and written vocabulary accurately.</li></ul>`)}
+<h3>Tugas menulis HSK 6: 缩写 (meringkas)</h3>	<h3>The HSK 6 writing task: 缩写 (summarising)</h3>
+<ol><li><b>10 menit membaca.</b> Teks dibaca sekali, lalu diambil kembali. Catat dalam kepala: <i>siapa, di mana, apa masalahnya, bagaimana berakhir, apa pesannya</i>.</li>	<ol><li><b>10 minutes of reading.</b> You read the text once, then it is taken away. Note in your head: <i>who, where, what the problem is, how it ends, what the message is</i>.</li>
+<li><b>35 menit menulis.</b> ±400 karakter, beri judul sendiri. Pakai kalimat sendiri; nama dan angka penting harus benar.</li>	<li><b>35 minutes of writing.</b> ±400 characters with a title of your own. Use your own sentences; names and key figures must be right.</li>
+<li><b>Struktur aman:</b> latar (1–2 kalimat) → masalah → usaha/titik balik → akhir → makna (satu kalimat penutup).</li>	<li><b>Safe structure:</b> background (1–2 sentences) → problem → effort/turning point → ending → meaning (one closing sentence).</li>
+<li>Hanzi yang lupa: ganti dengan kata lain yang kamu yakin. Jangan menulis pinyin.</li></ol>	<li>Forgotten a character? Use another word you are sure of. Don't write pinyin.</li></ol>
+<h3>Kalimat salah (病句): jenis kesalahan yang sering diuji</h3>	<h3>Faulty sentences (病句): the mistakes that are often tested</h3>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Jenis</th><th>Contoh salah → benar</th></tr></thead><tbody>	<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Type</th><th>Wrong → right</th></tr></thead><tbody>
+<tr><td>Kolokasi salah</td><td>提高水平 ✓ / <s>提高环境</s> → 改善环境</td></tr>	<tr><td>Wrong collocation</td><td>提高水平 ✓ / <s>提高环境</s> → 改善环境</td></tr>
+<tr><td>Kata berlebih</td><td><s>大约三十人左右</s> → 大约三十人 / 三十人左右</td></tr>	<tr><td>Redundant word</td><td><s>大约三十人左右</s> → 大约三十人 / 三十人左右</td></tr>
+<tr><td>Bagian kalimat hilang</td><td><s>通过这次活动，使我明白了很多</s> → 这次活动使我明白了很多</td></tr>	<tr><td>Missing sentence part</td><td><s>通过这次活动，使我明白了很多</s> → 这次活动使我明白了很多</td></tr>
+<tr><td>Urutan kata</td><td><s>我们讨论并听取了他的报告</s> → 我们听取并讨论了他的报告</td></tr>	<tr><td>Word order</td><td><s>我们讨论并听取了他的报告</s> → 我们听取并讨论了他的报告</td></tr>
+<tr><td>Logika positif/negatif</td><td><s>防止不再发生</s> → 防止再次发生</td></tr>	<tr><td>Positive/negative logic</td><td><s>防止不再发生</s> → 防止再次发生</td></tr>
+<h3>Strategi belajar</h3>	<h3>Study strategy</h3>
+<ul><li><b>Membaca ekstensif:</b> novel populer, kolom opini, situs berita. Target 3.000+ karakter per hari.</li>	<ul><li><b>Extensive reading:</b> popular novels, opinion columns, news sites. Aim for 3,000+ characters a day.</li>
+<li><b>成语:</b> pelajari 5 per minggu lengkap dengan cerita asalnya; banyak 成语 berasal dari kisah sejarah.</li>	<li><b>成语:</b> learn 5 a week together with the story behind them; many 成语 come from history.</li>
+<li><b>Kosakata dari konteks:</b> pada level ini sebagian besar kata baru lebih efektif dipelajari dari bacaan, bukan dari daftar.</li>	<li><b>Vocabulary from context:</b> at this level most new words are better learned from reading than from lists.</li>
+<li><b>Ringkasan mingguan:</b> baca satu cerita, tutup, tulis ringkasan 400 karakter dalam 35 menit.</li></ul>	<li><b>Weekly summary:</b> read a story, close it, and write a 400-character summary in 35 minutes.</li></ul>
+<h3>成语 yang sering muncul</h3>	<h3>Common 成语</h3>
+Kata depan formal: 以, 于, 予以	Formal prepositions: 以, 于, 予以
+以 = dengan/sebagai; 于 = di/pada/dari (gaya tulis); 予以 = memberikan (resmi).	以 = with/as; 于 = in/at/from (written style); 予以 = to give, to grant (official).
+Penanda waktu tulis: 曾, 将, 已	Written time markers: 曾, 将, 已
+Versi tulis dari 曾经, 将要, 已经.	The written versions of 曾经, 将要, 已经.
+Kalau tidak …: 要不是 … (就) …	If it weren't for …: 要不是 … (就) …
+Pengandaian berlawanan fakta.	A supposition contrary to fact.
+Bukan … melainkan …: 不是 … 而是 …	Not … but …: 不是 … 而是 …
+Baik … maupun …: 无论是 … 还是 …	Whether … or …: 无论是 … 还是 …
+Dengan demikian: 由此可见, 换句话说	Thus: 由此可见, 换句话说
+Penghubung paragraf dalam esai.	Paragraph links in essays.
+Tidak bisa tidak: 不免, 难免, 未免	Can't help, hard to avoid: 不免, 难免, 未免
+难免 = tak terhindarkan; 未免 = agak terlalu (kritik halus).	难免 = unavoidable; 未免 = rather too (gentle criticism).
+Dua kali negatif = positif kuat	Double negative = strong positive
+一举两得	kill two birds with one stone
+半途而废	give up halfway
+千方百计	by every possible means
+自言自语	talk to oneself
+画蛇添足	ruin something by adding what isn't needed (draw a snake and add feet)
+守株待兔	wait for luck instead of working (guard a tree stump waiting for hares)
+一路平安	have a safe journey
+津津有味	with great relish
+络绎不绝	come in an endless stream (visitors)
+举世闻名	world-famous
+各种各样	all kinds of
+不知不觉	without noticing
+实事求是	be realistic, stick to the facts
+全力以赴	go all out
+长城以其悠久的历史闻名于世。	The Great Wall is famous throughout the world for its long history.
+对于优秀的学生，学校将予以奖励。	The school will reward outstanding students.
+他曾在国外工作多年，现已回国。	He once worked abroad for many years and has now returned home.
+会议将于明天上午举行。	The meeting will be held tomorrow morning.
+要不是你提醒我，我就忘了。	If you hadn't reminded me, I would have forgotten.
+成功的关键不是聪明，而是坚持。	The key to success isn't cleverness but perseverance.
+无论是学生还是老师，都很喜欢这个活动。	Whether students or teachers, everyone likes this activity.
+由此可见，环境保护是每个人的责任。	This shows that protecting the environment is everyone's responsibility.
+换句话说，我们必须改变生活方式。	In other words, we must change our way of life.
+第一次上台，难免有点儿紧张。	It's hard not to be a little nervous the first time on stage.
+你这样说未免太早了。	It's rather too early for you to say that.
+这件事非你去不可。	It has to be you who goes for this.
+没有人不喜欢他。	There is no one who doesn't like him.
+秉持|bǐngchí	to uphold, to adhere to
+诚然|chéngrán	true, indeed
+充斥|chōngchì	to be full of (something bad)
+筹措|chóucuò	to raise (funds)
+雏形|chúxíng	embryonic form, early shape
+殆尽|dàijìn	almost exhausted, nearly gone
+诋毁|dǐhuǐ	to slander
+缔结|dìjié	to conclude (a treaty)
+颠沛流离|diānpèi liúlí	to drift about, homeless and destitute
+斐然|fěirán	brilliant, splendid
+亘古|gèngǔ	since time immemorial
+归根结底|guī gēn jié dǐ	in the final analysis
+涵盖|hángài	to cover, to encompass
+毫不犹豫|háo bù yóuyù	without hesitation
+讳言|huìyán	to avoid mentioning
+汲取|jíqǔ	to draw (lessons), to absorb
+践行|jiànxíng	to put into practice
+截然不同|jiérán bù tóng	completely different
+精髓|jīngsuǐ	essence, quintessence
+可圈可点|kě quān kě diǎn	praiseworthy
+匮乏|kuìfá	to be short of, scarce
+滥用|lànyòng	to abuse, to misuse
+屡见不鲜|lǚ jiàn bù xiān	common, nothing new
+秉性|bǐngxìng	natural disposition
+默契|mòqì	tacit understanding
+蓬勃|péngbó	vigorous, flourishing
+迄今|qìjīn	up to now
+倾注|qīngzhù	to devote, to pour into
+诠释|quánshì	to interpret
+甄别|zhēnbié	to screen, to discern
+推崇|tuīchóng	to hold in high esteem
+微妙|wēimiào	subtle, delicate
+相得益彰|xiāng dé yì zhāng	to bring out the best in each other
+一概而论|yígài ér lùn	to lump together, to generalise
+因地制宜|yīn dì zhì yí	to adapt to local conditions
+蕴含|yùnhán	to contain (meaning)
+运筹帷幄|yùn chóu wéi wò	to devise strategies behind the scenes
+旨在|zhǐzài	to aim at
+综上所述|zōng shàng suǒ shù	in summary
+左右为难|zuǒ yòu wéi nán	in a dilemma
+Profesional	Proficient
+HSK 3.0 · 7–9	HSK 3.0 · 7–9
+Level baru HSK 3.0: ±11.000 kata, 3.000+ hanzi. Satu ujian, skor menentukan level 7, 8 atau 9. Termasuk berbicara dan menerjemahkan.	The new top level of HSK 3.0: ±11,000 words, 3,000+ characters. One exam whose score decides level 7, 8 or 9, with speaking and translation.
+<h2>Apa itu HSK 7–9?</h2>	<h2>What is HSK 7–9?</h2>
+<p>HSK 7–9 (高等) adalah level teratas di <b>HSK 3.0</b>. Bukan tiga ujian terpisah: kamu mengikuti <b>satu ujian</b>, lalu skormu menentukan apakah kamu mencapai level 7, 8 atau 9. Ditujukan untuk mahasiswa pascasarjana di Tiongkok, penerjemah, diplomat dan sinolog.</p>	<p>HSK 7–9 (高等) is the top level of <b>HSK 3.0</b>. It isn't three separate exams: you take <b>one exam</b>, and your score decides whether you reach level 7, 8 or 9. It is meant for postgraduate students in China, translators, diplomats and sinologists.</p>
+${BOX('key', 'Angka penting (silabus 2025)', `<ul>	${BOX('key', 'Key figures (2025 syllabus)', `<ul>
+<li>Kosakata kumulatif ±<b>11.000</b> kata; hanzi dikenali ±<b>3.088</b>, hanzi ditulis ±<b>1.200</b>; ±<b>593</b> poin tata bahasa.</li>	<li>Cumulative vocabulary ±<b>11,000</b> words; ±<b>3,088</b> characters to read, ±<b>1,200</b> to write; ±<b>593</b> grammar points.</li>
+<li>Lima bagian: menyimak, membaca, menulis, berbicara, dan <b>menerjemahkan</b> (tulis dan lisan).</li>	<li>Five sections: listening, reading, writing, speaking and <b>translation</b> (written and oral).</li>
+<li>Durasi sekitar <b>3,5 jam</b>. Detail format di <a href="#/ujian/hsk30">panduan HSK 3.0</a>.</li></ul>`)}	<li>It takes about <b>3.5 hours</b>. Format details are in the <a href="#/ujian/hsk30">HSK 3.0 guide</a>.</li></ul>`)}
+<h3>Kemampuan yang diharapkan</h3>	<h3>What is expected of you</h3>
+<ul><li>Memahami kuliah akademik, debat, film dan acara tanpa subtitel, termasuk logat dan bahasa gaul umum.</li>	<ul><li>Understand academic lectures, debates, films and shows without subtitles, including common accents and slang.</li>
+<li>Membaca karya ilmiah, laporan resmi dan sastra modern; mengenali gaya bahasa dan sindiran.</li>	<li>Read academic papers, official reports and modern literature; recognise style and irony.</li>
+<li>Menulis esai argumentatif dan laporan formal dengan struktur jelas (±600 karakter).</li>	<li>Write argumentative essays and formal reports with a clear structure (±600 characters).</li>
+<li>Menerjemahkan teks umum Mandarin ↔ bahasa ibu secara tertulis dan lisan.</li></ul>	<li>Translate general texts between Chinese and your own language, in writing and orally.</li></ul>
+<h3>Menulis esai argumentatif (议论文)</h3>	<h3>Writing an argumentative essay (议论文)</h3>
+<ol><li><b>开头 (pembuka):</b> nyatakan posisi dengan jelas. 在当今社会，… 越来越受到人们的关注。我认为……</li>	<ol><li><b>开头 (opening):</b> state your position clearly. 在当今社会，… 越来越受到人们的关注。我认为……</li>
+<li><b>论据 (argumen 1–3):</b> 首先…… 其次…… 此外……; setiap argumen diberi contoh atau data.</li>	<li><b>论据 (arguments 1–3):</b> 首先…… 其次…… 此外……; support each argument with an example or data.</li>
+<li><b>反驳 (sanggahan):</b> 有人认为……，然而……</li>	<li><b>反驳 (rebuttal):</b> 有人认为……，然而……</li>
+<li><b>结尾 (penutup):</b> 综上所述 / 总而言之，…… beri saran atau harapan.</li></ol>	<li><b>结尾 (closing):</b> 综上所述 / 总而言之，…… give a suggestion or a hope.</li></ol>
+<h3>Menerjemahkan: prinsip 信、达、雅</h3>	<h3>Translating: the principles 信、达、雅</h3>
+<p>Prinsip klasik Yan Fu: <b>信</b> (setia pada makna), <b>达</b> (lancar dibaca), <b>雅</b> (elegan). Untuk ujian: utamakan makna yang tepat, lalu kalimat yang wajar dalam bahasa sasaran. Jangan menerjemahkan kata per kata; 成语 diterjemahkan maknanya, bukan gambarannya.</p>	<p>Yan Fu's classic principles: <b>信</b> (faithful to the meaning), <b>达</b> (reads smoothly), <b>雅</b> (elegant). In the exam, put accurate meaning first, then natural sentences in the target language. Don't translate word for word; translate the meaning of a 成语, not its image.</p>
+<h3>Cara belajar di level ini</h3>	<h3>How to study at this level</h3>
+<ul><li><b>Bahan asli setiap hari:</b> 人民日报 atau 新华网 (bahasa resmi), podcast diskusi, kuliah daring universitas Tiongkok.</li>	<ul><li><b>Authentic material every day:</b> 人民日报 or 新华网 (official language), discussion podcasts, online lectures from Chinese universities.</li>
+<li><b>Bahasa klasik ringan (文言):</b> kenali kata fungsi 之、其、而、以、于、者、也, karena sering muncul dalam 成语 dan teks formal.</li>	<li><b>Light classical Chinese (文言):</b> learn the function words 之、其、而、以、于、者、也, because they often appear in 成语 and formal texts.</li>
+<li><b>Latihan terjemahan:</b> ambil berita berbahasa Indonesia tentang Tiongkok, terjemahkan, lalu bandingkan dengan versi Mandarin.</li>	<li><b>Translation practice:</b> take an English news story about China, translate it, then compare it with a Chinese version.</li>
+<li><b>Bicara terstruktur:</b> rekam pendapat 3 menit tentang isu sosial; pakai pola esai di atas secara lisan.</li></ul>	<li><b>Structured speaking:</b> record a 3-minute opinion on a social issue; use the essay pattern above orally.</li></ul>
+${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs ini memberi peta jalan, tata bahasa penting dan kosakata contoh. Untuk daftar resmi lengkap, gunakan <i>Standar Kemahiran Bahasa Mandarin untuk Pendidikan Internasional</i> (GF0025-2021) dan buku latihan resmi 2025.</p>')}	${BOX('tip', 'An honest note', '<p>Levels 7–9 take thousands of hours of study. This site gives you a road map, key grammar and sample vocabulary. For the complete official list, use the <i>Chinese Proficiency Grading Standards for International Chinese Language Education</i> (GF0025-2021) and the official 2025 practice books.</p>')}
+Kata fungsi klasik: 之	Classical function words: 之
+之 = 的 dalam gaya tulis/klasik, atau kata ganti “nya”.	之 = 的 in written/classical style, or the pronoun “it / him / her”.
+Penekanan formal: 所 + kata kerja	Formal emphasis: 所 + verb
+为 … 所 + V (pasif formal); 所 + V + 的 (yang di-…).	为 … 所 + V (formal passive); 所 + V + 的 (that which is …).
+Kalimat bertingkat: 不仅 … 更 …, 尚且 … 何况 …	Scaled sentences: 不仅 … 更 …, 尚且 … 何况 …
+尚且 = bahkan … saja (premis ringan), 何况 = apalagi.	尚且 = even … (the milder premise), 何况 = let alone.
+Konsesi tulis: 固然 … 但 …	Written concession: 固然 … 但 …
+Mengakui satu sisi, lalu menekankan sisi lain.	Admits one side, then stresses the other.
+Penutup esai: 综上所述, 归根结底	Closing an essay: 综上所述, 归根结底
+在当今社会，人工智能越来越受到人们的关注。	In today's society, artificial intelligence is attracting more and more attention.
+有人认为它会代替人类的工作，然而我认为它更多的是一种工具。	Some people think it will replace human work; I think, however, that it is more of a tool.
+综上所述，我们应该积极适应技术的发展。	In summary, we should actively adapt to the development of technology.
+这是成功之道。	This is the way to success.
+我们应该以理服人，而不是以势压人。	We should convince people with reason rather than overpower them with force.
+这种现象为大多数人所接受。	This phenomenon is accepted by most people.
+我们所做的一切都是为了未来。	Everything we do is for the future.
+专家尚且解决不了，何况我们？	Even experts can't solve it, let alone us.
+经济发展固然重要，但环境保护同样不可忽视。	Economic development is certainly important, but environmental protection must not be neglected either.
+归根结底，教育的目的是培养人。	In the end, the purpose of education is to develop people.

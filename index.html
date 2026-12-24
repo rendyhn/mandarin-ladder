@@ -17,6 +17,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&display=swap">
+<link rel="alternate" hreflang="id" href="https://rendyhn.github.io/mandarinladder/">
+<link rel="alternate" hreflang="en" href="https://rendyhn.github.io/mandarinladder/en/">
+<link rel="alternate" hreflang="x-default" href="https://rendyhn.github.io/mandarinladder/en/">
+<script>try { if (localStorage.getItem('mandarinladder:lang') === '"en"') location.replace('en/' + location.hash); } catch (e) { /* storage unavailable */ }</script>
 <script>try { var t = JSON.parse(localStorage.getItem('mathladder:theme')); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) { /* storage unavailable */ }</script>
 <style>
 /* ---------- tokens (shared with the other Ladder sites) ---------- */
@@ -180,6 +184,7 @@ svg { flex: none; }
 .crumbs { display: flex; flex-wrap: wrap; gap: 8px; font: 0.8rem var(--f-mono); color: var(--ink-3); margin-bottom: 18px; }
 .crumbs a { color: var(--ink-3); }
 .page-head h1 { font-size: clamp(1.9rem, 1.3rem + 2.2vw, 2.9rem); font-weight: 800; letter-spacing: -0.02em; }
+.page-head .chip { white-space: normal; }
 .page-head h1 .zh { display: block; font-size: 0.55em; font-weight: 500; color: var(--ink-3); letter-spacing: 0; margin-top: 6px; }
 .tabs { display: flex; gap: 4px; margin-top: 26px; border-bottom: 1px solid var(--rule); overflow-x: auto; scrollbar-width: none; }
 .tabs a { padding: 10px 16px; font: 700 0.98rem var(--f-display); color: var(--ink-3); text-decoration: none; border-bottom: 3px solid transparent; margin-bottom: -1px; white-space: nowrap; }
@@ -414,6 +419,8 @@ select { font: 15px var(--f-body); color: var(--ink); background: var(--paper); 
 .set-menu { width: 300px; padding: 12px 14px; }
 /* on phones the menu hangs from the top bar, not from its button, so it never runs off the screen */
 .subj-menu { max-height: calc(100vh - 72px); overflow-y: auto; }
+.lang-btn { flex: none; font: 600 0.8rem var(--f-mono); letter-spacing: 0.03em; text-decoration: none; }
+.lang-hint { margin: 14px 0 0; color: var(--ink-3); font-size: 0.92rem; }
 @media (max-width: 560px) { .subj { position: static; } .subj-menu { inset-inline-end: 12px; max-width: calc(100vw - 24px); } }
 .set-row { display: flex; flex-direction: column; gap: 6px; margin: 10px 0; font-size: 0.9rem; }
 .set-row label { display: flex; align-items: center; gap: 8px; cursor: pointer; }
@@ -457,6 +464,11 @@ select { font: 15px var(--f-body); color: var(--ink); background: var(--paper); 
   .subj-btn, .theme-btn, .menu-btn { width: 34px; height: 34px; }
   .brand { font-size: 1rem; }
 }
+@media (max-width: 380px) {   /* five buttons in the bar: the name takes two lines */
+  .topbar { gap: 5px; }
+  .brand { min-width: 0; font-size: 0.92rem; line-height: 1.05; white-space: normal; }
+  .brand span { width: min-content; }
+}
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 @media print {
   .topbar, .sidebar, .scrim, .toast, .tabs, .crumbs, .site-mark, .ico, .view-tog, .btn { display: none !important; }
@@ -472,6 +484,7 @@ select { font: 15px var(--f-body); color: var(--ink); background: var(--paper); 
   <a class="brand" href="#"><svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="14" fill="#141B2B" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/><g fill="none" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 22V42" stroke="#34CDB8"/><path d="M16 22H48V42" stroke="#A9B2FF"/><path d="M16 42H48" stroke="#F58BB0"/><path d="M32 10V54" stroke="#FB8B52"/></g></svg><span>Mandarin Ladder</span><small id="brand-tag">Nol → HSK 9</small></a>
   <div class="subj" id="subj"><button class="subj-btn" id="subj-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="subj-menu" aria-label="Mata pelajaran lain" title="Mata pelajaran lain"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg></button><div class="subj-menu" id="subj-menu" hidden></div></div>
   <div class="subj" id="set"><button class="subj-btn" id="set-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="set-menu" aria-label="Pengaturan suara dan tampilan" title="Pengaturan suara dan tampilan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button><div class="subj-menu set-menu" id="set-menu" hidden></div></div>
+  <a class="subj-btn lang-btn" id="lang-btn" href="en/" lang="en" hreflang="en" aria-label="English version" title="English version">EN</a>
   <button class="theme-btn" id="theme-btn" type="button" aria-label="Ganti ke mode malam"><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
 </header>
 <div class="shell">
@@ -1000,7 +1013,7 @@ ${BOX('id', 'Budaya', '<p>Angka <b>8 (八 bā)</b> dianggap membawa keberuntunga
 <tr><td>5</td><td>Ulangi kata lama</td><td><a href="#/kartu">Kartu hafalan</a></td></tr>
 <tr><td>10</td><td>Pelajaran baru: dengar dulu, lalu baca pinyin, lalu lihat hanzi</td><td>Tab <i>Pelajaran</i></td></tr>
 <tr><td>5</td><td>Tirukan audio keras-keras (<i>shadowing</i>)</td><td>Tombol speaker dan <a href="#/bicara">Latihan berbicara</a></td></tr>
-<tr><td>5</td><td>Tulis 3–5 hanzi baru</td><td>Tombol ✍ di daftar kosakata</td></tr>
+<tr><td>5</td><td>Tulis 3–5 hanzi baru</td><td>Di kertas, mengikuti aturan urutan goresan di <a href="#/l/0-6">pelajaran 0-6</a></td></tr>
 <tr><td>5</td><td>Kuis</td><td>Tab <i>Latihan</i> (lulus ≥ 80%)</td></tr>
 </tbody></table></div>
 <h3>Tujuh kebiasaan pembelajar yang berhasil</h3>
@@ -15564,6 +15577,11 @@ $('#set-menu').addEventListener('input', e => {
   if (e.target.matches('[data-voice]')) { store.set('voice', e.target.value); Speech.voice = Speech.voices.find(v => v.name === e.target.value) || Speech.voice; Speech.say('你好'); }
   if (e.target.matches('[data-set]')) View.toggle(e.target.dataset.set);
 });
+/* the other language: same address, same progress; the choice is remembered (the Indonesian page forwards to it, see build.py) */
+const LANG = document.documentElement.lang;
+document.addEventListener('click', e => { const a = e.target.closest('#lang-btn, [data-lang]'); if (!a) return; store.set('lang', LANG === 'en' ? 'id' : 'en'); if (!e.ctrlKey && !e.metaKey) { e.preventDefault(); location.href = a.getAttribute('href') + location.hash; } });
+/* on the home page, for a first visit with a browser set to another language */
+const langHint = () => store.get('lang', '') || /^(id|ms|jv|su)\b/.test(navigator.language) === (LANG === 'id') ? '' : `<p class="lang-hint">${LANG === 'id' ? 'This course is also available in English: <a href="en/" lang="en" data-lang>open the English version</a>.' : 'Situs ini tersedia juga: <a href="../" lang="id" data-lang>versi bahasa Indonesia</a>.'}</p>`;
 window.onVoices = () => { if (!$('#set-menu').hidden) renderSettings(); };
 
 /* ---------------- modal ---------------- */
@@ -15610,8 +15628,8 @@ function choiceQ(base, right, wrongs, why) {
 }
 const zhOpt = h => `<span class="zhc" lang="zh-CN">${esc(h)}</span>`;
 const emoOpt = e => `<span class="emo">${e}</span>`;
-/* two words that could both be right: they sound the same (坐/做) or share a meaning (年/岁 = tahun) */
-const glossesOf = w => w.gl || (w.gl = new Set(w.m.replace(/\([^)]*\)/g, '').toLowerCase().split(/[;,]/).map(t => t.trim()).filter(Boolean)));
+/* two words that could both be right: they sound the same (坐/做) or share a meaning (年/岁 = tahun; English glosses are compared without 'to' and 'a') */
+const glossesOf = w => w.gl || (w.gl = new Set(w.m.replace(/\([^)]*\)/g, '').toLowerCase().split(/[;,]/).map(t => t.trim().replace(/^(?:to|a|an|the) (?=.)/, '')).filter(Boolean)));
 const soundOf = w => w.p.toLowerCase().replace(/[^a-zà-ɏ]/g, '');
 const clash = (a, b) => soundOf(a) === soundOf(b) || [...glossesOf(a)].some(g => glossesOf(b).has(g));
 /* the hanzi that must not be offered as a wrong answer for w; all readings count (长 cháng / zhǎng) */
@@ -15736,7 +15754,7 @@ VIEWS.home = () => {
   main.innerHTML = `<section class="hero"><div><div class="hero-logo">${$('.brand-logo').outerHTML}</div>
 <h1>Belajar Mandarin dari nol sampai HSK 9 <span class="zh">从零开始学汉语</span></h1>
 <p class="lede">Tangga belajar yang runut untuk pemula sungguhan: mulai dari bunyi dan nada, lalu pelajaran bertahap dengan kosakata, tata bahasa, dialog, latihan dan kartu hafalan, sampai persiapan ujian YCT 1–4, YCT Speaking, HSK 1–6 dan HSK 3.0.</p>
-<div class="hero-cta">${started ? `<a class="btn btn-primary" href="${lessonHref(lastL)}">Lanjutkan ${esc(lastL.id)} · ${esc(lastL.title)} ${ARROW}</a><a class="btn" href="#/mulai">Panduan belajar</a>` : `<a class="btn btn-primary" href="#/mulai">Mulai dari nol ${ARROW}</a><a class="btn" href="#/ujian">Peta ujian YCT &amp; HSK</a>`}${due ? `<a class="btn" href="#/kartu">${due} kartu menunggu</a>` : ''}</div></div>
+<div class="hero-cta">${started ? `<a class="btn btn-primary" href="${lessonHref(lastL)}">Lanjutkan ${esc(lastL.id)} · ${esc(lastL.title)} ${ARROW}</a><a class="btn" href="#/mulai">Panduan belajar</a>` : `<a class="btn btn-primary" href="#/mulai">Mulai dari nol ${ARROW}</a><a class="btn" href="#/ujian">Peta ujian YCT &amp; HSK</a>`}${due ? `<a class="btn" href="#/kartu">${due} kartu menunggu</a>` : ''}</div>${langHint()}</div>
 <div class="hero-side"><div class="card"><p class="card-label">Kata hari ini · 今日一词</p><div class="wotd"><button class="wotd-h" type="button" data-say="${esc(w.h)}" lang="zh-CN" style="background:none;border:0;padding:0;cursor:pointer;color:inherit">${esc(w.h)}</button><span class="wotd-p">${toneHTML(w.p)} ${w.e}</span><span class="wotd-m">${esc(w.m)}</span><span class="chips">${levelChips(w)}</span>
 ${ex ? `<p class="wotd-ex"><button class="say" type="button" data-say="${esc(ex.h)}" lang="zh-CN">${esc(ex.h)}</button><br><span class="muted">${esc(ex.m)}</span></p>` : ''}</div></div>
 <div class="card"><p class="card-label">Jalur cepat</p><p style="margin:0">Anak SD–SMP: <b>Fondasi → Tahap 1–3 → YCT 1–4</b>.<br>Remaja &amp; dewasa: <b>Fondasi → Tahap 1–3 → HSK 1–3 → Tahap 4–7</b>.</p></div></div></section>
@@ -16062,7 +16080,7 @@ VIEWS.kamus = () => {
 <div class="dict-ctrl"><input type="search" id="dq" placeholder="Cari: 学习, xuexi, belajar" aria-label="Cari kata" autocomplete="off">
 <select id="dl" aria-label="Level"><option value="">Semua level</option>${[1, 2, 3, 4].map(n => `<option value="y${n}">YCT ${n}</option>`).join('')}${[1, 2, 3, 4, 5, 6].map(n => `<option value="h${n}">HSK ${n}</option>`).join('')}<option value="h7">HSK 7–9</option></select>
 <span class="dict-count" id="dc"></span><button class="btn btn-small" type="button" id="dadd">+ Hasil ke kartu</button>${togHTML()}</div><div id="dt"></div>
-<p class="muted" style="font-size:0.88rem">Level YCT ditentukan dari kesetaraan YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), dengan penyesuaian untuk kata anak-anak; daftar resmi YCT bisa sedikit berbeda. Kata level 4–9 adalah pilihan kata inti, bukan daftar lengkap.</p></div>`;
+<p class="muted" style="font-size:0.88rem">Level YCT ditentukan dari kesetaraan YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), dengan penyesuaian untuk kata anak-anak; daftar resmi YCT bisa sedikit berbeda. Kata HSK 7–9 adalah pilihan kata inti, bukan daftar lengkap.</p></div>`;
   let res = [];
   const run = () => {
     const q = $('#dq').value.trim().toLowerCase(), lv = $('#dl').value, k = pyKey(q);

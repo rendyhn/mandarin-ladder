@@ -1,0 +1,157 @@
+Menengah	Intermediate
+HSK 4	HSK 4
+HSK 3.0 · 3–4	HSK 3.0 · 3–4
+Dari ±600 ke ±1.200 kata. Membaca teks pendek, berdiskusi tentang topik umum, kalimat majemuk dengan kata penghubung. Sering menjadi syarat kuliah di Tiongkok.	From ±600 to ±1,200 words. Read short texts, discuss general topics, build compound sentences with connecting words. Often required for studying in China.
+<h2>Gambaran level</h2>	<h2>The level at a glance</h2>
+<p>HSK 4 (2.0) menguji sekitar <b>1.200 kata</b>. Di format baru HSK 3.0, kemampuan ini berada di antara level 3 (1.000 kata) dan level 4 (2.000 kata). Pada tahap ini kamu beralih dari “kalimat sehari-hari” ke <b>paragraf</b>: membaca cerita pendek, iklan, pengumuman, dan menyampaikan pendapat dengan alasan.</p>	<p>HSK 4 (2.0) tests about <b>1,200 words</b>. In the new HSK 3.0 format this ability lies between level 3 (1,000 words) and level 4 (2,000 words). In this stage you move from “everyday sentences” to <b>paragraphs</b>: reading short stories, advertisements and notices, and giving opinions with reasons.</p>
+${BOX('key', 'Target kemampuan (can-do)', `<ul>	${BOX('key', 'What you will be able to do', `<ul>
+<li>Memahami percakapan tentang pekerjaan, sekolah, perjalanan dan kesehatan dengan kecepatan normal.</li>	<li>Understand conversations about work, school, travel and health at normal speed.</li>
+<li>Membaca teks 200–300 karakter tanpa pinyin dan menangkap ide pokoknya.</li>	<li>Read texts of 200–300 characters without pinyin and catch the main idea.</li>
+<li>Menulis kalimat lengkap yang benar urutannya, dan mendeskripsikan gambar dengan satu kalimat.</li>	<li>Write complete sentences in the right order, and describe a picture in one sentence.</li>
+<li>Menyampaikan pendapat dengan alasan dan contoh selama 1–2 menit.</li></ul>`)}	<li>Give an opinion with reasons and examples for 1–2 minutes.</li></ul>`)}
+<h3>Strategi per keterampilan</h3>	<h3>Strategy for each skill</h3>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Keterampilan</th><th>Latihan harian</th></tr></thead><tbody>	<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Skill</th><th>Daily practice</th></tr></thead><tbody>
+<tr><td><b>Menyimak</b></td><td>15 menit audio tanpa teks (podcast pelajar, berita lambat). Dengarkan sekali, tulis inti, lalu baca transkripnya. Latih menebak jawaban dari pilihan <i>sebelum</i> audio diputar.</td></tr>	<tr><td><b>Listening</b></td><td>15 minutes of audio without the text (learner podcasts, slow news). Listen once, write down the gist, then read the transcript. Practise predicting the answer from the options <i>before</i> the audio starts.</td></tr>
+<tr><td><b>Membaca</b></td><td>Satu teks pendek setiap hari tanpa pinyin. Garis bawahi kata penghubung (虽然, 而且, 却…) karena itulah kunci soal urutan kalimat.</td></tr>	<tr><td><b>Reading</b></td><td>One short text a day without pinyin. Underline the connecting words (虽然, 而且, 却…), because they are the key to sentence-ordering questions.</td></tr>
+<tr><td><b>Menulis</b></td><td>Setiap hari 5 kalimat dengan pola tata bahasa baru. Latih menulis hanzi tangan untuk 300 hanzi yang paling sering.</td></tr>	<tr><td><b>Writing</b></td><td>Five sentences a day with a new grammar pattern. Practise writing the 300 most frequent characters by hand.</td></tr>
+<tr><td><b>Berbicara</b></td><td>Rekam jawaban 1 menit untuk satu pertanyaan (你觉得…？为什么？). Dengarkan ulang dan perbaiki nada.</td></tr>	<tr><td><b>Speaking</b></td><td>Record a 1-minute answer to one question (你觉得…？为什么？). Listen back and correct your tones.</td></tr>
+<tr><td><b>Kosakata</b></td><td>±10 kata baru per hari di kartu hafalan, selalu dengan satu contoh kalimat.</td></tr>	<tr><td><b>Vocabulary</b></td><td>±10 new words a day in your flashcards, always with one example sentence.</td></tr>
+<h3>Rencana 6 bulan (±45 menit/hari)</h3>	<h3>6-month plan (±45 minutes a day)</h3>
+<ol><li><b>Bulan 1–3:</b> tab <i>Pelajaran</i> (2 pelajaran, ±50 kata per minggu) + pola di tab <i>Tata bahasa</i>, sampai 24 pelajaran selesai.</li>	<ol><li><b>Months 1–3:</b> the <i>Lessons</i> tab (2 lessons, ±50 words a week) + the patterns in the <i>Grammar</i> tab, until all 24 lessons are done.</li>
+<li><b>Bulan 4:</b> ulangi semua kata dengan kartu hafalan; membaca cerita bergradasi (graded readers) level 600–1.200 kata.</li>	<li><b>Month 4:</b> review all words with the flashcards; read graded readers at the 600–1,200 word level.</li>
+<li><b>Bulan 5:</b> latihan soal per bagian (menyimak, membaca, menulis), catat kesalahan.</li>	<li><b>Month 5:</b> practise questions section by section (listening, reading, writing) and note your mistakes.</li>
+<li><b>Bulan 6:</b> simulasi ujian lengkap dengan waktu, 1 kali per minggu.</li></ol>	<li><b>Month 6:</b> a complete timed mock exam once a week.</li></ol>
+${BOX('tip', 'Bahan belajar', '<p>Buku resmi <i>HSK Standard Course</i> (标准教程) level 4 mengikuti silabus ujian. Kamus ponsel seperti <i>Pleco</i> sangat membantu untuk membaca. Untuk menyimak, pilih acara anak atau drama dengan subtitel Mandarin.</p>')}	${BOX('tip', 'Study materials', '<p>The official textbook <i>HSK Standard Course</i> (标准教程) level 4 follows the exam syllabus. A phone dictionary such as <i>Pleco</i> is a great help when reading. For listening, choose children’s programmes or dramas with Chinese subtitles.</p>')}
+Bahkan …: 连 … 也/都 …	Even …: 连 … 也/都 …
+Menekankan hal yang ekstrem: “bahkan …”.	Stresses an extreme case: “even …”.
+Apa pun / bagaimanapun: 无论/不管 … 都 …	No matter what / how: 无论/不管 … 都 …
+Setelah 无论/不管 harus ada bentuk pertanyaan atau pilihan (什么, 怎么, 还是…).	无论/不管 must be followed by a question form or a choice (什么, 怎么, 还是…).
+Sekalipun: 即使 … 也 …	Even if: 即使 … 也 …
+Pengandaian yang belum tentu terjadi: “sekalipun …, tetap …”.	A supposition that may not come true: “even if …, still …”.
+Karena sudah …: 既然 … 就 …	Since …: 既然 … 就 …
+Berdasarkan fakta yang sudah diketahui kedua pihak.	Based on a fact both sides already know.
+Asalkan … pasti …: 只要 … 就 …	As long as …: 只要 … 就 …
+Syarat cukup.	A sufficient condition.
+Hanya jika … baru …: 只有 … 才 …	Only if …: 只有 … 才 …
+Syarat mutlak (satu-satunya).	An absolute (the only) condition.
+Meskipun (resmi): 尽管 … 但是/还是 …	Although (formal): 尽管 … 但是/还是 …
+Mirip 虽然, sedikit lebih formal.	Like 虽然, slightly more formal.
+Bahkan: 甚至	Even: 甚至
+Menambahkan hal yang lebih jauh.	Adds something that goes one step further.
+Akibat (resmi): 由于 … 因此 …; lalu: 于是	Cause and result (formal): 由于 … 因此 …; then: 于是
+由于 = karena (tulisan). 因此 = oleh karena itu. 于是 = maka/lalu (urutan kejadian).	由于 = because of (written). 因此 = therefore. 于是 = so, then (sequence of events).
+Namun: 却; sedangkan: 而	However: 却; whereas: 而
+却 diletakkan setelah subjek (sebelum kata kerja). 而 menghubungkan dua hal yang dikontraskan.	却 goes after the subject (before the verb). 而 links two things that are contrasted.
+Ternyata (di luar dugaan): 竟然	Unexpectedly: 竟然
+Menyatakan keheranan.	Expresses surprise.
+Masa sih …?: 难道 … 吗	Don't tell me …?: 难道 … 吗
+Pertanyaan retoris untuk menegaskan.	A rhetorical question for emphasis.
+Sebenarnya …?: 到底 / 究竟	… on earth / after all?: 到底 / 究竟
+Dalam pertanyaan: menuntut jawaban pasti.	In questions: presses for a definite answer.
+Dugaan: 恐怕, 也许, 估计	Guessing: 恐怕, 也许, 估计
+恐怕 = jangan-jangan/sepertinya (hal kurang baik). 也许 = mungkin. 估计 = kira-kira.	恐怕 = I'm afraid (something unwelcome). 也许 = perhaps. 估计 = I reckon.
+Sempat / tidak sempat: 来得及 / 来不及	In time / not in time: 来得及 / 来不及
+Kata depan: 对于, 按照, 随着, 通过	Prepositions: 对于, 按照, 随着, 通过
+对于 = mengenai; 按照 = sesuai; 随着 = seiring; 通过 = melalui.	对于 = regarding; 按照 = according to; 随着 = along with; 通过 = through.
+Jangan sampai: 千万	Be sure (not) to: 千万
+Nasihat kuat, sering dengan 别/不要.	Strong advice, often with 别/不要.
+Makna lanjutan 起来/下去/出来	Extended meanings of 起来/下去/出来
+看起来 = kelihatannya; 说下去 = terus berbicara; 想出来 = berhasil memikirkan; 想起来 = teringat.	看起来 = to look (as if); 说下去 = to go on speaking; 想出来 = to think up; 想起来 = to remember.
+他忙得连饭都没吃。	He is so busy that he hasn't even eaten.
+这个字连老师也不认识。	Even the teacher doesn't know this character.
+无论多忙，他都每天锻炼。	No matter how busy he is, he exercises every day.
+不管你去不去，我都去。	Whether you go or not, I'm going.
+即使明天下雨，比赛也会举行。	Even if it rains tomorrow, the match will still take place.
+既然你不舒服，就早点儿回家吧。	Since you aren't feeling well, go home early.
+只要每天练习，你的汉语就会越来越好。	As long as you practise every day, your Chinese will get better and better.
+只有努力，才能成功。	Only by working hard can you succeed.
+尽管工作很辛苦，但是他从来不抱怨。	Although the work is tough, he never complains.
+他会说三种语言，甚至会说一点儿阿拉伯语。	He can speak three languages, and even a little Arabic.
+由于天气不好，航班推迟了。	Because of the bad weather, the flight was delayed.
+他很喜欢中国文化，于是开始学汉语。	He loves Chinese culture, so he started learning Chinese.
+我等了他一个小时，他却没来。	I waited an hour for him, but he didn't come.
+南方很热，而北方很冷。	The south is hot, whereas the north is cold.
+这么难的题，他竟然五分钟就做完了。	Such a hard question, and he finished it in just five minutes!
+难道你不知道吗？	Don't tell me you didn't know?
+你到底去不去？	Are you going or not?
+恐怕他今天来不了了。	I'm afraid he can't come today.
+估计还要半个小时。	I reckon it will take another half an hour.
+快走吧，还来得及。	Hurry up, there is still time.
+来不及吃早饭了。	There is no time for breakfast.
+随着经济的发展，人们的生活越来越好。	As the economy develops, people's lives are getting better and better.
+请按照要求完成作业。	Please complete the homework according to the requirements.
+通过这次比赛，我认识了很多朋友。	Through this competition I got to know many friends.
+你千万别忘了带护照。	Whatever you do, don't forget to bring your passport.
+这个菜看起来很好吃。	This dish looks delicious.
+我想起来了！	Now I remember!
+请继续说下去。	Please go on.
+Menengah atas	Upper intermediate
+HSK 5	HSK 5
+HSK 3.0 · 4–5	HSK 3.0 · 4–5
+Dari ±1.200 ke ±2.500 kata. Membaca artikel dan koran, menonton film tanpa subtitel Indonesia, menulis paragraf 80 karakter, presentasi dan rapat.	From ±1,200 to ±2,500 words. Read articles and newspapers, watch films without English subtitles, write an 80-character paragraph, give presentations and join meetings.
+<p>HSK 5 (2.0) menguji sekitar <b>2.500 kata</b>. Di HSK 3.0, ini setara level 4 (2.000 kata) sampai awal level 5 (3.600 kata). Teks ujian sudah berupa artikel utuh, dan menulis meminta karangan pendek. Banyak universitas di Tiongkok mensyaratkan HSK 5 untuk program sarjana dan magister berbahasa Mandarin.</p>	<p>HSK 5 (2.0) tests about <b>2,500 words</b>. In HSK 3.0 this equals level 4 (2,000 words) to the beginning of level 5 (3,600 words). The exam texts are now whole articles, and the writing section asks for short compositions. Many universities in China require HSK 5 for bachelor's and master's programmes taught in Chinese.</p>
+${BOX('key', 'Target kemampuan', `<ul>	${BOX('key', 'What you will be able to do', `<ul>
+<li>Memahami berita, wawancara dan ceramah tentang topik umum.</li>	<li>Understand news, interviews and talks on general topics.</li>
+<li>Membaca artikel koran/majalah 500–800 karakter dan memahami sudut pandang penulis.</li>	<li>Read newspaper and magazine articles of 500–800 characters and understand the writer's point of view.</li>
+<li>Menulis paragraf ±80 karakter yang runtut, memakai kata yang diberikan atau mendeskripsikan gambar.</li>	<li>Write a coherent paragraph of ±80 characters, using given words or describing a picture.</li>
+<li>Berbicara 2–3 menit tentang pengalaman dan pendapat, dengan struktur: pendapat → alasan → contoh → kesimpulan.</li></ul>`)}	<li>Speak for 2–3 minutes about experiences and opinions, structured as opinion → reason → example → conclusion.</li></ul>`)}
+<h3>Lompatan terbesar: dari kata ke gaya bahasa</h3>	<h3>The biggest leap: from words to style</h3>
+<ul><li><b>Kosakata tulis vs lisan.</b> 因此 (tulis) vs 所以 (lisan), 是否 vs 是不是, 如何 vs 怎么. Teks ujian banyak memakai bentuk tulis.</li>	<ul><li><b>Written vs spoken vocabulary.</b> 因此 (written) vs 所以 (spoken), 是否 vs 是不是, 如何 vs 怎么. Exam texts use many written forms.</li>
+<li><b>Kata yang mirip makna (近义词).</b> 经历 vs 经验, 发现 vs 发明, 改变 vs 改善. Soal isian sering menguji perbedaan ini; selalu pelajari kata dalam kolokasi (改善环境, 改变主意).</li>	<li><b>Near-synonyms (近义词).</b> 经历 vs 经验, 发现 vs 发明, 改变 vs 改善. Gap-fill questions often test these differences; always learn words in collocations (改善环境, 改变主意).</li>
+<li><b>Membaca cepat.</b> Bagian membaca HSK 5 berisi 45 soal dalam 45 menit. Baca pertanyaan dulu, lalu cari jawabannya di teks.</li></ul>	<li><b>Fast reading.</b> The HSK 5 reading section has 45 questions in 45 minutes. Read the question first, then look for the answer in the text.</li></ul>
+<h3>Menulis karangan 80 karakter</h3>	<h3>Writing an 80-character composition</h3>
+<p>Struktur sederhana yang aman: <b>waktu/tempat → kejadian → perasaan/pelajaran</b>. Contoh dengan kata wajib 毕业、紧张、准备、终于、成功:</p>	<p>A simple, safe structure: <b>time/place → event → feeling/lesson</b>. An example with the required words 毕业、紧张、准备、终于、成功:</p>
+<h3>Rencana 9–12 bulan</h3>	<h3>9–12 month plan</h3>
+<ol><li>±8–10 kata baru per hari (≈ 1.300 kata dalam 5 bulan), selalu dengan kolokasi. Mulai dari tab <i>Pelajaran</i>, 2–3 pelajaran per minggu.</li>	<ol><li>±8–10 new words a day (≈ 1,300 words in 5 months), always with collocations. Start from the <i>Lessons</i> tab, 2–3 lessons a week.</li>
+<li>Satu artikel pendek per hari (berita, blog, cerita). Catat 5 kata dan 1 pola kalimat.</li>	<li>One short article a day (news, blog, story). Note 5 words and 1 sentence pattern.</li>
+<li>Satu karangan 80 karakter per minggu; bandingkan dengan contoh di atas dan perbaiki.</li>	<li>One 80-character composition a week; compare it with the example above and improve it.</li>
+<li>Bulan terakhir: simulasi lengkap 125 menit setiap minggu.</li></ol>	<li>Last month: a complete 125-minute mock exam every week.</li></ol>
+Daripada … lebih baik …: 与其 … 不如 …	Rather than …, it's better to …: 与其 … 不如 …
+Memilih B karena lebih baik dari A.	Chooses B because it is better than A.
+Lebih rela …: 宁可 … 也 (不) …	Would rather …: 宁可 … 也 (不) …
+Memilih yang kurang enak demi menghindari yang lebih buruk.	Chooses something unpleasant to avoid something worse.
+Apalagi: 何况 / 况且	Let alone / besides: 何况 / 况且
+何况 = apalagi (argumen yang lebih kuat), 况且 = lagi pula.	何况 = let alone (a stronger argument), 况且 = besides, moreover.
+Agar tidak: 以免 / 免得	So as not to: 以免 / 免得
+Terpaksa: 不得不	Have no choice but to: 不得不
+Pantas saja: 难怪	No wonder: 难怪
+Setelah tahu alasannya.	Said once you know the reason.
+Bagaimanapun juga: 毕竟	After all: 毕竟
+Menyebut fakta penting yang harus dipertimbangkan.	Brings up an important fact that must be considered.
+Malah: 反而	On the contrary: 反而
+Hasil berlawanan dengan harapan.	The result is the opposite of what was expected.
+Benar-benar (berlebihan): 简直	Simply, absolutely (exaggerating): 简直
+Belum tentu: 未必 / 不见得	Not necessarily: 未必 / 不见得
+Sekalipun hanya: 哪怕 … 也 …	Even if only: 哪怕 … 也 …
+Lebih kuat dan lisan daripada 即使.	Stronger and more colloquial than 即使.
+Kalau-kalau / sekali …: 万一, 一旦 … 就 …	In case / once …: 万一, 一旦 … 就 …
+万一 = kalau-kalau (kemungkinan kecil, buruk). 一旦 = sekali/begitu (kondisi terjadi).	万一 = just in case (unlikely and unwelcome). 一旦 = once (a condition is met).
+Sehingga: 从而	Thereby: 从而
+Gaya tulis: menyatakan akibat/tujuan.	Written style: states a result or purpose.
+Adapun: 至于	As for: 至于
+Beralih ke topik terkait.	Moves on to a related topic.
+Memanfaatkan saat: 趁; berdasarkan: 凭	While (you have the chance): 趁; relying on: 凭
+Penegasan negatif: 并 + 不/没	Emphatic negation: 并 + 不/没
+Membantah anggapan orang: “sama sekali tidak / tidak seperti yang dikira”.	Contradicts what people assume: “not actually, not as you might think”.
+Kesimpulan: 总之, 可见	Drawing a conclusion: 总之, 可见
+总之 = singkatnya. 可见 = dari situ terlihat bahwa.	总之 = in short. 可见 = this shows that.
+去年我大学毕业了。为了找到一份好工作，我认真准备了很久。第一次面试的时候，我特别紧张，回答得不太好。但是我没有放弃，继续努力练习。最后，我终于成功了，进入了一家国际公司。这次经历让我明白：只要坚持，就一定会有收获。	I graduated from university last year. To find a good job, I prepared seriously for a long time. At my first interview I was extremely nervous and didn't answer very well. But I didn't give up and kept practising hard. In the end I succeeded and joined an international company. The experience taught me: as long as you persevere, you will be rewarded.
+与其在家等，不如我们去找他。	Rather than waiting at home, let's go and look for him.
+我宁可走路，也不想挤公共汽车。	I would rather walk than squeeze onto the bus.
+这个问题老师都不会，何况学生呢？	Even the teacher can't solve this problem, let alone the pupils.
+出门前看看天气预报，以免被雨淋。	Check the weather forecast before you go out, so you don't get caught in the rain.
+因为下大雪，飞机不得不推迟起飞。	Because of heavy snow, the plane had to delay its take-off.
+他在中国住了十年，难怪汉语说得这么好。	He has lived in China for ten years; no wonder he speaks Chinese so well.
+别生他的气了，他毕竟还是个孩子。	Don't be angry with him; he is only a child after all.
+吃了药，病不但没好，反而更严重了。	After taking the medicine, the illness didn't get better but worse.
+这里的风景简直太美了！	The scenery here is simply gorgeous!
+贵的东西未必都是好的。	Expensive things aren't necessarily good.
+哪怕只有一点儿希望，我们也不能放弃。	Even if there is only a glimmer of hope, we can't give up.
+带上伞吧，万一下雨呢。	Take an umbrella in case it rains.
+一旦决定了，就要坚持下去。	Once you have decided, you must stick with it.
+公司改进了技术，从而提高了产品质量。	The company improved its technology and thereby raised the quality of its products.
+我们先定时间，至于地点，以后再说。	Let's settle the time first; as for the place, we'll talk about it later.
+趁年轻，多去看看世界。	Go and see the world while you are young.
+他凭自己的努力考上了大学。	He got into university through his own hard work.
+这个问题并不难。	This question isn't actually difficult.
+总之，学习语言需要耐心。	In short, learning a language takes patience.

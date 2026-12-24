@@ -1,0 +1,748 @@
+工厂|gōngchǎng	factory
+工业|gōngyè	industry
+工人|gōngrén	worker (factory)
+机器|jīqì	machine
+设备|shèbèi	equipment
+零件|língjiàn	spare part, component
+工具|gōngjù	tool
+制造|zhìzào	to manufacture
+制作|zhìzuò	to make (cakes, films, craft work)
+生产|shēngchǎn	to produce
+原料|yuánliào	raw material
+金属|jīnshǔ	metal
+钢铁|gāngtiě	iron and steel
+煤炭|méitàn	coal
+汽油|qìyóu	petrol
+能源|néngyuán	energy (source)
+木头|mùtou	wood
+石头|shítou	stone
+维修|wéixiū	to maintain and repair
+粗糙|cūcāo	rough, coarse
+光滑|guānghuá	smooth
+结实|jiēshi	sturdy, strong
+硬|yìng	hard
+软|ruǎn	soft
+绳子|shéngzi	rope, string
+管子|guǎnzi	pipe
+Pabrik dan bahan	Factories and materials
+Menjelaskan bahan dan cara sebuah barang dibuat	Explain what something is made of and how
+Menilai benda dengan 摸起来 dan 看起来	Judge objects with 摸起来 and 看起来
+Membedakan 生产, 制造 dan 制作	Tell 生产, 制造 and 制作 apart
+Membuat: 生产, 制造, 制作	Making things: 生产, 制造, 制作
+<b>生产</b> = berproduksi (jumlah besar, juga hasil bumi). <b>制造</b> = membuat mesin atau barang industri. <b>制作</b> = membuat dengan keterampilan: kue, film, perabot.	<b>生产</b> = to produce (in quantity, also crops). <b>制造</b> = to make machines or industrial goods. <b>制作</b> = to make with skill: cakes, films, furniture.
+Menjadikan A sebagai B: 以 A 为 B	Taking A as B: 以 A 为 B
+Bergaya tulis, = 把 A 当作 B. Ungkapan tetap: <b>以…为主</b> (terutama), <b>以…为原料</b> (berbahan baku).	Written style, = 把 A 当作 B. Fixed phrases: <b>以…为主</b> (mainly), <b>以…为原料</b> (with … as raw material).
+Kesan indera: 摸起来, 看起来, 听起来	Sense impressions: 摸起来, 看起来, 听起来
+<span class="pattern">kata kerja indera + 起来 + sifat</span>. Pasangan lawan kata: <b>粗糙 ↔ 光滑</b>, <b>硬 ↔ 软</b>.	<span class="pattern">sense verb + 起来 + adjective</span>. Pairs of opposites: <b>粗糙 ↔ 光滑</b>, <b>硬 ↔ 软</b>.
+Makin hari makin: 一天比一天	More with each day: 一天比一天
+<span class="pattern">一 + satuan + 比 + 一 + satuan + sifat</span>: perubahan yang terus bertambah. Tidak memakai 很.	<span class="pattern">一 + unit + 比 + 一 + unit + adjective</span>: a change that keeps growing. Without 很.
+Memperbaiki: 维修 vs 修理	Repairing: 维修 vs 修理
+<b>修理</b> = memperbaiki yang rusak. <b>维修</b> = merawat dan memperbaiki secara berkala, untuk gedung, lift, mesin.	<b>修理</b> = to repair what is broken. <b>维修</b> = regular maintenance and repair, for buildings, lifts, machines.
+Mengunjungi pabrik perabot	Visiting a furniture factory
+Nenek dan batang besi	The old woman and the iron rod
+<p>Kisah ini adalah <b>legenda</b>: sudah tercatat dalam buku-buku Dinasti Song, tetapi tidak ada bukti bahwa kejadiannya nyata. Peribahasanya: <b>只要功夫深，铁杵磨成针</b> (zhǐyào gōngfu shēn, tiěchǔ mó chéng zhēn), “asal tekun, alu besi pun menjadi jarum”. 李白 (701–762) adalah penyair besar Dinasti Tang.</p>	<p>This story is a <b>legend</b>: it is recorded in books from the Song dynasty, but there's no evidence that it really happened. The proverb: <b>只要功夫深，铁杵磨成针</b> (zhǐyào gōngfu shēn, tiěchǔ mó chéng zhēn), “with enough work, even an iron pestle becomes a needle”. 李白 (701–762) was a great poet of the Tang dynasty.</p>
+<p>Kosakata bantu: <b>铁棒</b> (tiěbàng) batang besi, <b>磨</b> (mó) mengasah, <b>针</b> (zhēn) jarum, <b>粗 ↔ 细</b> (cū ↔ xì) tebal ↔ tipis. Label <b>中国制造</b> (Zhōngguó zhìzào) = Made in China.</p>	<p>Helper words: <b>铁棒</b> (tiěbàng) iron rod, <b>磨</b> (mó) to grind, <b>针</b> (zhēn) needle, <b>粗 ↔ 细</b> (cū ↔ xì) thick ↔ thin. The label <b>中国制造</b> (Zhōngguó zhìzào) = Made in China.</p>
+这家工厂每天生产一千辆自行车。	This factory produces a thousand bicycles a day.
+这台机器是中国制造的。	This machine was made in China.
+她亲自制作了一个生日蛋糕。	She made a birthday cake herself.
+这种纸以木头为原料。	This kind of paper is made from wood.
+这个城市以工业为主，生产钢铁和汽车。	This city is mainly industrial and produces steel and cars.
+这块石头摸起来很光滑。	This stone feels very smooth.
+这根绳子看起来很结实。	This rope looks very strong.
+面包太硬了，我喜欢软一点儿的。	The bread is too hard; I like it a bit softer.
+他当了三十年工人，手很粗糙。	He was a worker for thirty years, and his hands are rough.
+汽油一天比一天贵。	Petrol gets more expensive by the day.
+他的汉语一年比一年流利。	His Chinese gets more fluent every year.
+电梯正在维修，我们只好走上去。	The lift is under repair, so we have to walk up.
+厨房的管子破了，快拿工具来！	The kitchen pipe has burst; bring the tools, quick!
+欢迎参观我们的工厂！我们主要生产家具。	Welcome to our factory! We mainly produce furniture.
+这些家具是用什么做的？	What is this furniture made of?
+大部分用木头，也有一些用金属。所有的原料都要经过检查。	Mostly wood, and some of metal. All the raw materials have to be inspected.
+这张桌子摸起来真光滑！	This table feels so smooth!
+对，工人们先把粗糙的木头弄光滑，再制作成桌子。	Yes, first the workers smooth the rough wood, and then they make it into tables.
+那台机器怎么停了？	Why has that machine stopped?
+师傅正在维修，要换一个零件。那是我们的新设备。	A technician is repairing it; a part has to be replaced. That's our new equipment.
+你们还用煤炭吗？	Do you still use coal?
+以前用，现在都用电了，这种能源比较干净。	We used to; now everything runs on electricity, which is cleaner energy.
+有一个关于李白小时候的故事。	There is a story about Li Bai's childhood.
+那时候他很聪明，却不用功，常常不想读书，跑出去玩儿。	He was clever then but not hard-working; he often didn't feel like studying and ran off to play.
+一天，他在河边看见一位老奶奶，手里拿着一根又粗又硬的铁棒，在石头上磨。	One day by the river he saw an old woman holding a thick, hard iron rod and grinding it on a stone.
+李白觉得很奇怪，就问：“奶奶，您在做什么呢？”	Li Bai found this strange and asked: “Granny, what are you doing?”
+老奶奶回答：“我要把它磨成一根针。”	The old woman answered: “I'm going to grind it into a needle.”
+李白吃了一惊：“这么粗的铁棒，什么时候才能磨成针呢？”	Li Bai was amazed: “Such a thick rod! How long will it take to become a needle?”
+老奶奶笑着说：“今天磨不完，明天继续磨。它一天比一天细，总有一天会变成针。”	The old woman smiled: “What I can't finish today, I'll go on with tomorrow. It gets thinner by the day, and one day it will be a needle.”
+李白听了很惭愧，从此开始刻苦学习。	Hearing this, Li Bai was ashamed, and from then on he studied hard.
+后来，人们常用这个故事告诉孩子：做什么事都要坚持。	Later people often used this story to tell children: whatever you do, keep at it.
+网络|wǎngluò	network, the internet
+软件|ruǎnjiàn	software
+硬件|yìngjiàn	hardware
+键盘|jiànpán	keyboard
+鼠标|shǔbiāo	mouse (computer)
+数码|shùmǎ	digital
+数据|shùjù	data
+系统|xìtǒng	system
+下载|xiàzài	to download
+安装|ānzhuāng	to install
+搜索|sōusuǒ	to search (online)
+浏览|liúlǎn	to browse
+输入|shūrù	to enter, to input
+删除|shānchú	to delete
+复制|fùzhì	to copy
+信号|xìnhào	signal
+充电器|chōngdiànqì	charger
+光盘|guāngpán	disc, CD/DVD
+麦克风|màikèfēng	microphone
+电池|diànchí	battery
+注册|zhùcè	to register (an account)
+自动|zìdòng	automatic
+功能|gōngnéng	function, feature
+应用|yìngyòng	to apply; app
+粘贴|zhāntiē	to paste
+病毒|bìngdú	virus
+Komputer dan internet	Computers and the internet
+Memberi petunjuk memakai komputer dan aplikasi	Give instructions for computers and apps
+Menjelaskan masalah perangkat	Explain problems with a device
+Memakai 自动 dan 说…就…	Use 自动 and 说…就…
+Langkah-langkah di komputer	Steps on a computer
+Urutan yang lazim: <b>下载</b> (unduh) → <b>安装</b> (pasang) → <b>注册</b> (daftar) → <b>输入</b> 密码 (masukkan kata sandi).	The usual order: <b>下载</b> (download) → <b>安装</b> (install) → <b>注册</b> (register) → <b>输入</b> 密码 (enter the password).
+Memindahkan teks dengan 把: 复制, 粘贴, 删除	Moving text with 把: 复制, 粘贴, 删除
+<span class="pattern">把 + objek + kata kerja + hasil</span>: 复制下来, 粘贴到 + tempat, 删除了.	<span class="pattern">把 + object + verb + result</span>: 复制下来, 粘贴到 + place, 删除了.
+Otomatis: 自动 + kata kerja	Automatically: 自动 + verb
+Diletakkan langsung sebelum kata kerja, tanpa 地.	Goes directly before the verb, without 地.
+Tiba-tiba, tanpa tanda: 说 … 就 …	All of a sudden: 说 … 就 …
+Kata yang sama diulang: “begitu dibilang, langsung terjadi”.	The same word is repeated: “no sooner said than done”.
+Fitur dan perangkat	Features and devices
+<b>功能</b> = yang bisa dilakukan sebuah alat. <b>应用</b> = menerapkan teknologi; sebagai benda = aplikasi ponsel. <b>硬件</b> bisa diraba, <b>软件</b> tidak.	<b>功能</b> = what a device can do. <b>应用</b> = to apply technology; as a noun = a phone app. You can touch <b>硬件</b>, but not <b>软件</b>.
+Komputer yang lambat	A slow computer
+Akhir pekan tanpa internet	A weekend without the internet
+<p>Kebanyakan orang mengetik Mandarin dengan <b>拼音输入法</b> (pīnyīn shūrùfǎ): ketik pinyin tanpa nada, lalu pilih hanzinya. Jadi pinyin yang benar juga berguna untuk mengobrol daring.</p>	<p>Most people type Chinese with a <b>拼音输入法</b> (pīnyīn shūrùfǎ): you type pinyin without tones and then choose the character. So correct pinyin is also useful for chatting online.</p>
+<p>Bahasa gaul internet memakai angka: <b>88</b> (bābā) ≈ 拜拜 (dadah), <b>520</b> (wǔ èr líng) ≈ 我爱你, <b>666</b> (liù liù liù) = hebat. <b>录像</b> (lùxiàng) = merekam video.</p>	<p>Internet slang uses numbers: <b>88</b> (bābā) ≈ 拜拜 (bye-bye), <b>520</b> (wǔ èr líng) ≈ 我爱你, <b>666</b> (liù liù liù) = awesome. <b>录像</b> (lùxiàng) = to record video.</p>
+先下载软件，再安装，最后注册一个账户。	First download the software, then install it, and finally register an account.
+请用键盘输入您的密码。	Please enter your password on the keyboard.
+把这段话复制下来，粘贴到文件里。	Copy this passage and paste it into the file.
+我不小心把照片都删除了。	I accidentally deleted all the photos.
+天一黑，灯就自动亮了。	As soon as it gets dark, the lights come on automatically.
+这个系统会自动检查病毒。	This system checks for viruses automatically.
+我的手机说没电就没电了。	My phone died just like that.
+他说走就走，连充电器都没拿。	He left just like that, without even taking his charger.
+这台数码照相机有录像的功能。	This digital camera can record video.
+这种技术已经应用到医院里了。	This technology is already used in hospitals.
+键盘、鼠标和麦克风都是硬件。	The keyboard, the mouse and the microphone are all hardware.
+现在很少有人用光盘听音乐了。	Few people listen to music on discs these days.
+我的电脑越来越慢，是不是有病毒？	My computer is getting slower and slower; could it have a virus?
+我看看。你最近下载了什么软件？	Let me see. What software have you downloaded lately?
+只安装了一个游戏，还浏览了几个网站。	I only installed one game and browsed a few websites.
+怪不得！这个游戏有问题，赶快删除吧。	No wonder! There's something wrong with this game; delete it quickly.
+那我的数据会不会丢？	Will I lose my data?
+别担心，先把重要的文件复制到别的地方。	Don't worry; first copy the important files somewhere else.
+对了，鼠标也不动了。	By the way, the mouse doesn't move either.
+那个简单，换一个电池就行了。	That's easy; just change the battery.
+太好了，我还以为要买新电脑呢！	Great, I thought I'd have to buy a new computer!
+上个周末，我们全家去山里看姥姥。	Last weekend our whole family went to the mountains to see grandma.
+到了那儿，我拿出手机一看，没有信号，也没有网络。	When we got there, I took out my phone: no signal and no internet.
+我慌张极了：不能搜索信息，不能浏览网站，也不能玩儿游戏，怎么办呢？	I panicked: no searching, no browsing, no games. What was I to do?
+更麻烦的是，我忘了带充电器，手机的电池只剩下百分之十了。	Worse still, I'd forgotten my charger, and only ten per cent of the battery was left.
+姥姥笑着说：“没有网络，还有山，有水，有我呢！”	Grandma said with a smile: “No internet, but there are mountains, there's water, and there's me!”
+于是，我陪姥姥散步、做饭，晚上坐在门口，一边看月亮一边聊天。	So I went for walks and cooked with grandma, and in the evening we sat at the door, looking at the moon and chatting.
+她给我讲了很多从前的事，那些故事在网上是搜索不到的。	She told me many things about the past, stories you can't find by searching online.
+第二天回到城里，手机自动收到了五十多条短信。	When I got back to town the next day, my phone automatically received more than fifty messages.
+我一条一条地看完，发现没有一件事是真正着急的。	I read them one by one and found that not a single one was really urgent.
+媒体|méitǐ	the media
+报社|bàoshè	newspaper office
+报道|bàodào	to report (news); report
+采访|cǎifǎng	to interview (journalist)
+出版|chūbǎn	to publish
+发表|fābiǎo	to publish (an article), to express (a view)
+字幕|zìmù	subtitles
+动画片|dònghuàpiàn	cartoon, animated film
+导演|dǎoyǎn	director; to direct
+角色|juésè	role, character
+明星|míngxīng	star, celebrity
+娱乐|yúlè	entertainment
+频道|píndào	channel
+电台|diàntái	radio station
+播放|bōfàng	to play, to broadcast
+录音|lù yīn	to record (sound); recording
+摄影|shèyǐng	photography; to photograph
+开幕式|kāimùshì	opening ceremony
+宣布|xuānbù	to announce
+俱乐部|jùlèbù	club
+模特|mótè	model
+连续|liánxù	in a row, consecutively
+主题|zhǔtí	theme
+话题|huàtí	topic of conversation
+评价|píngjià	to evaluate; evaluation
+据说|jùshuō	it is said that
+Media dan hiburan	Media and entertainment
+Bicara tentang berita, film dan acara	Talk about news, films and events
+Menyampaikan kabar yang didengar dengan 据说	Pass on hearsay with 据说
+Membedakan 发表, 出版 dan 报道	Tell 发表, 出版 and 报道 apart
+Konon: 据说 vs 听说	It is said: 据说 vs 听说
+<b>据说</b> tidak bisa diawali subjek (<s>我据说</s>); sumbernya tidak disebut. Dengan subjek pakailah <b>听说</b>: 我听说….	<b>据说</b> can't have a subject before it (<s>我据说</s>); the source isn't named. With a subject use <b>听说</b>: 我听说….
+Berturut-turut: 连续 + V + jumlah	In a row: 连续 + V + quantity
+<b>连续</b> = satu demi satu tanpa putus; <b>持续</b> = satu keadaan yang berlangsung terus.	<b>连续</b> = one after another without a break; <b>持续</b> = a single state that goes on.
+Menyampaikan ke publik: 发表, 出版, 报道, 宣布	Going public: 发表, 出版, 报道, 宣布
+<b>发表</b> + 文章/看法. <b>出版</b> + buku. <b>报道</b> = berita di media. <b>宣布</b> = pengumuman resmi.	<b>发表</b> + 文章/看法. <b>出版</b> + book. <b>报道</b> = news in the media. <b>宣布</b> = an official announcement.
+Penilaian: 对 … 的评价	Evaluation: 对 … 的评价
+<span class="pattern">对 + hal + 的评价 + 很高 / 不错 / 不好</span>.	<span class="pattern">对 + matter + 的评价 + 很高 / 不错 / 不好</span>.
+Bekerja di media	Working in the media
+<b>录音</b> dapat dipisah: 录一段音. <b>摄影</b> lebih resmi daripada 照相.	<b>录音</b> can be split: 录一段音. <b>摄影</b> is more formal than 照相.
+Mau menonton apa?	What shall we watch?
+Film pertama Tiongkok	China's first film
+<p>Film <b>《定军山》</b> (1905) dibuat oleh studio foto Fengtai di Beijing dan umumnya dianggap film pertama Tiongkok; filmnya sendiri sudah hilang. Judul buku dan film ditulis di antara <b>《 》</b>.</p>	<p>The film <b>《定军山》</b> (1905) was made by the Fengtai photo studio in Beijing and is generally regarded as China's first film; the film itself has been lost. Titles of books and films are written between <b>《 》</b>.</p>
+<p>Satuan yang perlu diingat: 一<b>部</b>电影/小说, 一<b>篇</b>文章, 一<b>本</b>书, 一<b>个</b>频道, 一<b>位</b>导演. <b>角色</b> dibaca <b>juésè</b>, bukan jiǎosè.</p>	<p>Measure words to remember: 一<b>部</b>电影/小说, 一<b>篇</b>文章, 一<b>本</b>书, 一<b>个</b>频道, 一<b>位</b>导演. <b>角色</b> is read <b>juésè</b>, not jiǎosè.</p>
+据说这部电影是他导演的。	It is said that he directed this film.
+我听说那位明星结婚了。	I've heard that that star got married.
+这个频道连续播放了三部动画片。	This channel showed three cartoons in a row.
+他连续工作了十二个小时。	He worked for twelve hours in a row.
+她在杂志上发表了一篇文章。	She published an article in a magazine.
+他的第一本小说出版了。	His first novel has been published.
+很多媒体报道了这件事。	Many media reported on this.
+校长宣布：“比赛开始！”	The headmaster announced: “Let the competition begin!”
+观众对这个角色的评价很高。	The audience thought very highly of this character.
+请你评价一下这次活动。	Please give your opinion of this event.
+我在报社工作，每天都要采访和录音。	I work for a newspaper; every day I have to interview people and record.
+她爱好摄影，参加了一个摄影俱乐部。	She loves photography and has joined a photography club.
+电台每天早上七点播放新闻。	The radio station broadcasts the news at seven every morning.
+天气是最容易聊的话题。	The weather is the easiest topic to chat about.
+今天晚上有什么好看的节目？	Is there anything good on tonight?
+体育频道播放比赛的开幕式，据说有很多明星参加。	The sports channel is showing the opening ceremony; they say many stars will be there.
+我对开幕式没兴趣。有没有动画片？	I'm not interested in opening ceremonies. Any cartoons?
+你都多大了！看这部电影吧，导演很有名。	How old are you! Watch this film; the director is famous.
+主要的角色是谁演的？	Who plays the main role?
+一位模特。这是他第一次演电影，可是大家的评价很不错。	A model. It's the first film role, but the reviews are quite good.
+有字幕吗？我怕听不懂。	Are there subtitles? I'm afraid I won't understand.
+当然有。看完咱们还可以聊聊电影的主题，练习汉语。	Of course. Afterwards we can talk about the film's theme and practise Chinese.
+好啊，比看娱乐新闻有意思多了！	Great, much more interesting than celebrity news!
+一百多年以前，人们在北京看到的电影都是从外国来的。	More than a hundred years ago the films that people saw in Beijing all came from abroad.
+有一位老板叫任庆泰，他对摄影特别感兴趣，还开了一家照相馆。	There was a businessman called Ren Qingtai, who was very interested in photography and had opened a photo studio.
+一九〇五年，他决定自己拍一部电影。	In 1905 he decided to make a film himself.
+他请来了著名的京剧演员谭鑫培，拍下了京剧《定军山》中的几段表演。	He invited the famous Peking opera actor Tan Xinpei and filmed several scenes from the opera “Dingjun Mountain”.
+当时的电影还不能录音，所以观众看得见动作，却听不见声音。	Films had no sound in those days, so the audience could see the movements but not hear the voices.
+后来，人们把任庆泰叫做中国第一位电影导演，把谭鑫培叫做第一位电影演员。	Later people called Ren Qingtai China's first film director and Tan Xinpei its first film actor.
+可惜的是，这部电影后来丢了，我们今天只能看到照片。	Sadly, the film was later lost, and today we can only see photos.
+不过，专家对它的评价很高：一般认为，中国电影的历史就是从这里开始的。	Still, experts think very highly of it: it is generally held that the history of Chinese film began here.
+文学|wénxué	literature
+美术|měishù	fine arts
+经典|jīngdiǎn	classic
+古典|gǔdiǎn	classical
+作品|zuòpǐn	work (of art)
+乐器|yuèqì	musical instrument
+诗|shī	poem, poetry
+人物|rénwù	character, figure
+情景|qíngjǐng	scene
+传说|chuánshuō	legend
+神话|shénhuà	myth
+神秘|shénmì	mysterious
+欣赏|xīnshǎng	to enjoy, to appreciate
+风格|fēnggé	style
+创造|chuàngzào	to create
+想象|xiǎngxiàng	to imagine; imagination
+幻想|huànxiǎng	to fantasise; fantasy
+公主|gōngzhǔ	princess
+王子|wángzǐ	prince
+国王|guówáng	king
+龙|lóng	dragon
+特色|tèsè	distinguishing feature
+独特|dútè	unique
+象征|xiàngzhēng	to symbolise; symbol
+模仿|mófǎng	to imitate
+优美|yōuměi	graceful, beautiful
+Sastra dan legenda	Literature and legends
+Bicara tentang karya sastra, seni dan musik	Talk about literature, art and music
+Menjelaskan lambang dan ciri khas	Explain symbols and special features
+Membedakan 想象 dan 幻想, 特色 dan 独特	Tell 想象 from 幻想 and 特色 from 独特
+Membayangkan: 想象 vs 幻想	Imagining: 想象 vs 幻想
+<b>想象</b> netral. <b>幻想</b> = mengkhayalkan sesuatu yang (hampir) tidak mungkin.	<b>想象</b> is neutral. <b>幻想</b> = to fantasise about something (almost) impossible.
+Melambangkan: A 象征 B	Symbolising: A 象征 B
+Kata kerja: <span class="pattern">A 象征(着) B</span>; kata benda: <span class="pattern">A 是 B 的象征</span>.	Verb: <span class="pattern">A 象征(着) B</span>; noun: <span class="pattern">A 是 B 的象征</span>.
+Ciri: 特色, 独特, 风格, 特点	Features: 特色, 独特, 风格, 特点
+<b>特点</b> = ciri (baik atau buruk). <b>特色</b> = ciri khas yang membanggakan. <b>独特</b> = sifat: tidak ada duanya. <b>风格</b> = gaya karya.	<b>特点</b> = a feature (good or bad). <b>特色</b> = a distinctive feature to be proud of. <b>独特</b> = adjective: one of a kind. <b>风格</b> = the style of a work.
+Meniru dan mencipta: 模仿, 创造	Imitating and creating: 模仿, 创造
+<b>创造</b> + 机会/历史/文字: membuat yang belum ada. Untuk membuat barang pakailah 制造/制作.	<b>创造</b> + 机会/历史/文字: to make what didn't exist before. For making objects use 制造/制作.
+Indah: 优美, 美丽; menikmati: 欣赏	Beautiful: 优美, 美丽; enjoying: 欣赏
+<b>优美</b> untuk bahasa, musik, gerak dan pemandangan; orang disebut 美丽. <b>欣赏</b> + karya/pemandangan, juga “mengagumi” orang.	<b>优美</b> for language, music, movement and scenery; a person is 美丽. <b>欣赏</b> + a work/scenery, also “to admire” a person.
+Kuliah sastra	Literature class
+Tuan Ye mencintai naga	Lord Ye loves dragons
+<p>Dalam ungkapan ini <b>好</b> dibaca <b>hào</b> (gemar), sama seperti di 爱好 dan 好客. Ceritanya tercatat dalam <b>《新序》</b> yang disusun Liu Xiang pada masa Dinasti Han.</p>	<p>In this idiom <b>好</b> is read <b>hào</b> (to be fond of), as in 爱好 and 好客. The story is recorded in <b>《新序》</b>, compiled by Liu Xiang in the Han dynasty.</p>
+<p>Empat novel klasik terbesar (<b>四大名著</b>, sì dà míngzhù): 《西游记》, 《三国演义》, 《水浒传》 dan 《红楼梦》. <b>乐器</b> dibaca <b>yuè</b>qì, sedangkan 快乐 dibaca kuài<b>lè</b>.</p>	<p>The four great classical novels (<b>四大名著</b>, sì dà míngzhù): 《西游记》, 《三国演义》, 《水浒传》 and 《红楼梦》. <b>乐器</b> is read <b>yuè</b>qì, whereas 快乐 is read kuài<b>lè</b>.</p>
+你能想象没有音乐的生活吗？	Can you imagine life without music?
+小时候，我常常幻想自己是一位王子。	When I was little, I often fantasised about being a prince.
+红色象征着幸福和热闹。	Red symbolises happiness and festivity.
+在中国文化里，龙是皇帝的象征。	In Chinese culture the dragon is a symbol of the emperor.
+这家饭店的菜很有特色。	The dishes in this restaurant are very distinctive.
+她的美术作品风格独特。	Her artworks have a unique style.
+学画画儿先要模仿，然后才能创造。	When you learn to draw, you first have to imitate; only then can you create.
+弟弟喜欢模仿爸爸说话。	My younger brother likes to imitate the way dad talks.
+这些诗的语言非常优美。	The language of these poems is very beautiful.
+周末我常去欣赏古典音乐。	At weekends I often go to enjoy classical music.
+钢琴是她最喜欢的乐器。	The piano is her favourite instrument.
+你这个学期选了什么课？	What courses did you choose this term?
+中国文学。我们正在读神话和传说。	Chinese literature. We're reading myths and legends.
+有意思吗？	Is it interesting?
+特别有意思！里面的人物有神秘的国王，也有会飞的公主。	Very! The characters include mysterious kings and a princess who can fly.
+你最喜欢哪部作品？	Which work do you like best?
+《西游记》。那是经典，作者的想象太丰富了！	“Journey to the West”. It's a classic; the author's imagination is so rich!
+我更喜欢诗。读的时候，仿佛能看见里面的情景。	I prefer poetry. When I read it, it's as if I could see the scene.
+那周末一起去听音乐会吧，有很多古典乐器。	Then let's go to a concert at the weekend; there'll be many classical instruments.
+好啊！我可以好好儿欣赏一下。	Great! I'll really enjoy that.
+从前，有一个姓叶的人，大家都叫他叶公，他非常喜欢龙。	Once there was a man named Ye, known to everyone as Lord Ye, who was very fond of dragons.
+他家的墙上、门上画的都是龙，连衣服和杯子上也有龙。	There were dragons painted on the walls and doors of his house, and even on his clothes and cups.
+他每天欣赏这些画，还常常对客人说：“龙是最神秘、最美丽的！我真想见一见真的龙！”	He admired these pictures every day and often told his guests: “Dragons are the most mysterious and beautiful of all! How I'd love to see a real one!”
+朋友们都以为，世界上没有人比叶公更爱龙。	His friends all thought that nobody in the world loved dragons more than Lord Ye.
+天上的龙听说了这件事，非常感动，决定去看看他。	The dragon in the sky heard of this, was deeply moved and decided to pay him a visit.
+那天夜里，龙来到叶公家，把头伸进窗户，身体一直伸到客厅里。	That night the dragon came to Lord Ye's house, put its head in at the window and stretched its body into the living room.
+叶公看见了真的龙，吓得脸都白了，一边喊“救命”，一边往外跑。	When Lord Ye saw a real dragon, his face went white with fear, and he ran out shouting “Help!”
+原来，他喜欢的只是自己想象中的龙。	It turned out that he only loved the dragons of his imagination.
+后来，人们用“叶公好龙”来形容那些嘴上说喜欢、心里却不是真喜欢的人。	Later people used “叶公好龙” to describe those who say they like something but don't really like it at heart.
+古代|gǔdài	ancient times
+近代|jìndài	early modern times
+现代|xiàndài	modern times; modern
+名胜古迹|míngshèng gǔjì	places of interest and historic sites
+博物馆|bówùguǎn	museum
+文明|wénmíng	civilisation; civilised
+传统|chuántǒng	tradition; traditional
+保存|bǎocún	to keep, to preserve
+建筑|jiànzhù	building; architecture
+建立|jiànlì	to found, to establish
+流传|liúchuán	to be handed down
+战争|zhànzhēng	war
+士兵|shìbīng	soldier
+英雄|yīngxióng	hero
+和平|hépíng	peace; peaceful
+胜利|shènglì	victory; to win
+敌人|dírén	enemy
+枪|qiāng	gun
+射击|shèjī	to shoot
+去世|qùshì	to pass away
+伟大|wěidà	great
+纪念|jìniàn	to commemorate; souvenir
+统一|tǒngyī	to unify; unified
+宝贵|bǎoguì	precious, valuable
+胡同|hútòng	hutong, alley (Beijing)
+展览|zhǎnlǎn	exhibition; to exhibit
+Sejarah	History
+Menceritakan peristiwa dan peninggalan sejarah	Recount historical events and describe what remains of them
+Memakai 于 untuk waktu dalam gaya tulis	Use 于 for time in written style
+Memakai 下来 untuk hal yang bertahan sampai kini	Use 下来 for what has survived until now
+Pada, di (gaya tulis): V + 于	In, at (written style): V + 于
+<span class="pattern">kata kerja + 于 + tahun/tempat</span>: 生于, 建立于, 去世于. Dalam percakapan: 是在…V的.	<span class="pattern">verb + 于 + year/place</span>: 生于, 建立于, 去世于. In speech: 是在…V的.
+Bertahan sampai kini: V + 下来	Surviving until now: V + 下来
+<b>下来</b> menyatakan gerak dari masa lalu ke masa kini: 流传, 保存, 留, 坚持 + 下来.	<b>下来</b> expresses movement from the past to the present: 流传, 保存, 留, 坚持 + 下来.
+Pembagian zaman: 古代, 近代, 现代	Periods: 古代, 近代, 现代
+Dalam sejarah Tiongkok <b>近代</b> umumnya dihitung sejak 1840 (Perang Candu). <b>现代</b> juga berarti “modern”.	In Chinese history <b>近代</b> is usually counted from 1840 (the Opium War). <b>现代</b> also means “modern”.
+Perang dan damai	War and peace
+<b>向 + sasaran + 射击</b>; <b>取得胜利</b> = meraih kemenangan; <b>统一</b> bisa kata kerja atau sifat (统一的意见).	<b>向 + target + 射击</b>; <b>取得胜利</b> = to win victory; <b>统一</b> can be a verb or an adjective (统一的意见).
+Mengenang: 去世, 纪念, 伟大	Remembering: 去世, 纪念, 伟大
+<b>去世</b> lebih halus daripada 死, untuk orang. <b>纪念</b> + orang/peristiwa; 留个纪念 = sebagai kenang-kenangan.	<b>去世</b> is gentler than 死, for people. <b>纪念</b> + person/event; 留个纪念 = as a keepsake.
+Jalan-jalan di Beijing	Out and about in Beijing
+Prajurit dari dua ribu tahun lalu	Soldiers from two thousand years ago
+<p>Makam Qin Shi Huang dan <b>兵马俑</b> (bīngmǎyǒng) ditemukan pada 1974 dan menjadi Warisan Dunia UNESCO pada <b>1987</b>. Kosakata bantu: <b>井</b> (jǐng) sumur, <b>泥</b> (ní) tanah liat, <b>破碎</b> (pòsuì) pecah berkeping.</p>	<p>The tomb of Qin Shi Huang and the <b>兵马俑</b> (bīngmǎyǒng, Terracotta Army) were discovered in 1974 and became a UNESCO World Heritage Site in <b>1987</b>. Helper words: <b>井</b> (jǐng) well, <b>泥</b> (ní) clay, <b>破碎</b> (pòsuì) shattered.</p>
+<p><b>去世</b> adalah kata yang sopan untuk “meninggal”; pakailah untuk manusia, bukan hewan. <b>胡同</b> kadang diucapkan dengan nada ringan (hútong), dan dalam percakapan orang Beijing ditambah 儿.</p>	<p><b>去世</b> is the polite word for “to die”; use it for people, not animals. <b>胡同</b> is sometimes said with a neutral tone (hútong), and in Beijing speech 儿 is added.</p>
+这个博物馆建立于一九二五年。	This museum was founded in 1925.
+那位作家生于上海，去世于北京。	That writer was born in Shanghai and died in Beijing.
+这个传说一直流传下来。	This legend has been handed down to this day.
+这些古代的信都保存下来了。	These ancient letters have all been preserved.
+古代没有电，人们很早就睡觉。	In ancient times there was no electricity, and people went to bed early.
+上海有很多近代建筑。	Shanghai has many buildings from early modern times.
+现代人的生活越来越方便。	Life is becoming more and more convenient for people today.
+经过多年的战争，国家终于统一了。	After many years of war the country was finally unified.
+士兵们向敌人射击。	The soldiers shot at the enemy.
+战争胜利以后，他放下了枪，回到了家。	After victory in the war he put down his gun and went home.
+人人都希望世界和平。	Everyone hopes for world peace.
+为了纪念这位英雄，人们写了很多歌。	To commemorate this hero, people wrote many songs.
+他是一位伟大的科学家，去年去世了。	He was a great scientist; he passed away last year.
+来北京旅游，除了故宫，还应该去哪些名胜古迹？	On a trip to Beijing, which sights should I see besides the Forbidden City?
+我建议你去逛逛胡同，那里保存了很多传统建筑。	I suggest you stroll through the hutongs; many traditional buildings are preserved there.
+胡同是什么？	What are hutongs?
+就是老北京的小街道，两边都是老房子。	They're the little lanes of old Beijing, with old houses on both sides.
+听起来很有意思！那博物馆呢？	That sounds interesting! And museums?
+国家博物馆正好有一个展览，介绍中国古代文明。	The National Museum happens to have an exhibition about ancient Chinese civilisation.
+票贵不贵？	Are tickets expensive?
+不要钱，不过最好提前几天上网取票。	It's free, but it's best to book a ticket online a few days ahead.
+这么宝贵的机会，我一定要去！	Such a precious opportunity; I definitely must go!
+一九七四年三月，西安附近很久没下雨，有几个人一起打井找水。	In March 1974, when it hadn't rained near Xi'an for a long time, several people were digging a well to find water.
+打到几米深的时候，他们没找到水，却发现了一些破碎的“泥人”。	A few metres down they found no water, but they did find some broken “clay people”.
+专家来了以后，大家才知道，这是两千多年以前的“士兵”。	Only when the experts came did everyone learn that these were “soldiers” more than two thousand years old.
+他们是为秦始皇做的。秦始皇统一了中国，是中国历史上第一位皇帝。	They were made for Qin Shi Huang, who unified China and was the first emperor in Chinese history.
+这些士兵跟真人差不多高，有的站着，有的蹲着，仿佛在等待战争开始。	These soldiers are about as tall as real people; some are standing, some crouching, as if waiting for a battle to begin.
+最让人吃惊的是，他们的表情和样子几乎都不一样。	Most astonishing of all, their expressions and looks are almost all different.
+一九七九年，这里建立了博物馆，全世界的人都可以来参观。	In 1979 a museum was opened here, and people from all over the world can come and visit.
+这就是有名的“兵马俑”，是中国古代文明留给我们的宝贵礼物。	This is the famous Terracotta Army, a precious gift that ancient Chinese civilisation has left us.
+除夕|chúxī	(Chinese) New Year's Eve
+元旦|yuándàn	New Year's Day (1 January)
+国庆节|Guóqìngjié	National Day
+庆祝|qìngzhù	to celebrate
+鞭炮|biānpào	firecrackers
+风俗|fēngsú	custom
+太极拳|tàijíquán	taijiquan, tai chi
+武术|wǔshù	martial arts
+象棋|xiàngqí	Chinese chess
+热烈|rèliè	warm, enthusiastic
+气氛|qìfēn	atmosphere
+迎接|yíngjiē	to welcome, to greet
+华裔|huáyì	person of Chinese descent
+问候|wènhòu	to send regards to, to greet
+看望|kànwàng	to visit, to call on
+家乡|jiāxiāng	home town
+圆|yuán	round
+老百姓|lǎobǎixìng	ordinary people
+期待|qīdài	to look forward to
+盼望|pànwàng	to long for
+称呼|chēnghu	to address (someone); form of address
+团|tuán	group (tour)
+集体|jítǐ	group, collective
+戏剧|xìjù	drama, theatre
+各自|gèzì	each, respectively
+纷纷|fēnfēn	one after another, in large numbers
+Hari raya dan adat	Festivals and customs
+Menceritakan perayaan dan adat di kampung halaman	Talk about celebrations and customs in your home town
+Menyapa dan memberi salam dengan sopan	Address and greet people politely
+Membedakan 纷纷 dan 陆续, 各自 dan 互相	Tell 纷纷 from 陆续 and 各自 from 互相
+Beramai-ramai: 纷纷 vs 陆续	In large numbers: 纷纷 vs 陆续
+<b>纷纷</b> = banyak orang melakukan hal yang sama pada waktu berdekatan. <b>陆续</b> = satu demi satu, ada jeda.	<b>纷纷</b> = many people do the same thing at about the same time. <b>陆续</b> = one after another, with gaps.
+Masing-masing: 各自 vs 互相	Each for themselves: 各自 vs 互相
+<b>各自</b> = setiap pihak untuk dirinya sendiri; <b>互相</b> = saling. <b>各自的</b> + benda.	<b>各自</b> = each party for itself; <b>互相</b> = each other. <b>各自的</b> + noun.
+Menantikan: 期待, 盼望, 等待	Looking forward: 期待, 盼望, 等待
+<b>等待</b> netral. <b>期待</b> penuh harapan. <b>盼望</b> paling kuat, sering sudah lama. Ketiganya sering diikuti 着.	<b>等待</b> is neutral. <b>期待</b> is full of hope. <b>盼望</b> is the strongest, often for a long time. All three often go with 着.
+Hangat: 热烈, 热闹, 热情	Warm: 热烈, 热闹, 热情
+<b>热烈</b> untuk suasana, tepuk tangan, diskusi. <b>热闹</b> untuk tempat yang ramai. <b>热情</b> untuk orang.	<b>热烈</b> for atmosphere, applause, discussion. <b>热闹</b> for busy places. <b>热情</b> for people.
+Merayakan dan memberi salam	Celebrating and greeting
+<b>庆祝</b> + hari/peristiwa; <b>迎接</b> + tamu/tahun baru; <b>看望</b> + orang (datang); <b>问候</b> + orang (salam).	<b>庆祝</b> + day/event; <b>迎接</b> + guest/new year; <b>看望</b> + person (going there); <b>问候</b> + person (greetings).
+Rencana malam tahun baru	Plans for New Year's Eve
+Legenda “Nian”	The legend of “Nian”
+<p>Perayaan Imlek (<b>春节</b>) masuk daftar Warisan Budaya Takbenda UNESCO pada <b>Desember 2024</b>, dan <b>太极拳</b> pada <b>Desember 2020</b>. Kini banyak kota di Tiongkok membatasi petasan karena alasan keselamatan dan polusi.</p>	<p>The celebration of Chinese New Year (<b>春节</b>) joined UNESCO's list of Intangible Cultural Heritage in <b>December 2024</b>, and <b>太极拳</b> in <b>December 2020</b>. Many Chinese cities now restrict firecrackers for reasons of safety and pollution.</p>
+<p><b>圆</b> melambangkan keutuhan: <b>团圆</b> (tuányuán) = keluarga berkumpul lengkap, inti malam 除夕. <b>贴</b> (tiē) = menempelkan. <b>华裔</b> lahir dan berkewarganegaraan negara lain; <b>华侨</b> (huáqiáo) warga negara Tiongkok yang tinggal di luar negeri.</p>	<p><b>圆</b> symbolises wholeness: <b>团圆</b> (tuányuán) = the whole family together, the heart of 除夕. <b>贴</b> (tiē) = to stick on. <b>华裔</b> were born in and are citizens of another country; <b>华侨</b> (huáqiáo) are Chinese citizens living abroad.</p>
+听到这个好消息，大家纷纷鼓掌。	On hearing the good news, everyone broke into applause.
+过年以前，人们纷纷回到家乡。	Before New Year people go back to their home towns in large numbers.
+吃完饭，大家各自回家了。	After the meal everyone went home.
+每个民族都有各自的风俗。	Every ethnic group has its own customs.
+我期待着跟你见面。	I'm looking forward to meeting you.
+孩子们盼望着除夕快点儿来。	The children can't wait for New Year's Eve.
+会上的气氛非常热烈。	The atmosphere at the meeting was very warm.
+这是我们集体的决定。	This is our collective decision.
+我们旅行团有二十个人，有几位是华裔。	There are twenty people in our tour group, and several are of Chinese descent.
+十月一日，大家庆祝国庆节。	On 1 October everyone celebrates National Day.
+元旦那天，我给老师打电话问候他。	On New Year's Day I phoned my teacher with my good wishes.
+周末我们去看望爷爷奶奶。	At the weekend we're going to visit our grandparents.
+中秋节的月亮又大又圆。	At the Mid-Autumn Festival the moon is big and round.
+安迪，除夕你打算怎么过？	Andi, what are your plans for New Year's Eve?
+我要去李月的家乡，跟她一家人一起过。	I'm going to Li Yue's home town to celebrate with her family.
+太好了！那儿过年的气氛怎么样？	Great! What's the New Year atmosphere like there?
+据说特别热闹，晚上还有传统戏剧表演。	They say it's very lively, and in the evening there's traditional opera.
+白天做什么呢？	What will you do during the day?
+她爷爷学过武术，要教我打太极拳，还要跟我下象棋。	Her grandpa has studied martial arts; he's going to teach me tai chi and play Chinese chess with me.
+真让人羡慕！别忘了问清楚怎么称呼长辈。	I'm so envious! Don't forget to ask how to address the older relatives.
+放心吧，李月已经教我了。我从元旦就开始盼望这一天了！	Don't worry, Li Yue has already taught me. I've been looking forward to this day since 1 January!
+传说很久以前，有一只可怕的动物，名字叫“年”。	Legend has it that long ago there was a terrible beast called “Nian”.
+它平时住在海里，一到除夕的晚上，就出来吃人。	It normally lived in the sea, but every New Year's Eve it came out to eat people.
+老百姓非常害怕，每年除夕都纷纷往山上跑。	The people were terrified, and every New Year's Eve they all fled up into the mountains.
+有一年除夕，来了一位白头发的老人，他说：“别怕，我有办法。”	One New Year's Eve a white-haired old man came and said: “Don't be afraid; I know what to do.”
+晚上，“年”来了，看见门上贴着红纸，屋子里的灯很亮，它开始发抖。	In the evening “Nian” came. It saw red paper on the doors and bright lamps in the houses, and it began to tremble.
+这时，老人放起了鞭炮，“年”吓得赶快跑了。	Then the old man let off firecrackers, and “Nian” ran away in fright.
+大家这才知道，“年”最怕红色、亮光和很大的声音。	Only then did everyone learn that “Nian” feared red, bright light and loud noise most of all.
+从此，每到除夕，人们就贴红纸、放鞭炮，热热闹闹地迎接新年。	Since then, every New Year's Eve, people have put up red paper and let off firecrackers to welcome the New Year with lots of fun.
+彩虹|cǎihóng	rainbow
+闪电|shǎndiàn	lightning; to flash
+雷|léi	thunder
+雾|wù	fog, mist
+天空|tiānkōng	sky
+沙漠|shāmò	desert
+沙滩|shātān	sandy beach
+岛屿|dǎoyǔ	islands
+陆地|lùdì	land
+池塘|chítáng	pond
+岸|àn	bank, shore
+潮湿|cháoshī	damp, humid (unpleasant)
+湿润|shīrùn	moist (pleasant)
+干燥|gānzào	dry
+冻|dòng	to freeze; to feel freezing
+晒|shài	to dry in the sun; to get the sun
+温暖|wēnnuǎn	warm
+洞|dòng	hole, cave
+风景|fēngjǐng	scenery
+地理|dìlǐ	geography
+面积|miànjī	area (size)
+广大|guǎngdà	vast; broad, numerous
+浅|qiǎn	shallow; light (colour)
+预报|yùbào	forecast; to forecast
+飘|piāo	to drift, to float (in the air)
+土地|tǔdì	land, soil
+Cuaca dan bentang alam	Weather and landscapes
+Membaca prakiraan cuaca dan menggambarkan alam	Read a weather forecast and describe nature
+Memakai kalimat cuaca tanpa pelaku	Use weather sentences without a subject
+Memakai 不是…就是… dan hasil 晒/冻	Use 不是…就是… and results with 晒/冻
+Kalimat cuaca tanpa pelaku	Weather sentences without a subject
+Fenomena alam diletakkan <b>setelah</b> kata kerja: 下雨, 刮风, 打雷, 出彩虹.	The natural phenomenon goes <b>after</b> the verb: 下雨, 刮风, 打雷, 出彩虹.
+Kalau bukan … pasti …: 不是 … 就是 …	If not … then …: 不是 … 就是 …
+Hanya ada dua kemungkinan atau dua hal yang bergantian. Beda dengan 不是…而是… (bukan … melainkan …).	There are only two possibilities, or two things that alternate. Different from 不是…而是… (not … but …).
+Hasil dari dingin dan matahari: 冻 / 晒 + hasil	What cold and sun do: 冻 / 晒 + result
+<b>冻</b> dan <b>晒</b> + sifat = akibatnya. <b>晒太阳</b> = berjemur.	<b>冻</b> and <b>晒</b> + adjective = the result. <b>晒太阳</b> = to sunbathe.
+Lembap dan kering: 潮湿, 湿润, 干燥	Damp and dry: 潮湿, 湿润, 干燥
+<b>潮湿</b> bernada tidak nyaman (apek), <b>湿润</b> bernada positif. Lawannya 干燥.	<b>潮湿</b> sounds unpleasant (musty), <b>湿润</b> sounds positive. The opposite is 干燥.
+Ukuran alam: 面积, 深, 浅	Measuring nature: 面积, 深, 浅
+<b>面积</b> 很大/很小 (bukan 很多). <b>广大</b> hanya di depan kata benda: 广大的土地, 广大观众 (khalayak penonton).	<b>面积</b> 很大/很小 (not 很多). <b>广大</b> only goes before a noun: 广大的土地, 广大观众 (the general audience).
+Jadi ke pulau?	Are we still going to the island?
+Hari yang sama, dua musim	The same day, two seasons
+<p>Hanzi cuaca berbagi komponen <b>雨</b> (hujan) di atas: 雪 salju, 雷 guntur, 雾 kabut, 零 nol. Suhu −53 °C di Mohe pada 22 Januari 2023 adalah yang terendah yang pernah tercatat di Tiongkok.</p>	<p>Weather characters share the component <b>雨</b> (rain) at the top: 雪 snow, 雷 thunder, 雾 fog, 零 zero. The −53 °C measured in Mohe on 22 January 2023 is the lowest temperature ever recorded in China.</p>
+<p>Suhu dibaca <b>零下</b> + angka + <b>度</b> untuk minus: 零下五度. <b>洞</b> (dòng, gua) dan <b>冻</b> (dòng, beku) bunyinya sama. Warna muda disebut <b>浅</b>: 浅蓝色 = biru muda.</p>	<p>Minus temperatures are read <b>零下</b> + number + <b>度</b>: 零下五度. <b>洞</b> (dòng, cave) and <b>冻</b> (dòng, to freeze) sound the same. Light colours are <b>浅</b>: 浅蓝色 = light blue.</p>
+又打雷又闪电，快关窗户！	There's thunder and lightning; close the windows, quick!
+雨停了，天空出现了彩虹。	The rain stopped, and a rainbow appeared in the sky.
+雪花在风中飘着。	Snowflakes are drifting in the wind.
+这个月不是下雨，就是有雾。	This month it's either rain or fog.
+周末他不是睡觉，就是看电视。	At weekends he either sleeps or watches TV.
+外面太冷了，手都冻红了。	It's so cold outside that my hands have gone red.
+她在沙滩上晒黑了。	She got a tan on the beach.
+把衣服拿到外面晒一晒吧。	Hang the clothes outside in the sun.
+这个洞里又暗又潮湿。	It's dark and damp in this cave.
+海边的空气很湿润，对皮肤好。	The air by the sea is moist, which is good for the skin.
+北方的冬天很干燥，要多喝水。	Winters in the north are very dry; you have to drink plenty of water.
+池塘的水很浅，只有半米深。	The pond is shallow, only half a metre deep.
+印尼有一万七千多个岛屿。	Indonesia has more than seventeen thousand islands.
+地球上海洋的面积比陆地大得多。	On Earth the area of the oceans is much larger than that of the land.
+西北有广大的土地，可是人很少。	The northwest has vast lands but few people.
+天气预报说明天有雷雨，咱们还去岛上玩儿吗？	The forecast says thunderstorms tomorrow; are we still going to the island?
+没关系，雨下午才下，上午可以在沙滩上晒太阳。	Don't worry, the rain won't come till the afternoon; in the morning we can sunbathe on the beach.
+坐船到那儿要多长时间？	How long does the boat take?
+半个小时左右。那儿的风景特别美，还有一个很大的山洞。	About half an hour. The scenery there is beautiful, and there's a big cave.
+水深吗？我不太会游泳。	Is the water deep? I can't swim very well.
+岸边的水很浅，没问题。	Near the shore it's shallow; no problem.
+要带什么呢？	What should I bring?
+帽子和雨伞。那儿又热又潮湿，跟你们北方干燥的天气完全不一样。	A hat and an umbrella. It's hot and humid there, quite different from your dry northern weather.
+好！希望下完雨能看见彩虹。	Good! I hope we'll see a rainbow after the rain.
+中国的面积很大，各地的地理情况也不一样，所以同一天的天气可能完全不同。	China is large and its geography varies, so on the same day the weather can be completely different.
+一月，在最北边的漠河，天空飘着雪，河水冻得像石头一样硬。	In January, in Mohe in the far north, snow drifts through the sky, and the river is frozen as hard as stone.
+二〇二三年一月二十二日，那儿的气温低到了零下五十三度。	On 22 January 2023 the temperature there fell to fifty-three degrees below zero.
+在这样的日子出门，眉毛和头发很快就会变白。	If you go out on such a day, your eyebrows and hair quickly turn white.
+可是，在南方的海南岛，天气仍然很温暖，人们在沙滩上晒太阳、游泳。	But on Hainan Island in the south it's still warm, and people sunbathe on the beach and swim.
+西北有广大的沙漠，非常干燥，一年也下不了几次雨。	In the northwest there are vast deserts, very dry, where it rains only a few times a year.
+所以，冬天去中国旅行以前，一定要先看天气预报。	So before travelling to China in winter, be sure to check the weather forecast.
+说不定，你早上还穿着厚厚的大衣，傍晚就在海边散步了！	You may be wearing a thick coat in the morning and strolling by the sea in the evening!
+兔子|tùzi	rabbit, hare
+猴子|hóuzi	monkey
+狮子|shīzi	lion
+大象|dàxiàng	elephant
+猪|zhū	pig
+老鼠|lǎoshǔ	mouse, rat
+蛇|shé	snake
+昆虫|kūnchóng	insect
+蜜蜂|mìfēng	bee
+蝴蝶|húdié	butterfly
+宠物|chǒngwù	pet
+尾巴|wěiba	tail
+翅膀|chìbǎng	wing
+竹子|zhúzi	bamboo
+根|gēn	root; (measure word for long things)
+果实|guǒshí	fruit (of a plant)
+朵|duǒ	(measure word for flowers, clouds)
+颗|kē	(measure word for small round things)
+群|qún	group, herd, flock
+匹|pǐ	(measure word for horses)
+生长|shēngzhǎng	to grow
+农业|nóngyè	agriculture
+农民|nóngmín	farmer
+农村|nóngcūn	countryside
+钓|diào	to fish (with a rod)
+躲藏|duǒcáng	to hide
+Hewan dan pedesaan	Animals and the countryside
+Bercerita tentang hewan dan kehidupan desa	Tell stories about animals and village life
+Memakai satuan 朵, 颗, 群 dan 匹	Use the measure words 朵, 颗, 群 and 匹
+Memakai 一朵朵 dan 飞来飞去	Use 一朵朵 and 飞来飞去
+Satuan: 朵, 颗, 群, 匹, 根	Measure words: 朵, 颗, 群, 匹, 根
+一<b>朵</b>花/云, 一<b>颗</b>牙/星星/糖, 一<b>群</b>人/羊, 一<b>匹</b>马, 一<b>根</b>竹子/香肠.	一<b>朵</b>花/云, 一<b>颗</b>牙/星星/糖, 一<b>群</b>人/羊, 一<b>匹</b>马, 一<b>根</b>竹子/香肠.
+Banyak dan satu per satu: 一 + satuan ganda	Many, one by one: 一 + doubled measure word
+<span class="pattern">一 + satuan + satuan (+ 的)</span>: menggambarkan jumlah yang banyak, terlihat satu per satu.	<span class="pattern">一 + measure word + measure word (+ 的)</span>: pictures a large number seen one by one.
+Ke sana kemari: V来V去	To and fro: V来V去
+<span class="pattern">V + 来 + V + 去</span>: gerak berulang tanpa arah tetap; juga 想来想去 (menimbang-nimbang).	<span class="pattern">V + 来 + V + 去</span>: repeated movement without a fixed direction; also 想来想去 (to turn something over in one's mind).
+Tumbuh: 生长, 成长, 长	Growing: 生长, 成长, 长
+<b>生长</b> untuk tanaman dan badan; <b>成长</b> untuk orang (kedewasaan). Lisan: <b>长</b> (zhǎng).	<b>生长</b> for plants and bodies; <b>成长</b> for people (maturing). Spoken: <b>长</b> (zhǎng).
+Dunia hewan	The animal world
+Hewan umumnya bersatuan <b>只</b>; <b>头</b> untuk 猪, 牛, 大象, 狮子; <b>条</b> untuk 蛇, 鱼, 狗.	Most animals take <b>只</b>; <b>头</b> for 猪, 牛, 大象, 狮子; <b>条</b> for 蛇, 鱼, 狗.
+Akhir pekan di desa	A weekend in the country
+Menunggu kelinci di bawah pohon	Waiting for hares by a tree
+<p>Cerita ini juga dari <b>《韩非子》</b> (bab 五蠹). <b>守</b> menjaga, <b>株</b> tunggul pohon, <b>待</b> menunggu, <b>兔</b> kelinci. <b>地里</b> (dì li) = di ladang, <b>星星</b> (xīngxing) = bintang.</p>	<p>This story also comes from <b>《韩非子》</b> (chapter 五蠹). <b>守</b> to guard, <b>株</b> tree stump, <b>待</b> to wait, <b>兔</b> hare. <b>地里</b> (dì li) = in the field, <b>星星</b> (xīngxing) = star.</p>
+<p>Dua belas shio (<b>十二生肖</b>, shí'èr shēngxiào): 鼠 牛 虎 兔 龙 蛇 马 羊 猴 鸡 狗 猪. Menanyakan shio adalah cara halus untuk mengetahui usia: <b>你属什么？</b> (Nǐ shǔ shénme?)</p>	<p>The twelve zodiac animals (<b>十二生肖</b>, shí'èr shēngxiào): 鼠 牛 虎 兔 龙 蛇 马 羊 猴 鸡 狗 猪. Asking someone's sign is a tactful way to find out their age: <b>你属什么？</b> (Nǐ shǔ shénme?)</p>
+她手里拿着一朵红花。	She is holding a red flower.
+他骑着一匹白马。	He is riding a white horse.
+草地上有一群羊。	There is a flock of sheep on the grass.
+孩子掉了一颗牙。	The child has lost a tooth.
+树上开着一朵朵白花。	White flowers are blooming all over the tree.
+秋天，一群群鸟飞向南方。	In autumn flock after flock of birds flies south.
+蝴蝶在花园里飞来飞去。	Butterflies flutter to and fro in the garden.
+猴子在树上跳来跳去。	Monkeys are jumping about in the tree.
+我想来想去，还是决定不去了。	I turned it over in my mind and decided not to go after all.
+竹子生长得非常快。	Bamboo grows very fast.
+这棵树的根很深，秋天有很多果实。	This tree has deep roots, and in autumn it bears a lot of fruit.
+动物园里有狮子、大象和蛇。	There are lions, elephants and snakes in the zoo.
+蜜蜂是有翅膀的昆虫。	Bees are insects with wings.
+老鼠躲藏在床下面。	The mouse is hiding under the bed.
+这只宠物狗的尾巴真短！	This pet dog's tail is so short!
+周末你去哪儿了？	Where did you go at the weekend?
+去了农村，住在一位农民朋友家里。	To the countryside; I stayed with a farmer friend.
+那儿有什么好玩儿的？	What is there to do there?
+早上听他介绍农业知识，下午在池塘边钓鱼。	In the morning I listened to stories about farming, and in the afternoon I fished by the pond.
+钓到了吗？	Did you catch anything?
+钓到了三条！他家还有很多兔子和猪。	Three! They also have lots of rabbits and pigs.
+你不是最怕昆虫吗？	Aren't you terribly afraid of insects?
+是啊，晚上飞进来一只大蝴蝶，吓了我一跳！	I am. In the evening a big butterfly flew in and gave me a fright!
+哈哈！下次带我一起去吧。	Haha! Take me along next time.
+从前，有一位农民，每天在地里辛苦地工作。	Once there was a farmer who worked hard in the fields every day.
+一天，一只兔子跑得太快，撞到树上，死了。	One day a hare ran so fast that it hit a tree and died.
+农民高兴极了：“我什么都没做，就有兔子吃了！”	The farmer was delighted: “I did nothing, and I have a hare to eat!”
+那天夜里，他躺在床上想：“要是每天都有兔子撞到树上，我何必那么辛苦呢？”	That night he lay in bed thinking: “If a hare ran into the tree every day, why would I need to work so hard?”
+从第二天开始，他不再工作，天天坐在那棵树下等兔子。	From the next day on he stopped working and sat under the tree every day, waiting for hares.
+一天过去了，一个月过去了，他连兔子的尾巴都没看到。	One day passed, a month passed, and he didn't see so much as a hare's tail.
+结果，兔子没等到，地里的粮食也没有了，他成了大家的笑话。	In the end no hare came, the crops in his fields were gone, and he became a laughing stock.
+后来，人们用“守株待兔”来形容自己不努力、只等好事发生的人。	Later people used “守株待兔” for those who make no effort and just wait for good things to happen.
+灾害|zāihài	disaster
+地震|dìzhèn	earthquake
+着火|zháo huǒ	to catch fire
+燃烧|ránshāo	to burn
+破坏|pòhuài	to destroy, to damage
+危害|wēihài	to endanger; harm
+资源|zīyuán	resources
+爱护|àihù	to take good care of
+爱惜|àixī	to cherish, not to waste
+灰|huī	ash, dust; grey
+灰尘|huīchén	dust
+措施|cuòshī	measure, step
+采取|cǎiqǔ	to take (measures, an approach)
+预防|yùfáng	to prevent
+威胁|wēixié	to threaten; threat
+控制|kòngzhì	to control
+恶劣|èliè	very bad, harsh
+造成|zàochéng	to cause
+导致|dǎozhì	to lead to (something bad)
+阻止|zǔzhǐ	to stop, to prevent
+后果|hòuguǒ	consequence (bad)
+消失|xiāoshī	to disappear
+紧急|jǐnjí	urgent, critical
+平安|píng'ān	safe and sound
+漏|lòu	to leak; to leave out
+多亏|duōkuī	thanks to
+Bencana dan perlindungan	Disasters and protection
+Melaporkan keadaan darurat dan menyebut akibatnya	Report an emergency and name its consequences
+Membedakan 造成, 导致 dan 引起	Tell 造成, 导致 and 引起 apart
+Membedakan 爱护 dan 爱惜, 多亏 dan 幸亏	Tell 爱护 from 爱惜 and 多亏 from 幸亏
+Mengakibatkan: 造成, 导致, 引起	Causing: 造成, 导致, 引起
+<b>造成</b> + 损失/影响 (hasilnya benda). <b>导致</b> + peristiwa buruk (boleh kalimat). <b>引起</b> netral: 引起注意.	<b>造成</b> + 损失/影响 (the result is a noun). <b>导致</b> + a bad event (a clause is possible). <b>引起</b> is neutral: 引起注意.
+Berkat seseorang: 多亏 vs 幸亏	Thanks to someone: 多亏 vs 幸亏
+<b>多亏</b> = berkat bantuan orang (ada rasa terima kasih), boleh 多亏了你. <b>幸亏</b> = untung karena kebetulan.	<b>多亏</b> = thanks to someone's help (with gratitude), 多亏了你 is possible. <b>幸亏</b> = lucky by chance.
+Bertindak: 采取措施, 预防, 阻止, 控制	Taking action: 采取措施, 预防, 阻止, 控制
+<b>采取</b> + 措施/办法/态度. <b>预防</b> = sebelum terjadi; <b>阻止</b> = menghentikan yang akan atau sedang terjadi; <b>控制住</b> = berhasil dikendalikan.	<b>采取</b> + 措施/办法/态度. <b>预防</b> = before it happens; <b>阻止</b> = to stop what is about to happen or happening; <b>控制住</b> = to bring under control.
+Menjaga: 爱护, 爱惜, 保护	Taking care: 爱护, 爱惜, 保护
+<b>保护</b> = melindungi dari bahaya. <b>爱护</b> = merawat dengan sayang (tanaman, barang umum). <b>爱惜</b> = tidak menyia-nyiakan (makanan, waktu).	<b>保护</b> = to protect from danger. <b>爱护</b> = to care for lovingly (plants, public property). <b>爱惜</b> = not to waste (food, time).
+Merusak dan mengancam	Damaging and threatening
+<b>破坏</b> + lingkungan/hubungan; <b>危害</b> + kesehatan/masyarakat; <b>威胁</b> + nyawa/keamanan atau orang.	<b>破坏</b> + the environment/relationships; <b>危害</b> + health/society; <b>威胁</b> + life/safety or a person.
+Menelepon pemadam	Calling the fire brigade
+Sebuah pelajaran geografi	A geography lesson
+<p>Kisah nyata: nama anak itu <b>Tilly Smith</b>, pantainya Mai Khao di Phuket. Pusat gempa 26 Desember 2004 ada di lepas pantai barat Sumatra, dan Aceh adalah daerah yang paling parah terkena. Ingat tandanya: gempa kuat, air laut surut tiba-tiba atau berbuih → segera lari ke tempat tinggi.</p>	<p>A true story: the child's name is <b>Tilly Smith</b>, and the beach was Mai Khao in Phuket. The epicentre of 26 December 2004 was off the west coast of Sumatra, and Aceh was the worst-hit region. Remember the signs: a strong earthquake, the sea suddenly drawing back or foaming → run to high ground at once.</p>
+<p>Kosakata bantu: <b>海啸</b> (hǎixiào) tsunami, <b>泡泡</b> (pàopao) buih, <b>死亡</b> (sǐwáng) tewas. Nomor pemadam di Tiongkok <b>119</b> (yāo yāo jiǔ); karena itu 9 November (11/9) dijadikan Hari Pemadam Kebakaran nasional sejak 1992.</p>	<p>Helper words: <b>海啸</b> (hǎixiào) tsunami, <b>泡泡</b> (pàopao) foam, bubbles, <b>死亡</b> (sǐwáng) to die. The fire brigade in China is <b>119</b> (yāo yāo jiǔ); that's why 9 November (11/9) has been the national Fire Prevention Day since 1992.</p>
+那次地震造成了很大的损失。	That earthquake caused great losses.
+不注意安全，会导致严重的后果。	Neglecting safety can lead to serious consequences.
+恶劣的天气导致航班推迟。	The bad weather led to flight delays.
+多亏了你，我才没迟到。	Thanks to you, I wasn't late.
+多亏医生及时治疗，他很快就恢复了。	Thanks to the doctor's timely treatment he recovered quickly.
+我们应该采取措施预防火灾。	We should take measures to prevent fires.
+他要走，谁也阻止不了他。	He wants to leave, and nobody can stop him.
+别激动，控制一下自己的情绪。	Don't get worked up; control your feelings.
+请爱护花草。	Please take care of the plants.
+爷爷常说，要爱惜粮食。	Grandpa often says that we mustn't waste food.
+水是非常宝贵的资源。	Water is a very precious resource.
+抽烟危害健康。	Smoking harms your health.
+森林被破坏，很多动物慢慢消失了。	As forests are destroyed, many animals slowly disappear.
+污染威胁着我们的健康。	Pollution is threatening our health.
+房子漏水了，桌子上都是灰尘和水。	The roof is leaking; the table is covered with dust and water.
+木头燃烧以后变成了灰。	The wood burned and turned to ash.
+喂，您好！我们楼着火了！	Hello! Our building is on fire!
+别慌张！请告诉我地址。	Don't panic! Please tell me the address.
+北京路二十号，三层的厨房正在燃烧！	20 Beijing Road; the kitchen on the third floor is burning!
+有没有人受伤？	Is anyone injured?
+没有，大家都下楼了，很平安。	No, everyone has gone downstairs, safe and sound.
+情况紧急，请离开大楼，千万别坐电梯！我们五分钟就到。	This is an emergency; please leave the building, and don't use the lift, whatever you do! We'll be there in five minutes.
+谢谢你们！火终于被控制住了。	Thank you! The fire is finally under control.
+多亏你及时打电话，没造成严重的后果。以后要注意预防。	Thanks to your timely call there were no serious consequences. Do take precautions in future.
+二〇〇四年十二月二十六日，一个十岁的英国女孩儿跟家人在泰国的沙滩上散步。	On 26 December 2004 a ten-year-old British girl was walking on a beach in Thailand with her family.
+她忽然发现，海水很奇怪，水面上都是白色的泡泡。	Suddenly she noticed that the sea looked strange; there was white foam all over the water.
+她想起了两个星期以前的地理课：老师说过，这是海啸要来的信号。	She remembered her geography lesson two weeks earlier: the teacher had said that this was the sign of a coming tsunami.
+她着急地告诉爸爸妈妈，可是妈妈最初没看出有什么危险。	She anxiously told her parents, but at first her mother saw no danger.
+女孩儿没有放弃，一直大声地喊。爸爸相信了她，马上告诉了宾馆的服务员。	The girl didn't give up and kept shouting. Her father believed her and told the hotel staff at once.
+情况紧急，大家立刻离开了沙滩。不久，海啸真的来了。	It was an emergency, and everyone left the beach immediately. Soon afterwards the tsunami really came.
+那次地震和海啸是非常严重的灾害，在很多国家一共造成二十多万人死亡。	That earthquake and tsunami were a terrible disaster, which killed more than two hundred thousand people in many countries.
+可是，这个沙滩上的一百来人都平安，多亏了这个女孩儿。	But the hundred or so people on this beach were all safe, thanks to this girl.
+一节地理课，救了很多人的生命。	One geography lesson saved many lives.
+列车|lièchē	train (formal)
+卡车|kǎchē	lorry, truck
+摩托车|mótuōchē	motorcycle
+车厢|chēxiāng	carriage (of a train)
+车库|chēkù	garage, car park
+驾驶|jiàshǐ	to drive (a vehicle)
+执照|zhízhào	licence
+拐弯|guǎi wān	to turn (a corner)
+拥挤|yōngjǐ	crowded
+运输|yùnshū	to transport; transport
+到达|dàodá	to arrive at
+长途|chángtú	long distance
+直|zhí	straight
+斜|xié	slanting, diagonal
+行人|xíngrén	pedestrian
+断|duàn	to break, to snap
+铃|líng	bell
+违反|wéifǎn	to violate
+遵守|zūnshǒu	to obey, to observe
+秩序|zhìxù	order
+规则|guīzé	rule
+广场|guǎngchǎng	public square
+靠|kào	to lean on; near; to rely on
+当心|dāngxīn	to watch out
+冲|chōng	to rush, to charge
+劳驾|láojià	excuse me, may I trouble you
+Aturan lalu lintas	Traffic rules
+Bertanya dan memberi petunjuk jalan dengan rinci	Ask for and give detailed directions
+Memahami pengumuman resmi dengan 将 dan 于	Understand formal announcements with 将 and 于
+Memakai 靠 dalam tiga arti	Use 靠 in three meanings
+Tiga arti 靠	Three meanings of 靠
+(1) mepet ke arah: <b>靠右走</b>; (2) dekat: <b>靠海</b>; (3) mengandalkan: <b>靠自己</b>.	(1) keep to a side: <b>靠右走</b>; (2) near: <b>靠海</b>; (3) rely on: <b>靠自己</b>.
+Pengumuman resmi: 将 … 于 …	Formal announcements: 将 … 于 …
+<b>将</b> = 会/要, <b>于</b> + waktu = 在. Terdengar di stasiun dan bandara.	<b>将</b> = 会/要, <b>于</b> + time = 在. You hear it at stations and airports.
+Permisi dan awas: 劳驾, 当心	Excuse me and watch out: 劳驾, 当心
+<b>劳驾</b> membuka permintaan kepada orang asing (terutama di utara). <b>当心</b> = 小心, boleh diikuti bahayanya.	<b>劳驾</b> opens a request to a stranger (mostly in the north). <b>当心</b> = 小心; the danger can follow.
+Aturan: 遵守 ↔ 违反	Rules: 遵守 ↔ 违反
+Keduanya + <b>规则/规定/法律/秩序</b>.	Both + <b>规则/规定/法律/秩序</b>.
+Arah dan gerak: 直, 斜, 拐弯, 冲, 断	Direction and movement: 直, 斜, 拐弯, 冲, 断
+<span class="pattern">往左/右 + 拐弯</span>; <b>斜着</b> + V = secara serong; <b>冲进/冲出</b> = menerjang masuk/keluar.	<span class="pattern">往左/右 + 拐弯</span>; <b>斜着</b> + V = diagonally; <b>冲进/冲出</b> = to rush in/out.
+Menanyakan jalan	Asking the way
+Tiga kalimat Pak Wang	Mr Wang's three sayings
+<p>Kebiasaan Pak Wang sesuai aturan: di Tiongkok pengemudi dilarang menyetir lebih dari <b>4 jam</b> tanpa berhenti sedikitnya <b>20 menit</b>. SIM asing maupun SIM internasional tidak berlaku di Tiongkok daratan; turis harus mengurus izin sementara.</p>	<p>Mr Wang's habit follows the rules: in China drivers aren't allowed to drive for more than <b>4 hours</b> without stopping for at least <b>20 minutes</b>. Neither foreign nor international driving licences are valid in mainland China; visitors have to get a temporary permit.</p>
+<p><b>驾驶执照</b> dalam percakapan disingkat <b>驾照</b> (jiàzhào). <b>让</b> di sini berarti “memberi jalan”. Bedakan <b>靠</b> dan <b>凭</b>: keduanya “mengandalkan”, tetapi hanya 凭 yang berarti “dengan menunjukkan (kartu, tiket)”.</p>	<p>In speech <b>驾驶执照</b> is shortened to <b>驾照</b> (jiàzhào). <b>让</b> here means “to give way”. Note the difference between <b>靠</b> and <b>凭</b>: both mean “to rely on”, but only 凭 means “on presentation of (a card, a ticket)”.</p>
+请大家靠右走。	Please keep to the right, everyone.
+我的家乡靠海。	My home town is by the sea.
+他靠打工交学费。	He pays his tuition by doing casual work.
+本次列车将于八点到达上海。	This train will arrive in Shanghai at eight o'clock.
+会议将于下周一召开。	The meeting will be held next Monday.
+劳驾，请让一下。	Excuse me, please let me through.
+当心，前面有摩托车！	Watch out, there's a motorcycle ahead!
+请遵守秩序，排队上车。	Please keep order and queue to get on.
+违反交通规则要被罚款。	If you break the traffic rules, you'll be fined.
+没有驾驶执照不能开车。	You can't drive without a licence.
+到了广场往左拐弯，那条路很直。	Turn left when you get to the square; that road is straight.
+上课铃响了，他冲进了教室。	The bell rang, and he rushed into the classroom.
+绳子断了，东西都掉了下来。	The rope broke, and everything fell down.
+劳驾，去人民广场怎么走？	Excuse me, how do I get to People's Square?
+一直往前走，看见一个大车库，再往右拐弯。	Go straight ahead, and when you see a big car park, turn right.
+要走多长时间？	How long does it take?
+二十分钟左右。也可以坐地铁，不过现在车厢里很拥挤。	About twenty minutes. You can also take the metro, but the carriages are crowded right now.
+那我还是走路吧。能从这儿斜着过马路吗？	Then I'd better walk. Can I cross the road diagonally here?
+千万别！这儿卡车和摩托车很多，行人要走那边。	Definitely not! There are lots of lorries and motorcycles here; pedestrians have to go over there.
+好的，我会遵守交通规则的。	All right, I'll obey the traffic rules.
+当心，有辆车冲过来了！	Watch out, a car's racing this way!
+吓死我了！谢谢您！	That scared me to death! Thank you!
+王师傅是一位长途卡车司机，已经开了二十五年车。	Mr Wang is a long-distance lorry driver and has been driving for twenty-five years.
+他每个月要跑一万多公里，把水果和蔬菜运输到全国各地。	He covers more than ten thousand kilometres a month, taking fruit and vegetables all over the country.
+这么多年，他从来没有违反过交通规则，也没有撞过一次车。	In all these years he has never broken a traffic rule or had a single accident.
+有人问他有什么好办法，他说只有三句话。	When people ask for his secret, he says there are just three sayings.
+第一句是“累了就停”：每开四个小时，他至少休息二十分钟。	The first is “stop when you're tired”: every four hours he rests for at least twenty minutes.
+第二句是“让一让”：看见行人过马路，他一定停下来等。	The second is “give way”: when he sees a pedestrian crossing, he always stops and waits.
+第三句是“别着急”：晚到十分钟没关系，平安到达才最重要。	The third is “don't hurry”: ten minutes late doesn't matter; arriving safely is what counts.
+一个年轻司机问他：“您不怕耽误时间吗？”	A young driver asked him: “Aren't you afraid of losing time?”
+王师傅笑着说：“慢一点儿，还能到家；冲得太快，可能永远回不了家。”	Mr Wang said with a smile: “If you're a bit slower, you'll still get home; if you race, you may never get home at all.”

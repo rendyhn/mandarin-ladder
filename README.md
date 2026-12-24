@@ -1,7 +1,10 @@
 # Mandarin Ladder
 
-Belajar bahasa Mandarin **dari nol sampai mahir**, langkah demi langkah, dalam bahasa Indonesia.
+Belajar bahasa Mandarin **dari nol sampai mahir**, langkah demi langkah, dalam bahasa Indonesia atau Inggris.
 Satu halaman web statis (bisa dipasang sebagai aplikasi / PWA, dan tetap jalan offline setelah dibuka sekali).
+
+- Bahasa Indonesia: <https://rendyhn.github.io/mandarinladder/>
+- **English edition:** <https://rendyhn.github.io/mandarinladder/en/> – the complete course (lessons, guides, exams, mock tests, speaking practice) explained in English, with the sound lessons rewritten for English speakers. Switch languages with the EN/ID button in the top bar; progress and flashcards are shared.
 
 ## Isi
 
@@ -32,12 +35,15 @@ Seluruh kosakata HSK 1–3 (600 kata) diajarkan di Tahap 1–3; `python build.py
 ## Menjalankan
 
 ```bash
-python build.py            # periksa data dan tulis index.html + sw.js
+python build.py            # periksa data dan tulis index.html (Indonesia), en/index.html (Inggris) dan sw.js
+python i18n.py -l          # daftar teks yang belum punya terjemahan Inggris
 python build.py --check    # hanya pemeriksaan data
 python -m http.server 8000 # buka http://localhost:8000
 ```
 
 Sumber ada di `src/` (`core.js`, `widgets.js`, `app.js`, `style.css`) dan `src/data/` (isi pelajaran, panduan ujian, latihan bicara). `build.py` menggabungkan semuanya menjadi satu `index.html`.
+
+Edisi Inggris dibuat dari sumber yang sama: `src/en/<nama>.txt` berisi terjemahan setiap file data (kunci⇥Inggris), `src/en/ui.txt` teks tampilan, dan `src/en/foundation.js` pelajaran Fondasi yang ditulis ulang untuk penutur Inggris. `build.py` melaporkan teks yang belum diterjemahkan dan sisa bahasa Indonesia di halaman Inggris.
 
 ## Catatan
 

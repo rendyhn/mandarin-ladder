@@ -1,0 +1,514 @@
+性格|xìnggé	character, personality
+印象|yìnxiàng	impression
+样子|yàngzi	look, appearance
+帅|shuài	handsome
+活泼|huópo	lively
+幽默|yōumò	humorous
+诚实|chéngshí	honest
+礼貌|lǐmào	polite; manners
+态度|tàidu	attitude
+耐心|nàixīn	patient; patience
+脾气|píqi	temper
+害羞|hàixiū	shy
+冷静|lěngjìng	calm, cool-headed
+自信|zìxìn	confident
+优点|yōudiǎn	strong point, merit
+缺点|quēdiǎn	weak point, shortcoming
+优秀|yōuxiù	excellent, outstanding
+骄傲|jiāo'ào	arrogant; proud
+粗心|cūxīn	careless
+马虎|mǎhu	sloppy, casual
+仔细|zǐxì	careful, thorough
+懒|lǎn	lazy
+笨|bèn	stupid, clumsy
+挺|tǐng	quite, rather (spoken)
+不仅|bùjǐn	not only
+从来|cónglái	always, at all times (usually + 不/没: never)
+Kesan pertama dan sifat orang	First impressions and character
+Menggambarkan sifat, kelebihan dan kekurangan	Describe character, strengths and weaknesses
+Menyampaikan kesan tentang seseorang	Give your impression of someone
+Memakai 从来不/没, 不仅 dan 挺…的	Use 从来不/没, 不仅 and 挺…的
+Tidak pernah: 从来不 / 从来没	Never: 从来不 / 从来没
+<span class="pattern">从来不 + kata kerja</span> = tidak pernah (kebiasaan). <span class="pattern">从来没 + kata kerja + 过</span> = belum pernah (pengalaman).	<span class="pattern">从来不 + verb</span> = never (habit). <span class="pattern">从来没 + verb + 过</span> = have never (experience).
+Tidak hanya …, tetapi juga …: 不仅 … 而且/也 …	Not only …, but also …: 不仅 … 而且/也 …
+Artinya sama dengan 不但…而且…. Jika subjek kedua kalimat sama, 不仅 diletakkan <i>setelah</i> subjek.	Means the same as 不但…而且…. If both clauses have the same subject, 不仅 goes <i>after</i> the subject.
+Lumayan …: 挺 … 的	Quite …: 挺 … 的
+<span class="pattern">挺 + kata sifat + 的</span>. Gaya lisan yang sangat umum; lebih lembut daripada 很 atau 非常.	<span class="pattern">挺 + adjective + 的</span>. A very common spoken pattern; softer than 很 or 非常.
+Kesan: A 给 B 的印象 / B 对 A 的印象	Impressions: A 给 B 的印象 / B 对 A 的印象
+Bandingkan arahnya: <b>他给我的印象</b> = kesan yang dia berikan kepada saya; <b>我对他的印象</b> = kesan saya terhadap dia. Kata <b>态度</b> juga memakai 对: 对人的态度.	Mind the direction: <b>他给我的印象</b> = the impression he makes on me; <b>我对他的印象</b> = my impression of him. The word <b>态度</b> also takes 对: 对人的态度.
+Rekan kerja baru	The new colleague
+Saya dan kakak	My sister and I
+Kakak menyebut kelebihannya: 你的优点是认真.	The sister names a strong point: 你的优点是认真.
+<p><b>骄傲</b> punya dua sisi: sombong (他很骄傲) atau bangga (我为你骄傲 = saya bangga padamu). Lihat konteksnya.</p>	<p><b>骄傲</b> has two sides: arrogant (他很骄傲) or proud (我为你骄傲 = I'm proud of you). Look at the context.</p>
+<p><b>粗心 vs 马虎:</b> keduanya “tidak teliti”; 粗心 lebih ke sifat ceroboh, 马虎 ke cara kerja yang asal-asalan. Lawannya <b>仔细</b>. Sebutan 笨 cukup kasar, jadi jangan dipakai untuk orang lain. <b>看来</b> (kànlái) = “rupanya, kelihatannya”.</p>	<p><b>粗心 vs 马虎:</b> both mean “not careful”; 粗心 describes a careless person, 马虎 a sloppy way of working. The opposite is <b>仔细</b>. Calling someone 笨 is rather rude, so don't use it about others. <b>看来</b> (kànlái) = “it seems, apparently”.</p>
+他工作很仔细，从来不马虎。	He works very carefully and is never sloppy.
+她脾气很好，从来不生气。	She has a good temper and never gets angry.
+我从来没见过这么诚实的人。	I've never met anyone so honest.
+他不仅很帅，而且很幽默。	He is not only handsome but also humorous.
+李月不仅性格活泼，对人也很有礼貌。	Li Yue is not only lively, she is also polite to people.
+你弟弟挺害羞的。	Your younger brother is quite shy.
+新老师挺有耐心的。	The new teacher is quite patient.
+你今天的样子挺好看的。	You look rather nice today.
+他给我的印象非常好。	He made a very good impression on me.
+你对新同事的印象怎么样？	What's your impression of the new colleague?
+他对学习的态度很认真。	His attitude towards studying is very serious.
+你见过新来的同事了吗？	Have you met the new colleague?
+见过了。他不仅很帅，说话也挺幽默的。	I have. He's not only handsome, he's also quite funny when he talks.
+我觉得他有点儿骄傲，从来不跟我们一起吃饭。	I think he's a bit arrogant; he never eats with us.
+他不是骄傲，是害羞。其实他对人很有礼貌。	He isn't arrogant, he's shy. Actually he is very polite to people.
+是吗？那他工作怎么样？	Really? And how is his work?
+很优秀！遇到问题很冷静，做事也很仔细。	Excellent! He stays calm when there's a problem, and he does things carefully.
+看来第一印象不一定对。	It seems first impressions aren't always right.
+我和姐姐的性格很不一样。	My older sister and I have very different characters.
+姐姐很活泼，也很自信，跟谁都能聊天。	My sister is lively and confident, and can chat with anyone.
+我呢，有点儿害羞，见到新朋友常常不知道说什么。	As for me, I'm a bit shy; when I meet new friends I often don't know what to say.
+我们都有缺点：姐姐做事很粗心，我有点儿懒。	We both have weak points: my sister is careless, and I'm a bit lazy.
+小时候，我学得慢，觉得自己很笨。	When I was little I learned slowly and thought I was stupid.
+姐姐告诉我：“你不笨，你的优点是认真。”	My sister told me: “You're not stupid; your strong point is that you're conscientious.”
+从那以后，我也慢慢自信了。	From then on, I slowly became confident too.
+友好|yǒuhǎo	friendly
+友谊|yǒuyì	friendship
+咱们|zánmen	we, us (including the listener)
+俩|liǎ	two people, the two of (spoken)
+联系|liánxì	to contact; contact
+熟悉|shúxī	familiar with, to know well
+互相|hùxiāng	each other, mutually
+理解|lǐjiě	to understand
+真正|zhēnzhèng	real, genuine
+聚会|jùhuì	get-together, party
+陪|péi	to keep (someone) company
+开玩笑|kāi wánxiào	to joke
+误会|wùhuì	misunderstanding; to misunderstand
+原谅|yuánliàng	to forgive
+道歉|dào qiàn	to apologise
+抱歉|bàoqiàn	sorry, apologetic
+打招呼|dǎ zhāohu	to greet, to say hello
+邀请|yāoqǐng	to invite
+拒绝|jùjué	to refuse, to turn down
+尊重|zūnzhòng	to respect
+同情|tóngqíng	to sympathise with
+正好|zhènghǎo	just right; as it happens
+差不多|chàbuduō	about the same; more or less
+尽管|jǐnguǎn	although
+却|què	yet, however (after the subject)
+Teman sejati	A true friend
+Bicara tentang persahabatan dan salah paham	Talk about friendship and misunderstandings
+Meminta maaf, mengundang dan menolak	Apologise, invite and refuse
+Memakai 差不多, 正好, 尽管 dan 却	Use 差不多, 正好, 尽管 and 却
+Hampir (sama): 差不多	Almost (the same): 差不多
+Sebagai kata sifat: “hampir sama”. Sebelum angka atau kata kerja: “hampir, kurang lebih”.	As an adjective: “about the same”. Before a number or verb: “almost, more or less”.
+Pas, kebetulan: 正好	Just right, as it happens: 正好
+Waktu, ukuran atau keadaan yang pas. Bisa menjadi kata sifat (来得正好) atau kata keterangan (我正好也想去).	Time, size or circumstances that fit exactly. It can be an adjective (来得正好) or an adverb (我正好也想去).
+Meskipun …, tetap …: 尽管 … 但是/还是/却 …	Although …, still …: 尽管 … 但是/还是/却 …
+Mirip 虽然, tetapi lebih tegas. Anak kalimat kedua hampir selalu punya 但是, 还是 atau 却.	Like 虽然, but firmer. The second clause almost always has 但是, 还是 or 却.
+Namun: 却	However: 却
+Arti “tetapi”, dengan nada di luar dugaan. Posisinya <b>setelah subjek</b>, sebelum kata kerja: 他<b>却</b>拒绝了, bukan 却他拒绝了. Boleh digabung dengan 但是.	Means “but”, with a note of surprise. It goes <b>after the subject</b>, before the verb: 他<b>却</b>拒绝了, not 却他拒绝了. It can be combined with 但是.
+Salah paham	A misunderstanding
+<p><b>咱们 vs 我们:</b> 咱们 selalu mengajak lawan bicara ikut serta (咱们走吧 = ayo kita pergi). 我们 bisa “kita” atau “kami”.</p>	<p><b>咱们 vs 我们:</b> 咱们 always includes the listener (咱们走吧 = let's go). 我们 may or may not include them.</p>
+<p><b>对不起, 抱歉, 道歉:</b> 对不起 diucapkan langsung; 抱歉 lebih sopan (很抱歉，我来晚了); <b>道歉</b> adalah kata kerja “meminta maaf” dan memakai 向: 向他道歉. <b>俩</b> sudah berarti 两个, jadi tidak diikuti 个: 我们俩.</p>	<p><b>对不起, 抱歉, 道歉:</b> 对不起 is said directly; 抱歉 is more polite (很抱歉，我来晚了); <b>道歉</b> is the verb “to apologise” and takes 向: 向他道歉. <b>俩</b> already means 两个, so it isn't followed by 个: 我们俩.</p>
+我们俩的性格差不多。	The two of us have much the same character.
+我们认识差不多十年了。	We've known each other for about ten years.
+她差不多每天都跟我联系。	She contacts me almost every day.
+你来得正好，咱们一起去聚会吧。	You've come at just the right time; let's go to the get-together.
+我正好也想去，我陪你吧。	As it happens I want to go too; I'll keep you company.
+尽管他已经道歉了，但是她还是很生气。	Although he has apologised, she is still angry.
+尽管我们很少见面，友谊却没有变。	Although we rarely meet, our friendship hasn't changed.
+我跟他打招呼，他却没看见我。	I said hello to him, but he didn't see me.
+我邀请了他，他却拒绝了。	I invited him, but he turned me down.
+小明怎么没来聚会？你没邀请他吗？	Why didn't Xiaoming come to the get-together? Didn't you invite him?
+邀请了，他却拒绝了。我们俩昨天有点儿误会。	I did, but he refused. We had a bit of a misunderstanding yesterday.
+怎么了？	What happened?
+我跟他开玩笑，说他太胖了，他真的生气了。	I made a joke and said he was too fat, and he really got angry.
+那你应该向他道歉。	Then you should apologise to him.
+我觉得很抱歉，但是他不接我的电话。	I feel very sorry, but he won't answer my calls.
+我正好要去找他，咱们一起去吧。他一定会原谅你的。	I was just going to see him; let's go together. He'll certainly forgive you.
+我和安迪是在大学认识的，到现在差不多十年了。	Andi and I met at university; that was about ten years ago.
+开始的时候我们不太熟悉，见面只打个招呼。	At first we didn't know each other well and only said hello when we met.
+有一次我病了，他每天来医院陪我，对我非常友好。	Once I was ill, and he came to the hospital every day to keep me company. He was so kind to me.
+他说他不是同情我，是真的关心我。	He said he didn't pity me; he truly cared about me.
+我觉得真正的友谊需要互相理解、互相尊重。	I think true friendship needs mutual understanding and mutual respect.
+尽管现在我们不在一个城市，却经常联系。	Although we don't live in the same city now, we often keep in touch.
+爱情|àiqíng	love (romantic)
+感情|gǎnqíng	feelings, affection
+约会|yuēhuì	date; appointment
+浪漫|làngmàn	romantic
+幸福|xìngfú	happy; happiness
+羡慕|xiànmù	to envy, to admire
+感动|gǎndòng	to be moved; moving
+祝贺|zhùhè	to congratulate
+父亲|fùqīn	father (formal)
+母亲|mǔqīn	mother (formal)
+孙子|sūnzi	grandson
+亲戚|qīnqi	relative
+儿童|értóng	child, children
+年龄|niánlíng	age
+性别|xìngbié	sex, gender
+出生|chūshēng	to be born
+抱|bào	to hug, to hold
+生活|shēnghuó	life; to live
+生命|shēngmìng	life (being alive)
+共同|gòngtóng	common, shared; together
+成为|chéngwéi	to become
+刚|gāng	just, only just
+即使|jíshǐ	even if
+愉快|yúkuài	happy, pleasant
+Cinta dan keluarga	Love and family
+Bicara tentang cinta, pernikahan dan keluarga	Talk about love, marriage and family
+Membedakan 刚 dan 刚才	Tell 刚 and 刚才 apart
+Memakai 即使…也, kata kerja + 上, dan 成为	Use 即使…也, verb + 上, and 成为
+Baru saja: 刚 dan tadi: 刚才	Just: 刚 and just now: 刚才
+<b>刚</b> adalah kata keterangan, tepat sebelum kata kerja, dan “baru saja” bisa berarti beberapa hari atau bulan. <b>刚才</b> adalah kata waktu “tadi”, bisa di awal kalimat.	<b>刚</b> is an adverb right before the verb, and “just” may be days or months ago. <b>刚才</b> is a time word, “a moment ago”, and can start the sentence.
+Sekalipun …, tetap …: 即使 … 也 …	Even if …, still …: 即使 … 也 …
+Pengandaian yang belum tentu terjadi. Bandingkan: 虽然/尽管 dipakai untuk hal yang memang nyata.	A supposition that may not come true. Compare: 虽然/尽管 are for things that are really so.
+Mulai (suka, cinta): kata kerja + 上	Starting to (like, love): verb + 上
+<b>上</b> setelah 爱 atau 喜欢 berarti perasaan itu mulai muncul dan berlanjut. Pada <b>写上</b>, 上 berarti “membubuhkan, mencantumkan”.	<b>上</b> after 爱 or 喜欢 means the feeling starts and continues. In <b>写上</b>, 上 means “add, put down”.
+Menjadi: 成为	To become: 成为
+<span class="pattern">成为 + kata benda</span>. Untuk kata sifat jangan pakai 成为, pakai 变 (天气变冷了).	<span class="pattern">成为 + noun</span>. With adjectives don't use 成为 but 变 (天气变冷了).
+Kencan pertama	The first date
+Kakek dan nenek	Grandpa and grandma
+<p><b>父亲 / 母亲</b> dipakai dalam tulisan dan pembicaraan resmi; memanggil langsung tetap 爸爸 / 妈妈. Di formulir kamu akan melihat <b>姓名, 性别, 年龄</b> (nama, jenis kelamin, usia).</p>	<p><b>父亲 / 母亲</b> are used in writing and formal speech; you still call your parents 爸爸 / 妈妈. On forms you will see <b>姓名, 性别, 年龄</b> (name, sex, age).</p>
+<p><b>羡慕</b> bernada positif: “saya kagum dan ingin seperti itu”. Iri yang negatif memakai kata lain (嫉妒 jídù). <b>生活 vs 生命:</b> 生活 = kehidupan sehari-hari, 生命 = nyawa.</p>	<p><b>羡慕</b> is positive: “I admire that and would like it too”. Jealousy has another word (嫉妒 jídù). <b>生活 vs 生命:</b> 生活 = daily life, 生命 = life itself, being alive.</p>
+我刚到家。	I've just got home.
+他们的孩子刚出生三天。	Their child was born only three days ago.
+刚才谁给你打电话了？	Who phoned you just now?
+即使工作很忙，他也会陪母亲吃晚饭。	Even if work is busy, he has dinner with his mother.
+即使年龄不同，我们也能成为好朋友。	Even if our ages differ, we can become good friends.
+他们第一次见面，他就爱上了她。	The first time they met, he fell in love with her.
+来北京以后，我喜欢上了中国菜。	After coming to Beijing, I came to love Chinese food.
+请在这儿写上你的年龄和性别。	Please write your age and sex here.
+她想成为一个儿童医生。	She wants to become a children's doctor.
+孩子成为了他们生命中最重要的人。	The child became the most important person in their lives.
+祝贺你们！听说你们要结婚了。	Congratulations! I hear you're getting married.
+谢谢！我们是在朋友的聚会上认识的。	Thank you! We met at a friend's party.
+第一次约会浪漫吗？	Was your first date romantic?
+不浪漫，那天下大雨，公园里一个人也没有。	No, it was pouring with rain that day, and there was nobody in the park.
+那你们怎么办？	So what did you do?
+他带我去他父亲的饭店，给我做了一碗面条。我很感动。	He took me to his father's restaurant and made me a bowl of noodles. I was very moved.
+真让人羡慕！祝你们生活幸福！	How enviable! I wish you a happy life together!
+我爷爷和奶奶结婚已经五十年了，感情一直很好。	My grandpa and grandma have been married for fifty years and have always been close.
+年轻的时候，他们的生活很简单，爷爷也不会说浪漫的话。	When they were young, their life was simple, and grandpa wasn't good at romantic words.
+但是即使很忙，他也每天早上给奶奶做早饭。	But even when he was busy, he made breakfast for grandma every morning.
+奶奶说，爱情就是两个人共同生活，互相照顾。	Grandma says that love is two people sharing a life and looking after each other.
+去年，他们的孙子出生了，爷爷每天都要抱抱他。	Last year their grandson was born, and grandpa wants to hold him every day.
+周末亲戚们来吃饭，大家一起聊天，非常愉快。	At weekends the relatives come to eat, and everyone chats together happily.
+招聘|zhāopìn	to recruit
+应聘|yìngpìn	to apply for a job
+专业|zhuānyè	major; professional
+专门|zhuānmén	specially
+能力|nénglì	ability
+经验|jīngyàn	experience (know-how)
+条件|tiáojiàn	condition, qualification
+符合|fúhé	to match, to meet (requirements)
+合格|hégé	qualified, up to standard
+材料|cáiliào	material; documents
+表格|biǎogé	form, table
+复印|fùyìn	to photocopy
+打印|dǎyìn	to print
+传真|chuánzhēn	fax
+职业|zhíyè	profession, occupation
+工资|gōngzī	salary, wages
+收入|shōurù	income
+奖金|jiǎngjīn	bonus, prize money
+竞争|jìngzhēng	to compete; competition
+信心|xìnxīn	confidence, faith
+负责|fùzé	to be responsible for
+提供|tígōng	to provide
+通知|tōngzhī	to notify; notice
+首先|shǒuxiān	first of all
+其次|qícì	secondly, next
+Melamar pekerjaan	Applying for a job
+Memahami lowongan dan wawancara kerja	Understand job adverts and interviews
+Menyebut pengalaman, kemampuan dan syarat	State your experience, abilities and qualifications
+Memakai 首先…其次, 负责, dan membedakan 符合/合格	Use 首先…其次, 负责, and tell 符合/合格 apart
+Pertama …, kedua …: 首先 … 其次 …	First …, second …: 首先 … 其次 …
+Mengurutkan alasan atau hal menurut pentingnya. Lebih resmi daripada 先…然后…, yang mengurutkan waktu.	Puts reasons or points in order of importance. More formal than 先…然后…, which puts things in order of time.
+Bertanggung jawab: 负责 + kata kerja; 对 … 负责	To be responsible: 负责 + verb; 对 … 负责
+<span class="pattern">负责 + kata kerja</span> = bertugas melakukan …. <span class="pattern">对 + orang/hal + 负责</span> = bertanggung jawab terhadap ….	<span class="pattern">负责 + verb</span> = to be in charge of doing …. <span class="pattern">对 + person/thing + 负责</span> = to be answerable for ….
+Memenuhi syarat: 符合 vs 合格	To meet the requirements: 符合 vs 合格
+<b>符合</b> selalu diikuti objek (条件, 要求). <b>合格</b> adalah kata sifat dan tidak punya objek.	<b>符合</b> always takes an object (条件, 要求). <b>合格</b> is an adjective and has no object.
+Punya keyakinan: 对 … 有信心	To have confidence: 对 … 有信心
+Pola 对 … 有 … juga dipakai untuk 有经验, 有兴趣, 有要求.	The pattern 对 … 有 … is also used with 有经验, 有兴趣, 有要求.
+Wawancara kerja	A job interview
+Pengumuman lowongan	A job advert
+<p><b>工资, 奖金, 收入:</b> 工资 = gaji tetap, 奖金 = bonus, <b>收入</b> = seluruh pendapatan. Mengisi formulir memakai kata kerja <b>填</b> (tián): 填表格.</p>	<p><b>工资, 奖金, 收入:</b> 工资 = fixed salary, 奖金 = bonus, <b>收入</b> = total income. To fill in a form use the verb <b>填</b> (tián): 填表格.</p>
+<p><b>Tips HSK 4:</b> soal menyimak sering bertanya 他们可能在做什么？ Kata seperti 应聘, 专业, 经验 langsung menunjukkan wawancara kerja. <b>传真</b> kini jarang dipakai sehari-hari, tetapi masih muncul di soal ujian.</p>	<p><b>HSK 4 tip:</b> listening questions often ask 他们可能在做什么？ Words like 应聘, 专业, 经验 point straight to a job interview. <b>传真</b> is rarely used in daily life now but still appears in exams.</p>
+首先，你要有经验；其次，你要会说汉语。	First, you need experience; second, you need to speak Chinese.
+我们首先看能力，其次看专业。	We look at ability first and at the major second.
+她专门负责招聘。	She is specially in charge of recruitment.
+他负责打印和复印材料。	He is responsible for printing and copying documents.
+你要对自己的工作负责。	You must take responsibility for your own work.
+你的条件符合公司的要求。	Your qualifications meet the company's requirements.
+他的普通话考试合格了。	He passed his Mandarin test.
+我对自己很有信心。	I have great confidence in myself.
+你对收入有什么要求？	What are your expectations regarding income?
+你好，请介绍一下自己。	Hello, please introduce yourself.
+您好！我叫安迪，我来应聘这个工作。	Hello! My name is Andi; I'm here to apply for this job.
+你的专业是什么？有工作经验吗？	What's your major? Do you have any work experience?
+我的专业是汉语。我在一家公司工作过两年，专门负责跟客人联系。	My major is Chinese. I worked at a company for two years, where I was in charge of contact with clients.
+很好，你的条件符合我们的要求。你为什么想来这儿？	Very good, your qualifications meet our requirements. Why do you want to work here?
+首先我想提高自己的能力，其次才是收入。	First of all I want to improve my abilities; income comes second.
+好，请填一下这张表格。我们下个星期通知你。	Good. Please fill in this form. We'll let you know next week.
+我们公司现在招聘两位新同事。	Our company is now recruiting two new colleagues.
+应聘的人首先要会说汉语和英语，其次要会用电脑。	Applicants must first of all speak Chinese and English, and secondly be able to use a computer.
+我们提供午饭，工资每个月六千块，年底还有奖金。	We provide lunch; the salary is six thousand yuan a month, with a bonus at the end of the year.
+请在星期五以前把材料发传真或者送到公司。	Please fax your documents or bring them to the company before Friday.
+条件合格的人，我们会打电话通知。	Those who qualify will be notified by phone.
+这个职业竞争很大，请对自己有信心！	Competition in this profession is fierce, so have confidence in yourself!
+加班|jiā bān	to work overtime
+出差|chū chāi	to go on a business trip
+压力|yālì	pressure, stress
+责任|zérèn	responsibility
+任务|rènwu	task, assignment
+计划|jìhuà	plan; to plan
+安排|ānpái	to arrange, to schedule
+总结|zǒngjié	to sum up; summary
+讨论|tǎolùn	to discuss
+意见|yìjiàn	opinion; objection
+推迟|tuīchí	to postpone
+按时|ànshí	on schedule
+准时|zhǔnshí	on time, punctual
+顺利|shùnlì	smooth, without a hitch
+管理|guǎnlǐ	to manage
+生意|shēngyi	business, trade
+同时|tóngshí	at the same time
+并且|bìngqiě	and also, moreover
+由|yóu	by (the person in charge)
+暂时|zànshí	for the time being
+进行|jìnxíng	to be in progress; to carry out (formal)
+份|fèn	(measure word: documents, jobs, portions)
+辛苦|xīnkǔ	hard, exhausting; to work hard
+轻松|qīngsōng	relaxed, light
+不得不|bùdébù	have no choice but to
+Kesibukan di kantor	A busy office
+Bicara tentang tugas, rapat dan lembur	Talk about tasks, meetings and overtime
+Menyatakan siapa yang bertugas dengan 由	Say who is in charge with 由
+Memakai 不得不, 并且, serta membedakan 按时/准时	Use 不得不, 并且, and tell 按时/准时 apart
+Oleh (yang bertugas): 由 + orang + kata kerja	By (the one in charge): 由 + person + verb
+由 menunjukkan siapa yang melakukan atau bertanggung jawab: <span class="pattern">hal + 由 + orang + kata kerja</span>. Beda dengan 被, tidak ada kesan “terkena”.	由 shows who does something or is responsible for it: <span class="pattern">matter + 由 + person + verb</span>. Unlike 被, it doesn't suggest that someone “suffers” something.
+Terpaksa: 不得不 + kata kerja	To have no choice: 不得不 + verb
+Dua kali “tidak” menjadi “mau tidak mau harus”: tidak ada pilihan lain.	Two negatives make “must, like it or not”: there is no other option.
+Dan juga: 并且	And also: 并且
+Menghubungkan dua kata kerja atau dua kalimat, menambah hal yang lebih jauh. Jangan dipakai untuk menggabungkan dua kata benda (pakai 和).	Links two verbs or two clauses and adds something further. Don't use it to join two nouns (use 和).
+Tepat waktu: 按时 vs 准时; sedang berlangsung: 进行	On time: 按时 vs 准时; in progress: 进行
+<b>按时</b> = sesuai jadwal atau batas waktu (按时吃药). <b>准时</b> = tidak terlambat semenit pun (准时开始). <b>进行</b> diikuti kata kerja dua suku kata: 进行讨论.	<b>按时</b> = by the schedule or deadline (按时吃药). <b>准时</b> = not a minute late (准时开始). <b>进行</b> is followed by a two-syllable verb: 进行讨论.
+Masih di kantor	Still at the office
+Sehari bersama Li Yue	A day with Li Yue
+<p><b>辛苦了！</b> (Xīnkǔ le!) adalah ungkapan terima kasih kepada orang yang sudah bekerja keras: rekan, kurir, sopir. Jawabannya cukup 没事 atau 不辛苦.</p>	<p><b>辛苦了！</b> (Xīnkǔ le!) thanks someone who has worked hard: a colleague, a courier, a driver. A simple 没事 or 不辛苦 is a fine reply.</p>
+<p><b>意见</b> bisa netral (pendapat) atau negatif: 我对他有意见 = saya punya keberatan terhadap dia. Budaya lembur di Tiongkok sering disebut <b>996</b>: kerja jam 9 pagi sampai 9 malam, 6 hari seminggu.</p>	<p><b>意见</b> can be neutral (opinion) or negative: 我对他有意见 = I have a complaint about him. China's overtime culture is often called <b>996</b>: working from 9 a.m. to 9 p.m., 6 days a week.</p>
+这次会议由王经理安排。	This meeting is arranged by Manager Wang.
+这个任务由我负责。	I'm responsible for this task.
+工作没做完，他不得不加班。	The work wasn't finished, so he had to work overtime.
+天气不好，我们不得不推迟出差。	The weather was bad, so we had no choice but to postpone the business trip.
+她按时完成了任务，并且写了一份总结。	She finished the task on schedule and also wrote a summary.
+这份工作很轻松，并且收入很好。	This job is relaxed, and the income is good too.
+请按时吃药。	Please take your medicine on schedule.
+会议九点准时开始。	The meeting starts at nine o'clock sharp.
+他们正在进行讨论。	They are holding a discussion.
+都八点了，你怎么还没走？	It's eight already; why haven't you left yet?
+我不得不加班，经理让我今天写完这份总结。	I have to work overtime; the manager wants me to finish this summary today.
+真辛苦！最近压力很大吧？	That's tough! You must be under a lot of pressure lately.
+是啊，下个星期我还要去上海出差。	Yes, and next week I have to go on a business trip to Shanghai.
+那北京的会议谁负责？	Then who is in charge of the meeting in Beijing?
+暂时由李月负责。她很会管理，大家都没有意见。	Li Yue, for the time being. She is a good manager, and nobody has any objections.
+好，祝你工作顺利！	Well, I hope your work goes smoothly!
+李月在一家公司做管理工作，每天都很忙。	Li Yue works in management at a company and is busy every day.
+早上九点，她准时到办公室，先看今天的计划，再安排大家的任务。	At nine in the morning she arrives at the office on time, first looks at the day's plan, then assigns everyone's tasks.
+上午，她跟同事们讨论怎么把生意做得更好。	In the morning she discusses with her colleagues how to do better business.
+她总是认真听别人的意见，同时也告诉大家她是怎么想的。	She always listens carefully to other people's opinions and at the same time tells everyone what she thinks.
+虽然责任大，压力也大，但是她很喜欢这份工作。	Although the responsibility is great and so is the pressure, she likes this job very much.
+她说：“辛苦没关系，工作顺利就好。”	She says: “Working hard is no problem, as long as the work goes smoothly.”
+购物|gòuwù	to shop, shopping
+逛|guàng	to stroll around, to browse
+价格|jiàgé	price
+打折|dǎ zhé	to give a discount
+免费|miǎnfèi	free of charge
+顾客|gùkè	customer
+售货员|shòuhuòyuán	shop assistant
+现金|xiànjīn	cash
+零钱|língqián	small change
+付款|fù kuǎn	to pay
+质量|zhìliàng	quality
+袜子|wàzi	socks
+毛巾|máojīn	towel
+镜子|jìngzi	mirror
+牙膏|yágāo	toothpaste
+值得|zhídé	to be worth
+浪费|làngfèi	to waste
+满|mǎn	full; to reach (an amount)
+收|shōu	to accept, to receive
+合适|héshì	suitable, fitting
+赚|zhuàn	to earn, to make a profit
+另外|lìngwài	besides; another
+十分|shífēn	very, extremely
+倍|bèi	times, -fold
+百分之|bǎi fēn zhī	… per cent
+Belanja cerdas	Smart shopping
+Bicara tentang harga, diskon dan pembayaran	Talk about prices, discounts and paying
+Menyebut persen dan kelipatan	Express percentages and multiples
+Memakai 值得 dan 另外	Use 值得 and 另外
+Diskon: 打 … 折 dan 满	Discounts: 打 … 折 and 满
+<b>折</b> (zhé) = potongan harga. Angkanya adalah yang <b>dibayar</b>, bukan potongannya: 打<b>八</b>折 = bayar 80% (diskon 20%), 打七五折 = bayar 75%. <b>满</b> + jumlah = belanja minimal.	<b>折</b> (zhé) = discount. The number is what you <b>pay</b>, not what you save: 打<b>八</b>折 = pay 80% (20% off), 打七五折 = pay 75%. <b>满</b> + amount = when you spend at least ….
+Persen dan kelipatan: 百分之 … , … 倍	Percentages and multiples: 百分之 … , … 倍
+Persen dibaca terbalik dari bahasa Indonesia: <span class="pattern">百分之 + angka</span> (80% = 百分之八十). Kelipatan: <span class="pattern">A 是 B 的 + angka + 倍</span>.	Percentages are read the other way round from English: <span class="pattern">百分之 + number</span> (80% = 百分之八十). Multiples: <span class="pattern">A 是 B 的 + number + 倍</span>.
+Layak di-…: 值得 + kata kerja	Worth …ing: 值得 + verb
+Kata kerja langsung mengikuti 值得. Negatifnya 不值得.	The verb follows 值得 directly. The negative is 不值得.
+Selain itu; yang satu lagi: 另外	Besides; the other one: 另外
+Di awal kalimat: “selain itu”. Sebelum kata benda: “yang lain”: <span class="pattern">另外 + angka + satuan + benda</span>.	At the start of a sentence: “besides”. Before a noun: “another, the other”: <span class="pattern">另外 + number + measure word + noun</span>.
+Membeli cermin	Buying a mirror
+Kebiasaan belanja istri	My wife's shopping habits
+<p><b>Awas jebakan 打折:</b> 打三折 lebih murah daripada 打七折, karena angka itu adalah bagian yang dibayar. Soal menyimak HSK 4 suka menguji hitungan ini: 三百块打七折 = 210 yuan.</p>	<p><b>Beware of the 打折 trap:</b> 打三折 is cheaper than 打七折, because the number is the part you pay. HSK 4 listening questions like to test this: 三百块打七折 = 210 yuan.</p>
+<p>Di Tiongkok hampir semua orang membayar dengan ponsel (微信 atau 支付宝). Toko tetap wajib menerima uang tunai, tetapi kembalian receh kadang tidak ada.</p>	<p>In China almost everyone pays by phone (微信 or 支付宝). Shops are still obliged to accept cash, but they sometimes have no change.</p>
+这件衬衫打八折。	This shirt is 20 per cent off.
+买满两百块，送一条毛巾。	Spend two hundred yuan and get a free towel.
+百分之八十的顾客是学生。	Eighty per cent of the customers are students.
+这儿的价格是那儿的两倍。	Prices here are twice as high as there.
+这条裤子质量很好，值得买。	These trousers are good quality and worth buying.
+这个地方值得去看看。	This place is worth a visit.
+我想买牙膏，另外还要买一双袜子。	I want to buy toothpaste, and also a pair of socks.
+这个镜子太大，我想看看另外一个。	This mirror is too big; I'd like to see the other one.
+您好，这个镜子多少钱？	Hello, how much is this mirror?
+三百块，今天打七折。	Three hundred yuan; today it's 30 per cent off.
+质量怎么样？	How is the quality?
+质量十分好，很多顾客都说值得买。	The quality is excellent; many customers say it's worth buying.
+好，我买一个。你们收现金吗？	OK, I'll take one. Do you accept cash?
+收，您也可以用手机付款。	Yes, and you can also pay by phone.
+给你现金吧，我正好有零钱。	Here is cash; I happen to have change.
+谢谢！另外，我们免费送您一条毛巾。	Thank you! We'll also give you a towel for free.
+我妻子很喜欢逛商店，她购物有三个习惯。	My wife loves browsing in shops, and she has three shopping habits.
+第一，她先比较价格，再看质量。	First, she compares prices before she looks at the quality.
+第二，不需要的东西，打折她也不买。	Second, she doesn't buy things she doesn't need, even if they are discounted.
+她说：“不需要的东西，免费也是浪费。”	She says: “Something you don't need is a waste even if it's free.”
+第三，衣服一定要试一下，合适才买。	Third, clothes must be tried on, and she only buys them if they fit.
+上个月，售货员告诉我皮鞋打五折，我高兴地买了三双。	Last month a shop assistant told me leather shoes were half price, and I happily bought three pairs.
+回家一看，两双都不合适。妻子说，我让商店赚了很多钱。	When I got home, two of the pairs didn't fit. My wife said I had made the shop a lot of money.
+餐厅|cāntīng	restaurant, dining hall
+饺子|jiǎozi	dumplings (boiled)
+包子|bāozi	steamed stuffed bun
+烤鸭|kǎoyā	roast duck
+汤|tāng	soup
+饼干|bǐnggān	biscuit, cookie
+西红柿|xīhóngshì	tomato
+盐|yán	salt
+糖|táng	sugar; sweets
+巧克力|qiǎokèlì	chocolate
+小吃|xiǎochī	snack, street food
+味道|wèidào	taste, flavour; smell
+香|xiāng	fragrant, tasty
+酸|suān	sour
+辣|là	spicy
+咸|xián	salty
+苦|kǔ	bitter
+尝|cháng	to taste, to try (food)
+勺子|sháozi	spoon
+刀|dāo	knife
+矿泉水|kuàngquánshuǐ	mineral water
+干杯|gān bēi	to drink a toast; cheers
+尤其|yóuqí	especially
+稍微|shāowēi	slightly, a little
+光|guāng	only; used up; light
+Rasa dan restoran	Flavours and restaurants
+Memesan makanan dan menggambarkan rasa	Order food and describe how it tastes
+Meminta “agak” atau “sedikit” dengan 稍微	Ask for “a little more” or “a bit” with 稍微
+Memakai 尤其, 光, dan 吃起来	Use 尤其, 光, and 吃起来
+Terutama: 尤其(是)	Especially: 尤其(是)
+Menonjolkan satu hal dari kelompoknya. Sebelum kata benda pakai <b>尤其是</b>; sebelum kata kerja atau sifat cukup 尤其.	Singles out one member of a group. Before a noun use <b>尤其是</b>; before a verb or adjective 尤其 is enough.
+Agak, sedikit: 稍微 … 一点儿 / 一下	Slightly, a bit: 稍微 … 一点儿 / 一下
+稍微 tidak berdiri sendiri: harus ada 有点儿, 一点儿 atau 一下 di belakangnya.	稍微 can't stand alone: it needs 有点儿, 一点儿 or 一下 after it.
+Hanya / habis: 光	Only / used up: 光
+<b>光</b> + kata kerja = hanya, melulu. Kata kerja + <b>光</b> = sampai habis (吃光, 喝光, 用光).	<b>光</b> + verb = only, nothing but. Verb + <b>光</b> = until nothing is left (吃光, 喝光, 用光).
+Kalau dimakan rasanya …: 吃起来	It tastes …: 吃起来
+<span class="pattern">kata kerja + 起来 + kata sifat</span> menyatakan kesan saat melakukannya: 吃起来 (rasanya), 看起来 (kelihatannya), 听起来 (kedengarannya).	<span class="pattern">verb + 起来 + adjective</span> gives the impression you get while doing it: 吃起来 (it tastes), 看起来 (it looks), 听起来 (it sounds).
+Memesan di restoran	Ordering in a restaurant
+Sup yang manis	A sweet soup
+<p><b>Halal:</b> cari tulisan <b>清真</b> (qīngzhēn) di papan restoran; restoran mi tarik Lanzhou (兰州拉面) umumnya halal. Kalimat penting: <b>我不吃猪肉</b> (Wǒ bù chī zhūròu, saya tidak makan babi).</p>	<p><b>Halal food:</b> look for the word <b>清真</b> (qīngzhēn) on the sign; Lanzhou hand-pulled noodle shops (兰州拉面) are generally halal. A useful sentence: <b>我不吃猪肉</b> (Wǒ bù chī zhūròu, I don't eat pork). For vegetarians: <b>我吃素</b> (Wǒ chī sù).</p>
+<p>Tomat punya dua nama: <b>西红柿</b> (utara) dan 番茄 fānqié (selatan). Sup dalam bahasa Mandarin “diminum”: <b>喝汤</b>, bukan 吃汤.</p>	<p>Tomatoes have two names: <b>西红柿</b> (north) and 番茄 fānqié (south). In Chinese you “drink” soup: <b>喝汤</b>, not 吃汤.</p>
+我喜欢吃中国菜，尤其是北京烤鸭。	I love Chinese food, especially Beijing roast duck.
+这家餐厅的小吃很有名，尤其是包子。	This restaurant's snacks are famous, especially the steamed buns.
+汤稍微有点儿咸。	The soup is slightly too salty.
+菜可以稍微辣一点儿吗？	Could the dish be a little spicier?
+请稍微等一下，我去拿刀和勺子。	Please wait a moment; I'll go and get a knife and a spoon.
+别光吃巧克力，也喝点儿汤。	Don't just eat chocolate; have some soup too.
+饺子都吃光了。	The dumplings are all gone.
+这个西红柿吃起来很酸。	This tomato tastes sour.
+这种药吃起来很苦。	This medicine tastes bitter.
+你做的菜看起来很香。	The food you cooked looks delicious.
+欢迎来我们餐厅！您想吃点儿什么？	Welcome to our restaurant! What would you like to eat?
+你们这儿什么菜最好吃？	What's the best dish here?
+我们的烤鸭很香，饺子也很有名。	Our roast duck is delicious, and our dumplings are famous too.
+那来一只烤鸭，一份饺子，再来一个西红柿鸡蛋汤。	Then one roast duck, one portion of dumplings, and a tomato and egg soup.
+好的。您能吃辣吗？	Certainly. Do you eat spicy food?
+可以稍微放一点儿。另外，汤里少放盐。	You can put in just a little. And please go easy on the salt in the soup.
+没问题。您喝什么？	No problem. What would you like to drink?
+一瓶矿泉水。请再给我一个勺子，谢谢。	A bottle of mineral water. And another spoon, please, thank you.
+昨天是安迪的生日，他请朋友们来吃饭。	Yesterday was Andi's birthday, and he invited his friends for a meal.
+他第一次做西红柿鸡蛋汤，却把糖看成了盐。	It was his first time making tomato and egg soup, but he mistook the sugar for salt.
+李月尝了一口，笑着说：“这个汤稍微有点儿甜。”	Li Yue tried a mouthful and said with a smile: “This soup is slightly sweet.”
+大家都笑了，安迪也笑了。	Everyone laughed, and so did Andi.
+他还买了包子、饼干和很多小吃，大家很快就吃光了。	He had also bought steamed buns, biscuits and lots of snacks, and everyone soon finished them all.
+最后，大家一起吃巧克力蛋糕，还为安迪干杯。	Finally they all ate chocolate cake together and drank a toast to Andi.
+安迪说：“下次我一定先尝尝味道！”	Andi said: “Next time I'll definitely taste it first!”
+大夫|dàifu	doctor (spoken)
+护士|hùshi	nurse
+打针|dǎ zhēn	to give or have an injection
+咳嗽|késou	to cough
+肚子|dùzi	belly, stomach
+皮肤|pífū	skin
+胳膊|gēbo	arm
+力气|lìqi	strength
+抽烟|chōu yān	to smoke
+减肥|jiǎn féi	to lose weight, to diet
+汗|hàn	sweat
+困|kùn	sleepy
+醒|xǐng	to wake up, awake
+躺|tǎng	to lie down
+严重|yánzhòng	serious, severe
+难受|nánshòu	to feel unwell; sad
+死|sǐ	to die; (after an adjective) … to death
+养成|yǎngchéng	to form (a habit)
+坚持|jiānchí	to persist, to keep at it
+散步|sàn bù	to take a walk
+至少|zhìshǎo	at least
+最好|zuìhǎo	had better
+千万|qiānwàn	(in warnings) be sure to, whatever you do
+否则|fǒuzé	otherwise
+提醒|tíxǐng	to remind
+Di dokter dan hidup sehat	At the doctor's and healthy living
+Menjelaskan keluhan kepada dokter	Describe your complaint to a doctor
+Memberi saran dan peringatan: 最好, 千万, 否则	Give advice and warnings: 最好, 千万, 否则
+Bicara tentang kebiasaan sehat	Talk about healthy habits
+Sebaiknya: 最好	Had better: 最好
+Memberi saran: <span class="pattern">最好 + (别) + kata kerja</span>. Lebih halus daripada 应该.	Gives advice: <span class="pattern">最好 + (别) + verb</span>. Gentler than 应该.
+Peringatan keras: 千万	A strong warning: 千万
+Hanya untuk menasihati orang lain, sering bersama 别, 不要 atau 要.	Only for advising others, often with 别, 不要 or 要.
+Kalau tidak, …: 否则	Otherwise, …: 否则
+Di awal anak kalimat kedua: “jika tidak begitu, akibatnya …”.	At the start of the second clause: “if not, the result is …”.
+Setengah mati: kata sifat + 死了; setidaknya: 至少	… to death: adjective + 死了; at least: 至少
+<b>困死了, 累死了, 难受死了</b>: melebih-lebihkan dalam percakapan santai. <b>至少</b> diletakkan sebelum angka atau kata kerja.	<b>困死了, 累死了, 难受死了</b>: exaggeration in casual talk. <b>至少</b> goes before a number or verb.
+Sakit perut	A stomach ache
+Kebiasaan baik ayah	Dad's good habit
+<p><b>大夫</b> dibaca <b>dàifu</b>, bukan dàfu. Artinya sama dengan 医生; 大夫 lebih lisan, terutama di Tiongkok utara. Nomor darurat ambulans di Tiongkok: <b>120</b>.</p>	<p><b>大夫</b> is read <b>dàifu</b>, not dàfu. It means the same as 医生 but is more colloquial, especially in northern China. The ambulance number in China is <b>120</b>.</p>
+<p><b>最好</b> punya dua arti: “sebaiknya” (你最好休息) dan “paling baik” (最好的办法). Banyak orang Tiongkok percaya minum <b>air hangat</b> baik untuk hampir semua keluhan: 多喝热水！</p>	<p><b>最好</b> has two meanings: “had better” (你最好休息) and “best” (最好的办法). Many Chinese people believe that <b>hot water</b> helps with almost any ailment: 多喝热水！</p>
+你最好躺下休息。	You'd better lie down and rest.
+咳嗽的时候，最好别抽烟。	When you have a cough, you'd better not smoke.
+千万别忘记吃药。	Whatever you do, don't forget to take your medicine.
+你千万要注意身体。	You really must take care of your health.
+快去看大夫，否则会更严重。	Go and see a doctor quickly, otherwise it'll get worse.
+你要多运动，否则会越来越胖。	You need to exercise more, otherwise you'll get fatter and fatter.
+昨天没睡好，我困死了。	I didn't sleep well last night; I'm dead tired.
+每天至少散步三十分钟。	Walk for at least thirty minutes every day.
+减肥要坚持运动。	To lose weight you have to keep exercising.
+大夫，我肚子疼，难受死了。	Doctor, my stomach hurts; I feel awful.
+什么时候开始的？	When did it start?
+昨天晚上。我睡醒以后出了很多汗，一点儿力气也没有。	Last night. After I woke up I sweated a lot, and I have no strength at all.
+别担心，不严重。护士先给你打一针。	Don't worry, it isn't serious. The nurse will give you an injection first.
+要打针？我最害怕打针了！	An injection? I'm terrified of injections!
+不打针也可以，但是要按时吃药。最近最好别喝咖啡。	You can do without it, but you must take your medicine on schedule. And you'd better not drink coffee for a while.
+好，谢谢大夫！	All right, thank you, doctor!
+我父亲以前身体不太好，常常咳嗽。	My father's health used to be poor, and he often coughed.
+大夫提醒他：“你千万别再抽烟了，否则会更严重。”	The doctor warned him: “Whatever you do, don't smoke any more, otherwise it will get worse.”
+从那天开始，他不抽烟了，每天晚饭后都去散步。	From that day on he stopped smoking, and he went for a walk after dinner every day.
+刚开始他觉得很累，胳膊和腿都没有力气。	At first he felt very tired, with no strength in his arms and legs.
+但是他坚持了半年，慢慢养成了习惯。	But he kept it up for half a year, and it slowly became a habit.
+现在他至少瘦了五公斤，皮肤也比以前好了。	Now he has lost at least five kilos, and his skin is better than before too.
+Teks: 姐姐做事很粗心. Yang malas (懒) adalah “saya”.	Text: 姐姐做事很粗心. The lazy one (懒) is “I”.
+Teks: 他把糖看成了盐, jadi yang masuk ke sup adalah gula.	Text: 他把糖看成了盐, so it was sugar that went into the soup.

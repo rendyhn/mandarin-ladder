@@ -1,0 +1,743 @@
+情绪|qíngxù	mood, emotions
+感受|gǎnshòu	feeling; to experience
+感激|gǎnjī	to be deeply grateful
+寂寞|jìmò	lonely
+惭愧|cánkuì	ashamed (feeling guilty)
+委屈|wěiqu	feeling wronged
+遗憾|yíhàn	to regret; regrettable
+慌张|huāngzhāng	flustered, panicky
+不安|bù'ān	uneasy
+恨|hèn	to hate
+哈|hā	(laughing) ha
+哎|āi	hey, eh (interjection)
+唉|ài	(sigh) oh dear
+嗯|ǹg	mm, yes (agreeing)
+发愁|fā chóu	to worry
+不耐烦|bú nàifán	impatient, annoyed
+自豪|zìháo	proud
+吓|xià	to frighten; to be scared
+可怕|kěpà	terrible, frightening
+痛快|tòngkuai	delighted, relieved; to one's heart's content
+沉默|chénmò	to be silent
+流泪|liú lèi	to shed tears
+发抖|fādǒu	to tremble
+忍不住|rěnbuzhù	can't help (doing)
+平静|píngjìng	calm
+不得了|bùdéliǎo	extremely; terrible
+Isi hati	What's on your mind
+Mengungkapkan perasaan yang halus dan rumit	Express subtle and complex feelings
+Memakai kata seru 哈, 哎, 唉 dan 嗯	Use the interjections 哈, 哎, 唉 and 嗯
+Memakai 忍不住 dan …得不得了	Use 忍不住 and …得不得了
+Tidak tahan untuk tidak …: 忍不住	Can't help …: 忍不住
+<span class="pattern">忍不住 + kata kerja</span>. Berbeda dengan 受不了 (tidak tahan terhadap sesuatu), 忍不住 berarti sesuatu itu akhirnya <b>dilakukan</b>.	<span class="pattern">忍不住 + verb</span>. Unlike 受不了 (can't stand something), 忍不住 means that in the end you <b>do</b> it.
+Luar biasa …: …得不得了	Extremely …: …得不得了
+Derajat yang sangat tinggi, bergaya lisan. Berdiri sendiri, <b>不得了</b> = “gawat!”.	A very high degree, in spoken style. On its own, <b>不得了</b> = “this is terrible!”.
+Kata seru: 哈, 哎, 唉, 嗯	Interjections: 哈, 哎, 唉, 嗯
+<b>哈(哈)</b> tawa; <b>哎</b> memanggil atau heran; <b>唉</b> keluhan; <b>嗯</b> mengiyakan (nadanya turun; kalau naik = “hm?”).	<b>哈(哈)</b> laughter; <b>哎</b> calling someone or surprise; <b>唉</b> a sigh; <b>嗯</b> agreeing (falling tone; with a rising tone = “hm?”).
+Risau karena, bangga atas: 为 … 发愁 / 自豪	Worried about, proud of: 为 … 发愁 / 自豪
+<span class="pattern">为 + sebab + 发愁 / 自豪 / 难过</span>.	<span class="pattern">为 + cause + 发愁 / 自豪 / 难过</span>.
+Kata yang mirip: 感激 / 感谢, 感受 / 感觉, 遗憾 / 可惜	Similar words: 感激 / 感谢, 感受 / 感觉, 遗憾 / 可惜
+<b>感激</b> lebih dalam daripada 感谢 dan ada di hati. <b>感受</b> = perasaan dari pengalaman. <b>遗憾</b> = penyesalan yang lebih resmi dan pribadi.	<b>感激</b> goes deeper than 感谢 and is felt in the heart. <b>感受</b> = feelings that come from experience. <b>遗憾</b> = regret, more formal and personal.
+Curhat	Pouring your heart out
+Suara di luar pintu	The voice outside the door
+<p><b>吓了一跳</b> (xià le yí tiào) = kaget sampai terlonjak, sangat sering dipakai: 你吓了我一跳！ <b>想家</b> = rindu rumah.</p>	<p><b>吓了一跳</b> (xià le yí tiào) = to jump with fright, very common: 你吓了我一跳！ <b>想家</b> = to be homesick.</p>
+<p>Dalam soal menyimak, kata seru memberi petunjuk sikap pembicara: <b>唉</b> menandakan kecewa atau pasrah, <b>哎呀</b> (āiyā) kaget atau menyesal, <b>嗯</b> setuju. Pertanyaannya sering berbunyi: 说话人是什么语气？</p>	<p>In listening questions, interjections hint at the speaker's attitude: <b>唉</b> signals disappointment or resignation, <b>哎呀</b> (āiyā) surprise or regret, <b>嗯</b> agreement. The question is often: 说话人是什么语气？</p>
+听到这个消息，她忍不住流泪了。	When she heard the news, she couldn't help crying.
+这个笑话太有趣了，我忍不住笑了出来。	This joke is so funny that I couldn't help laughing.
+听说要去旅行，孩子们高兴得不得了。	When the children heard about the trip, they were overjoyed.
+今天热得不得了。	It's incredibly hot today.
+哈哈，我赢了！	Haha, I've won!
+哎，你怎么在这儿？	Hey, what are you doing here?
+唉，又没考好。	Oh dear, I've done badly in the exam again.
+嗯，我知道了。	Mm, I see.
+他正在为找工作发愁。	He is worrying about finding a job.
+父母为你自豪。	Your parents are proud of you.
+我非常感激老师对我的帮助。	I'm deeply grateful to my teacher for helping me.
+别把坏情绪带回家。	Don't take your bad mood home with you.
+我不恨他，只是觉得很遗憾。	I don't hate him; I just feel it's a great pity.
+那个电影太可怕了，我一个晚上没睡好。	That film was so scary that I couldn't sleep all night.
+哎，你怎么一直沉默？心情不好吗？	Hey, why are you so quiet? Are you in a bad mood?
+唉，我觉得很委屈。经理批评我，可是那不是我的错误。	Oh, I feel so unfairly treated. The manager criticised me, but it wasn't my mistake.
+你跟他解释了吗？	Did you explain it to him?
+解释了，可是他很不耐烦，听都不听。	I did, but he was impatient and wouldn't even listen.
+难过就哭出来吧，哭完会痛快一点儿。	If you're sad, cry; you'll feel a bit better afterwards.
+嗯，谢谢你。一个人在外面工作，有时候真寂寞。	Mm, thank you. Working away from home on my own, I sometimes get really lonely.
+别发愁！今天晚上我请你吃海鲜，怎么样？	Don't worry! I'll treat you to seafood tonight, how about that?
+哈哈，我现在平静多了！	Haha, I feel much calmer already!
+我刚到国外留学的时候，常常觉得寂寞和不安。	When I first went abroad to study, I often felt lonely and uneasy.
+白天上课还好，可是一到晚上，我就特别想家。	During the day, in class, it was all right, but as soon as evening came I was terribly homesick.
+有一天，已经很晚了，忽然有人大声敲门，我吓得手都发抖了。	Late one night someone suddenly knocked loudly at the door, and I was so scared that my hands shook.
+我慌张地拿起手机，不知道该不该打电话给警察。	In a panic I picked up my phone, not knowing whether to call the police.
+这时，门外的人说：“别怕，我住在隔壁！你的钥匙忘在门上了。”	Then the person outside said: “Don't be afraid, I live next door! You left your key in the door.”
+打开门一看，是一位老奶奶，她拿着我的钥匙，微笑着看着我。	I opened the door and saw an old lady; she was holding my key and looking at me with a smile.
+我又惭愧又感激，忍不住流泪了。	I was ashamed and grateful at once, and I couldn't help crying.
+她没有多问，只是给了我一个拥抱，说：“孩子，以后有事就来找我。”	She didn't ask any questions; she just gave me a hug and said: “Child, come to me whenever you need anything.”
+那种感受，我一辈子也忘不了。	I'll never forget that feeling as long as I live.
+伙伴|huǒbàn	companion, partner
+交往|jiāowǎng	to associate with; to be friends with
+打交道|dǎ jiāodao	to deal with (people)
+沟通|gōutōng	to communicate
+信任|xìnrèn	to trust; trust
+佩服|pèifú	to admire
+夸|kuā	to praise (spoken)
+称赞|chēngzàn	to praise
+赞美|zànměi	to sing the praises of
+抱怨|bàoyuàn	to complain
+责备|zébèi	to blame, to reproach
+讽刺|fěngcì	to mock; sarcasm
+不如|bùrú	had better; not as good as
+看不起|kànbuqǐ	to look down on
+无所谓|wúsuǒwèi	not to matter; not to care
+安慰|ānwèi	to comfort
+伤害|shānghài	to hurt, to harm
+对待|duìdài	to treat
+胡说|húshuō	to talk nonsense
+矛盾|máodùn	conflict, contradiction; contradictory
+借口|jièkǒu	excuse, pretext
+假装|jiǎzhuāng	to pretend
+陌生|mòshēng	unfamiliar, strange
+说服|shuōfú	to persuade
+宁可|nìngkě	would rather
+与其|yǔqí	rather than
+Pergaulan	Getting along with people
+Bicara tentang hubungan antarmanusia dan konflik	Talk about relationships and conflicts
+Memilih antara dua hal: 宁可…也不…, 与其…不如…	Choose between two things: 宁可…也不…, 与其…不如…
+Membedakan 夸, 称赞 dan 赞美	Tell 夸, 称赞 and 赞美 apart
+Lebih rela … daripada …: 宁可 … 也不/也要 …	Would rather … than …: 宁可 … 也不/也要 …
+Memilih yang kurang enak supaya terhindar dari yang lebih buruk (<b>也不</b>), atau demi mencapai sesuatu (<b>也要</b>).	Choosing something unpleasant to avoid something worse (<b>也不</b>), or to achieve something (<b>也要</b>).
+Daripada … lebih baik …: 与其 … 不如 …	Rather than …, better …: 与其 … 不如 …
+Yang dipilih ada <b>setelah 不如</b>. Tanpa 与其, <span class="pattern">A 不如 B</span> = A tidak sebaik B.	The preferred option comes <b>after 不如</b>. Without 与其, <span class="pattern">A 不如 B</span> = A isn't as good as B.
+Memuji: 夸, 称赞, 赞美	Praising: 夸, 称赞, 赞美
+<b>夸</b> lisan (sering kepada anak). <b>称赞</b> netral. <b>赞美</b> puitis: untuk keindahan, cinta, alam.	<b>夸</b> is spoken (often to children). <b>称赞</b> is neutral. <b>赞美</b> is poetic: for beauty, love, nature.
+Kata-kata yang menyakiti: 责备, 讽刺, 伤害	Words that hurt: 责备, 讽刺, 伤害
+<b>责备</b> = menegur karena kesalahan; <b>讽刺</b> = menyindir; <b>伤害</b> = melukai perasaan atau badan.	<b>责备</b> = to reproach for a mistake; <b>讽刺</b> = to mock; <b>伤害</b> = to hurt someone's feelings or body.
+Berhubungan dengan orang: 跟 … 打交道, 对待 …, 说服 …	Dealing with people: 跟 … 打交道, 对待 …, 说服 …
+<b>跟</b> + orang + 打交道/交往/沟通; <b>对待</b> dan <b>说服</b> langsung diikuti orang.	<b>跟</b> + person + 打交道/交往/沟通; <b>对待</b> and <b>说服</b> are followed directly by the person.
+Ada masalah dengan teman	Trouble with a friend
+Dua sahabat dan seekor beruang	Two friends and a bear
+<p>Bacaan ini berasal dari <b>fabel Aesop</b>. Peribahasa Tionghoa yang senada: <b>路遥知马力，日久见人心</b> (lù yáo zhī mǎlì, rì jiǔ jiàn rénxīn), “jarak jauh menguji tenaga kuda, waktu yang lama memperlihatkan hati orang”.</p>	<p>This reading comes from <b>Aesop's fables</b>. A Chinese proverb with the same idea: <b>路遥知马力，日久见人心</b> (lù yáo zhī mǎlì, rì jiǔ jiàn rénxīn), “distance tests a horse's strength; time reveals a person's heart”.</p>
+<p><b>不如 punya dua pemakaian:</b> membandingkan (我不如他 = saya kalah dari dia) dan memberi usul (不如明天去吧 = lebih baik besok saja). <b>熊</b> (xióng) = beruang, sama dengan hanzi di 熊猫.</p>	<p><b>不如 has two uses:</b> comparing (我不如他 = I'm not as good as he is) and suggesting (不如明天去吧 = better go tomorrow). <b>熊</b> (xióng) = bear, the same character as in 熊猫.</p>
+我宁可一个人，也不跟看不起我的人交往。	I'd rather be alone than spend time with people who look down on me.
+他宁可自己累一点儿，也要帮助伙伴。	He would rather tire himself out to help his companion.
+与其抱怨，不如自己想办法。	Rather than complain, better find a solution yourself.
+我的汉语不如他流利。	My Chinese isn't as fluent as his.
+老师夸他字写得漂亮。	The teacher praised his beautiful handwriting.
+大家都称赞她很勇敢。	Everyone praised her for her bravery.
+很多小说赞美爱情。	Many novels sing the praises of love.
+别责备他了，他已经很难过了。	Stop reproaching him; he's sad enough already.
+你的话伤害了她。	Your words hurt her.
+我的工作是每天跟顾客打交道。	My job is dealing with customers every day.
+他对待朋友非常诚恳。	He treats his friends with great sincerity.
+我用了一个星期才说服爸爸。	It took me a week to persuade dad.
+你跟小李有什么矛盾吗？	Is there some conflict between you and Xiao Li?
+唉，他在别人面前讽刺我，说我什么都不会。	Oh, he mocked me in front of other people and said I can't do anything.
+别听他胡说！大家都很佩服你。	Don't listen to his nonsense! Everyone admires you.
+谢谢你安慰我。别人怎么说我无所谓，可是他是我最信任的伙伴。	Thank you for comforting me. I don't care what other people say, but he's the partner I trust most.
+那你们更应该好好儿沟通。与其一个人生气，不如直接问他。	Then you should talk all the more. Rather than being angry on your own, better ask him directly.
+我给他打过电话，他总是找借口，说太忙。	I've phoned him, but he always finds an excuse and says he's too busy.
+见面的时候别假装没事，把你的感受告诉他。	When you meet, don't pretend that nothing's wrong; tell him how you feel.
+好，你说服我了。我明天就去找他。	All right, you've persuaded me. I'll go and see him tomorrow.
+两个伙伴一起去爬山，他们说好了：“不管遇到什么危险，都要互相帮助。”	Two companions went hiking together and agreed: “Whatever danger we meet, we'll help each other.”
+走着走着，忽然，一只大熊从树后面走了出来。	As they were walking along, a big bear suddenly came out from behind a tree.
+其中一个人立即爬到了树上，把朋友忘得干干净净。	One of them immediately climbed a tree and completely forgot his friend.
+另一个人来不及跑，只好躺在地上，假装死了。	The other had no time to run, so he could only lie down on the ground and play dead.
+熊走过来，在他的耳朵旁边停了一会儿，就离开了。	The bear came over, paused by his ear for a moment, and then left.
+树上的人下来以后，笑着问：“刚才熊跟你说了什么？”	When the man in the tree came down, he asked with a laugh: “What did the bear say to you just now?”
+那个人平静地回答：“它说，宁可跟陌生人交往，也不要信任遇到危险就扔下你的朋友。”	The other answered calmly: “It said that it's better to go with strangers than to trust a friend who abandons you in danger.”
+树上下来的那个人听了，惭愧得说不出话来。	Hearing this, the one who had climbed the tree was too ashamed to say a word.
+目前|mùqián	at present
+如今|rújīn	nowadays
+曾经|céngjīng	once, formerly
+最初|zuìchū	at first, initially
+以来|yǐlái	since (up to now)
+至今|zhìjīn	until now
+日期|rìqī	date
+日历|rìlì	calendar
+日子|rìzi	day; life
+中旬|zhōngxún	middle ten days of a month
+傍晚|bàngwǎn	dusk, early evening
+夜|yè	night
+时刻|shíkè	moment
+时期|shíqī	period
+年代|niándài	decade, age
+年纪|niánjì	age (of a person)
+时代|shídài	era, times
+阶段|jiēduàn	stage, phase
+公元|gōngyuán	AD, the Common Era
+期间|qījiān	during, period (of time)
+平常|píngcháng	usually; ordinary
+度过|dùguò	to spend, to pass (time)
+未来|wèilái	future
+悠久|yōujiǔ	long (history)
+从此|cóngcǐ	from then on
+转变|zhuǎnbiàn	to change; shift
+Kalender dan zaman	Calendar and eras
+Menyebut tanggal, periode dan zaman dengan tepat	Give dates, periods and eras precisely
+Bercerita tentang sejarah sebuah tempat	Tell the history of a place
+Memakai 曾经, 以来, 至今 dan 从此	Use 曾经, 以来, 至今 and 从此
+Pernah, dahulu: 曾经 vs 已经	Once, formerly: 曾经 vs 已经
+<b>曾经</b> + V <b>过</b>: hal yang sudah berakhir. <b>已经</b> + … 了: hal yang masih berlaku atau baru selesai.	<b>曾经</b> + V <b>过</b>: something that is over. <b>已经</b> + … 了: something still valid or just completed.
+Sejak, sampai sekarang: … 以来 · 至今	Since, until now: … 以来 · 至今
+<span class="pattern">(自从) + titik waktu/lama + 以来</span>. <b>至今</b> diletakkan sebelum kata kerja atau setelah titik awal.	<span class="pattern">(自从) + point in time/duration + 以来</span>. <b>至今</b> goes before the verb or after the starting point.
+Sejak saat itu: 从此	From then on: 从此
+Di awal anak kalimat kedua, setelah suatu peristiwa yang mengubah keadaan.	At the start of the second clause, after an event that changed things.
+Kata untuk jangka waktu	Words for periods of time
+<b>时代</b> zaman besar; <b>时期</b> periode tertentu; <b>年代</b> dekade; <b>阶段</b> tahap suatu proses; <b>期间</b> selama; <b>时刻</b> momen.	<b>时代</b> a great era; <b>时期</b> a particular period; <b>年代</b> a decade; <b>阶段</b> a stage of a process; <b>期间</b> during; <b>时刻</b> a moment.
+Dulu, kini, nanti: 最初, 目前, 如今, 未来	Then, now, later: 最初, 目前, 如今, 未来
+<b>目前</b> = pada saat ini (sementara). <b>如今</b> = kini, dibandingkan dengan dulu.	<b>目前</b> = at the moment (for the time being). <b>如今</b> = nowadays, as compared with the past.
+Menentukan tanggal	Setting a date
+Kota Terlarang	The Forbidden City
+<p>Sebulan dibagi menjadi <b>上旬</b> (tgl 1–10), <b>中旬</b> (11–20) dan <b>下旬</b> (21–akhir). Sebelum Masehi disebut <b>公元前</b>: 公元前二二一年 (221 SM), tahun Qin Shi Huang mempersatukan Tiongkok.</p>	<p>A month is divided into <b>上旬</b> (1st–10th), <b>中旬</b> (11th–20th) and <b>下旬</b> (21st–end). BC is <b>公元前</b>: 公元前二二一年 (221 BC), the year Qin Shi Huang unified China.</p>
+<p><b>年代</b> hanya untuk dekade atau era (九十年代), <b>年纪</b> untuk usia orang. Menanyakan usia orang tua dengan sopan: <b>您多大年纪了？</b> <b>皇帝</b> (huángdì) = kaisar.</p>	<p><b>年代</b> is only for decades or eras (九十年代), <b>年纪</b> for a person's age. To ask an older person's age politely: <b>您多大年纪了？</b> <b>皇帝</b> (huángdì) = emperor.</p>
+我曾经在上海住过三年。	I once lived in Shanghai for three years.
+这儿曾经是一个小学校。	This used to be a small school.
+今年以来，我们的顾客增加了一倍。	Since the start of this year the number of our customers has doubled.
+他离开以后，至今没有消息。	There has been no news of him since he left.
+那次见面以后，他们从此成了好朋友。	After that meeting they became good friends for good.
+他病了一场，从此不再抽烟了。	He fell ill once and from then on never smoked again.
+上个世纪八十年代，手机还非常少。	In the 1980s there were still very few mobile phones.
+现在是网上购物的时代。	This is the age of online shopping.
+学习语言的第一个阶段是多听。	The first stage of learning a language is to listen a lot.
+最激动的时刻到了！	The most exciting moment has come!
+最初他不同意，后来改变了主意。	At first he didn't agree, but later he changed his mind.
+目前我们还没有决定。	We haven't decided yet.
+没有人知道未来会发生什么。	Nobody knows what will happen in the future.
+你看看日历，咱们哪天去北京？	Look at the calendar; which day shall we go to Beijing?
+这个月中旬怎么样？放假期间人太多了。	How about the middle of this month? During the holidays there are too many people.
+行，那就十五号吧。	OK, let's make it the fifteenth.
+平常那儿冷不冷？	Is it usually cold there?
+白天还好，傍晚很凉快，夜里有点儿冷。	The daytime is fine; it's cool in the early evening and a bit cold at night.
+你曾经在北京上过学，是吧？	You once went to school in Beijing, didn't you?
+对，我在那儿度过了四年，那段日子真让人怀念！	Yes, I spent four years there; I really miss those days!
+那你给我们当导游吧！	Then you can be our guide!
+没问题！我今天就把机票的日期告诉你。	No problem! I'll tell you the date of the plane tickets today.
+在北京城的中间，有一个世界著名的地方，叫故宫。	In the middle of Beijing there is a world-famous place called the Forbidden City (Gùgōng).
+它是公元一四二〇年完成的，至今已经有六百多年的历史了。	It was completed in AD 1420 and has a history of more than six hundred years.
+明朝和清朝时期，一共有二十四位皇帝曾经在这里生活。	During the Ming and Qing dynasties a total of twenty-four emperors lived here.
+在那个时代，一般人是不能走进去的。	In those times ordinary people weren't allowed to go in.
+一九二五年，这里发生了一个很大的转变：故宫第一次打开了大门，人人都可以买票参观。	In 1925 there was a great change: the Forbidden City opened its gates for the first time, and anyone could buy a ticket and visit.
+从此，皇帝的家成了大家学习历史的地方。	From then on the home of emperors became a place for everyone to learn about history.
+如今，来参观的人非常多，放假期间要提前很多天买票。	Nowadays there are so many visitors that during holidays you have to buy tickets many days in advance.
+傍晚，站在旁边的小山上往下看，故宫格外美丽。	In the early evening, seen from the small hill beside it, the Forbidden City is especially beautiful.
+不管年纪大小，来到这里的人都能感受到历史的悠久。	Whatever their age, everyone who comes here can feel its long history.
+立刻|lìkè	at once, immediately
+赶快|gǎnkuài	quickly
+匆忙|cōngmáng	hurried, in a rush
+迅速|xùnsù	rapid, swift
+逐步|zhúbù	step by step
+逐渐|zhújiàn	gradually
+陆续|lùxù	one after another
+不断|búduàn	constantly
+随时|suíshí	at any time
+迟早|chízǎo	sooner or later
+持续|chíxù	to continue, to last
+抓紧|zhuājǐn	to make the most of (time)
+尽快|jǐnkuài	as soon as possible
+耽误|dānwu	to hold up, to waste time
+延长|yáncháng	to extend
+缩短|suōduǎn	to shorten
+轮流|lúnliú	to take turns
+再三|zàisān	again and again (insistently)
+一再|yízài	repeatedly
+依然|yīrán	still, as before
+日程|rìchéng	schedule
+空闲|kòngxián	free time; free
+通常|tōngcháng	usually
+等待|děngdài	to wait
+往返|wǎngfǎn	to go there and back
+日常|rìcháng	everyday, daily
+Mengejar waktu	A race against time
+Mengatur jadwal dan menyatakan kemendesakan	Arrange a schedule and express urgency
+Membedakan 逐渐, 逐步, 陆续 dan 不断	Tell 逐渐, 逐步, 陆续 and 不断 apart
+Memakai 随时, 迟早, 再三 dan 一再	Use 随时, 迟早, 再三 and 一再
+Segera: 立刻, 赶快, 尽快, 迅速	At once: 立刻, 赶快, 尽快, 迅速
+<b>立刻</b> = seketika. <b>赶快</b> menyuruh orang. <b>尽快</b> = secepat mungkin, tanpa waktu pasti. <b>迅速</b> kata sifat bergaya tulis.	<b>立刻</b> = instantly. <b>赶快</b> tells someone to hurry. <b>尽快</b> = as soon as possible, with no fixed time. <b>迅速</b> is an adjective in written style.
+Perubahan bertahap: 逐渐, 逐步, 陆续, 不断	Gradual change: 逐渐, 逐步, 陆续, 不断
+<b>逐渐</b> = alami. <b>逐步</b> = direncanakan, selangkah demi selangkah. <b>陆续</b> = satu per satu, ada jeda. <b>不断</b> = tanpa henti.	<b>逐渐</b> = naturally. <b>逐步</b> = planned, step by step. <b>陆续</b> = one after another, with gaps. <b>不断</b> = without stopping.
+Berulang kali: 再三 vs 一再	Again and again: 再三 vs 一再
+<b>再三</b> = dengan sungguh-sungguh (提醒, 考虑, 感谢); boleh setelah kata kerja: 考虑再三. <b>一再</b> = berkali-kali terjadi, sering hal yang tidak baik.	<b>再三</b> = earnestly (提醒, 考虑, 感谢); it can follow the verb: 考虑再三. <b>一再</b> = happening repeatedly, often something bad.
+Kapan saja; cepat atau lambat: 随时 · 迟早	At any time; sooner or later: 随时 · 迟早
+<b>迟早</b> biasanya bersama 会 dan sering bernada peringatan.	<b>迟早</b> usually goes with 会 and often sounds like a warning.
+Memanjang dan memendek: 延长, 缩短, 持续, 耽误	Longer and shorter: 延长, 缩短, 持续, 耽误
+<span class="pattern">延长/缩短 + 了 + lama</span> = sebanyak; <span class="pattern">+ 到</span> = menjadi.	<span class="pattern">延长/缩短 + 了 + length</span> = by that much; <span class="pattern">+ 到</span> = to that much.
+Jadwal yang padat	A full schedule
+Kereta yang makin cepat	Ever faster trains
+<p><b>高铁</b> (gāotiě) adalah singkatan 高速铁路, kereta cepat. Jalur Beijing–Shanghai dibuka pada <b>30 Juni 2011</b>. Nomor keretanya diawali huruf G.</p>	<p><b>高铁</b> (gāotiě) is short for 高速铁路, high-speed railway. The Beijing–Shanghai line opened on <b>30 June 2011</b>. The train numbers start with the letter G.</p>
+<p><b>空闲</b> dibaca <b>kòngxián</b>, sama seperti 有空 (yǒu kòng). <b>通常 vs 平常 vs 往往:</b> 通常 dan 平常 = kebiasaan; 往往 = kecenderungan yang disimpulkan dari pengalaman, tidak untuk masa depan.</p>	<p><b>空闲</b> is read <b>kòngxián</b>, like 有空 (yǒu kòng). <b>通常 vs 平常 vs 往往:</b> 通常 and 平常 = habit; 往往 = a tendency concluded from experience, not used for the future.</p>
+听到消息，他立刻回了家。	When he heard the news, he went home at once.
+赶快起床，要迟到了！	Get up quickly, you'll be late!
+请尽快给我们回信。	Please reply to us as soon as possible.
+这几年，那个城市发展得非常迅速。	In recent years that city has developed very rapidly.
+天气逐渐暖和了。	The weather has gradually become warmer.
+这些问题要逐步解决。	These problems have to be solved step by step.
+客人陆续到了。	The guests arrived one after another.
+技术在不断发展。	Technology is constantly developing.
+妈妈再三提醒我别忘了带护照。	Mum reminded me again and again not to forget my passport.
+他一再迟到，老师很生气。	He is late again and again, and the teacher is angry.
+有问题可以随时给我打电话。	If you have questions, you can call me at any time.
+你这么不注意身体，迟早会生病的。	If you take so little care of your health, you'll get ill sooner or later.
+会议延长了半个小时。	The meeting was extended by half an hour.
+大雨持续了三天。	The heavy rain lasted three days.
+别玩儿手机了，会耽误学习的。	Stop playing with your phone; it will hold up your studies.
+你这个星期的日程怎么这么满？	Why is your schedule so full this week?
+是啊，明天要往返上海，后天还有两个会议。	Yes, tomorrow I have to go to Shanghai and back, and the day after I have two more meetings.
+你通常几点下班？	What time do you usually finish work?
+以前六点，最近时间一再延长，连日常的锻炼都没时间了。	It used to be six; lately it gets later and later, and I don't even have time for my daily exercise.
+工作要抓紧，可是也别耽误了休息。	You should make good use of working time, but don't sacrifice your rest.
+你说得对。我和同事已经开始轮流加班了。	You're right. My colleagues and I have already started taking turns to work overtime.
+有事随时找我。等你有空闲了，咱们去爬山吧。	Call me any time if there's anything. When you're free, let's go hiking.
+好！出租车来了，我得赶快走了！	Great! The taxi's here, I must run!
+三十年以前，从北京坐火车去上海，通常要十几个小时。	Thirty years ago the train from Beijing to Shanghai usually took more than ten hours.
+那时候，人们在车上吃饭、睡觉、聊天，等待是旅行的一部分。	In those days people ate, slept and chatted on the train, and waiting was part of the journey.
+后来，技术不断发展，火车的速度也逐步提高了。	Later technology kept developing, and trains became faster step by step.
+二〇一一年，两个城市之间有了高铁，时间缩短到五个小时左右。	In 2011 a high-speed line connected the two cities, and the journey was cut to about five hours.
+如今，最快的车只要四个多小时。	Today the fastest trains take only a little over four hours.
+有的人早上去上海开会，晚上就回到北京，一天就能往返。	Some people go to Shanghai for a meeting in the morning and are back in Beijing by evening, there and back in a day.
+生活变快了，可是很多人依然觉得时间不够。	Life has become faster, yet many people still feel they don't have enough time.
+大家匆忙地上车，匆忙地下车，很少有空闲看看外面的景色。	Everyone gets on in a hurry and gets off in a hurry, and few have time to look at the scenery outside.
+也许，我们需要的不只是更快的火车，还有慢下来的时间。	Perhaps what we need isn't only faster trains but also time to slow down.
+题目|tímù	title; question (in a test)
+试卷|shìjuàn	exam paper
+及格|jí gé	to pass (a test)
+测验|cèyàn	test, quiz
+本科|běnkē	undergraduate degree
+学历|xuélì	educational background, qualifications
+学术|xuéshù	academic
+学问|xuéwen	learning, knowledge
+论文|lùnwén	thesis, paper
+系|xì	department (university)
+课程|kèchéng	course, curriculum
+讲座|jiǎngzuò	lecture
+提问|tíwèn	to ask a question
+辅导|fǔdǎo	to tutor, to coach
+教材|jiàocái	teaching material, textbook
+用功|yònggōng	hard-working (in studies)
+刻苦|kèkǔ	assiduous, painstaking
+实验|shíyàn	experiment
+操场|cāochǎng	sports ground, playground
+文具|wénjù	stationery
+胶水|jiāoshuǐ	glue
+尺子|chǐzi	ruler
+记忆|jìyì	memory; to remember
+录取|lùqǔ	to admit, to accept (student, employee)
+凭|píng	by, on the basis of
+未必|wèibì	not necessarily
+Kehidupan kampus	Campus life
+Bicara tentang kuliah, ujian dan penelitian	Talk about courses, exams and research
+Membedakan 学历, 学问 dan 学术	Tell 学历, 学问 and 学术 apart
+Memakai 凭 dan 未必	Use 凭 and 未必
+Dengan mengandalkan: 凭	Relying on: 凭
+(1) <span class="pattern">凭 + kemampuan/perasaan</span>; (2) <span class="pattern">凭 + kartu/tiket</span> = dengan menunjukkan.	(1) <span class="pattern">凭 + ability/feeling</span>; (2) <span class="pattern">凭 + card/ticket</span> = on presentation of.
+Belum tentu: 未必	Not necessarily: 未必
+= 不一定, bergaya tulis. Langsung diikuti kata kerja atau sifat.	= 不一定, in written style. Followed directly by a verb or adjective.
+Ijazah, ilmu, akademik: 学历, 学问, 学术	Qualifications, learning, academic: 学历, 学问, 学术
+<b>学历高</b>, <b>学问大</b>, <b>学术</b> + 会议/讲座/论文.	<b>学历高</b>, <b>学问大</b>, <b>学术</b> + 会议/讲座/论文.
+Ujian: 及格, 考上, 录取	Exams: 及格, 考上, 录取
+<b>及格</b> tidak punya objek. <b>被 … 录取</b> = diterima oleh.	<b>及格</b> takes no object. <b>被 … 录取</b> = to be accepted by.
+Kegiatan belajar: 给…辅导, 向…提问, 做实验	Studying: 给…辅导, 向…提问, 做实验
+<b>给</b> + orang + 辅导 + pelajaran; <b>向</b> + orang + 提问.	<b>给</b> + person + 辅导 + subject; <b>向</b> + person + 提问.
+Mahasiswa tingkat akhir	A final-year student
+Kuis yang istimewa	A special quiz
+<p>Ujian masuk universitas di Tiongkok disebut <b>高考</b> (gāokǎo), sejak 2003 dimulai setiap tanggal <b>7 Juni</b> (kecuali 2020, yang mundur sebulan karena pandemi). Jenjangnya: <b>本科</b> (S1, umumnya 4 tahun), 硕士 (S2), 博士 (S3).</p>	<p>China's university entrance exam is called the <b>高考</b> (gāokǎo); since 2003 it has started every year on <b>7 June</b> (except 2020, when it was moved back a month because of the pandemic). The levels: <b>本科</b> (bachelor's, usually 4 years), 硕士 (master's), 博士 (PhD).</p>
+<p><b>系</b> dibaca <b>xì</b> untuk jurusan, tetapi <b>jì</b> dalam 系领带 (memakai dasi). <b>用功</b> untuk belajar; <b>刻苦</b> menekankan tahan menderita; <b>勤奋</b> untuk belajar dan bekerja.</p>	<p><b>系</b> is read <b>xì</b> for a university department, but <b>jì</b> in 系领带 (to wear a tie). <b>用功</b> is for studying; <b>刻苦</b> stresses enduring hardship; <b>勤奋</b> is for study and work.</p>
+他凭自己的努力考上了大学。	He got into university through his own efforts.
+凭学生证买票可以打五折。	With a student card you get tickets at half price.
+成绩好的人未必会工作。	People with good marks aren't necessarily good at their jobs.
+他说的未必是真的。	What he says isn't necessarily true.
+学历高的人，学问未必大。	Someone with high qualifications isn't necessarily learned.
+明天有一场学术讲座。	There is an academic lecture tomorrow.
+他是中文系的本科生。	He is an undergraduate in the Chinese department.
+只要用功，就一定能及格。	As long as you study hard, you're sure to pass.
+她被北京大学录取了！	She has been accepted by Peking University!
+姐姐每天给弟弟辅导数学。	My elder sister coaches my younger brother in maths every day.
+下课以后，学生们向教授提问。	After class the students asked the professor questions.
+他们正在做一个有趣的实验。	They are doing an interesting experiment.
+开学以前，妈妈给我买了胶水、尺子等文具。	Before term started, mum bought me glue, a ruler and other stationery.
+你是哪个系的？	Which department are you in?
+历史系，本科四年级，正在准备写论文。	History, fourth year; I'm getting ready to write my thesis.
+题目决定了吗？	Have you decided on a topic?
+还没有，我想先去听几个学术讲座。	Not yet; I want to go to a few academic lectures first.
+这个学期的课程多吗？	Do you have many courses this term?
+不多，不过下个星期有测验，我怕不及格。	Not many, but there's a test next week, and I'm afraid I won't pass.
+你那么刻苦，怎么会不及格呢？	You work so hard; how could you fail?
+唉，教材里的年代太多了，我总是记不住。	Oh, there are too many dates in the textbook; I can never remember them.
+走，先去操场跑跑步，回来我给你辅导！	Come on, let's go for a run on the sports ground first, and then I'll coach you!
+开学的第一个星期，王教授说要做一个小测验。	In the first week of term Professor Wang said there would be a little quiz.
+同学们很紧张，赶快把笔和尺子都拿了出来。	The students were nervous and quickly took out their pens and rulers.
+试卷上一共有五十个题目，可是时间只有五分钟。	There were fifty questions on the paper, but only five minutes.
+试卷的第一句话是：“请先看完所有的题目，再开始回答。”	The first sentence on the paper was: “Please read all the questions before you start answering.”
+可是大家太着急了，没有人注意这句话，立刻就开始写。	But everyone was in too much of a hurry; nobody noticed this sentence, and they started writing at once.
+五分钟以后，没有一个人做完，大家都担心自己不及格。	After five minutes nobody had finished, and everyone was afraid of failing.
+王教授笑着说：“请看最后一个题目。”上面写着：“如果你看到了这里，写上名字就可以，别的题目都不用做。”	Professor Wang said with a smile: “Please look at the last question.” It said: “If you have read this far, just write your name; you needn't do any of the other questions.”
+教室里先是沉默，接着大家都忍不住笑了。	At first the classroom was silent, and then everyone burst out laughing.
+教授说：“光凭记忆和速度，未必能学到真正的学问，你们还需要耐心。”	The professor said: “Memory and speed alone won't necessarily bring you real learning; you also need patience.”
+文字|wénzì	writing, script
+字母|zìmǔ	letter (of an alphabet)
+拼音|pīnyīn	pinyin, romanised spelling
+声调|shēngdiào	tone (of a syllable)
+标点|biāodiǎn	punctuation
+词汇|cíhuì	vocabulary
+语气|yǔqì	tone of voice
+成语|chéngyǔ	idiom (usually four characters)
+朗读|lǎngdú	to read aloud
+抄|chāo	to copy out
+念|niàn	to read (aloud)
+作文|zuòwén	essay, composition
+写作|xiězuò	to write (works); writing
+叙述|xùshù	to narrate, to recount
+描写|miáoxiě	to describe, to depict
+表达|biǎodá	to express
+概括|gàikuò	to sum up; concise
+归纳|guīnà	to conclude, to sum up into
+省略|shěnglüè	to omit, to leave out
+修改|xiūgǎi	to revise
+初级|chūjí	elementary, beginner
+生动|shēngdòng	vivid, lively
+形容|xíngróng	to describe (choosing words)
+抽象|chōuxiàng	abstract
+具体|jùtǐ	concrete, specific
+提纲|tígāng	outline
+Menulis dan bercerita	Writing and storytelling
+Bicara tentang karangan, gaya dan ejaan	Talk about essays, style and spelling
+Memberi umpan balik pada tulisan orang	Give feedback on someone's writing
+Mengenal asal-usul sebuah chengyu	Learn where an idiom comes from
+Mengungkapkan dan menggambarkan	Expressing and describing
+<b>表达</b> + 感受/意思. <b>形容</b> = memilih kata yang pas. <b>描写</b> = melukiskan orang atau pemandangan. <b>叙述</b> = menuturkan kejadian.	<b>表达</b> + 感受/意思. <b>形容</b> = to find the right word. <b>描写</b> = to depict people or scenery. <b>叙述</b> = to recount events.
+Merangkum dan merevisi	Summing up and revising
+<b>用一句话概括</b>; <b>把 … 归纳成 … 点</b>; hasil dengan <b>成</b>.	<b>用一句话概括</b>; <b>把 … 归纳成 … 点</b>; the result comes with <b>成</b>.
+Abstrak dan konkret: 抽象 ↔ 具体	Abstract and concrete: 抽象 ↔ 具体
+Keduanya kata sifat; 具体 juga menjadi keterangan: 具体介绍 (menjelaskan secara rinci).	Both are adjectives; 具体 is also an adverbial: 具体介绍 (to explain in detail).
+Membaca dan menyalin: 朗读, 念, 抄	Reading and copying: 朗读, 念, 抄
+<b>朗读</b> dengan suara lantang dan penghayatan; <b>念</b> lisan, juga berarti “bersekolah” (念大学).	<b>朗读</b> = aloud and with expression; <b>念</b> is spoken and also means “to attend school” (念大学).
+Bunyi dan nada: 拼音, 声调, 语气	Sounds and tones: 拼音, 声调, 语气
+<b>声调</b> = nada suku kata; <b>语气</b> = nada bicara, sikap pembicara.	<b>声调</b> = the tone of a syllable; <b>语气</b> = tone of voice, the speaker's attitude.
+Umpan balik karangan	Feedback on an essay
+Kisah “tombak dan perisai”	The story of the spear and the shield
+<p>Cerita ini berasal dari buku <b>《韩非子》</b> (Hán Fēizǐ, abad ke-3 SM). <b>矛</b> (máo) = tombak, <b>盾</b> (dùn) = perisai; gabungannya, 矛盾, kini berarti “kontradiksi, konflik”.</p>	<p>This story comes from the book <b>《韩非子》</b> (Hán Fēizǐ, 3rd century BC). <b>矛</b> (máo) = spear, <b>盾</b> (dùn) = shield; together, 矛盾 now means “contradiction, conflict”.</p>
+<p>Skema <b>汉语拼音</b> yang kita pakai sekarang disahkan di Tiongkok pada <b>11 Februari 1958</b>. Tanda baca Mandarin sedikit berbeda: titik <b>。</b>, koma daftar <b>、</b>, dan judul buku <b>《》</b>.</p>	<p>The <b>汉语拼音</b> system we use today was adopted in China on <b>11 February 1958</b>. Chinese punctuation is a little different: the full stop <b>。</b>, the list comma <b>、</b>, and the title marks <b>《》</b>.</p>
+我不知道怎么表达我的感受。	I don't know how to express my feelings.
+请用一个词形容你的妈妈。	Please describe your mother in one word.
+这篇小说描写了大学生的生活。	This novel depicts the life of university students.
+他平静地叙述了那天发生的事。	He calmly recounted what had happened that day.
+请用一句话概括这篇文章的内容。	Please sum up the content of this article in one sentence.
+老师把大家的意见归纳成三点。	The teacher summed up everyone's opinions in three points.
+这个句子省略了一个词。	A word has been left out of this sentence.
+你说得太抽象了，能具体一点儿吗？	That's too abstract; could you be more specific?
+请具体介绍一下你的计划。	Please explain your plan in detail.
+请大声朗读这一段。	Please read this paragraph aloud.
+老师念一句，我们跟着念一句。	The teacher reads a sentence, and we read it after them.
+孩子把新词抄了三遍。	The child copied the new words three times.
+拼音是用字母写的，声调也很重要。	Pinyin is written with letters, and the tones matter too.
+同一句话，语气不同，意思也不同。	The same sentence means different things in a different tone of voice.
+老师，我的作文怎么样？	How is my essay, Professor?
+内容很丰富，描写也很生动，不过词汇有点儿简单。	The content is rich and the descriptions are vivid, but the vocabulary is a bit simple.
+我现在还是初级水平，很多感受表达不出来。	I'm still at elementary level, and there are many feelings I can't express.
+别着急。写作以前，先写一个提纲，把想法归纳成几点。	Don't worry. Before writing, make an outline and sum up your ideas in a few points.
+还有什么要修改的吗？	Is there anything else I should revise?
+这一段太抽象了，最好举一个具体的例子。	This paragraph is too abstract; it would be best to give a concrete example.
+好。可以用成语吗？	All right. May I use idioms?
+当然可以，但是意思要准确。标点也别忘了！	Of course, but the meaning has to be right. And don't forget the punctuation!
+汉语里有很多有趣的成语，几乎每个成语后面都有一个故事。	Chinese has many interesting idioms, and there's a story behind almost every one.
+“自相矛盾”就是其中之一，这个故事两千多年以前就写成文字了。	“自相矛盾” is one of them; its story was written down more than two thousand years ago.
+从前，有一个人在街上卖矛和盾。矛是用来打人的，盾是用来保护自己的。	Once a man was selling spears and shields in the street. A spear is for attacking, and a shield is for protecting yourself.
+他先拿起矛，大声喊：“我的矛最厉害，什么盾都挡不住它！”	First he picked up a spear and shouted: “My spears are the sharpest; no shield can stop them!”
+接着，他又拿起盾，得意地说：“我的盾最好，什么矛都能挡住！”	Then he picked up a shield and said proudly: “My shields are the best; they can stop any spear!”
+旁边一个人笑着问：“用你的矛打你的盾，会怎么样呢？”	Someone beside him asked with a smile: “What happens if you use your spear against your shield?”
+卖东西的人脸红了，一句话也说不出来。	The seller turned red and couldn't say a word.
+后来，人们就用“矛盾”来形容两种完全相反的说法或者情况。	Later people used “矛盾” (spear and shield) to describe two completely opposite statements or situations.
+一个抽象的词，因为有了生动的故事，就变得容易懂了。	An abstract word became easy to understand because it had a vivid story.
+简历|jiǎnlì	CV, résumé
+人才|réncái	talented person, skilled people
+人事|rénshì	personnel, HR
+主任|zhǔrèn	director, head (of a section)
+总裁|zǒngcái	chief executive, president
+秘书|mìshū	secretary
+资格|zīgé	qualification, right
+能干|nénggàn	capable
+本领|běnlǐng	skill, ability
+兼职|jiānzhí	part-time job
+实习|shíxí	to do an internship
+待遇|dàiyù	pay and conditions; treatment
+打工|dǎ gōng	to do casual work, to have a job
+辞职|cí zhí	to resign
+退休|tuì xiū	to retire
+失业|shī yè	to be out of work
+员工|yuángōng	employee, staff
+单位|dānwèi	work unit, employer; unit
+推荐|tuījiàn	to recommend
+工程师|gōngchéngshī	engineer
+会计|kuàijì	accountant; accounting
+专家|zhuānjiā	expert
+优势|yōushì	advantage, strength
+熟练|shúliàn	skilled, proficient
+除非|chúfēi	unless, only if
+说不定|shuōbudìng	perhaps, for all we know
+Mencari pekerjaan	Looking for a job
+Menulis riwayat hidup dan menjawab wawancara	Write a CV and answer interview questions
+Bicara tentang karier: magang, berhenti, pensiun	Talk about careers: internships, resigning, retiring
+Memakai 除非 dan 说不定	Use 除非 and 说不定
+Kecuali kalau: 除非	Unless: 除非
+<b>除非 A 才 B</b> = hanya jika A, B terjadi. <b>除非 A，否则 C</b> = kecuali kalau A, akibatnya C.	<b>除非 A 才 B</b> = B happens only if A. <b>除非 A，否则 C</b> = unless A, the result is C.
+Bisa jadi: 说不定	Perhaps: 说不定
+Lisan; di awal kalimat atau sebelum kata kerja. Kemungkinannya cukup besar.	Spoken; at the start of the sentence or before the verb. The chance is fairly high.
+Jenis pekerjaan: 打工, 兼职, 实习	Kinds of work: 打工, 兼职, 实习
+<b>在</b> + tempat + 打工/实习. <b>兼职</b> bisa benda (一份兼职) atau kerja.	<b>在</b> + place + 打工/实习. <b>兼职</b> can be a noun (一份兼职) or a verb.
+Berhenti bekerja: 辞职, 退休, 失业	Leaving work: 辞职, 退休, 失业
+Ketiganya tidak diikuti objek. <b>辞职</b> karena kemauan sendiri, <b>退休</b> karena usia, <b>失业</b> karena kehilangan pekerjaan.	None of them takes an object. <b>辞职</b> by one's own choice, <b>退休</b> because of age, <b>失业</b> by losing one's job.
+Kelebihan seseorang: 有资格, 有优势, 有本领	A person's strengths: 有资格, 有优势, 有本领
+<b>有资格 + V</b> = berhak, memenuhi syarat. <b>在 … 方面有优势</b> = unggul dalam hal ….	<b>有资格 + V</b> = to have the right, to qualify. <b>在 … 方面有优势</b> = to have an advantage in ….
+Wawancara kerja	Job interview
+Buku yang jatuh	The fallen books
+<p>Paket jaminan karyawan di Tiongkok disebut <b>五险一金</b> (wǔ xiǎn yì jīn): lima asuransi (pensiun, kesehatan, pengangguran, kecelakaan kerja, melahirkan) dan satu dana perumahan. Sejak <b>1 Januari 2025</b> usia pensiun dinaikkan bertahap selama 15 tahun: laki-laki dari 60 ke 63 tahun, perempuan dari 50/55 ke 55/58 tahun.</p>	<p>The benefits package for employees in China is called <b>五险一金</b> (wǔ xiǎn yì jīn): five insurances (pension, medical, unemployment, work injury, maternity) and a housing fund. Since <b>1 January 2025</b> the retirement age has been rising gradually over 15 years: for men from 60 to 63, for women from 50/55 to 55/58.</p>
+<p><b>会计</b> dibaca <b>kuàijì</b>, bukan huìjì. <b>单位</b> punya dua arti: “tempat kerja” (你在哪个单位工作？) dan “satuan ukuran”.</p>	<p><b>会计</b> is read <b>kuàijì</b>, not huìjì. <b>单位</b> has two meanings: “workplace” (你在哪个单位工作？) and “unit of measurement”.</p>
+除非你亲自去，他才会同意。	He'll agree only if you go in person.
+除非有经验，否则很难找到好工作。	Without experience it's hard to find a good job.
+你去试试吧，说不定能成功。	Go and try; you may well succeed.
+他今天没来，说不定已经辞职了。	He didn't come today; perhaps he has already resigned.
+他周末在饭店打工。	At weekends he works in a restaurant.
+暑假我在一家银行实习。	In the summer holidays I did an internship at a bank.
+为了赚钱，她做了两份兼职。	To earn money she took two part-time jobs.
+爸爸明年就要退休了。	Dad retires next year.
+那家公司关门以后，很多人失业了。	After that company closed, many people were out of work.
+会说三种语言是你的优势。	Speaking three languages is your advantage.
+你没有资格批评我。	You have no right to criticise me.
+老师推荐我去那家公司，说那儿有很多专家。	My teacher recommended that company to me and said there were many experts there.
+每个人都有自己的本领。	Everyone has their own skills.
+您好，我是人事部的张主任。请介绍一下自己。	Hello, I'm Director Zhang from HR. Please introduce yourself.
+您好！这是我的简历。我学的是会计，在银行实习过半年。	Hello! This is my CV. I studied accounting and did a six-month internship at a bank.
+你为什么想来我们单位？	Why do you want to work for us?
+我听说这儿重视人才，员工的待遇也很好。	I've heard that you value talented people and that the pay and conditions are good.
+你有什么优势？	What are your strengths?
+我能熟练地使用电脑，也会说英语和印尼语。	I'm proficient with computers, and I speak English and Indonesian.
+很好。总裁正好需要一位能干的秘书，你愿意试试吗？	Very good. Our chief executive happens to need a capable secretary; would you like to try?
+当然愿意！说不定这份工作更适合我。	Of course! Perhaps this job suits me even better.
+小林大学毕业三个月了，一直没找到工作。	Xiao Lin graduated three months ago and still hasn't found a job.
+他给很多单位发了简历，可是都没有消息。	He sent his CV to many employers but heard nothing back.
+一天，他去一家大公司应聘工程师，发现来应聘的有五十多个人。	One day he applied to a big company as an engineer and found that more than fifty people had come.
+有的人学历很高，有的人经验丰富，小林觉得自己没有优势。	Some had high qualifications, others rich experience, and Xiao Lin felt he had no advantage.
+大家正在等待的时候，一位老人抱着很多书走进来，一不小心，书都掉在了地上。	While everyone was waiting, an old man came in carrying a pile of books; he slipped, and all the books fell on the floor.
+别人都假装没看见，只有小林连忙站起来，帮老人把书捡了起来。	The others pretended not to see; only Xiao Lin jumped up and helped the old man pick up the books.
+走进办公室的时候，小林吃了一惊：那位老人就是公司的总裁！	When he walked into the office, Xiao Lin was astonished: the old man was the head of the company!
+总裁说：“技术可以慢慢学，但是善良是学不来的。明天就来上班吧！”	The head said: “Skills can be learned slowly, but kindness can't. Start work tomorrow!”
+业务|yèwù	business, professional work
+部门|bùmén	department
+文件|wénjiàn	document, file
+资料|zīliào	data, materials
+报告|bàogào	report; to report
+项目|xiàngmù	project
+分配|fēnpèi	to assign, to distribute
+担任|dānrèn	to hold the post of
+承担|chéngdān	to bear, to undertake
+配合|pèihé	to coordinate, to cooperate
+合作|hézuò	to work together; cooperation
+效率|xiàolǜ	efficiency
+程序|chéngxù	procedure; (computer) program
+步骤|bùzhòu	step
+处理|chǔlǐ	to handle, to deal with
+办理|bànlǐ	to go through (formalities), to handle
+手续|shǒuxù	formalities, procedures
+领导|lǐngdǎo	leader; to lead
+精力|jīnglì	energy, vigour
+召开|zhàokāi	to convene, to hold (a meeting)
+主持|zhǔchí	to chair, to host
+推辞|tuīcí	to decline politely
+出席|chūxí	to attend (formal)
+接待|jiēdài	to receive (visitors)
+以及|yǐjí	as well as
+至于|zhìyú	as for
+Rapat dan proyek	Meetings and projects
+Menyiapkan rapat dan membagi tugas	Prepare a meeting and assign tasks
+Beralih topik dengan 至于 dan merinci dengan 以及	Change topic with 至于 and list with 以及
+Membedakan 处理 dan 办理, 担任 dan 承担	Tell 处理 from 办理 and 担任 from 承担
+Adapun: 至于	As for: 至于
+Beralih ke <b>topik lain</b> yang masih terkait. Berbeda dengan 关于, yang membuka topik pertama.	Moves on to <b>another topic</b> that is still related. Unlike 关于, which introduces the first topic.
+Serta: 以及	As well as: 以及
+Bergaya tulis; diletakkan sebelum unsur terakhir. Yang paling penting disebut lebih dulu.	Written style; goes before the last item. The most important one comes first.
+Memegang tanggung jawab: 担任, 承担, 主持	Taking responsibility: 担任, 承担, 主持
+<b>担任</b> + jabatan; <b>承担</b> + 责任/工作; <b>主持</b> + 会议/节目.	<b>担任</b> + post; <b>承担</b> + 责任/工作; <b>主持</b> + 会议/节目.
+Mengurus: 处理 vs 办理	Dealing with things: 处理 vs 办理
+<b>处理</b> + 问题/事情/文件 = menangani sampai beres. <b>办理</b> + 手续/护照/签证 = mengurus secara resmi.	<b>处理</b> + 问题/事情/文件 = to deal with until settled. <b>办理</b> + 手续/护照/签证 = to go through officially.
+Bekerja bersama: 配合, 合作, 分配	Working together: 配合, 合作, 分配
+<b>合作</b> = mengerjakan bersama sebagai mitra. <b>配合</b> = menyesuaikan diri supaya pekerjaan orang lain lancar.	<b>合作</b> = to work together as partners. <b>配合</b> = to adapt so that someone else's work goes smoothly.
+Menyiapkan rapat	Preparing a meeting
+Rapat sambil berdiri	Stand-up meetings
+<p>Di kantor Tiongkok, atasan sering disapa dengan marga + jabatan: <b>王经理</b>, <b>张主任</b>, <b>李总</b> (Lǐ zǒng, untuk direktur). Kata <b>领导</b> bisa berarti orangnya maupun tindakan memimpin.</p>	<p>In Chinese offices superiors are often addressed by surname + title: <b>王经理</b>, <b>张主任</b>, <b>李总</b> (Lǐ zǒng, for a director). The word <b>领导</b> can mean both the person and the act of leading.</p>
+<p>Jadwal kerja <b>996</b> (jiǔ jiǔ liù) berarti kerja dari jam 9 pagi sampai 9 malam, 6 hari seminggu. Pada Agustus 2021, Mahkamah Agung dan kementerian ketenagakerjaan Tiongkok menegaskan bahwa jadwal seperti ini melanggar hukum ketenagakerjaan.</p>	<p>The work schedule <b>996</b> (jiǔ jiǔ liù) means working from 9 a.m. to 9 p.m., 6 days a week. In August 2021 China's Supreme People's Court and labour ministry made it clear that such schedules violate labour law.</p>
+时间决定了，至于地点，以后再说。	The time is settled; as for the place, we'll talk about it later.
+我只负责业务，至于钱的问题，请问经理。	I'm only responsible for the business side; as for money, please ask the manager.
+请准备好文件、资料以及电脑。	Please get the documents, data and computer ready.
+会上讨论了时间、地点以及参加的人。	The meeting discussed the time, the place and who would take part.
+她担任部门主任已经五年了。	She has been head of department for five years.
+出了问题，谁来承担责任？	If something goes wrong, who will take responsibility?
+会议由王经理主持。	The meeting will be chaired by Manager Wang.
+请到二楼办理手续。	Please go to the second floor to complete the formalities.
+这件事我来处理。	I'll deal with this matter.
+我们两家公司合作了十年。	Our two companies have worked together for ten years.
+经理把任务分配给了大家。	The manager assigned the tasks to everyone.
+大家请他说几句话，他推辞了半天。	Everyone asked him to say a few words, and he kept declining for ages.
+明天下午两点召开会议，各部门的领导都要出席。	There's a meeting at two tomorrow afternoon; all heads of department must attend.
+好的。会议由谁主持？	All right. Who will chair it?
+王经理。他最初推辞，后来还是同意了。	Manager Wang. At first he declined, but in the end he agreed.
+需要我准备哪些资料？	What materials do I need to prepare?
+新项目的计划、上个月的报告以及顾客的意见。	The plan for the new project, last month's report and the customers' comments.
+没问题，这些文件我今天就能处理好。至于接待工作呢？	No problem, I can deal with these documents today. And what about receiving the visitors?
+已经分配给小李了，你们互相配合一下。	That's been assigned to Xiao Li; please coordinate with each other.
+太好了，这样效率就高多了！	Great, that will be much more efficient!
+我们公司以前特别喜欢开会。	Our company used to be very fond of meetings.
+一个小项目，也要召开四五次会议，大家的精力都花在开会上了。	Even a small project needed four or five meetings, and everyone's energy went into them.
+去年，公司来了一位新领导，他决定改变这种情况。	Last year a new boss came to the company and decided to change this.
+他规定：第一，没准备好资料，不开会；第二，每次不能超过三十分钟；第三，大家都站着开。	The new rules: first, no meeting unless the materials are ready; second, no longer than thirty minutes; third, everyone stands.
+最初，很多员工抱怨：“站着开会太累了！”	At first many employees complained: “Standing in meetings is too tiring!”
+可是几个星期以后，大家发现，没有人再说跟工作没关系的话，问题处理得很快。	But after a few weeks they found that nobody talked about irrelevant things any more, and problems were solved quickly.
+步骤少了，程序简单了，各部门的合作反而更好了。	With fewer steps and simpler procedures, the departments actually worked together better.
+如今，员工们都能按时下班，工作效率也提高了。	Now the staff can all leave on time, and efficiency has gone up too.
+领导笑着说：“开会是为了解决问题，不是为了开会！”	The boss says with a smile: “We hold meetings to solve problems, not for the sake of meetings!”
+商业|shāngyè	commerce, trade
+商务|shāngwù	business affairs
+商品|shāngpǐn	goods, merchandise
+产品|chǎnpǐn	product
+企业|qǐyè	enterprise, company
+经商|jīng shāng	to be in business
+经营|jīngyíng	to run, to manage (a business)
+营业|yíngyè	to be open (for business)
+销售|xiāoshòu	to sell; sales
+推广|tuīguǎng	to promote, to popularise
+市场|shìchǎng	market
+利润|lìrùn	profit
+名牌|míngpái	famous brand
+进口|jìn kǒu	import; to import
+出口|chū kǒu	export; exit
+贸易|màoyì	trade (between countries)
+谈判|tánpàn	negotiation; to negotiate
+合同|hétong	contract
+签|qiān	to sign
+双方|shuāngfāng	both sides
+讨价还价|tǎo jià huán jià	to haggle, to bargain
+优惠|yōuhuì	discount, special offer
+柜台|guìtái	counter
+老板|lǎobǎn	boss, owner
+投资|tóu zī	to invest; investment
+名片|míngpiàn	business card
+Dunia bisnis	The world of business
+Bernegosiasi harga dan kontrak	Negotiate prices and contracts
+Bicara tentang pasar, ekspor dan impor	Talk about markets, exports and imports
+Membedakan 经商, 经营 dan 营业	Tell 经商, 经营 and 营业 apart
+Berusaha: 经商, 经营, 营业	Doing business: 经商, 经营, 营业
+<b>经商</b> = berdagang sebagai profesi (tanpa objek). <b>经营</b> + usaha. <b>营业</b> = toko sedang buka.	<b>经商</b> = to be in business as a profession (no object). <b>经营</b> + business. <b>营业</b> = a shop is open.
+Barang: 商品 vs 产品	Goods: 商品 vs 产品
+<b>产品</b> = hasil produksi sebuah perusahaan. <b>商品</b> = barang yang dijual di toko.	<b>产品</b> = what a company produces. <b>商品</b> = goods sold in a shop.
+Dari dan ke: 从 … 进口, 向 … 推广	From and to: 从 … 进口, 向 … 推广
+<b>从</b> + negara asal + 进口; <b>向</b> + sasaran + 推广/销售.	<b>从</b> + country of origin + 进口; <b>向</b> + target + 推广/销售.
+Negosiasi: 谈判, 签合同, 双方	Negotiation: 谈判, 签合同, 双方
+<b>跟 … 谈判</b>; <b>跟 … 签合同</b>; <b>双方</b> = kedua belah pihak.	<b>跟 … 谈判</b>; <b>跟 … 签合同</b>; <b>双方</b> = both sides.
+Harga: 讨价还价, 优惠, 打折	Prices: 讨价还价, 优惠, 打折
+<b>讨价还价</b> adalah kata kerja tanpa objek. <b>优惠</b> lebih luas daripada 打折: potongan, bonus, syarat ringan.	<b>讨价还价</b> is a verb without an object. <b>优惠</b> is wider than 打折: discounts, extras, easy terms.
+Menawar pesanan	Negotiating an order
+Dua penjual sepatu	Two shoe sellers
+<p>Kartu nama diberikan dan diterima dengan <b>dua tangan</b>, lalu dibaca sebentar sebelum disimpan. Festival belanja daring terbesar adalah <b>双十一</b> (Shuāng Shíyī, 11 November), yang dimulai Taobao Mall (kini Tmall) pada <b>2009</b>.</p>	<p>Business cards are given and received with <b>both hands</b> and read for a moment before being put away. The biggest online shopping festival is <b>双十一</b> (Shuāng Shíyī, 11 November), started by Taobao Mall (now Tmall) in <b>2009</b>.</p>
+<p><b>出口</b> bisa berarti “ekspor” atau “pintu keluar”; <b>进口</b> = impor, sedangkan pintu masuk adalah <b>入口</b>. Cara lisan untuk menawar: <b>砍价</b> (kǎn jià) dan <b>便宜点儿吧！</b></p>	<p><b>出口</b> can mean “export” or “exit”; <b>进口</b> = import, while the way in is <b>入口</b>. Spoken ways to bargain: <b>砍价</b> (kǎn jià) and <b>便宜点儿吧！</b></p>
+他从二十岁就开始经商。	He has been in business since he was twenty.
+他们经营着一家小饭店。	They run a small restaurant.
+这个柜台的营业时间是九点到五点。	This counter is open from nine to five.
+我们的产品出口到很多国家。	Our products are exported to many countries.
+名牌商品不见得都值得买。	Famous brands aren't always worth buying.
+这家商店的水果是从国外进口的。	The fruit in this shop is imported from abroad.
+公司正在向年轻人推广新产品。	The company is promoting its new product to young people.
+双方谈判了三天，终于签了合同。	The two sides negotiated for three days and finally signed a contract.
+他向那家企业投资了一百万。	He invested a million in that company.
+在这个市场买东西可以讨价还价。	You can haggle at this market.
+现在买，价格非常优惠。	If you buy now, the price is very favourable.
+去国外参加商务活动，别忘了带名片。	When you attend business events abroad, don't forget your business cards.
+您好，这是我的名片。我是做国际贸易的。	Hello, here's my card. I'm in international trade.
+您好！我们是一家小企业，主要经营服装。	Hello! We're a small company, mainly in clothing.
+您的产品样式很特别，我想在印尼销售。	Your designs are unusual; I'd like to sell them in Indonesia.
+太好了！我们也想打开国外的市场。	Wonderful! We want to open up foreign markets too.
+一件一百块有点儿高，能不能优惠一点儿？	A hundred yuan apiece is a bit high; could you give us a better price?
+您真会讨价还价！如果买一千件，可以打八折。	You really know how to bargain! If you buy a thousand, you can have twenty per cent off.
+好，那我们明天就签合同吧。	Good, then let's sign the contract tomorrow.
+没问题，双方都满意，才能一直合作下去。	No problem. Only when both sides are satisfied can we keep working together.
+有一家企业，想把自己的鞋卖到更多的国家。	A company wanted to sell its shoes in more countries.
+老板让两个员工去一个很远的地方调查市场。	The boss sent two employees to a faraway place to study the market.
+他们到了以后发现，那儿的人都不穿鞋。	When they arrived, they found that nobody there wore shoes.
+第一个人非常失望，立刻给老板打电话：“这儿没有人穿鞋，没有市场，我明天就回去。”	The first was very disappointed and phoned the boss at once: “Nobody wears shoes here; there's no market. I'm coming back tomorrow.”
+第二个人却激动得不得了：“太好了！这儿的人都没有鞋，市场非常大！”	The second was thrilled: “Fantastic! Nobody here has shoes; the market is huge!”
+老板听了，决定把推广产品的任务交给第二个人。	Hearing this, the boss gave the job of promoting the product to the second.
+他先免费送给大家一些鞋，让他们试试，然后再慢慢地销售。	First that employee gave people some shoes for free to try, and then slowly began to sell them.
+一年以后，那儿到处都能看到他们的鞋，公司的利润也增加了一倍。	A year later their shoes could be seen everywhere there, and the company's profits had doubled.
+在商业上，悲观的人看到的是困难，乐观的人看到的是机会。	In business, pessimists see difficulties; optimists see opportunities.
+人民币|rénmínbì	renminbi, Chinese currency
+汇率|huìlǜ	exchange rate
+兑换|duìhuàn	to exchange (money)
+账户|zhànghù	account
+贷款|dài kuǎn	loan; to borrow (from a bank)
+利息|lìxī	interest (bank)
+支票|zhīpiào	cheque
+支|zhī	(measure word for pens, songs, troops)
+发票|fāpiào	invoice, official receipt
+收据|shōujù	receipt
+结账|jié zhàng	to pay the bill
+押金|yājīn	deposit
+股票|gǔpiào	shares, stocks
+保险|bǎoxiǎn	insurance; safe
+税|shuì	tax
+欠|qiàn	to owe
+财产|cáichǎn	property, wealth
+资金|zījīn	funds, capital
+消费|xiāofèi	consumption; to spend
+损失|sǔnshī	loss; to lose
+赔偿|péicháng	to compensate
+罚款|fá kuǎn	fine; to fine
+破产|pò chǎn	to go bankrupt
+节省|jiéshěng	to save, to economise
+黄金|huángjīn	gold
+银|yín	silver
+Uang dan bank	Money and banks
+Mengurus rekening, kurs dan pinjaman di bank	Deal with accounts, exchange rates and loans at a bank
+Bicara tentang belanja, denda dan ganti rugi	Talk about spending, fines and compensation
+Membaca sejarah uang kertas pertama	Read the history of the first paper money
+Menukar uang: 把 … 兑换成 …	Changing money: 把 … 兑换成 …
+<span class="pattern">把 + mata uang A + 兑换/换成 + mata uang B</span>.	<span class="pattern">把 + currency A + 兑换/换成 + currency B</span>.
+Bank: 贷款, 利息, 账户	Banking: 贷款, 利息, 账户
+<b>向银行贷款</b> = meminjam dari bank. <b>支</b> juga satuan untuk pena: 一支笔.	<b>向银行贷款</b> = to borrow from a bank. <b>支</b> is also a measure word for pens: 一支笔.
+Membayar: 交押金, 交税, 罚款, 赔偿	Paying: 交押金, 交税, 罚款, 赔偿
+<b>交</b> + 押金/税/罚款. <b>罚款</b> dapat dipisah: 罚了他一百块钱. <b>赔偿</b> + 损失 atau orang.	<b>交</b> + 押金/税/罚款. <b>罚款</b> can be split: 罚了他一百块钱. <b>赔偿</b> + 损失 or a person.
+Di restoran dan toko: 结账, 发票, 收据	In restaurants and shops: 结账, 发票, 收据
+<b>开发票</b> = membuatkan faktur resmi, dipakai untuk mengganti biaya kantor. Lebih santai: 买单 (mǎi dān).	<b>开发票</b> = to write an official invoice, used to claim expenses. More casual: 买单 (mǎi dān).
+Kaya dan rugi: 欠, 损失, 破产, 节省	Wealth and loss: 欠, 损失, 破产, 节省
+<b>欠</b> + orang + jumlah. <b>节省</b> = 节约, untuk uang, waktu dan tenaga.	<b>欠</b> + person + amount. <b>节省</b> = 节约, for money, time and energy.
+Di bank	At the bank
+Uang kertas pertama di dunia	The world's first paper money
+<p>Satuan yuan: <b>元</b> (yuán, lisan <b>块</b>), <b>角</b> (jiǎo, lisan <b>毛</b>) = 0,1 yuan, dan <b>分</b> (fēn) = 0,01 yuan. <b>交子</b> muncul di Chengdu pada masa Dinasti Song Utara; pemerintah mengambil alih penerbitannya sekitar tahun 1023–1024.</p>	<p>Units of the yuan: <b>元</b> (yuán, spoken <b>块</b>), <b>角</b> (jiǎo, spoken <b>毛</b>) = 0.1 yuan, and <b>分</b> (fēn) = 0.01 yuan. <b>交子</b> appeared in Chengdu in the Northern Song dynasty; the government took over issuing it around 1023–1024.</p>
+<p><b>保险</b> juga dipakai sebagai kata sifat, “aman”: 这样做比较保险. <b>纸币</b> (zhǐbì) = uang kertas, <b>硬币</b> (yìngbì) = uang logam, <b>铁</b> (tiě) = besi, hanzi yang sama dengan di 地铁.</p>	<p><b>保险</b> is also used as an adjective, “safe”: 这样做比较保险. <b>纸币</b> (zhǐbì) = paper money, <b>硬币</b> (yìngbì) = coins, <b>铁</b> (tiě) = iron, the same character as in 地铁.</p>
+我想把印尼盾兑换成人民币。	I'd like to change Indonesian rupiah into renminbi.
+今天的汇率是多少？	What's the exchange rate today?
+他向银行贷款买了房子。	He bought a house with a bank loan.
+把钱存在账户里，每年都有利息。	If you keep money in an account, you get interest every year.
+请借我一支笔，我要写支票。	Please lend me a pen; I want to write a cheque.
+租自行车要先交押金。	You have to pay a deposit before renting a bicycle.
+你弄坏了别人的东西，就应该赔偿。	If you break someone's things, you should pay for them.
+开车的时候打电话会被罚款。	You'll be fined for phoning while driving.
+收入高的人要多交税。	People with high incomes pay more tax.
+服务员，结账！请给我开一张发票。	Waiter, the bill, please! Could you write me an invoice?
+这是押金的收据，请放好。	This is the receipt for your deposit; please keep it safe.
+他欠我五百块钱，至今没还。	He owes me five hundred yuan and still hasn't paid it back.
+那家公司没有资金了，差点儿破产。	That company ran out of funds and nearly went bankrupt.
+他用全部财产买了股票，结果损失了一半。	He put his whole fortune into shares and ended up losing half.
+黄金比银贵得多。	Gold is much more expensive than silver.
+您好，我想开一个账户。	Hello, I'd like to open an account.
+请填一下这张表格，再给我您的护照。	Please fill in this form and give me your passport.
+另外，我想兑换一些人民币。今天的汇率怎么样？	I'd also like to change some renminbi. What's the exchange rate like today?
+比昨天好一点儿。您要存钱吗？存的时间越长，利息越高。	A bit better than yesterday. Do you want to deposit money? The longer you leave it, the higher the interest.
+好，那先存一年吧。我还想买旅行保险。	Good, one year to begin with. I'd also like to buy travel insurance.
+买保险请去那边的柜台。这是您的收据，请拿好。	For insurance, please go to that counter. Here's your receipt.
+谢谢！现在年轻人消费都用手机，我还是喜欢来银行。	Thank you! Young people pay for everything by phone now, but I still like coming to the bank.
+用手机可以节省时间，不过密码一定要保护好！	Paying by phone saves time, but be sure to protect your password!
+今天，我们买东西用手机就能付款，非常方便。	Today we can pay with a mobile phone, which is very convenient.
+可是一千多年以前，在中国的四川，人们用的是铁钱。	But more than a thousand years ago, people in Sichuan, China, used iron money.
+铁钱很重，又不值钱，买一点儿东西就要带很多，非常麻烦。	Iron coins were heavy and worth little; you had to carry a lot even for small purchases, which was a great nuisance.
+于是，有人想出了一个办法：把铁钱存在商人那里，商人给他写一张收据。	So someone thought of a solution: leave the iron money with a merchant, who wrote a receipt.
+需要钱的时候，拿着这张纸就可以兑换。	When you needed the money, you could exchange the paper for it.
+后来，人们干脆直接用这种纸买东西，它的名字叫“交子”。	Later people simply used this paper to buy things; it was called “jiaozi”.
+可是，有的商人把别人的钱花光了，不能兑换，很多人受到了损失。	But some merchants spent other people's money and couldn't pay it back, and many people lost out.
+后来，国家开始管理交子，并且规定了使用的办法。	Later the state began to manage the jiaozi and made rules for its use.
+很多专家认为，交子是世界上最早的纸币。	Many experts believe that the jiaozi was the world's first paper money.

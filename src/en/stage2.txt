@@ -1,0 +1,502 @@
+Pemula lanjut	Upper beginner
+YCT 3	YCT 3
+HSK 2	HSK 2
+HSK 3.0 · 1 (lengkap)	HSK 3.0 · 1 (complete)
+YCT Speaking Dasar	YCT Speaking Basic
+Keluarga lengkap, rutinitas, arah, perjalanan, makanan, warna, olahraga, sekolah, perbandingan, pengalaman, dan kalimat sebab-akibat.	The whole family, daily routines, directions, travel, food, colours, sport, school, comparisons, experiences, and sentences of cause and effect.
+您|nín	you (polite)
+姓|xìng	to have the surname; surname
+哥哥|gēge	older brother
+姐姐|jiějie	older sister
+弟弟|dìdi	younger brother
+妹妹|mèimei	younger sister
+丈夫|zhàngfu	husband
+妻子|qīzi	wife
+孩子|háizi	child
+男|nán	male
+女|nǚ	female
+大家|dàjiā	everyone
+介绍|jièshào	to introduce
+它|tā	it (thing/animal)
+Keluarga besar dan perkenalan sopan	The whole family and polite introductions
+Menyebut kakak, adik, suami, istri, anak	Name older and younger siblings, husband, wife and children
+Menanyakan marga dengan sopan	Ask someone's surname politely
+Memperkenalkan orang lain	Introduce other people
+Marga: 姓 dan 您贵姓？	Surnames: 姓 and 您贵姓？
+<b>姓</b> hanya untuk marga; <b>叫</b> untuk nama lengkap atau nama panggilan. Cara paling sopan menanyakan marga: <b>您贵姓？</b> (harfiah: marga Anda yang mulia?). Jawabannya <u>tidak</u> memakai 贵: 我姓王.	<b>姓</b> is only for the surname; <b>叫</b> is for the full name or what people call you. The most polite way to ask for a surname is <b>您贵姓？</b> (literally: your honourable surname?). The answer does <u>not</u> use 贵: 我姓王.
+Memperkenalkan: 我来介绍一下	Introducing: 我来介绍一下
+<b>我来介绍一下</b> = “Saya perkenalkan sebentar”. Lalu: <span class="pattern">这是 + orang</span>.	<b>我来介绍一下</b> = “Let me introduce everyone”. Then: <span class="pattern">这是 + person</span>.
+它: kata ganti untuk hewan dan benda	它: the pronoun for animals and things
+<b>它</b> juga dibaca <i>tā</i>, dipakai untuk hewan dan benda. Jamaknya 它们.	<b>它</b> is also read <i>tā</i>; it is used for animals and things. The plural is 它们.
+Bertemu keluarga teman	Meeting a friend's family
+<p><b>阿姨</b> (āyí, tante) dan <b>叔叔</b> (shūshu, om) dipakai anak-anak untuk menyapa orang dewasa yang bukan keluarga, seperti “Tante” dan “Om” di Indonesia. Kedua kata ini diajarkan di Tahap 3.</p>	<p>Children use <b>阿姨</b> (āyí, aunt) and <b>叔叔</b> (shūshu, uncle) to address grown-ups who aren't relatives. Both words are taught in Stage 3.</p>
+<p>Orang Tionghoa sering memanggil teman dengan <b>小 + marga</b> (小王, untuk yang lebih muda) atau <b>老 + marga</b> (老王, untuk yang lebih tua dan akrab).</p>	<p>Chinese people often call friends <b>小 + surname</b> (小王, for someone younger) or <b>老 + surname</b> (老王, for someone older they know well).</p>
+您贵姓？	May I ask your surname?
+我姓王，叫王小明。	My surname is Wang; my name is Wang Xiaoming.
+你姓什么？	What is your surname?
+我来介绍一下，这是我姐姐。	Let me introduce you: this is my older sister.
+大家好！	Hello, everyone!
+这是我的狗，它两岁了。	This is my dog; it's two years old.
+阿姨，您好！	Hello, ma'am! (auntie)
+你好！你叫什么名字？	Hello! What's your name?
+我叫安迪，是小明的同学。	My name is Andi; I'm Xiaoming's classmate.
+我来介绍一下：这是我妈妈，这是我哥哥和妹妹。	Let me introduce everyone: this is my mum, and these are my older brother and younger sister.
+大家好！你家有几个孩子？	Hello, everyone! How many children are there in your family?
+三个：两个男孩子，一个女孩子。	Three: two boys and a girl.
+起床|qǐ chuáng	to get up
+早上|zǎoshang	(early) morning
+晚上|wǎnshang	evening, night
+上班|shàng bān	to go to work; to start work
+时间|shíjiān	time
+小时|xiǎoshí	hour (duration)
+每|měi	every
+已经|yǐjīng	already
+就|jiù	right away, then; just
+再|zài	again (in the future)
+休息|xiūxi	to rest
+洗|xǐ	to wash
+Sehari-hariku	My day
+Menceritakan rutinitas harian	Describe your daily routine
+Menyebut lamanya kegiatan dengan 小时	Say how long something takes with 小时
+Memakai 每, 已经, 就 dan 再	Use 每, 已经, 就 and 再
+Setiap: 每 + kata satuan + 都	Every: 每 + measure word + 都
+<span class="pattern">每 + (kata satuan) + benda/waktu + 都 + kata kerja</span>. 都 hampir selalu menyertai 每.	<span class="pattern">每 + (measure word) + noun/time + 都 + verb</span>. 都 almost always goes with 每.
+Lamanya kegiatan: setelah kata kerja	How long: after the verb
+Jam/titik waktu (<b>几点</b>) diletakkan <i>sebelum</i> kata kerja, tetapi <b>lamanya</b> (两个小时, 十分钟) diletakkan <i>setelah</i> kata kerja.	A point in time (<b>几点</b>) goes <i>before</i> the verb, but a <b>length of time</b> (两个小时, 十分钟) goes <i>after</i> the verb.
+已经 … 了: sudah	已经 … 了: already
+<b>已经</b> + kata kerja/keadaan + <b>了</b> = sudah.	<b>已经</b> + verb/state + <b>了</b> = already.
+就: lebih awal / langsung	就: early / right away
+<b>就</b> menekankan sesuatu terjadi lebih awal atau lebih cepat dari perkiraan, atau “langsung” setelah hal lain.	<b>就</b> stresses that something happens earlier or sooner than expected, or “right after” something else.
+再: lagi (untuk masa depan)	再: again (in the future)
+<b>再</b> = lagi / nanti, untuk hal yang <i>belum</i> terjadi. 再见 = “bertemu lagi”.	<b>再</b> = again / later, for things that have <i>not</i> happened yet. 再见 = “see you again”.
+Pagi yang sibuk	A busy morning
+<p><b>半</b> (bàn, setengah) dipakai untuk jam: 五点半 = 5.30. Kata ini resminya ada di HSK 3.</p>	<p><b>半</b> (bàn, half) is used for clock time: 五点半 = 5:30. Officially the word belongs to HSK 3.</p>
+<p><b>要多 + kata kerja</b> = harus lebih banyak …: 要多休息 (banyak-banyak istirahat), 要多喝水 (banyak minum air).</p>	<p><b>要多 + verb</b> = should … more: 要多休息 (get more rest), 要多喝水 (drink more water).</p>
+我每天都六点起床。	I get up at six every day.
+每个学生都有书。	Every student has books.
+我每天工作八个小时。	I work eight hours every day.
+我休息十分钟。	I'll rest for ten minutes.
+他睡了九个小时。	He slept for nine hours.
+已经八点了！	It's already eight o'clock!
+他已经起床了。	He is already up.
+他六点就起床了。	He was up at six already. (very early)
+我洗了手就吃饭。	I'll wash my hands and then eat right away.
+请再说一次。	Please say it again.
+我们明天再去吧。	Let's go tomorrow instead.
+你每天几点起床？	What time do you get up every day?
+早上五点半。我六点就去上班了。	Half past five in the morning. I leave for work at six.
+太早了！你每天工作几个小时？	So early! How many hours do you work a day?
+九个小时。晚上七点回家，洗洗衣服，看看电视，就睡觉了。	Nine hours. I get home at seven in the evening, wash some clothes, watch a bit of TV, and then go to sleep.
+你要多休息！	You should get more rest!
+离|lí	to be (far/near) from
+远|yuǎn	far
+近|jìn	near, close
+路|lù	road, way
+往|wǎng	towards
+走|zǒu	to walk; to leave
+左边|zuǒbian	left side
+右边|yòubian	right side
+旁边|pángbiān	beside, next to
+外|wài	outside
+进|jìn	to enter
+出|chū	to go out
+到|dào	to arrive; to
+从|cóng	from
+门|mén	door, gate
+Arah dan jarak	Directions and distance
+Bertanya dan menunjukkan arah	Ask for and give directions
+Menyebut jarak dengan 离	Say how far something is with 离
+Memakai 从…到… dan 往	Use 从…到… and 往
+Jarak: A 离 B + 远/近	Distance: A 离 B + 远/近
+<span class="pattern">A + 离 + B + (很) 远/近</span> = A jauh/dekat dari B.	<span class="pattern">A + 离 + B + (很) 远/近</span> = A is far from / near B.
+Dari … sampai …: 从 … 到 …	From … to …: 从 … 到 …
+Untuk tempat atau waktu.	For places or times.
+Ke arah: 往 + arah + kata kerja	Towards: 往 + direction + verb
+<span class="pattern">往 + 前/左/右 + 走</span> = jalan ke depan/kiri/kanan.	<span class="pattern">往 + 前/左/右 + 走</span> = go straight ahead / left / right.
+Masuk dan keluar: 进/出 + 来/去	In and out: 进/出 + 来/去
+<b>来</b> = mendekati pembicara, <b>去</b> = menjauhi pembicara. 进来 = masuk (ke sini), 出去 = keluar (ke sana).	<b>来</b> = towards the speaker, <b>去</b> = away from the speaker. 进来 = come in, 出去 = go out.
+Bertanya jalan	Asking the way
+<p><b>请问</b> (qǐngwèn) = “Permisi, numpang tanya”. Selalu dipakai sebelum bertanya kepada orang yang tidak dikenal.</p>	<p><b>请问</b> (qǐngwèn) = “Excuse me, may I ask”. Always use it before asking a stranger something.</p>
+<p><b>路口</b> = persimpangan, <b>红绿灯</b> (hónglǜdēng) = lampu lalu lintas. Arah mata angin: 东 (timur), 南 (selatan), 西 (barat), 北 (utara) dipelajari di Tahap 3.</p>	<p><b>路口</b> = crossroads, <b>红绿灯</b> (hónglǜdēng) = traffic lights. The compass points 东 (east), 南 (south), 西 (west) and 北 (north) are taught in Stage 3.</p>
+医院离这儿远吗？	Is the hospital far from here?
+我家离学校很近。	My home is close to the school.
+从我家到公司要走二十分钟。	It's a twenty-minute walk from my home to the office.
+我从九点到五点工作。	I work from nine to five.
+往前走。	Go straight ahead.
+到路口往右走。	Turn right at the crossroads.
+商店在银行旁边。	The shop is next to the bank.
+请进！	Come in, please!
+他出去了。	He has gone out.
+外面很热，进来吧！	It's hot outside; come in!
+请问，医院在哪儿？	Excuse me, where is the hospital?
+医院？离这儿不太远。	The hospital? It isn't too far from here.
+怎么走？	How do I get there?
+从这儿往前走，到第二个路口往左走。医院在一个商店旁边。	Go straight ahead from here and turn left at the second crossroads. The hospital is next to a shop.
+走路要多长时间？	How long does it take on foot?
+十分钟就到了。	Ten minutes and you're there.
+旅游|lǚyóu	to travel, tourism
+公共汽车|gōnggòng qìchē	bus
+火车站|huǒchēzhàn	railway station
+机场|jīchǎng	airport
+宾馆|bīnguǎn	hotel
+房间|fángjiān	room
+票|piào	ticket
+一起|yìqǐ	together
+第一|dì-yī	first
+次|cì	time (occurrence)
+送|sòng	to see off, to take (someone); to give (a present)
+Perjalanan dan hotel	Travel and hotels
+Bicara tentang rencana perjalanan	Talk about travel plans
+Memakai kendaraan umum, bandara dan stasiun	Use public transport, airports and stations
+Memakai 第, 次 dan 一起	Use 第, 次 and 一起
+Bersama: 和 … 一起 + kata kerja	Together: 和 … 一起 + verb
+<span class="pattern">A + 和 + B + 一起 + kata kerja</span>.	<span class="pattern">A + 和 + B + 一起 + verb</span>.
+Urutan: 第 + angka	Order: 第 + number
+<span class="pattern">第 + angka + kata satuan</span> = ke-…: 第一次 (pertama kali), 第二天 (hari kedua).	<span class="pattern">第 + number + measure word</span> = first, second, …: 第一次 (the first time), 第二天 (the second day).
+Berapa kali: kata kerja + angka + 次	How many times: verb + number + 次
+<b>次</b> (kali) diletakkan setelah kata kerja.	<b>次</b> (times) goes after the verb.
+Mengantar: 送 + orang + 去 + tempat	Taking someone somewhere: 送 + person + 去 + place
+<b>送</b> = mengantar seseorang, atau memberi hadiah: 送你一本书.	<b>送</b> = to take or see someone somewhere, or to give a present: 送你一本书.
+Rencana liburan	Holiday plans
+<p><b>还是</b> (háishi) = “atau” dalam <i>pertanyaan</i> pilihan: 你喝茶还是喝咖啡？ Diajarkan lengkap di Tahap 3.</p>	<p><b>还是</b> (háishi) = “or” in a <i>question</i> with a choice: 你喝茶还是喝咖啡？ It is taught fully in Stage 3.</p>
+<p>Di Tiongkok, kereta cepat (高铁 gāotiě) menghubungkan hampir semua kota besar. Tiket dibeli dengan paspor.</p>	<p>In China high-speed trains (高铁 gāotiě) connect almost all big cities. You buy tickets with your passport.</p>
+我和朋友一起去旅游。	I'm going travelling with a friend.
+我们一起吃饭吧！	Let's eat together!
+这是我第一次来中国。	This is my first time in China.
+第三个房间是我的。	The third room is mine.
+我去过两次北京。	I've been to Beijing twice.
+一个星期上三次课。	three classes a week
+我送你去机场。	I'll take you to the airport.
+妈妈送我一个手表。	Mum gave me a watch.
+这个星期六我们一起去北京旅游吧！	Let's go on a trip to Beijing together this Saturday!
+好啊！怎么去？坐飞机还是坐火车？	Great! How shall we go? By plane or by train?
+坐火车吧，火车票不贵。	Let's take the train; train tickets aren't expensive.
+宾馆呢？	What about a hotel?
+我已经找了一个宾馆，离火车站很近。房间也很大。	I've already found one, very close to the railway station. The rooms are big too.
+太好了！这是我第一次去北京。	Wonderful! This is my first time going to Beijing.
+服务员|fúwùyuán	waiter, waitress; attendant
+要|yào	to want, to order; to need; must
+可以|kěyǐ	may, can
+吧|ba	(particle for suggestions / guesses)
+鸡蛋|jīdàn	(hen's) egg
+面条|miàntiáo	noodles
+羊肉|yángròu	lamb, mutton
+牛奶|niúnǎi	milk
+咖啡|kāfēi	coffee
+西瓜|xīguā	watermelon
+贵|guì	expensive
+便宜|piányi	cheap
+Memesan makanan	Ordering food
+Memesan di restoran dan kedai	Order in a restaurant or at a stall
+Memakai 要, 可以 dan 吧	Use 要, 可以 and 吧
+Menawar: 贵 dan 便宜	Bargain: 贵 and 便宜
+Memesan dengan 要	Ordering with 要
+<span class="pattern">我要 + jumlah + benda</span> = Saya mau/minta …. Lebih tegas daripada 想.	<span class="pattern">我要 + quantity + thing</span> = I'd like …. More direct than 想.
+Izin: 可以	Permission: 可以
+<b>可以</b> = boleh/bisa (diizinkan). Untuk menjawab: 可以 / 不可以 (atau 不行 bù xíng).	<b>可以</b> = may / can (it is allowed). Answers: 可以 / 不可以 (or 不行 bù xíng).
+吧: ajakan, saran, dugaan	吧: invitations, suggestions, guesses
+<b>吧</b> di akhir kalimat melunakkan kalimat: ajakan (“ayo …”), saran (“… saja”), atau dugaan (“…, kan?”).	<b>吧</b> at the end softens a sentence: an invitation (“let's …”), a suggestion (“how about …”), or a guess (“…, right?”).
+Di kedai mi	At the noodle shop
+Di pasar	At the market
+<p><b>碗</b> (wǎn, mangkuk) dan <b>汁</b> (zhī, jus) muncul di dialog. 碗 masuk HSK 3.</p>	<p><b>碗</b> (wǎn, bowl) and <b>汁</b> (zhī, juice) appear in the dialogue. 碗 belongs to HSK 3.</p>
+<p>Di Tiongkok, pembayaran hampir selalu memakai ponsel (WeChat Pay atau Alipay). Uang tunai masih diterima tetapi jarang dipakai.</p>	<p>In China people almost always pay by phone (WeChat Pay or Alipay). Cash is still accepted but rarely used.</p>
+服务员，我要一碗面条。	Waiter, a bowl of noodles, please.
+你要什么？	What would you like?
+我要一杯咖啡和两个鸡蛋。	I'd like a cup of coffee and two eggs.
+我可以坐这儿吗？	May I sit here?
+可以，请坐。	Of course, please sit down.
+可以便宜一点儿吗？	Could you make it a little cheaper?
+我们走吧。	Let's go.
+你是安迪吧？	You're Andi, aren't you?
+喝牛奶吧。	Have some milk.
+服务员！	Waiter!
+您好，您要什么？	Hello, what would you like?
+我要一碗羊肉面条。	I'd like a bowl of lamb noodles.
+好的。喝什么？	All right. And to drink?
+有西瓜汁吗？	Do you have watermelon juice?
+没有西瓜汁，有牛奶和咖啡。	We have no watermelon juice; we have milk and coffee.
+那我要一杯咖啡吧。	Then I'll have a cup of coffee.
+这个西瓜多少钱？	How much is this watermelon?
+二十五块。	Twenty-five yuan.
+太贵了！可以便宜一点儿吗？	Too expensive! Can you make it a little cheaper?
+二十块吧。	Twenty yuan, then.
+好，我要一个。	OK, I'll take one.
+颜色|yánsè	colour
+红|hóng	red
+白|bái	white
+黑|hēi	black
+黄|huáng	yellow
+件|jiàn	(measure word for clothes, matters)
+卖|mài	to sell
+穿|chuān	to wear (clothes, shoes)
+手表|shǒubiǎo	wristwatch
+手机|shǒujī	mobile phone
+新|xīn	new
+铅笔|qiānbǐ	pencil
+报纸|bàozhǐ	newspaper
+Warna dan barang	Colours and things
+Menyebut warna	Name colours
+Memakai kata satuan 件 dan bentuk “yang merah” (红的)	Use the measure word 件 and forms like “the red one” (红的)
+Membedakan 买 dan 卖	Tell 买 and 卖 apart
+Satuan baju: 件	Measure word for clothes: 件
+<b>件</b> untuk baju atas dan urusan: 一件衣服, 一件事情. Celana dan rok memakai 条 (Tahap 3).	<b>件</b> is for tops and for matters: 一件衣服, 一件事情. Trousers and skirts use 条 (Stage 3).
+“Yang merah”: kata sifat + 的	“The red one”: adjective + 的
+Jika bendanya sudah jelas, cukup <b>kata sifat + 的</b>: 红的 (yang merah), 新的 (yang baru), 我的 (punya saya).	When it is clear what you are talking about, <b>adjective + 的</b> is enough: 红的 (the red one), 新的 (the new one), 我的 (mine).
+买 mǎi dan 卖 mài	买 mǎi and 卖 mài
+Hanya beda nada dan satu bagian hanzi: <b>买</b> (nada 3) = membeli, <b>卖</b> (nada 4, ada 十 di atas) = menjual.	Only the tone and one part of the character differ: <b>买</b> (3rd tone) = to buy, <b>卖</b> (4th tone, with 十 on top) = to sell.
+Memilih HP	Choosing a phone
+<p><b>Arti warna dalam budaya Tionghoa:</b> <span style="color:var(--bad)">merah (红)</span> = keberuntungan dan perayaan (angpao, Imlek, pernikahan). <b>Putih (白)</b> dan hitam sering berhubungan dengan duka. Warna lain: 绿 (hijau), 蓝 (biru) di Tahap 3.</p>	<p><b>What colours mean in Chinese culture:</b> <span style="color:var(--bad)">red (红)</span> = luck and celebration (red envelopes, Chinese New Year, weddings). <b>White (白)</b> and black are often linked with mourning. Other colours, 绿 (green) and 蓝 (blue), come in Stage 3.</p>
+这件衣服多少钱？	How much is this piece of clothing?
+我买了两件新衣服。	I bought two new pieces of clothing.
+今天你穿红衣服，真漂亮！	You're wearing red today, how pretty!
+你要红的还是白的？	Do you want the red one or the white one?
+我要黑的。	I want the black one.
+这个手机是新的。	This phone is new.
+这个商店卖手机吗？	Does this shop sell phones?
+我想买一个手表。	I want to buy a watch.
+你好，你们卖手机吗？	Hello, do you sell phones?
+卖。您喜欢什么颜色？有白的、黑的和红的。	We do. What colour do you like? There are white, black and red ones.
+我要白的。这是新的吗？	I want the white one. Is this one new?
+是新的。	Yes, it's new.
+身体|shēntǐ	body, health
+手|shǒu	hand
+眼睛|yǎnjing	eye
+生病|shēng bìng	to be ill, to fall ill
+药|yào	medicine
+累|lèi	tired
+运动|yùndòng	sport; to exercise
+跑步|pǎo bù	to run, running
+游泳|yóu yǒng	to swim, swimming
+打篮球|dǎ lánqiú	to play basketball
+踢足球|tī zúqiú	to play football (soccer)
+快|kuài	fast
+慢|màn	slow
+得|de	(particle: verb + 得 + how well)
+Tubuh dan olahraga	Body and sport
+Bicara tentang kesehatan dan olahraga	Talk about health and sport
+Memakai pelengkap keadaan 得 (跑得很快)	Use the complement 得 (跑得很快)
+Menyebut bagian tubuh sederhana	Name simple parts of the body
+Bagaimana kegiatannya: V + 得 + kata sifat	How something is done: V + 得 + adjective
+<span class="pattern">kata kerja + 得 + (很) + kata sifat</span> menilai cara/hasil kegiatan. Negatif: V 得 + 不 + adj.	<span class="pattern">verb + 得 + (很) + adjective</span> says how, or how well, something is done. Negative: V 得 + 不 + adj.
+Jika ada objek: ulangi kata kerjanya	With an object: repeat the verb
+V O V 得	V O V 得
+<span class="pattern">(kata kerja) + objek + kata kerja + 得 + adj</span>, atau objek dipindah ke depan.	<span class="pattern">(verb) + object + verb + 得 + adj</span>, or move the object to the front.
+Sakit dan minum obat	Being ill and taking medicine
+Obat “dimakan”: <b>吃药</b>, bukan 喝药. 生病了 = jatuh sakit.	Medicine is “eaten”: <b>吃药</b>, not 喝药. 生病了 = to have fallen ill.
+Olahraga apa?	Which sport?
+<p>Ada <b>tiga “de”</b> dengan bunyi sama: <b>的</b> (milik/sifat: 我的书), <b>得</b> (setelah kata kerja: 跑得快), dan <b>地</b> (sebelum kata kerja: 慢慢地走, Tahap 3).</p>	<p>There are <b>three “de”</b> with the same sound: <b>的</b> (possession/description: 我的书), <b>得</b> (after a verb: 跑得快) and <b>地</b> (before a verb: 慢慢地走, Stage 3).</p>
+<p>Basket “dipukul” (打篮球), sepak bola “ditendang” (踢足球). Main badminton: 打羽毛球 (dǎ yǔmáoqiú), olahraga favorit di Indonesia dan Tiongkok!</p>	<p>Basketball is “hit” (打篮球), football is “kicked” (踢足球). To play badminton is 打羽毛球 (dǎ yǔmáoqiú), one of China's favourite sports.</p>
+他跑得很快。	He runs very fast.
+你说得太快了。	You speak too fast.
+我游得不好。	I don't swim well.
+他打篮球打得很好。	He plays basketball very well.
+她汉语说得很好。	She speaks Chinese very well.
+我生病了，今天不能去上班。	I'm ill; I can't go to work today.
+你吃药了吗？	Have you taken your medicine?
+眼睛累了，休息一下吧。	Your eyes are tired; take a break.
+你喜欢什么运动？	What sport do you like?
+我喜欢踢足球，也喜欢游泳。你呢？	I like playing football, and I like swimming too. And you?
+我每天早上跑步。	I go running every morning.
+你跑得快吗？	Do you run fast?
+不快，跑得很慢！可是身体很好。	No, very slowly! But I'm in good health.
+生日|shēngrì	birthday
+快乐|kuàilè	happy, joyful
+唱歌|chàng gē	to sing
+跳舞|tiào wǔ	to dance
+玩|wán	to play, to have fun
+笑|xiào	to laugh, to smile
+希望|xīwàng	to hope; hope
+准备|zhǔnbèi	to prepare, to get ready
+开始|kāishǐ	to begin, to start
+正在|zhèngzài	in the middle of (doing)
+Ulang tahun dan pesta	Birthdays and parties
+Mengucapkan selamat ulang tahun	Wish someone a happy birthday
+Mengatakan kegiatan yang sedang berlangsung (正在 … 呢)	Say what is happening right now (正在 … 呢)
+Bicara tentang harapan dan persiapan	Talk about hopes and preparations
+Sedang: 正在 / 在 + kata kerja + 呢	In progress: 正在 / 在 + verb + 呢
+<span class="pattern">(正)在 + kata kerja + (呢)</span> = sedang melakukan.	<span class="pattern">(正)在 + verb + (呢)</span> = to be doing something.
+Harapan: 希望 + kalimat	Hope: 希望 + sentence
+<b>希望</b> diikuti langsung oleh kalimat lengkap.	<b>希望</b> is followed directly by a full sentence.
+Mulai: 开始 + kata kerja	Start: 开始 + verb
+Pesta ulang tahun	Birthday party
+<p>Lagu ulang tahun versi Mandarin: <b>祝你生日快乐</b> (Zhù nǐ shēngrì kuàilè), dinyanyikan dengan nada lagu “Happy Birthday”. 祝 (zhù, mengucapkan semoga) masuk HSK 3.</p>	<p>The Chinese birthday song: <b>祝你生日快乐</b> (Zhù nǐ shēngrì kuàilè), sung to the tune of “Happy Birthday”. 祝 (zhù, to wish) belongs to HSK 3.</p>
+<p>Di Tiongkok, orang yang berulang tahun sering makan <b>长寿面</b> (chángshòu miàn), “mi panjang umur”.</p>	<p>In China people often eat <b>长寿面</b> (chángshòu miàn), “long-life noodles”, on their birthday.</p>
+你在做什么呢？	What are you doing?
+我正在准备生日蛋糕。	I'm getting the birthday cake ready.
+他们正在唱歌呢。	They are singing.
+我希望你每天都快乐。	I hope you are happy every day.
+希望明天不下雨。	I hope it doesn't rain tomorrow.
+我们开始唱歌吧！	Let's start singing!
+我去年开始学习汉语。	I started learning Chinese last year.
+喂，你在做什么呢？	Hello, what are you doing?
+我正在准备晚上的生日会。今天是我妹妹的生日。	I'm getting ready for tonight's birthday party. It's my younger sister's birthday today.
+她几岁了？	How old is she now?
+十岁了。晚上我们唱歌、跳舞，一起玩。你也来吧！	Ten. Tonight we'll sing, dance and have fun together. Come too!
+好！几点开始？	Great! What time does it start?
+七点。	Seven o'clock.
+祝你妹妹生日快乐！	Wish your sister a happy birthday!
+教室|jiàoshì	classroom
+课|kè	lesson, class
+考试|kǎoshì	exam, test
+题|tí	exam question
+问题|wèntí	question; problem
+问|wèn	to ask
+懂|dǒng	to understand
+意思|yìsi	meaning
+错|cuò	wrong
+对|duì	right, correct; towards
+完|wán	to finish
+告诉|gàosu	to tell
+帮助|bāngzhù	to help; help
+说话|shuō huà	to speak, to talk
+给|gěi	to give; for, to
+Di kelas dan ujian	In class and exams
+Memakai bahasa kelas: bertanya, menjawab, minta tolong	Use classroom language: ask, answer, ask for help
+Memakai pelengkap hasil: 完, 懂, 错, 对	Use result complements: 完, 懂, 错, 对
+Memakai 给, 告诉, 问 dengan dua objek	Use 给, 告诉, 问 with two objects
+Pelengkap hasil: V + 完/懂/错/对	Result complements: V + 完/懂/错/对
+Kata kedua menunjukkan <b>hasil</b> dari kata kerja: 看完 (selesai membaca), 听懂 (mendengar dan paham), 写错 (salah menulis). Negatif: <b>没 + V + hasil</b>.	The second word shows the <b>result</b> of the verb: 看完 (finish reading), 听懂 (hear and understand), 写错 (write wrongly). Negative: <b>没 + V + result</b>.
+Dua objek: 告诉/问/给 + orang + hal	Two objects: 告诉/问/给 + person + thing
+<span class="pattern">告诉/问/给 + orang + sesuatu</span>.	<span class="pattern">告诉/问/给 + person + something</span>.
+Untuk seseorang: 给 + orang + kata kerja	For someone: 给 + person + verb
+<b>给</b> sebelum kata kerja = untuk/kepada.	<b>给</b> before a verb = for / to.
+Bahasa kelas yang wajib	Essential classroom phrases
+Sebelum ujian	Before the exam
+<p><b>对</b> punya dua arti: “benar” (你说得对) dan “terhadap” (对我很好, baik kepada saya). <b>对不起</b> secara harfiah “tidak bisa menghadap”, yaitu meminta maaf.</p>	<p><b>对</b> has two meanings: “correct” (你说得对) and “towards” (对我很好, good to me). <b>对不起</b> literally means “can't face (you)”, that is, to apologise.</p>
+你听懂了吗？	Did you understand?
+我没听懂，请再说一次。	I didn't understand; please say it again.
+这个字你写错了。	You wrote this character wrong.
+我做完作业了。	I've finished my homework.
+老师告诉我们明天考试。	The teacher told us there's an exam tomorrow.
+我想问你一个问题。	I want to ask you a question.
+他给我一支铅笔。	He gave me a pencil.
+我给你介绍一下。	Let me introduce you.
+晚上给我打电话。	Phone me this evening.
+这个字是什么意思？	What does this character mean?
+“谢谢”用印尼语怎么说？	How do you say “xièxie” in Indonesian?
+老师，我有一个问题。	Teacher, I have a question.
+对不对？	Right or wrong?
+老师，明天考试吗？	Teacher, is the exam tomorrow?
+对。明天上午九点在三〇二教室考试。	Yes. The exam is at nine tomorrow morning in classroom 302.
+老师，这个题我不懂。“已经”是什么意思？	Teacher, I don't understand this question. What does “yǐjīng” mean?
+“已经”就是“sudah”的意思。听懂了吗？	“Yǐjīng” means “sudah” (already). Do you understand?
+懂了，谢谢老师的帮助！	I understand. Thank you for your help!
+比|bǐ	than (in comparisons)
+高|gāo	tall, high
+长|cháng	long
+最|zuì	most
+非常|fēicháng	very, extremely
+真|zhēn	really, truly
+还|hái	still; also; even more
+Membandingkan	Comparing
+Membandingkan dengan 比	Compare with 比
+Menyatakan “paling” dengan 最	Say “the most” with 最
+Memakai 非常, 真 dan 还	Use 非常, 真 and 还
+A 比 B + kata sifat	A 比 B + adjective
+<span class="pattern">A + 比 + B + kata sifat</span>. <u>Jangan</u> memakai 很 di sini (salah: 他比我很高). Untuk menambah selisih: 一点儿 (sedikit), 多了 (jauh), atau angka.	<span class="pattern">A + 比 + B + adjective</span>. <u>Don't</u> use 很 here (wrong: 他比我很高). To say by how much, add 一点儿 (a little), 多了 (much) or a number.
+Lebih lagi: 比 … 还/更	Even more: 比 … 还/更
+Untuk “bahkan lebih …”: <span class="pattern">A 比 B 还 + adj</span>.	For “even more …”: <span class="pattern">A 比 B 还 + adj</span>.
+Tidak lebih: 没有	Not as … as: 没有
+A 没有 B ……	A 没有 B ……
+Negatif perbandingan: <span class="pattern">A + 没有 + B + (那么) + adj</span> = A tidak se-… B.	The negative comparison: <span class="pattern">A + 没有 + B + (那么) + adj</span> = A is not as … as B.
+Paling: 最; sangat: 非常, 真	Most: 最; very: 非常, 真
+<b>最</b> + adj = paling. <b>非常</b> lebih kuat dari 很. <b>真</b> + adj untuk seruan: 真好! (Sungguh bagus!).	<b>最</b> + adj = the most. <b>非常</b> is stronger than 很. <b>真</b> + adj is for exclamations: 真好! (Really good!).
+Kakak beradik	Brothers
+<p><b>长</b> punya dua bacaan: <b>cháng</b> (panjang) dan <b>zhǎng</b> (tumbuh; kepala/pemimpin, misalnya 校长 kepala sekolah). Hanzi dengan lebih dari satu bacaan disebut 多音字.</p>	<p><b>长</b> has two readings: <b>cháng</b> (long) and <b>zhǎng</b> (to grow; head/chief, as in 校长 headteacher). Characters with more than one reading are called 多音字.</p>
+哥哥比我高。	My older brother is taller than me.
+今天比昨天冷一点儿。	Today is a little colder than yesterday.
+他比我大三岁。	He is three years older than me.
+妹妹比姐姐还高！	The younger sister is even taller than the older one!
+我没有哥哥高。	I'm not as tall as my brother.
+北京没有雅加达热。	Beijing isn't as hot as Jakarta.
+我们班他最高。	He is the tallest in our class.
+这个电影非常好。	This film is extremely good.
+你的头发真长！	Your hair is really long!
+这是你哥哥吗？他真高！	Is this your brother? He's so tall!
+是。他比我高十公分，是我们家最高的。	Yes. He is ten centimetres taller than me, the tallest in our family.
+他比你大吗？	Is he older than you?
+大两岁。可是他跑得没有我快！	Two years older. But he can't run as fast as me!
+晴|qíng	sunny, clear
+阴|yīn	overcast, cloudy
+雪|xuě	snow
+日|rì	sun; day; date
+去年|qùnián	last year
+过|guo	(particle: experience, “ever”)
+着|zhe	(particle: ongoing state)
+觉得|juéde	to feel, to think
+可能|kěnéng	maybe, possible
+Cuaca dan pengalaman	Weather and experiences
+Menceritakan pengalaman dengan 过	Talk about experiences with 过
+Menyatakan pendapat dengan 觉得	Give your opinion with 觉得
+Menyebut cuaca lebih lengkap	Describe the weather in more detail
+Pernah: kata kerja + 过	Have you ever: verb + 过
+<span class="pattern">kata kerja + 过</span> = pernah mengalami. Negatif: <b>没 + kata kerja + 过</b>.	<span class="pattern">verb + 过</span> = to have had the experience of doing something. Negative: <b>没 + verb + 过</b>.
+Pendapat: 觉得	Opinion: 觉得
+<b>我觉得 …</b> = menurut saya / saya merasa ….	<b>我觉得 …</b> = I think / I feel ….
+Keadaan yang tetap: kata kerja + 着	A lasting state: verb + 着
+<b>着</b> menunjukkan keadaan yang sedang berlangsung atau tetap: 门开着 (pintunya terbuka).	<b>着</b> shows a state that is ongoing or stays the same: 门开着 (the door is open).
+Mungkin: 可能	Maybe: 可能
+<b>可能</b> sebelum kata kerja, atau di awal kalimat.	<b>可能</b> goes before the verb or at the start of the sentence.
+Pernah melihat salju?	Have you ever seen snow?
+<p>Prakiraan cuaca: 晴天 (hari cerah), 阴天 (mendung), 下雨 (hujan), 下雪 (salju), 刮风 (berangin, Tahap 3). Indonesia hanya punya musim hujan (雨季 yǔjì) dan kemarau (旱季 hànjì).</p>	<p>Weather forecast words: 晴天 (sunny day), 阴天 (overcast), 下雨 (rain), 下雪 (snow), 刮风 (windy, Stage 3). Tropical countries such as Indonesia only have a rainy season (雨季 yǔjì) and a dry season (旱季 hànjì).</p>
+你去过中国吗？	Have you ever been to China?
+我去过一次。	I've been once.
+我没吃过羊肉。	I've never eaten lamb.
+我觉得北京很漂亮。	I think Beijing is beautiful.
+你觉得这个怎么样？	What do you think of this one?
+门开着。	The door is open.
+他笑着说：“没关系。”	He said with a smile: “It's all right.”
+明天可能下雪。	It may snow tomorrow.
+他可能不来了。	He may not come after all.
+你看过雪吗？	Have you ever seen snow?
+看过。去年一月我去过北京，那儿下雪了。	Yes. I went to Beijing in January last year, and it was snowing there.
+你觉得北京的冬天怎么样？	What do you think of winter in Beijing?
+非常冷！可是天气很好，常常是晴天。	Very cold! But the weather is lovely, often sunny.
+今天阴天，可能会下雨。	It's overcast today; it may rain.
+因为|yīnwèi	because
+所以|suǒyǐ	so, therefore
+虽然|suīrán	although
+但是|dànshì	but
+为什么|wèi shénme	why
+知道|zhīdào	to know
+事情|shìqing	matter, thing
+公司|gōngsī	company, firm
+忙|máng	busy
+找|zhǎo	to look for
+等|děng	to wait
+让|ràng	to let; to make (someone do)
+别|bié	don't
+一下|yíxià	a bit, for a moment
+Alasan dan permintaan	Reasons and requests
+Menyatakan alasan dan akibat	Give reasons and results
+Menyatakan pertentangan dengan 虽然…但是	Express contrast with 虽然…但是
+Menyuruh, melarang dan meminta tolong	Tell people to do or not to do things, and ask for help
+Sebab-akibat: 因为 … 所以 …	Cause and effect: 因为 … 所以 …
+Boleh dipakai keduanya, atau salah satu saja.	You can use both, or just one of them.
+Walaupun … tetapi …: 虽然 … 但是 …	Although … (but) …: 虽然 … 但是 …
+Dalam bahasa Mandarin, keduanya biasanya dipakai bersamaan (dalam bahasa Indonesia cukup salah satu).	Chinese normally uses both words together, while English uses only one: “although” or “but”.
+Menyuruh: A 让 B + kata kerja	Making someone do something: A 让 B + verb
+<b>让</b> = menyuruh atau membiarkan seseorang melakukan sesuatu.	<b>让</b> = to tell someone to do something, or to let them do it.
+Jangan: 别 + kata kerja; sebentar: V + 一下	Don't: 别 + verb; for a moment: V + 一下
+<b>别</b> = jangan (= 不要). <b>V + 一下</b> membuat permintaan lebih ringan: “tolong … sebentar”.	<b>别</b> = don't (= 不要). <b>V + 一下</b> makes a request lighter: “just …, please”.
+Terlambat	Late
+<p><b>才</b> (cái, baru) adalah kebalikan dari 就: 他八点就来了 (jam delapan sudah datang, lebih awal) vs 他十点才来 (jam sepuluh baru datang, terlambat).</p>	<p><b>才</b> (cái, only then) is the opposite of 就: 他八点就来了 (he was here at eight already, early) vs 他十点才来 (he didn't come until ten, late).</p>
+<p><b>Selamat, Tahap 2 selesai!</b> Sekarang kamu mengenal sekitar 300 kata, setara HSK 2, YCT 3, dan HSK 3.0 level 1. Coba <a href="#/ujian/hsk2">simulasi HSK 2</a>, <a href="#/ujian/yct3">YCT 3</a>, atau <a href="#/ujian/yctk1">YCT Speaking Dasar</a>.</p>	<p><b>Congratulations, you have finished Stage 2!</b> You now know about 300 words, equal to HSK 2, YCT 3 and HSK 3.0 level 1. Try the <a href="#/ujian/hsk2">HSK 2 mock test</a>, <a href="#/ujian/yct3">YCT 3</a>, or <a href="#/ujian/yctk1">YCT Speaking Basic</a>.</p>
+因为下雨，所以我没去。	I didn't go because it was raining.
+你为什么不来？	Why aren't you coming?
+因为我很忙。	Because I'm busy.
+虽然汉语很难，但是很有意思。	Although Chinese is hard, it's interesting.
+虽然他很忙，但是每天都运动。	Although he is busy, he exercises every day.
+妈妈让我早点儿睡觉。	Mum tells me to go to bed earlier.
+让我想一下。	Let me think for a moment.
+别等我了。	Don't wait for me any more.
+请等一下。	Please wait a moment.
+你知道他在哪儿吗？我找一下他。	Do you know where he is? I'm looking for him.
+你为什么现在才来？我等了你半个小时！	Why are you only coming now? I've been waiting for you for half an hour!
+对不起！因为公司有很多事情，所以我来晚了。	Sorry! There was a lot to do at the office, so I'm late.
+你最近很忙吗？	Have you been busy lately?
+虽然很忙，但是我很喜欢这个工作。	I'm busy, but I really like this job.
+好吧。别站着了，我们去吃饭吧！	All right. Don't just stand there; let's go and eat!
+# ~old<TAB>new: changes in the finished English text (here: the class learns to ask for the English word, not the Indonesian one)
+~“谢谢”用印尼语怎么说？|"Xièxie" yòng Yìnníyǔ zěnme shuō?|How do you say “xièxie” in Indonesian?	“谢谢”用英语怎么说？|"Xièxie" yòng Yīngyǔ zěnme shuō?|How do you say “xièxie” in English?
+~“已经”就是“sudah”的意思。听懂了吗？|"Yǐjīng" jiù shì "sudah" de yìsi. Tīngdǒng le ma?|“Yǐjīng” means “sudah” (already). Do you understand?	“已经”就是“already”的意思。听懂了吗？|"Yǐjīng" jiù shì "already" de yìsi. Tīngdǒng le ma?|“Yǐjīng” means “already”. Do you understand?

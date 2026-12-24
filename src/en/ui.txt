@@ -1,0 +1,480 @@
+# Snippets of the page shell and scripts for the English edition (see i18n.py): '@file', then Indonesian<TAB>English
+@head.html
+Belajar bahasa Mandarin dari nol sampai mahir, langkah demi langkah: pinyin, nada, hanzi, pelajaran bertahap, kartu hafalan, latihan berbicara, dan persiapan ujian YCT, YCT Speaking, HSK 1–6 dan HSK 3.0 (1–9).	Learn Mandarin Chinese from zero to advanced, step by step: pinyin, tones, characters, graded lessons, flashcards, speaking practice, and preparation for the YCT, YCT Speaking, HSK 1–6 and HSK 3.0 (1–9) exams.
+Belajar Mandarin dari nol: pinyin, nada, hanzi, pelajaran bertahap dan persiapan YCT serta HSK.	Learn Mandarin from zero: pinyin, tones, characters, graded lessons and preparation for YCT and HSK.
+"icons/icon-180.png"	"../icons/icon-180.png"
+@body.html
+"Tampilkan menu"	"Show the menu"
+Nol → HSK 9	Zero → HSK 9
+"Mata pelajaran lain"	"Other subjects"
+"Pengaturan suara dan tampilan"	"Sound and display settings"
+"Ganti ke mode malam"	"Switch to dark mode"
+"Daftar pelajaran"	"List of lessons"
+Cari pelajaran</label>	Search lessons</label>
+placeholder="Cari pelajaran"	placeholder="Search lessons"
+"Alat belajar"	"Study tools"
+Mulai di sini</a>	Start here</a>
+Ujian YCT &amp; HSK</a>	YCT &amp; HSK exams</a>
+Kartu hafalan<b	Flashcards<b
+Kamus kata</a>	Dictionary</a>
+Latihan berbicara</a>	Speaking practice</a>
+Progres saya</a>	My progress</a>
+"Tutup"	"Close"
+href="en/" lang="en" hreflang="en" aria-label="English version" title="English version">EN</a>	href="../" lang="id" hreflang="id" aria-label="Versi bahasa Indonesia" title="Versi bahasa Indonesia">ID</a>
+@core.js
+'Browser ini tidak bisa memutar suara. Coba Chrome, Edge atau Safari terbaru.'	'This browser cannot play speech. Try the latest Chrome, Edge or Safari.'
+'Suara Mandarin belum terpasang di perangkat ini; pelafalan bisa kurang tepat. Lihat tombol speaker di atas untuk petunjuk.'	'No Mandarin voice is installed on this device, so the pronunciation may be off. See the speaker button at the top for help.'
+aria-label="Dengarkan ${esc(h)}" title="Dengarkan"	aria-label="Listen to ${esc(h)}" title="Listen"
+@subjects.js
+sub: 'Matematika'	sub: 'Mathematics'
+sub: 'Fisika'	sub: 'Physics'
+sub: 'Kimia'	sub: 'Chemistry'
+sub: 'Geografi'	sub: 'Geography'
+sub: 'Bahasa Mandarin'	sub: 'Mandarin Chinese'
+@widgets.js
+'ibu · rami · kuda · memarahi'	'mother · hemp · horse · to scold'
+'delapan · mencabut · memegang · ayah'	'eight · to pull out · to hold · dad'
+'baju · bibi · kursi · makna'	'clothes · aunt · chair · meaning'
+'rumah · tidak ada · lima · kabut'	'house · without · five · fog'
+'sup · gula · berbaring · panas sekali'	'soup · sugar · to lie down · scalding hot'
+'puisi · sepuluh · menyuruh · adalah'	'poem · ten · to cause · to be'
+'berliku · ikan · hujan · giok'	'winding · fish · rain · jade'
+'menendang · soal · tubuh · mengganti'	'to kick · question · body · to replace'
+'tembus · sama · ember · sakit'	'to get through · same · bucket · pain'
+'abu · kembali · merusak · bisa'	'ash · to return · to destroy · can'
+'menyipit · bingung · beras · rahasia'	'to squint · confused · rice · secret'
+['Nada 1', 'tinggi datar (55)'], 2: ['Nada 2', 'naik (35)'], 3: ['Nada 3', 'turun lalu naik (214)'], 4: ['Nada 4', 'turun tajam (51)'], 5: ['Nada netral', 'pendek, ringan']	['Tone 1', 'high and level (55)'], 2: ['Tone 2', 'rising (35)'], 3: ['Tone 3', 'falling, then rising (214)'], 4: ['Tone 4', 'sharp fall (51)'], 5: ['Neutral tone', 'short, light']
+partikel tanya	question particle
+Empat nada · pilih suku kata, lalu ketuk kartunya	The four tones · choose a syllable, then tap a card
+Putar keempat nada	Play all four tones
+'pesawat'	'aeroplane'
+'Tiongkok'	'China'
+'pensil'	'pencil'
+'musik'	'music'
+'kemarin'	'yesterday'
+'belajar'	'to study'
+'bir'	'beer'
+'sekolah'	'school'
+'guru'	'teacher'
+'berwisata'	'to travel'
+'halo'	'hello'
+'nasi'	'cooked rice'
+'mobil'	'car'
+'tahun lalu'	'last year'
+'bahasa Mandarin'	'Mandarin Chinese'
+'sampai jumpa'	'goodbye'
+16 pasangan nada · baris = nada pertama, kolom = nada kedua	16 tone pairs · row = first tone, column = second tone
++ nada ${t}	+ tone ${t}
+>nada ${r + 1}<	>tone ${r + 1}<
+Tebak pasangan nada	Guess the tone pair
+Putar kata acak, lalu ketuk kotak yang menurutmu benar.	Play a random word, then tap the box you think is right.
+'Kata mana yang tadi diputar?'	'Which word did you hear?'
+Benar!</b>	Correct!</b>
+Belum tepat.</b> Jawabannya ${h} ${p} (nada ${	Not quite.</b> The answer is ${h} ${p} (tones ${
+'Bibir'	'Lips'
+'p lembut, tanpa hembusan'	'p in “spy”, no puff of air'
+'p dengan hembusan kuat'	'p in “pie”, strong puff'
+'seperti m'	'like m'
+'seperti f'	'like f'
+'Ujung lidah'	'Tip of the tongue'
+'t lembut, tanpa hembusan'	't in “sty”, no puff'
+'t dengan hembusan'	't in “tie”, strong puff'
+'seperti n'	'like n'
+'seperti l'	'like l'
+'Pangkal lidah'	'Back of the tongue'
+'k lembut, tanpa hembusan'	'k in “sky”, no puff'
+'k dengan hembusan'	'k in “key”, strong puff'
+'h serak, mendekati kh'	'rough h, close to the ch in “loch”'
+'Lidah datar (selalu + i/ü)'	'Flat tongue (always + i/ü)'
+'j tipis, bibir tersenyum'	'j in “jeep”, lips in a smile'
+'c tipis + hembusan'	'ch in “cheese” + puff'
+'sy tipis'	'between “s” and “sh”'
+'Lidah ditekuk'	'Curled tongue'
+'j berat, lidah ditekuk'	'j in “jerk”, tongue curled'
+'c berat + hembusan'	'ch in “church” + puff'
+'sy berat'	'sh in “shirt”'
+'r tanpa getar, mirip “zh” bersuara'	'between r and the s in “pleasure”'
+'Gigi depan'	'Front teeth'
+'zì', 'ds'	'zì', 'ds in “kids”'
+'ts + hembusan'	'ts in “cats” + puff'
+'Vokal dasar'	'Basic vowels'
+'a seperti “apa”'	'a in “father”'
+'o bulat (uo)'	'aw in “saw” (uo)'
+'ə ditarik ke belakang'	'“uh” with the tongue pulled back'
+'i; setelah z c s zh ch sh r = dengung'	'ee; after z c s zh ch sh r only a buzz'
+'wǔ', 'u'	'wǔ', 'oo in “food”'
+'i dengan bibir bulat'	'ee with rounded lips'
+'Gabungan'	'Combinations'
+'ài', 'ai'	'ài', 'like “eye”'
+'hēi', 'ei'	'hēi', 'ay in “day”'
+'hǎo', 'au'	'hǎo', 'ow in “how”'
+'gǒu', 'ou'	'gǒu', 'oh'
+'Diawali i'	'Starting with i'
+'jiā', 'ia'	'jiā', 'yah'
+'ie (ye)'	'yeh'
+'xiǎo', 'iau'	'xiǎo', 'yow, rhymes with “how”'
+'liù', 'iou'	'liù', 'yo in “yo-yo”'
+'yen (bukan yan)'	'yen (not yan)'
+'xīn', 'in'	'xīn', 'een, short'
+'xiǎng', 'iang'	'xiǎng', 'yahng'
+'tīng', 'ing'	'tīng', 'ing in “sing”'
+'xióng', 'iong'	'xióng', 'yoong'
+'Diawali u'	'Starting with u'
+'huā', 'ua'	'huā', 'wah'
+'guó', 'uo'	'guó', 'waw'
+'kuài', 'uai'	'kuài', 'like “why”'
+'duì', 'uei'	'duì', 'like “way”'
+'wán', 'uan'	'wán', 'wahn'
+'chūn', 'uen'	'chūn', '“wen” said quickly'
+'huáng', 'uang'	'huáng', 'wahng'
+'Diawali ü'	'Starting with ü'
+'xué', 'üe'	'xué', 'ü + eh'
+'yuǎn', 'üen'	'yuǎn', 'ü + en'
+'yún', 'ün'	'yún', 'ü + n'
+'Sengau -n / -ng'	'Nasals -n / -ng'
+'fàn', 'an'	'fàn', 'ahn'
+'rén', 'ən'	'rén', 'en in “taken”'
+'máng', 'ang'	'máng', 'ahng'
+'lěng', 'əng'	'lěng', 'ung in “hung”'
+'hóng', 'ung'	'hóng', 'oong'
+'Khusus'	'Special'
+'ar dengan lidah ditekuk'	'American “are”, tongue curled'
+'21 bunyi awal · ketuk untuk mendengar'	'21 initials · tap to listen'
+'Bunyi akhir · ketuk untuk mendengar'	'Finals · tap to listen'
+'vertikal'	'vertical'
+'ke kiri bawah'	'down to the left'
+'titik'	'dot'
+'ke kanan bawah'	'down to the right'
+'naik ke kanan'	'rising to the right'
+'belokan'	'turn'
+'kait'	'hook'
+8 goresan dasar	8 basic strokes
+contoh: ${	e.g. ${
+Urutan goresan · tonton lalu tulis sendiri	Stroke order · watch, then write it yourself
+▶ Animasi	▶ Animation
+✍ Tulis sendiri	✍ Write it yourself
+${SPK} Dengar</button>	${SPK} Listen</button>
+Pilih hanzi di atas. “Tulis sendiri”: gores dengan jari atau mouse sesuai urutan; goresan yang salah akan ditolak.	Choose a character above. “Write it yourself”: draw the strokes in order with your finger or mouse; a wrong stroke is not accepted.
+'Data goresan tidak bisa dimuat (perlu internet untuk pertama kali).'	'The stroke data could not be loaded (internet is needed the first time).'
+'Animasi goresan perlu koneksi internet untuk pertama kali dimuat.'	'The stroke animation needs an internet connection the first time.'
+'Mulai menulis di kotak.'	'Start writing in the box.'
+Selesai!</b> ${s.totalMistakes} kesalahan.	Done!</b> ${s.totalMistakes === 1 ? '1 mistake' : s.totalMistakes + ' mistakes'}.
+0–10 · ketuk untuk mendengar	0–10 · tap to listen
+Latihan angka acak	Random number practice
+0–9.999<	0–9,999<
+0–99.999<	0–99,999<
+>Angka baru<	>New number<
+>Tampilkan jawaban<	>Show the answer<
+Coba ucapkan dulu, lalu tampilkan jawaban.	Say it first, then show the answer.
+'id-ID'	'en-GB'
+['Nada 1 ( ˉ )', 'Nada 2 ( ˊ )', 'Nada 3 ( ˇ )', 'Nada 4 ( ˋ )']	['Tone 1 ( ˉ )', 'Tone 2 ( ˊ )', 'Tone 3 ( ˇ )', 'Tone 4 ( ˋ )']
+'Dengarkan. Nada berapa?'	'Listen. Which tone is it?'
+'Dengarkan, lalu pilih pinyin yang benar.'	'Listen, then choose the correct pinyin.'
+'Dengarkan. Angka berapa?'	'Listen. Which number is it?'
+Tulisan hanzi untuk ${	The characters for ${
+('id-ID')} adalah…	('en-GB')} are…
+'“Dua orang” dalam Mandarin adalah…'	'“Two people” in Mandarin is…'
+'Di depan kata satuan memakai 两: 两个人.'	'Before a measure word use 两: 两个人.'
+'Bulan Februari adalah…'	'The month of February is…'
+'Nama bulan memakai angka biasa: 二月 èryuè.'	'The names of the months use the ordinary numbers: 二月 èryuè.'
+'Dengarkan. Bunyi mana yang kamu dengar?'	'Listen. Which sound do you hear?'
+'Perekaman suara tidak didukung di browser ini.'	'This browser does not support voice recording.'
+'Izin mikrofon ditolak. Izinkan mikrofon di pengaturan browser untuk berlatih.'	'Access to the microphone was refused. Allow it in your browser settings to practise.'
+btn.title = 'Rekam'	btn.title = 'Record'
+btn.title = 'Berhenti'	btn.title = 'Stop'
+Terdengar: <	Heard: <
+kecocokan ${pct}%	match ${pct}%
+Bagus!</b>	Good!</b>
+' · hampir, coba lagi'	' · almost, try again'
+' · coba lebih pelan dan jelas'	' · try to speak more slowly and clearly'
+'Pengenalan suara tidak tersedia; dengarkan rekamanmu dan bandingkan dengan contoh.'	'Speech recognition is not available; listen to your recording and compare it with the example.'
+title="Rekam" aria-label="Rekam suaramu"	title="Record" aria-label="Record your voice"
+@app.js
+'Kosakata inti' : 'Kosakata';	'Core vocabulary' : 'Vocabulary';
+{ Menyimak: '听力', Membaca: '阅读', Menulis: '书写', Berbicara: '口语', Menerjemahkan: '翻译' }	{ Listening: '听力', Reading: '阅读', Writing: '书写', Speaking: '口语', Translation: '翻译' }
+aria-label="Lokasi"	aria-label="Location"
+=> `Tahap ${s.no} · ${s.name}`	=> `Stage ${s.no} · ${s.name}`
+aria-label="Tampilan"	aria-label="Display"
+aria-pressed="${View.id}">Arti</button>	aria-pressed="${View.id}">Meaning</button>
+'Panduan level']	'Level guide']
+'Tata bahasa penting']	'Key grammar']
+['latihan', 'Latihan']	['latihan', 'Practice']
+'Ganti ke mode siang' : 'Ganti ke mode malam'	'Switch to light mode' : 'Switch to dark mode'
+>Mata pelajaran lain<	>Other subjects<
+>Suara dan tampilan<	>Sound and display<
+Kecepatan suara: <b	Speech speed: <b
+aria-label="Kecepatan suara"	aria-label="Speech speed"
+>Suara Mandarin<	>Mandarin voice<
+aria-label="Pilih suara"	aria-label="Choose a voice"
+Belum ada suara Mandarin di perangkat ini.	There is no Mandarin voice on this device yet.
+Coba suara</button>	Try the voice</button>
+> Tampilkan pinyin<	> Show pinyin<
+> Tampilkan arti<	> Show the meaning<
+Suara memakai mesin suara perangkatmu. Jika tidak ada suara Mandarin: Windows → Pengaturan → Waktu &amp; bahasa → Ucapan → tambah “Chinese (Simplified)”; Android → Google Text-to-speech → pasang bahasa Mandarin; iPhone/Mac sudah punya.	The site uses the speech engine of your device. If there is no Mandarin voice: Windows → Settings → Time &amp; language → Speech → add “Chinese (Simplified)”; Android → Google Text-to-speech → install Chinese; iPhone and Mac already have one.
+`${n} kata ditambahkan ke kartu hafalan.` : 'Semua kata ini sudah ada di kartu hafalan.'	`${n} ${n === 1 ? 'word' : 'words'} added to your flashcards.` : 'All these words are already in your flashcards.'
+>Contoh kalimat<	>Example sentences<
+">Pelajaran ${L.id}</a>	">Lesson ${L.id}</a>
+data-one="1">+ Kartu hafalan<	data-one="1">+ Flashcards<
+'Susun menjadi kalimat yang benar.'	'Put the words in the right order.'
+'Pilih kata yang tepat untuk mengisi bagian kosong.'	'Choose the word that fits the gap.'
+'Apa arti kata ini?'	'What does this word mean?'
+Mana yang berarti “	Which one means “
+'Dengarkan. Kata mana yang kamu dengar?'	'Listen. Which word do you hear?'
+'Pilih pinyin yang benar.'	'Choose the correct pinyin.'
+} dibaca ${	} is read ${
+'Pilih gambar yang sesuai.'	'Choose the matching picture.'
+${SPK} Putar</button>	${SPK} Play</button>
+title = 'Latihan', onDone	title = 'Practice', onDone
+${esc(title)} selesai<	${esc(title)} finished<
+${right} dari ${qs.length} benar. ${	${right} of ${qs.length} correct. ${
+'Hebat! Kamu siap lanjut.'	'Great! You are ready to go on.'
+'Lumayan. Ulangi sekali lagi supaya lebih mantap.'	'Not bad. Do it once more to make it stick.'
+'Baca lagi materinya, lalu coba lagi. Tidak apa-apa, ini bagian dari belajar.'	'Read the lesson again, then try once more. That is fine, it is part of learning.'
+data-again>Ulangi<	data-again>Do it again<
+aria-label="Jawabanmu"	aria-label="Your answer"
+>Ulang susun<	>Start over<
+>Periksa<	>Check<
+'Benar' : 'Belum tepat'	'Correct' : 'Not quite'
+'Lanjut' : 'Lihat hasil'	'Next' : 'See the result'
+'Pakai semua potongan kata dulu.'	'Use all the words first.'
+Mandarin Ladder · Belajar Mandarin dari nol sampai HSK 9	Mandarin Ladder · Learn Mandarin from zero to HSK 9
+'Untuk pelajar SD dan SMP: 80 sampai 600 kata, dengan banyak gambar.'	'For school pupils: 80 to 600 words, with plenty of pictures.'
+['Anak & remaja', '4 level']	['Children & teens', '4 levels']
+'Tes berbicara Dasar dan Menengah: mengulang, menjawab, bercerita dari gambar.'	'Speaking tests, Basic and Intermediate: repeat, answer, and tell a story from pictures.'
+['Lisan', 'Dasar · Menengah']	['Oral', 'Basic · Intermediate']
+'Format lama, 150 sampai 5.000+ kata. Tangga belajar yang masih banyak dipakai buku dan kursus.'	'The old format, 150 to 5,000+ words. Many books and courses still follow this ladder.'
+['Remaja & dewasa', '6 level']	['Teens & adults', '6 levels']
+'Format ujian reguler sejak 13 Desember 2026, dengan berbicara mulai level 3 dan menerjemahkan di level 7–9.'	'The format of the regular exams since 13 December 2026, with speaking from level 3 and translation at levels 7–9.'
+['Format baru', '9 level']	['New format', '9 levels']
+<h1>Belajar Mandarin dari nol sampai HSK 9 <	<h1>Learn Mandarin from zero to HSK 9 <
+Tangga belajar yang runut untuk pemula sungguhan: mulai dari bunyi dan nada, lalu pelajaran bertahap dengan kosakata, tata bahasa, dialog, latihan dan kartu hafalan, sampai persiapan ujian YCT 1–4, YCT Speaking, HSK 1–6 dan HSK 3.0.	A clear ladder for true beginners: start with sounds and tones, then climb through graded lessons with vocabulary, grammar, dialogues, practice and flashcards, up to preparation for YCT 1–4, YCT Speaking, HSK 1–6 and HSK 3.0.
+>Lanjutkan ${esc(lastL.id)}	>Continue ${esc(lastL.id)}
+>Panduan belajar<	>Study guide<
+>Mulai dari nol ${	>Start from zero ${
+>Peta ujian YCT &amp; HSK<	>Map of the YCT &amp; HSK exams<
+${due} kartu menunggu<	${due} ${due === 1 ? 'card' : 'cards'} waiting<
+Kata hari ini · 今日一词	Word of the day · 今日一词
+>Jalur cepat<	>Quick routes<
+Anak SD–SMP: <b>Fondasi → Tahap 1–3 → YCT 1–4</b>.<br>Remaja &amp; dewasa: <b>Fondasi → Tahap 1–3 → HSK 1–3 → Tahap 4–7</b>.	School pupils: <b>Foundations → Stages 1–3 → YCT 1–4</b>.<br>Teens &amp; adults: <b>Foundations → Stages 1–3 → HSK 1–3 → Stages 4–7</b>.
+<h2>Tangga belajar</h2><p>Kerjakan dari bawah ke atas. Satu pelajaran ±30–45 menit.</p>	<h2>The ladder</h2><p>Work your way up. One lesson takes about 30–45 minutes.</p>
+>Panduan level · ${s.coreList.length + ' kata inti'}<	>Level guide · ${s.coreList.length + ' core words'}<
+/${pg.total} pelajaran${s.guide ? ' + panduan level' : ''}<	/${pg.total} lessons${s.guide ? ' + level guide' : ''}<
+<h2>Ujian</h2><p>Format, tips dan simulasi.</p>	<h2>Exams</h2><p>Formats, tips and mock tests.</p>
+<h2>Alat belajar</h2>	<h2>Study tools</h2>
+<h3>Kartu hafalan</h3><p>Pengulangan berjarak: kata yang sulit muncul lebih sering, kata yang sudah hafal muncul lebih jarang.</p>	<h3>Flashcards</h3><p>Spaced repetition: difficult words come back more often, words you know come back less often.</p>
+<h3>Kamus kata</h3><p>${WORDS.length.toLocaleString('id-ID')} kata dengan pinyin, arti, level YCT/HSK dan contoh kalimat.</p>	<h3>Dictionary</h3><p>${WORDS.length.toLocaleString('en-GB')} words with pinyin, meaning, YCT/HSK level and example sentences.</p>
+<h3>Latihan berbicara</h3><p>Rekam suaramu: mengulang kalimat, menjawab pertanyaan, bercerita dari gambar.</p>	<h3>Speaking practice</h3><p>Record your voice: repeat sentences, answer questions, tell a story from pictures.</p>
+[['Beranda', '#'], ['Mulai di sini']]	[['Home', '#'], ['Start here']]
+Panduan untuk pemula</p><h1>Mulai belajar Mandarin dari nol <	A guide for beginners</p><h1>Start learning Mandarin from zero <
+Halaman ini menjelaskan cara memakai Mandarin Ladder supaya belajarmu teratur, dari hari pertama sampai siap ujian.	This page explains how to use Mandarin Ladder so that your study stays on track, from the first day until you are ready for an exam.
+1. Pilih jalurmu	1. Choose your route
+<th>Kamu adalah…</th><th>Jalur</th><th>Ujian yang cocok</th>	<th>You are…</th><th>Route</th><th>Suitable exams</th>
+<td>Pelajar SD (7–12 tahun)</td><td>Fondasi → Tahap 1 → Tahap 2</td><td>YCT 1 → YCT 2 → YCT 3, lalu YCT Speaking Dasar</td>	<td>A primary school pupil (7–12)</td><td>Foundations → Stage 1 → Stage 2</td><td>YCT 1 → YCT 2 → YCT 3, then YCT Speaking Basic</td>
+<td>Pelajar SMP (12–15 tahun)</td><td>Fondasi → Tahap 1–3</td><td>YCT 2 → YCT 3 → YCT 4, YCT Speaking Menengah; atau langsung HSK</td>	<td>A lower secondary pupil (12–15)</td><td>Foundations → Stages 1–3</td><td>YCT 2 → YCT 3 → YCT 4, YCT Speaking Intermediate; or straight to HSK</td>
+<td>SMA, mahasiswa, dewasa</td><td>Fondasi → Tahap 1–3 → Tahap 4–7</td><td>HSK 1 → HSK 6 (2.0) atau HSK 3.0 level 1–9</td>	<td>An older pupil, student or adult</td><td>Foundations → Stages 1–3 → Stages 4–7</td><td>HSK 1 → HSK 6 (2.0) or HSK 3.0 levels 1–9</td>
+<td>Sudah pernah belajar</td><td>Kerjakan latihan di akhir Tahap 1, 2 atau 3; mulai dari tahap yang skornya di bawah 80%</td><td>Simulasi ujian sesuai level</td>	<td>Someone who has studied before</td><td>Do the practice of the last lessons of Stage 1, 2 or 3; begin with the stage where you score below 80%</td><td>The mock test for your level</td>
+2. Cara mengerjakan satu pelajaran	2. How to work through a lesson
+<b>Dengarkan dulu.</b> Ketuk setiap kata dan kalimat (ikon speaker). Ucapkan keras-keras menirukan suaranya.	<b>Listen first.</b> Tap every word and sentence (the speaker icon). Say it out loud, copying the voice.
+<b>Pahami polanya.</b> Baca bagian tata bahasa; setiap pola punya contoh yang bisa diputar.	<b>Understand the pattern.</b> Read the grammar section; every pattern has examples you can play.
+<b>Baca dialog dua kali:</b> pertama dengan pinyin dan arti, kedua dengan pinyin dan arti disembunyikan (tombol <i>Pinyin</i>/<i>Arti</i>).	<b>Read the dialogue twice:</b> first with pinyin and meaning, then with both hidden (the <i>Pinyin</i> and <i>Meaning</i> buttons).
+<b>Kerjakan Latihan</b> sampai skor ≥ 80%. Pelajaran ditandai ✓ di menu.	<b>Do the practice</b> until you score ≥ 80%. The lesson gets a ✓ in the menu.
+<b>Tambahkan kosakata ke kartu hafalan</b> dan ulangi setiap hari.	<b>Add the vocabulary to your flashcards</b> and review it every day.
+3. Rutinitas harian (30–45 menit)	3. Daily routine (30–45 minutes)
+<td>5–10 menit</td><td>Kartu hafalan: kerjakan semua kartu yang jatuh tempo</td>	<td>5–10 minutes</td><td>Flashcards: do all the cards that are due</td>
+<td>20–25 menit</td><td>Satu bagian pelajaran baru (kosakata + tata bahasa, atau dialog + latihan)</td>	<td>20–25 minutes</td><td>One part of a new lesson (vocabulary + grammar, or dialogue + practice)</td>
+<td>5–10 menit</td><td>Latihan berbicara: rekam 3–5 kalimat, dengarkan, perbaiki nada</td>	<td>5–10 minutes</td><td>Speaking practice: record 3–5 sentences, listen, correct your tones</td>
+4. Perkiraan waktu	4. How long it takes
+Dengan 30–45 menit per hari, 5–6 hari per minggu:	With 30–45 minutes a day, 5–6 days a week:
+<th>Tahap</th><th>Lama</th><th>Setelah selesai, kamu siap untuk</th>	<th>Stage</th><th>Time</th><th>When you finish, you are ready for</th>
+<td>Fondasi</td><td>1–2 minggu</td><td>membaca pinyin dan mengucapkan nada</td>	<td>Foundations</td><td>1–2 weeks</td><td>reading pinyin and pronouncing the tones</td>
+<td>Tahap 1 · Pemula</td><td>±2–3 bulan</td>	<td>Stage 1 · Beginner</td><td>±2–3 months</td>
+<td>Tahap 2 · Pemula lanjut</td><td>±2–3 bulan</td><td>YCT 3, HSK 2, HSK 3.0 level 1, YCT Speaking Dasar</td>	<td>Stage 2 · Upper beginner</td><td>±2–3 months</td><td>YCT 3, HSK 2, HSK 3.0 level 1, YCT Speaking Basic</td>
+<td>Tahap 3 · Dasar mandiri</td><td>±4–6 bulan</td><td>YCT 4, HSK 3, HSK 3.0 level 2, YCT Speaking Menengah</td>	<td>Stage 3 · Independent basics</td><td>±4–6 months</td><td>YCT 4, HSK 3, HSK 3.0 level 2, YCT Speaking Intermediate</td>
+<td>Tahap 4 · HSK 4</td><td>±6 bulan</td>	<td>Stage 4 · HSK 4</td><td>±6 months</td>
+<td>Tahap 5 · HSK 5</td><td>±9–12 bulan</td><td>HSK 5, HSK 3.0 level 4–5</td>	<td>Stage 5 · HSK 5</td><td>±9–12 months</td><td>HSK 5, HSK 3.0 levels 4–5</td>
+<td>Tahap 6–7</td><td>1–3 tahun</td><td>HSK 6, HSK 3.0 level 6 dan 7–9</td>	<td>Stages 6–7</td><td>1–3 years</td><td>HSK 6, HSK 3.0 levels 6 and 7–9</td>
+Ini perkiraan kasar; setiap orang berbeda. Yang penting konsisten setiap hari.	This is a rough guide; everyone is different. What counts is doing a little every day.
+5. Siap?	5. Ready?
+Mulailah dari pelajaran pertama Fondasi. Jangan dilompati: nada dan pinyin adalah dasar dari semuanya.	Begin with the first lesson of Foundations. Do not skip it: tones and pinyin are the base of everything else.
+Mulai pelajaran 0-1	Start lesson 0-1
+return 'Mulai di sini';	return 'Start here';
+[['Beranda', '#'], [stageLabel(S), 	[['Home', '#'], [stageLabel(S), 
+</span> Pelajaran ${L.id}	</span> Lesson ${L.id}
+aria-label="Bagian pelajaran"	aria-label="Parts of the lesson"
+>Pelajaran</a>	>Lesson</a>
+>Latihan</a>	>Practice</a>
+aria-label="Pelajaran lain"	aria-label="Other lessons"
+<small>Sebelumnya</small>	<small>Previous</small>
+<small>Berikutnya</small>	<small>Next</small>
+ · panduan level</a>	 · level guide</a>
+title: `Latihan ${L.id}`	title: `Practice ${L.id}`
+Lanjut ke ${next.id}	Go on to ${next.id}
+>Baca lagi pelajarannya<	>Read the lesson again<
+>+ Kosakata ke kartu<	>+ Words to flashcards<
+return `Latihan ${L.id}`	return `Practice ${L.id}`
+Tujuan pelajaran	What you will learn
+'Kosakata baru', 1	'New vocabulary', 1
+'Kosakata', 0	'Vocabulary', 0
+}Tata bahasa</h2>	}Grammar</h2>
+3. Dialog</h2>	3. Dialogue</h2>
+4. Bacaan</h2><p class="muted">Seperti di ujian: coba baca dulu tanpa pinyin dan arti, lalu jawab pertanyaannya.</p>	4. Reading</h2><p class="muted">As in the exam: first try to read without pinyin and meaning, then answer the questions.</p>
+>Pertanyaan bacaan<	>Questions about the text<
+. Catatan</h2>	. Notes</h2>
+'Budaya dan tips'	'Culture and tips'
+>Kerjakan latihan ${	>Do the practice ${
+>+ Semua kosakata ke kartu hafalan<	>+ All words to flashcards<
+title: 'Bacaan ' + L.id	title: 'Reading ' + L.id
+<th>Arti</th>	<th>Meaning</th>
+<th class="lv-col">Pelajaran</th>	<th class="lv-col">Lesson</th>
+title="Lihat detail"	title="See details"
+/kosakata">Tahap ${(	/kosakata">Stage ${(
+${list.length} kata</span>	${list.length} words</span>
+Ketuk hanzi untuk melihat contoh kalimat. Warna pinyin = nada: <span class="tone1">nada 1</span>, <span class="tone2">nada 2</span>, <span class="tone3">nada 3</span>, <span class="tone4">nada 4</span>, <span class="tone5">netral</span>.	Tap a character to see example sentences. The colour of the pinyin shows the tone: <span class="tone1">tone 1</span>, <span class="tone2">tone 2</span>, <span class="tone3">tone 3</span>, <span class="tone4">tone 4</span>, <span class="tone5">neutral</span>.
+${SPK} Putar semua</button>	${SPK} Play all</button>
+[['Beranda', '#'], [stageLabel(S)]]	[['Home', '#'], [stageLabel(S)]]
+</span> Tahap ${S.no} · ${[S.lessons.length ? S.lessons.length + ' pelajaran' : '', S.guide ? 'panduan level' : '']	</span> Stage ${S.no} · ${[S.lessons.length ? S.lessons.length + ' lessons' : '', S.guide ? 'level guide' : '']
+${pg.done} dari ${pg.total} pelajaran selesai · ${words.length} kata<	${pg.done} of ${pg.total} lessons done · ${words.length} words<
+`✓ selesai · ${p.best}%`	`✓ done · ${p.best}%`
+`terbaik ${p.best}%` : 'sudah dibuka'	`best ${p.best}%` : 'opened'
+L.wordList.length + ' kata'	L.wordList.length + ' words'
+>+ Semua kosakata tahap ini ke kartu hafalan<	>+ All words of this stage to flashcards<
+>Lihat di kamus<	>See in the dictionary<
+[['', 'Pelajaran']] : []), [guideTab(S), 'Panduan'], ['tata-bahasa', 'Tata bahasa']	[['', 'Lessons']] : []), [guideTab(S), 'Guide'], ['tata-bahasa', 'Grammar']
+</small>Ujian YCT &amp; HSK</a>	</small>YCT &amp; HSK exams</a>
+Semua <b>${words.length} kata</b> yang diajarkan di ${S.lessons.length} pelajaran tahap ini.	All <b>${words.length} words</b> taught in the ${S.lessons.length} lessons of this stage.
+>+ Semua ke kartu hafalan<	>+ All to flashcards<
+`Selain ${S.lessons.reduce((a, L) => a + L.wordList.length, 0)} kata di tab Pelajaran, berikut <b>${S.coreList.length} kata inti pilihan</b> yang belum masuk pelajaran.`	`Besides the ${S.lessons.reduce((a, L) => a + L.wordList.length, 0)} words in the Lessons tab, here are <b>${S.coreList.length} selected core words</b> that are not in a lesson yet.`
+`Daftar ini berisi <b>${S.coreList.length} kata inti pilihan</b> untuk level ini: kata penghubung, kata kerja dan kata benda yang paling sering muncul di ujian. Ini bukan daftar resmi lengkap; level ini mencakup ribuan kata, jadi lanjutkan dengan membaca bahan asli dan daftar resmi.`	`This list has <b>${S.coreList.length} selected core words</b> for this level: the linking words, verbs and nouns that come up most often in the exam. It is not the complete official list; this level covers thousands of words, so go on with authentic reading and the official list.`
+title: `Latihan Tahap ${S.no}`	title: `Practice Stage ${S.no}`
+'YCT (Youth Chinese Test) · untuk pelajar SD–SMP'	'YCT (Youth Chinese Test) · for school pupils'
+'YCT Speaking · tes berbicara'	'YCT Speaking · speaking test'
+'HSK 1–6 (format lama 2.0)'	'HSK 1–6 (old format 2.0)'
+'HSK 3.0 · sembilan level (format sejak Desember 2026)'	'HSK 3.0 · nine levels (format since December 2026)'
+[['Beranda', '#'], ['Ujian']]	[['Home', '#'], ['Exams']]
+>Peta ujian<	>Map of the exams<
+<h1>Ujian YCT dan HSK <	<h1>YCT and HSK exams <
+Semua ujian ini diselenggarakan oleh Chinese Testing International (CTI). Pilih ujian untuk melihat format, jumlah kata, tips persiapan, dan mengerjakan simulasi.	All these exams are run by Chinese Testing International (CTI). Choose an exam to see its format, number of words and preparation tips, and to take a mock test.
+<th>Tahap di situs ini</th>	<th>Stage on this site</th>
+<td>Tahap 1 · Pemula</td><td>YCT 1, YCT 2</td><td>HSK 1</td><td>Level 1 (sebagian)</td>	<td>Stage 1 · Beginner</td><td>YCT 1, YCT 2</td><td>HSK 1</td><td>Level 1 (partly)</td>
+<td>Tahap 2 · Pemula lanjut</td><td>YCT 3 · Speaking Dasar</td>	<td>Stage 2 · Upper beginner</td><td>YCT 3 · Speaking Basic</td>
+<td>Tahap 3 · Dasar mandiri</td><td>YCT 4 · Speaking Menengah</td>	<td>Stage 3 · Independent basics</td><td>YCT 4 · Speaking Intermediate</td>
+<td>Tahap 4 · Menengah</td>	<td>Stage 4 · Intermediate</td>
+<td>Tahap 5 · Menengah atas</td><td>–</td><td>HSK 5</td><td>Level 4–5</td>	<td>Stage 5 · Upper intermediate</td><td>–</td><td>HSK 5</td><td>Levels 4–5</td>
+<td>Tahap 6 · Mahir</td><td>–</td><td>HSK 6</td><td>Level 5–6</td>	<td>Stage 6 · Advanced</td><td>–</td><td>HSK 6</td><td>Levels 5–6</td>
+<td>Tahap 7 · Profesional</td><td>–</td><td>–</td><td>Level 7–9</td>	<td>Stage 7 · Proficient</td><td>–</td><td>–</td><td>Levels 7–9</td>
+>ada simulasi<	>mock test<
+>latihan bicara<	>speaking practice<
+>terbaik ${best}%<	>best ${best}%<
+return 'Ujian YCT & HSK';	return 'YCT & HSK exams';
+[['Beranda', '#'], ['Ujian', '#/ujian'], 	[['Home', '#'], ['Exams', '#/ujian'], 
+">skor ${	">score ${
+<h2>Format ujian</h2>	<h2>Exam format</h2>
+<th>Bagian</th>${X.sections.some(s => s[1]) ? '<th>Isi</th>' : ''}<th class="c">Soal</th><th class="c">± Menit</th>	<th>Section</th>${X.sections.some(s => s[1]) ? '<th>Content</th>' : ''}<th class="c">Questions</th><th class="c">± Minutes</th>
+Waktu per bagian adalah perkiraan; ujian resmi juga memberi waktu mengisi lembar jawaban.	The time per section is approximate; the official exam also gives time to fill in the answer sheet.
+'Kemampuan yang diharapkan'	'What you should be able to do'
+<h2>Cara bersiap</h2>	<h2>How to prepare</h2>
+<h2>Belajar di Mandarin Ladder</h2>	<h2>Study on Mandarin Ladder</h2>
+<h2>Simulasi</h2><p>${X.mock.short ? 'Simulasi <b>ringkas</b>' : 'Simulasi'} dengan ${	<h2>Mock test</h2><p>${X.mock.short ? 'A <b>short</b> mock test' : 'A mock test'} with ${
+} soal yang dibuat acak dari kosakata dan kalimat di situs ini, dengan timer ${X.mock.minutes} menit. Bentuk soalnya meniru ujian asli (gambar, dengar, isian, menyusun kalimat), tetapi bukan soal resmi.	} questions, put together at random from the vocabulary and sentences on this site, with a timer of ${X.mock.minutes} minutes. The question types follow the real exam (pictures, listening, gap filling, word order), but these are not official questions.
+>Mulai simulasi ${	>Start the mock test ${
+<h2>Latihan</h2><p>	<h2>Practice</h2><p>
+>Latihan bicara ${X.speak === 'dasar' ? 'Dasar' : 'Menengah'}	>Speaking practice: ${X.speak === 'dasar' ? 'Basic' : 'Intermediate'}
+<h2>Sumber</h2>	<h2>Sources</h2>
+Format ujian dapat diperbarui oleh penyelenggara. Pastikan selalu dengan situs resmi atau pusat ujian sebelum mendaftar.	The organiser may update the exam format. Always check with the official website or your test centre before you register.
+'Dengarkan, lalu nilai: apakah gambar sesuai? (✓/✗)' : 'Apakah kata dan gambar sesuai? (✓/✗)'	'Listen, then decide: does the picture match? (✓/✗)' : 'Do the word and the picture match? (✓/✗)'
+'Dengarkan, lalu pilih gambar yang sesuai.'	'Listen, then choose the matching picture.'
+'Pilih gambar yang sesuai dengan kata.'	'Choose the picture that matches the word.'
+'Dengarkan kalimatnya, lalu pilih artinya.' : 'Apa arti kalimat ini?'	'Listen to the sentence, then choose its meaning.' : 'What does this sentence mean?'
+Tulis hanzi yang tepat untuk pinyin ( ${wt ? wt.p : ''} ).	Choose the right characters for the pinyin ( ${wt ? wt.p : ''} ).
+, ['Simulasi']])}	, ['Mock test']])}
+Sisa waktu <b	Time left <b
+>0/${qs.length} dijawab<	>0/${qs.length} answered<
+>Selesai &amp; nilai<	>Finish &amp; score<
+${esc(X.family)} · simulasi<	${esc(X.family)} · mock test<
+${qs.length} soal · ${m.minutes} menit${m.py ? ' · dengan pinyin' : ''}	${qs.length} questions · ${m.minutes} minutes${m.py ? ' · with pinyin' : ''}
+sec === 'Menyimak'	sec === 'Listening'
+Setiap audio boleh diputar <b>' + maxPlay + ' kali</b>' + (X.family === 'HSK 3.0' ? ' di simulasi ini.' : ', seperti di ujian asli.')	Each recording may be played <b>' + (maxPlay === 1 ? 'once' : maxPlay === 2 ? 'twice' : maxPlay + ' times') + '</b>' + (X.family === 'HSK 3.0' ? ' in this mock test.' : ', as in the real exam.')
+${SPK} Putar <span	${SPK} Play <span
+'Tidak sesuai' : 'Sesuai'	'Does not match' : 'Matches'
+data-again>Soal baru<	data-again>New questions<
+/${qs.length} dijawab`	/${qs.length} answered`
+'Waktu habis! Jawabanmu dinilai sekarang.'	'Time is up! Your answers are being scored now.'
+/^\d+ · lulus \d/	/^\d+ · pass \d/
+(good60 ? 'LULUS' : 'belum lulus') : (good60 ? 'di atas patokan' : 'di bawah patokan')	(good60 ? 'PASS' : 'not passed yet') : (good60 ? 'above the yardstick' : 'below the yardstick')
+Hasil: ${ok} dari ${qs.length} benar (${pct}%)	Result: ${ok} of ${qs.length} correct (${pct}%)
+`Perkiraan skor: <b>	`Estimated score: <b>
+'batas lulus' : 'patokan simulasi'	'pass mark' : 'yardstick of this mock test'
+</b>, terus berlatih!	</b>, keep practising!
+<th>Bagian</th><th class="c">Benar</th>	<th>Section</th><th class="c">Correct</th>
+Skor ini hanya perkiraan dari simulasi, bukan konversi resmi. Gulir ke atas untuk melihat jawaban yang benar.	This score is only an estimate from the mock test, not an official conversion. Scroll up to see the correct answers.
+data-again>Coba soal baru<	data-again>Try new questions<
+>Kembali ke panduan<	>Back to the guide<
+`${left} soal belum dijawab. Tetap selesaikan?`	`${left} ${left === 1 ? 'question is' : 'questions are'} not answered yet. Finish anyway?`
+return `Simulasi ${X.name}`	return `Mock test ${X.name}`
+[['Beranda', '#'], ['Kartu hafalan']])}<header class="page-head"><p class="eyebrow">Pengulangan berjarak</p><h1>Kartu hafalan <	[['Home', '#'], ['Flashcards']])}<header class="page-head"><p class="eyebrow">Spaced repetition</p><h1>Flashcards <
+Kartu yang kamu ingat naik ke kotak berikutnya dan muncul lagi beberapa hari kemudian (1, 3, 7, 16, 40 hari). Kartu yang masih ragu diulang besok, dan kartu yang lupa kembali ke kotak 0.	A card you remember moves up to the next box and comes back some days later (1, 3, 7, 16, 40 days). A card you are unsure about comes back tomorrow, and a card you forgot goes back to box 0.
+</b>kotak ${i}<	</b>box ${i}<
+Sisi depan:	Front side:
+>Hanzi → arti<	>Hanzi → meaning<
+>Arti → hanzi<	>Meaning → hanzi<
+>Dengar → arti<	>Listen → meaning<
+>Tambah kartu</h2><p>Pilih kosakata yang ingin dihafal:</p>	>Add cards</h2><p>Choose the vocabulary you want to learn:</p>
+Total ${total} kartu. Data tersimpan di browser ini saja.	${total} ${total === 1 ? 'card' : 'cards'} in total. The data is stored in this browser only.
+`Selesai! ${due.length} kartu sudah diulang hari ini.` : total ? 'Tidak ada kartu yang jatuh tempo sekarang. Kembali lagi besok!' : 'Belum ada kartu. Tambahkan kosakata dari pelajaran atau tombol di bawah.'	`Done! You reviewed ${due.length} ${due.length === 1 ? 'card' : 'cards'} today.` : total ? 'No cards are due right now. Come back tomorrow!' : 'No cards yet. Add vocabulary from a lesson or with the buttons below.'
+${SPK} Putar lagi</button>	${SPK} Play again</button>
+aria-label="Balik kartu"	aria-label="Turn the card over"
+>ketuk untuk membalik<	>tap to turn over<
+>Lupa<small>ulang hari ini</small>	>Forgot<small>again today</small>
+>Ragu<small>besok</small>	>Unsure<small>tomorrow</small>
+>Ingat<small>${SRS.GAPS[Math.min(5, ((SRS.all()[w.id] || {}).b || 0) + 1)]} hari</small>	>Remembered<small>${(n => n === 1 ? '1 day' : n + ' days')(SRS.GAPS[Math.min(5, ((SRS.all()[w.id] || {}).b || 0) + 1)])}</small>
+return 'Kartu hafalan';	return 'Flashcards';
+[['Beranda', '#'], ['Kamus']])}<header class="page-head"><p class="eyebrow">${WORDS.length.toLocaleString('id-ID')} kata</p><h1>Kamus kata <	[['Home', '#'], ['Dictionary']])}<header class="page-head"><p class="eyebrow">${WORDS.length.toLocaleString('en-GB')} words</p><h1>Dictionary <
+Semua kata di Mandarin Ladder. Cari dengan hanzi, pinyin (tanpa nada juga bisa, misalnya <i>xuexi</i>) atau arti bahasa Indonesia.	All the words of Mandarin Ladder. Search by hanzi, pinyin (also without tones, for example <i>xuexi</i>) or English meaning.
+placeholder="Cari: 学习, xuexi, belajar" aria-label="Cari kata"	placeholder="Search: 学习, xuexi, study" aria-label="Search for a word"
+>Semua level<	>All levels<
+>+ Hasil ke kartu<	>+ Results to flashcards<
+Level YCT ditentukan dari kesetaraan YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), dengan penyesuaian untuk kata anak-anak; daftar resmi YCT bisa sedikit berbeda. Kata HSK 7–9 adalah pilihan kata inti, bukan daftar lengkap.	The YCT level is derived from the correspondence YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), adjusted for children's words; the official YCT lists may differ slightly. The words of HSK 7–9 are a selection of core words, not the complete list.
+`${res.length} kata${res.length > 300 ? ' · menampilkan 300 pertama' : ''}`	`${res.length} ${res.length === 1 ? 'word' : 'words'}${res.length > 300 ? ' · showing the first 300' : ''}`
+>Tidak ditemukan.<	>Nothing found.<
+`${n} kata ditambahkan ke kartu hafalan.` : 'Semua sudah ada di kartu.'	`${n} ${n === 1 ? 'word' : 'words'} added to your flashcards.` : 'They are all in your flashcards already.'
+return 'Kamus';	return 'Dictionary';
+[['Beranda', '#'], ['Latihan berbicara']]	[['Home', '#'], ['Speaking practice']]
+<h1>Latihan berbicara <	<h1>Speaking practice <
+Latihan dengan bentuk soal seperti YCT Speaking, HSKK dan bagian berbicara HSK 3.0. Dengarkan contoh, rekam suaramu, lalu bandingkan.	Practice with the question types of YCT Speaking, HSKK and the speaking part of HSK 3.0. Listen to the example, record your voice, then compare.
+<h2>Cara berlatih</h2><ol><li>Ketuk ${	<h2>How to practise</h2><ol><li>Tap ${
+} untuk mendengar contoh.</li><li>Ketuk mikrofon untuk merekam (izinkan akses mikrofon). Ketuk lagi untuk berhenti.</li><li>Di Chrome/Edge, suaramu juga dikenali otomatis dan dibandingkan dengan teks contoh.</li><li>Dengarkan rekamanmu: apakah nadanya sama dengan contoh?</li>	} to hear the example.</li><li>Tap the microphone to record (allow access to the microphone). Tap again to stop.</li><li>In Chrome and Edge your speech is also recognised automatically and compared with the example text.</li><li>Listen to your recording: are the tones the same as in the example?</li>
+'Tips ujian lisan'	'Tips for oral exams'
+<li>Bicara dengan suara jelas dan kecepatan sedang; jangan terburu-buru.</li><li>Jawab dengan <b>kalimat lengkap</b>, bukan satu kata.</li><li>Kalau lupa kata, ganti dengan kata lain yang kamu tahu; jangan diam lama.</li><li>Gunakan waktu persiapan untuk menulis kata kunci, bukan kalimat penuh.</li>	<li>Speak clearly and at a moderate speed; do not rush.</li><li>Answer in <b>complete sentences</b>, not in single words.</li><li>If you forget a word, use another one that you know; do not stay silent for long.</li><li>Use the preparation time to note down key words, not whole sentences.</li>
+return 'Latihan berbicara';	return 'Speaking practice';
+[['Beranda', '#'], ['Latihan berbicara', '#/bicara'], [L.title]])}<header class="page-head"><p class="eyebrow">Latihan berbicara · ${L.title}	[['Home', '#'], ['Speaking practice', '#/bicara'], [L.title]])}<header class="page-head"><p class="eyebrow">Speaking practice · ${L.title}
+>Format ujiannya</a>.	>See the exam format</a>.
+>Bagian 1 · Dengar dan ulangi <	>Part 1 · Listen and repeat <
+Dengarkan, lalu ulangi persis. Coba juga dengan pinyin dan arti disembunyikan.	Listen, then repeat exactly. Also try it with pinyin and meaning hidden.
+>Bagian 2 · Dengar dan jawab <	>Part 2 · Listen and answer <
+Dengarkan pertanyaan, jawab dengan kalimat pendek tentang dirimu sendiri. Lihat contoh jawaban jika perlu.	Listen to the question and answer with a short sentence about yourself. Look at the sample answer if you need it.
+>Contoh jawaban<	>Sample answer<
+>Bagian ${L.qaList ? 3 : 2} · Ceritakan gambar <	>Part ${L.qaList ? 3 : 2} · Describe the picture <
+'Ucapkan satu atau dua kalimat tentang gambar.' : 'Ceritakan gambar dalam 3–5 kalimat: siapa, kapan, di mana, apa yang terjadi, bagaimana perasaannya.'	'Say one or two sentences about the picture.' : 'Tell the story of the picture in 3–5 sentences: who, when, where, what happens, how they feel.'
+>Bagian 3 · Jawab pertanyaan <	>Part 3 · Answer the question <
+Bicara sekitar 1 menit. Pakai kerangka yang diberikan.	Speak for about 1 minute. Use the outline that is given.
+>Kerangka: <	>Outline: <
+return `Latihan berbicara ${L.title}`	return `Speaking practice ${L.title}`
+[['Beranda', '#'], ['Progres']]	[['Home', '#'], ['Progress']]
+<h1>Progres saya</h1><p class="lede">Semua data tersimpan di browser ini (tidak ada akun). Simpan cadangan jika ingin pindah perangkat.</p>	<h1>My progress</h1><p class="lede">All data is stored in this browser (there are no accounts). Save a backup if you want to move to another device.</p>
+">Pelajaran</h2>	">Lessons</h2>
+<th>Tahap</th><th>Selesai</th><th style="width:40%">Kemajuan</th>	<th>Stage</th><th>Done</th><th style="width:40%">Progress</th>
+<h2>Simulasi ujian</h2>	<h2>Mock tests</h2>
+<th>Ujian</th><th class="c">Terbaik</th><th class="c">Terakhir</th>	<th>Exam</th><th class="c">Best</th><th class="c">Last</th>
+Belum ada simulasi yang dikerjakan.	You have not taken a mock test yet.
+<h2>Kartu hafalan</h2>	<h2>Flashcards</h2>
+<h2>Cadangan</h2>	<h2>Backup</h2>
+>Unduh cadangan (.json)<	>Download a backup (.json)<
+>Pulihkan dari file<	>Restore from a file<
+>Hapus semua progres<	>Delete all progress<
+'mandarin-ladder-progres.json'	'mandarin-ladder-progress.json'
+'Progres dipulihkan.'	'Progress restored.'
+'File tidak bisa dibaca.'	'The file could not be read.'
+'Hapus semua progres dan kartu hafalan di browser ini? Ini tidak bisa dibatalkan.'	'Delete all progress and flashcards in this browser? This cannot be undone.'
+'Progres dihapus.'	'Progress deleted.'
+return 'Progres';	return 'Progress';
+register('sw.js')	register('../sw.js')

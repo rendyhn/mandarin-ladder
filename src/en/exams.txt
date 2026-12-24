@@ -1,0 +1,243 @@
+chinesetest.cn — YCT (format dan tingkat)	chinesetest.cn — YCT (format and levels)
+Wikipedia — Hanyu Shuiping Kaoshi	Wikipedia — Hanyu Shuiping Kaoshi
+Studycli — The New HSK (HSK 3.0)	Studycli — The New HSK (HSK 3.0)
+OLA China — HSK 3.0 mulai Desember 2026	OLA China — HSK 3.0 from December 2026
+HSK3Prep — format dan nilai lulus HSK 3.0	HSK3Prep — HSK 3.0 format and pass marks
+chinesetest.cn — situs resmi HSK	chinesetest.cn — official HSK site
+YCT 1	YCT 1
+±80 kata	±80 words
+±35 menit	±35 minutes
+200 · lulus 120	200 · pass 120
+Pelajar SD kelas awal yang baru mulai belajar (±1 semester, 1–2 jam per minggu).	Primary school pupils who have just started (±1 semester, 1–2 hours a week).
+Fondasi	Foundations
+Tahap 1 · pelajaran 1-1 sampai 1-6	Stage 1 · lessons 1-1 to 1-6
+Menyimak 听力	Listening 听力
+4 bagian: mencocokkan gambar dengan kata, memilih gambar, menjawab pertanyaan pendek	4 parts: match pictures and words, choose a picture, answer short questions
+Membaca 阅读	Reading 阅读
+3 bagian: mencocokkan kata dan gambar, kalimat dan gambar, pertanyaan dan jawaban	3 parts: match words and pictures, sentences and pictures, questions and answers
+Mengenal kata sangat sederhana: angka, keluarga, warna, hewan, makanan	Know very simple words: numbers, family, colours, animals, food
+Memahami salam dan pertanyaan pendek tentang diri sendiri	Understand greetings and short questions about yourself
+Membaca kata sederhana dengan bantuan pinyin	Read simple words with the help of pinyin
+Selesaikan Fondasi (nada, pinyin, angka)	Finish the Foundations (tones, pinyin, numbers)
+Pelajari kata bertanda YCT 1 di Kamus	Learn the words marked YCT 1 in the Dictionary
+Latih soal gambar: dengarkan kata, tunjuk gambarnya	Practise picture questions: listen to a word, point to its picture
+Kerjakan simulasi di bawah 2–3 kali	Take the mock test below 2–3 times
+Menyimak	Listening
+Membaca	Reading
+YCT 2	YCT 2
+±150 kata	±150 words
+±50 menit	±50 minutes
+Pelajar SD yang sudah belajar ±1 tahun (2–3 jam per minggu).	Primary school pupils who have studied for ±1 year (2–3 hours a week).
+Tahap 1 (lengkap)	Stage 1 (complete)
+4 bagian: gambar benar/salah, memilih gambar, dialog pendek, pertanyaan	4 parts: picture true/false, choose a picture, short dialogues, questions
+4 bagian: kata–gambar, kalimat–gambar, pertanyaan–jawaban, isian	4 parts: word–picture, sentence–picture, question–answer, fill in the blank
+Memahami dan memakai kalimat sederhana tentang kegiatan sehari-hari	Understand and use simple sentences about everyday activities
+Menanyakan dan menjawab tentang waktu, tempat dan harga	Ask and answer about time, places and prices
+Membaca kalimat pendek dengan pinyin	Read short sentences with pinyin
+Selesaikan Tahap 1	Finish Stage 1
+Ulangi kartu hafalan setiap hari	Review your flashcards every day
+Dengarkan dialog di setiap pelajaran tanpa melihat teks	Listen to the dialogue of every lesson without looking at the text
+YCT 3	YCT 3
+±300 kata	±300 words
+±60 menit	±60 minutes
+Pelajar SD kelas atas atau SMP yang sudah belajar ±2 tahun.	Upper primary or lower secondary pupils who have studied for ±2 years.
+Tahap 2 (lengkap)	Stage 2 (complete)
+4 bagian (10, 10, 10, 5): gambar, dialog, pertanyaan tentang percakapan	4 parts (10, 10, 10, 5): pictures, dialogues, questions about a conversation
+4 bagian (5, 5, 5, 10): gambar, pasangan kalimat, isian, teks pendek	4 parts (5, 5, 5, 10): pictures, sentence pairs, fill in the blank, short texts
+Berkomunikasi tentang sekolah, hobi, keluarga dan rencana	Communicate about school, hobbies, family and plans
+Memahami percakapan pendek tentang kehidupan sehari-hari	Understand short conversations about daily life
+Membaca teks pendek tanpa bergantung penuh pada pinyin	Read short texts without relying fully on pinyin
+Selesaikan Tahap 2	Finish Stage 2
+Latih membaca kalimat dengan pinyin disembunyikan (tombol “Pinyin”)	Practise reading sentences with the pinyin hidden (the “Pinyin” button)
+Kerjakan simulasi dengan timer	Take the mock test with the timer
+YCT 4	YCT 4
+±600 kata	±600 words
+85 menit	85 minutes
+300 · lulus 180	300 · pass 180
+Pelajar SMP yang sudah belajar ±3 tahun. Level YCT tertinggi, mulai ada bagian <b>menulis</b>.	Lower secondary pupils who have studied for ±3 years. The highest YCT level, and the first with a <b>writing</b> section.
+Tahap 3 (lengkap)	Stage 3 (complete)
+Dialog dan monolog pendek, menjawab pertanyaan	Short dialogues and monologues with questions
+Isian, mencocokkan kalimat, memahami teks	Fill in the blank, match sentences, understand texts
+Menulis 书写	Writing 书写
+Menyusun kata menjadi kalimat dan menulis hanzi	Put words in order to make a sentence, and write characters
+Bercerita dan menjelaskan pendapat dengan kalimat majemuk sederhana	Tell a story and explain an opinion with simple compound sentences
+Memahami teks pendek tentang sekolah, kesehatan, perjalanan	Understand short texts about school, health and travel
+Menulis kalimat benar dan hanzi yang sering dipakai	Write correct sentences and common characters
+Selesaikan Tahap 3	Finish Stage 3
+Latih menyusun kalimat (Latihan → Susun)	Practise putting sentences in order (Practice tab)
+Latih menulis hanzi di pelajaran Fondasi 0-5 dan setiap kartu kata	Practise writing characters in Foundations lesson 0-6 and with every word you learn
+Kerjakan simulasi dengan timer 85 menit	Take the mock test with the 85-minute timer
+Menulis	Writing
+YCT Speaking Dasar	YCT Speaking Basic
+Bicara Dasar	Speaking Basic
+setara YCT 1–2	equal to YCT 1–2
+19 menit (termasuk 7 menit persiapan)	19 minutes (including 7 minutes of preparation)
+100 · lulus 60	100 · pass 60
+Pelajar yang sudah bisa kalimat sederhana. Tes lisan di laboratorium bahasa: kamu menjawab ke mikrofon dan suaramu direkam.	Learners who can already make simple sentences. An oral test in a language lab: you answer into a microphone and your voice is recorded.
+Tahap 1	Stage 1
+Latihan Bicara · Dasar	Speaking practice · Basic
+Bagian 1: Dengar & ulangi	Part 1: Listen & repeat
+Dengarkan kalimat pendek, lalu ulangi persis	Listen to a short sentence, then repeat it exactly
+Bagian 2: Dengar & jawab	Part 2: Listen & answer
+Dengarkan pertanyaan, jawab dengan kalimat pendek	Listen to a question and answer with a short sentence
+Bagian 3: Gambarkan gambar	Part 3: Describe the picture
+Lihat gambar, ucapkan satu–dua kalimat	Look at a picture and say one or two sentences
+Mengucapkan kalimat pendek dengan nada yang jelas	Say short sentences with clear tones
+Menjawab pertanyaan sederhana tentang diri sendiri	Answer simple questions about yourself
+Menyebut apa yang terlihat di gambar: siapa, apa, di mana	Say what you see in a picture: who, what, where
+Latih nada di Fondasi 0-1 dan 0-2	Practise the tones in Foundations 0-1 and 0-2
+Buka <a href="#/bicara">Latihan Bicara</a> → Dasar, rekam dan dengarkan suaramu	Open <a href="#/bicara">Speaking practice</a> → Basic, record yourself and listen back
+Jawab dengan kalimat lengkap: 我是… / 他在… / 这是…	Answer in full sentences: 我是… / 他在… / 这是…
+YCT Speaking Menengah	YCT Speaking Intermediate
+Bicara Menengah	Speaking Intermediate
+setara YCT 3–4	equal to YCT 3–4
+21 menit (termasuk 10 menit persiapan)	21 minutes (including 10 minutes of preparation)
+Pelajar yang sudah bisa bercerita pendek dan menjawab dengan alasan.	Learners who can tell a short story and give reasons for their answers.
+Tahap 2–3	Stages 2–3
+Latihan Bicara · Menengah	Speaking practice · Intermediate
+Ulangi kalimat yang lebih panjang	Repeat longer sentences
+Bagian 2: Gambarkan gambar	Part 2: Describe the picture
+Ceritakan gambar dalam beberapa kalimat	Describe a picture in several sentences
+Bagian 3: Jawab pertanyaan	Part 3: Answer questions
+Jawab pertanyaan terbuka dengan alasan (±1 menit)	Answer open questions with reasons (±1 minute)
+Mengulang kalimat 10–15 karakter dengan lancar	Repeat sentences of 10–15 characters fluently
+Menceritakan gambar dengan urutan: 先…然后…最后…	Describe a picture in order: 先…然后…最后…
+Memberi pendapat dan alasan: 我觉得… 因为…	Give an opinion and reasons: 我觉得… 因为…
+Selesaikan Tahap 2 dan 3	Finish Stages 2 and 3
+Buka <a href="#/bicara">Latihan Bicara</a> → Menengah	Open <a href="#/bicara">Speaking practice</a> → Intermediate
+Siapkan kerangka jawaban 1 menit: jawaban → alasan → contoh → penutup	Prepare a frame for a 1-minute answer: answer → reason → example → closing
+Format lama	Old format
+<p>Sejak <b>13 Desember 2026</b>, ujian reguler HSK 1–6 memakai <a href="#/ujian/hsk30">format HSK 3.0</a>. Jadwal reguler format 2.0 yang terakhir dilaporkan 7 November 2026, dan sampai saat itu belum ada jadwal 2.0 untuk 2027. Nomor levelnya sama di kedua format, jadi periksa versi ujian di pendaftaranmu. Halaman ini tetap berguna sebagai tangga belajar dan untuk pusat ujian yang masih memakai format lama.</p>	<p>Since <b>13 December 2026</b> the regular HSK 1–6 exams use the <a href="#/ujian/hsk30">HSK 3.0 format</a>. The last regular date in the 2.0 format was reported as 7 November 2026, and at that time no 2.0 dates had been announced for 2027. The level numbers are the same in both formats, so check which version you are registering for. This page is still useful as a study ladder and for test centres that keep the old format.</p>
+Ujian lisan terpisah: HSKK	Separate oral exam: HSKK
+<p>Di format HSK 2.0, ujian berbicara terpisah bernama <b>HSKK</b>: 初级 Dasar (setara HSK 1–2: ulangi 15 kalimat, jawab 10 pertanyaan, 2 pertanyaan terbuka), 中级 Menengah (HSK 3–4: ulangi 10 kalimat, gambarkan 2 gambar, 2 pertanyaan) dan 高级 Lanjut (HSK 5–6: ulangi 3 kalimat, membaca keras 1 teks, 2 pertanyaan). Di HSK 3.0, berbicara menjadi bagian wajib mulai level 3.</p>	<p>In the HSK 2.0 format the oral exam is a separate test called <b>HSKK</b>: 初级 Basic (equal to HSK 1–2: repeat 15 sentences, answer 10 questions, 2 open questions), 中级 Intermediate (HSK 3–4: repeat 10 sentences, describe 2 pictures, 2 questions) and 高级 Advanced (HSK 5–6: repeat 3 sentences, read 1 text aloud, 2 questions). In HSK 3.0 speaking is a required part from level 3.</p>
+HSK 1	HSK 1
+150 kata	150 words
+±40 menit	±40 minutes
+Pemula yang sudah belajar ±1 semester (±2–3 jam per minggu). Kertas ujian mencetak pinyin.	Beginners who have studied for ±1 semester (±2–3 hours a week). The paper prints pinyin.
+4 bagian × 5: kata–gambar benar/salah, memilih gambar, dialog–gambar, pertanyaan pendek	4 parts × 5: word–picture true/false, choose a picture, dialogue–picture, short questions
+4 bagian × 5: kata–gambar, kalimat–gambar, pertanyaan–jawaban, isian	4 parts × 5: word–picture, sentence–picture, question–answer, fill in the blank
+Memahami dan memakai kata serta kalimat yang sangat sederhana	Understand and use very simple words and sentences
+Memperkenalkan diri, bertanya waktu, tempat, harga	Introduce yourself, ask about time, places and prices
+Memenuhi kebutuhan komunikasi paling dasar	Meet the most basic communication needs
+Selesaikan Fondasi dan Tahap 1; semua 150 kata HSK 1 ada di sana	Finish the Foundations and Stage 1; all 150 HSK 1 words are taught there
+Kartu hafalan: pastikan semua kata Tahap 1 sudah di kotak 3 ke atas	Flashcards: make sure all Stage 1 words are in box 3 or higher
+Kerjakan simulasi sampai skor ≥ 160	Repeat the mock test until you score ≥ 160
+HSK 2	HSK 2
+300 kata	300 words
+±55 menit	±55 minutes
+Pelajar yang sudah belajar ±2 semester. Kertas ujian masih mencetak pinyin.	Learners who have studied for ±2 semesters. The paper still prints pinyin.
+4 bagian (10, 10, 10, 5): kalimat–gambar, dialog–gambar, dialog pendek, dialog lebih panjang	4 parts (10, 10, 10, 5): sentence–picture, dialogue–picture, short dialogues, longer dialogues
+4 bagian (5, 5, 5, 10): kalimat–gambar, isian, benar/salah, pasangan kalimat	4 parts (5, 5, 5, 10): sentence–picture, fill in the blank, true/false, sentence pairs
+Berkomunikasi sederhana dan langsung tentang hal sehari-hari	Communicate simply and directly about everyday things
+Memahami percakapan pendek tentang hal yang dikenal	Understand short conversations about familiar things
+Selesaikan Tahap 2; semua 300 kata HSK 1–2 ada di Tahap 1–2	Finish Stage 2; all 300 words of HSK 1–2 are taught in Stages 1–2
+Latih membedakan 了, 过, 着 dan kalimat 比	Practise telling 了, 过 and 着 apart, and sentences with 比
+HSK 3	HSK 3
+600 kata	600 words
+±90 menit	±90 minutes
+Pelajar yang sudah belajar ±3 semester. Tanpa pinyin; mulai ada bagian menulis.	Learners who have studied for ±3 semesters. No pinyin; the first level with a writing section.
+4 bagian × 10: dialog–gambar, benar/salah, dialog pendek, dialog lebih panjang	4 parts × 10: dialogue–picture, true/false, short dialogues, longer dialogues
+3 bagian × 10: pasangan kalimat, isian, memahami teks pendek	3 parts × 10: sentence pairs, fill in the blank, understand short texts
+5 menyusun kalimat + 5 menulis hanzi dari pinyin	5 sentences to put in order + 5 characters to write from pinyin
+Berkomunikasi dalam kehidupan sehari-hari, sekolah dan pekerjaan	Communicate in daily life, at school and at work
+Menangani sebagian besar situasi perjalanan di Tiongkok	Handle most travel situations in China
+Selesaikan Tahap 3; semua 600 kata HSK 1–3 ada di Tahap 1–3	Finish Stage 3; all 600 words of HSK 1–3 are taught in Stages 1–3
+Latih menulis hanzi tangan (bagian menulis)	Practise writing characters by hand (writing section)
+Pelajari kalimat 把, 被, 是…的 dan pelengkap hasil/arah/kemampuan	Study sentences with 把, 被 and 是…的, and complements of result, direction and possibility
+Kerjakan simulasi 90 menit	Take the 90-minute mock test
+HSK 4	HSK 4
+1.200 kata	1,200 words
+±105 menit	±105 minutes
+Pelajar menengah (±4 semester intensif). Sering menjadi syarat beasiswa dan kuliah berbahasa Mandarin di Tiongkok.	Intermediate learners (±4 intensive semesters). Often required for scholarships and for degrees taught in Chinese.
+Tahap 4 · pelajaran dan panduan HSK 4	Stage 4 · HSK 4 lessons and guide
+3 bagian: benar/salah (10), dialog pendek (15), dialog dan monolog panjang (20)	3 parts: true/false (10), short dialogues (15), longer dialogues and monologues (20)
+3 bagian: isian (10), mengurutkan 3 kalimat (10), memahami teks (20)	3 parts: fill in the blank (10), put 3 sentences in order (10), understand texts (20)
+Menyusun kalimat (10) + menulis kalimat dari gambar dan kata (5)	Put sentences in order (10) + write a sentence from a picture and a word (5)
+Berdiskusi tentang berbagai topik dengan lancar	Discuss a range of topics fluently
+Berkomunikasi dengan penutur asli dengan cukup lancar	Communicate with native speakers fairly fluently
+Ikuti rencana 6 bulan di Tahap 4	Follow the 6-month plan in Stage 4
+Kuasai pola kata penghubung (连…都, 无论…都, 即使…也, 只要…就)	Master the connecting patterns (连…都, 无论…都, 即使…也, 只要…就)
+Latih bagian mengurutkan kalimat: cari kata penghubung dan kata ganti	Practise the sentence-ordering part: look for connecting words and pronouns
+HSK 5	HSK 5
+2.500 kata	2,500 words
+±125 menit	±125 minutes
+Pelajar menengah atas. Syarat umum program sarjana/magister berbahasa Mandarin.	Upper-intermediate learners. A common requirement for bachelor's and master's programmes taught in Chinese.
+Tahap 5 · pelajaran dan panduan HSK 5	Stage 5 · HSK 5 lessons and guide
+2 bagian: dialog pendek (20), dialog dan monolog panjang (25)	2 parts: short dialogues (20), longer dialogues and monologues (25)
+3 bagian: isian dalam teks (15), memilih ringkasan (10), memahami teks panjang (20)	3 parts: blanks in a text (15), choose the matching summary (10), understand long texts (20)
+Menyusun kalimat (8) + 2 karangan ±80 karakter (dari kata dan dari gambar)	Put sentences in order (8) + 2 compositions of ±80 characters (from words and from a picture)
+Membaca koran dan majalah, menonton film dan acara TV	Read newspapers and magazines, watch films and TV programmes
+Memberi pidato lengkap dalam bahasa Mandarin	Give a full speech in Chinese
+Ikuti rencana di Tahap 5	Follow the plan in Stage 5
+Latih karangan 80 karakter setiap minggu	Write an 80-character composition every week
+Latih membaca cepat: 45 soal dalam 45 menit	Practise fast reading: 45 questions in 45 minutes
+HSK 6	HSK 6
+5.000+ kata	5,000+ words
+±140 menit	±140 minutes
+Pelajar mahir. Level tertinggi HSK 2.0.	Advanced learners. The highest level of HSK 2.0.
+Tahap 6 · pelajaran dan panduan HSK 6	Stage 6 · HSK 6 lessons and guide
+3 bagian: memilih kalimat yang sesuai (15), wawancara (15), monolog panjang (20)	3 parts: choose the matching statement (15), interviews (15), long monologues (20)
+4 bagian: kalimat salah 病句 (10), isian (10), kalimat dalam teks (10), memahami teks (20)	4 parts: faulty sentences 病句 (10), fill in the blank (10), sentences in a text (10), understand texts (20)
+Meringkas 缩写: baca ±1.000 karakter (10 menit), tulis ringkasan ±400 karakter (35 menit)	Summarising 缩写: read ±1,000 characters (10 minutes), write a summary of ±400 characters (35 minutes)
+Memahami informasi lisan dan tulisan dengan mudah	Understand spoken and written information easily
+Mengungkapkan pendapat dengan lancar, lisan maupun tulis	Express opinions fluently in speech and writing
+Ikuti strategi di Tahap 6	Follow the strategy in Stage 6
+Latih 病句: kolokasi, kata berlebih, bagian kalimat hilang	Practise 病句: collocations, redundant words, missing sentence parts
+Latih 缩写 setiap minggu dengan batas waktu	Practise 缩写 every week against the clock
+HSK 3.0 · ringkasan	HSK 3.0 · overview
+Ringkasan 3.0	3.0 overview
+sampai ±11.000 kata	up to ±11,000 words
+40–210 menit	40–210 minutes
+lihat di bawah	see below
+Format baru HSK dengan 9 level dalam 3 tahap: 初等 Dasar (1–3), 中等 Menengah (4–6), 高等 Lanjut (7–9). Ujian reguler level 1–6 dengan format ini dimulai <b>13 Desember 2026</b>.	The new HSK format with 9 levels in 3 bands: 初等 Elementary (1–3), 中等 Intermediate (4–6), 高等 Advanced (7–9). Regular exams for levels 1–6 in this format started on <b>13 December 2026</b>.
+<h3>Apa yang berubah dari HSK 2.0?</h3>	<h3>What has changed since HSK 2.0?</h3>
+<ul><li><b>Lebih banyak kata per level.</b> HSK 3.0 level 1 sudah 300 kata (HSK 2.0 level 1 hanya 150).</li>	<ul><li><b>More words per level.</b> HSK 3.0 level 1 already has 300 words (HSK 2.0 level 1 had only 150).</li>
+<li><b>Hanzi tulisan tangan diuji</b> mulai level 2, dengan daftar hanzi yang harus bisa ditulis.</li>	<li><b>Handwriting is tested</b> from level 2, with a list of characters you must be able to write.</li>
+<li><b>Berbicara wajib</b> mulai level 3, bukan ujian terpisah lagi.</li>	<li><b>Speaking is required</b> from level 3 and is no longer a separate exam.</li>
+<li><b>Level 7–9</b> baru: satu ujian, skornya menentukan level 7, 8 atau 9, dan ada bagian menerjemahkan.</li>	<li><b>Levels 7–9</b> are new: one exam whose score decides level 7, 8 or 9, with a translation section.</li>
+<li>Sertifikat HSK 2.0 tetap berlaku seperti biasa (umumnya diakui 2 tahun untuk pendaftaran kuliah).</li></ul>	<li>HSK 2.0 certificates stay valid as usual (generally accepted for 2 years for university applications).</li></ul>
+<h3>Ukuran setiap level (silabus revisi 2025)</h3>	<h3>Size of each level (revised 2025 syllabus)</h3>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Level</th><th>Kata (kumulatif)</th><th>Hanzi dikenali</th><th>Hanzi ditulis</th><th>Poin tata bahasa</th><th>Di Mandarin Ladder</th></tr></thead><tbody>	<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Level</th><th>Words (cumulative)</th><th>Characters to read</th><th>Characters to write</th><th>Grammar points</th><th>In Mandarin Ladder</th></tr></thead><tbody>
+<tr><td>1</td><td>300</td><td>246</td><td>–</td><td>70</td><td>Tahap 1–2</td></tr>	<tr><td>1</td><td>300</td><td>246</td><td>–</td><td>70</td><td>Stages 1–2</td></tr>
+<tr><td>2</td><td>500</td><td>371</td><td>100</td><td>148</td><td>Tahap 2–3</td></tr>	<tr><td>2</td><td>500</td><td>371</td><td>100</td><td>148</td><td>Stages 2–3</td></tr>
+<tr><td>3</td><td>1.000</td><td>655</td><td>250</td><td>244</td><td>Tahap 3–4</td></tr>	<tr><td>3</td><td>1,000</td><td>655</td><td>250</td><td>244</td><td>Stages 3–4</td></tr>
+<tr><td>4</td><td>2.000</td><td>1.096</td><td>400</td><td>339</td><td>Tahap 4–5</td></tr>	<tr><td>4</td><td>2,000</td><td>1,096</td><td>400</td><td>339</td><td>Stages 4–5</td></tr>
+<tr><td>5</td><td>3.600</td><td>1.527</td><td>550</td><td>409</td><td>Tahap 5–6</td></tr>	<tr><td>5</td><td>3,600</td><td>1,527</td><td>550</td><td>409</td><td>Stages 5–6</td></tr>
+<tr><td>6</td><td>5.400</td><td>1.940</td><td>700</td><td>459</td><td>Tahap 6</td></tr>	<tr><td>6</td><td>5,400</td><td>1,940</td><td>700</td><td>459</td><td>Stage 6</td></tr>
+<tr><td>7–9</td><td>±11.000</td><td>3.088</td><td>1.200</td><td>593</td><td>Tahap 7</td></tr>	<tr><td>7–9</td><td>±11,000</td><td>3,088</td><td>1,200</td><td>593</td><td>Stage 7</td></tr>
+<h3>Format ujian per level</h3>	<h3>Exam format per level</h3>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Level</th><th>Menyimak</th><th>Membaca</th><th>Menulis</th><th>Berbicara</th><th>Menerjemahkan</th><th>Total ±</th></tr></thead><tbody>	<div class="tbl-wrap"><table class="tbl"><thead><tr><th>Level</th><th>Listening</th><th>Reading</th><th>Writing</th><th>Speaking</th><th>Translation</th><th>Total ±</th></tr></thead><tbody>
+<tr><td>1</td><td>20</td><td>20</td><td>–</td><td>–</td><td>–</td><td>40 soal · 40 mnt</td></tr>	<tr><td>1</td><td>20</td><td>20</td><td>–</td><td>–</td><td>–</td><td>40 questions · 40 min</td></tr>
+<tr><td>2</td><td>25</td><td>25</td><td>10</td><td>–</td><td>–</td><td>60 soal · 60 mnt</td></tr>	<tr><td>2</td><td>25</td><td>25</td><td>10</td><td>–</td><td>–</td><td>60 questions · 60 min</td></tr>
+<tr><td>3</td><td>30</td><td>30</td><td>10</td><td>15 butir</td><td>–</td><td>70 soal · 83 mnt</td></tr>	<tr><td>3</td><td>30</td><td>30</td><td>10</td><td>15 items</td><td>–</td><td>70 questions · 83 min</td></tr>
+<tr><td>4</td><td>32</td><td>32</td><td>6</td><td>5</td><td>–</td><td>70 soal · 85 mnt</td></tr>	<tr><td>4</td><td>32</td><td>32</td><td>6</td><td>5</td><td>–</td><td>70 questions · 85 min</td></tr>
+<tr><td>5</td><td>35</td><td>35</td><td>2</td><td>5</td><td>–</td><td>72 soal · 110 mnt</td></tr>	<tr><td>5</td><td>35</td><td>35</td><td>2</td><td>5</td><td>–</td><td>72 questions · 110 min</td></tr>
+<tr><td>6</td><td>40</td><td>40</td><td>2</td><td>5</td><td>–</td><td>82 soal · 125 mnt</td></tr>	<tr><td>6</td><td>40</td><td>40</td><td>2</td><td>5</td><td>–</td><td>82 questions · 125 min</td></tr>
+<tr><td>7–9</td><td>40</td><td>40</td><td>2</td><td>5</td><td>2</td><td>±91–98 soal · ±200–210 mnt</td></tr>	<tr><td>7–9</td><td>40</td><td>40</td><td>2</td><td>5</td><td>2</td><td>±91–98 questions · ±200–210 min</td></tr>
+Tahap ${s.no} · ${s.name}	Stage ${s.no} · ${s.name}
+300 · batas lulus belum ada	300 · no pass mark yet
+menentukan level 7–9	decides level 7–9
+HSK 3.0 · 1	HSK 3.0 · 1
+HSK 3.0 · 2	HSK 3.0 · 2
+500 kata	500 words
+HSK 3.0 · 3	HSK 3.0 · 3
+1.000 kata	1,000 words
+±83 menit	±83 minutes
+Berbicara	Speaking
+HSK 3.0 · 4	HSK 3.0 · 4
+2.000 kata	2,000 words
+±85 menit	±85 minutes
+HSK 3.0 · 5	HSK 3.0 · 5
+3.600 kata	3,600 words
+±110 menit	±110 minutes
+HSK 3.0 · 6	HSK 3.0 · 6
+5.400 kata	5,400 words
+HSK 3.0 · 7–9	HSK 3.0 · 7–9
+±11.000 kata	±11,000 words
+±210 menit	±210 minutes
+Menerjemahkan	Translation
+Lihat <a href="#/ujian/hsk30">ringkasan HSK 3.0</a> untuk ukuran level dan perbedaannya dengan HSK 2.0.${/^h3[3-6]$/.test(id) ? ' Berbicara dinilai terpisah: maksimal 100, lulus 60.' : ''}	See the <a href="#/ujian/hsk30">HSK 3.0 overview</a> for the size of each level and the differences from HSK 2.0.${/^h3[3-6]$/.test(id) ? ' Speaking is graded separately: maximum 100, pass 60.' : ''}
+Pelajari tahap yang disarankan di atas	Study the stage recommended above
+Untuk bagian berbicara, latih di <a href="#/bicara">Latihan Bicara</a>	For the speaking part, train with <a href="#/bicara">Speaking practice</a>
+Kerjakan simulasi ringkas di bawah	Take the short mock test below
+${BOX('tip', 'Catatan', '<p>Angka di atas dirangkum dari silabus 2025 dan sumber di bawah. <b>Nilai lulus</b> yang dilaporkan dari halaman level di chinesetest.cn per akhir November 2026: level 1 = 120 dari 200, level 2–4 = 180 dari 300, dan ujian berbicara level 3–6 = 60 dari 100. Untuk level 5 dan 6 (maksimal 300) belum tercantum nilai lulus, sedangkan di 7–9 skor menentukan levelmu; simulasi untuk level-level ini memakai patokan 60%. Sebelum mendaftar, selalu cek detail terbaru di situs resmi chinesetest.cn atau pusat ujian setempat.</p>')}	${BOX('tip', 'Note', '<p>The figures above are compiled from the 2025 syllabus and the sources below. <b>Pass marks</b> as reported from the level pages of chinesetest.cn at the end of November 2026: level 1 = 120 out of 200, levels 2–4 = 180 out of 300, and the speaking tests of levels 3–6 = 60 out of 100. No pass mark was listed yet for levels 5 and 6 (maximum 300), and in levels 7–9 the score decides your level; the mock tests for these levels use 60% as a yardstick. Always check the latest details on the official site chinesetest.cn or with your test centre before you register.</p>')}
