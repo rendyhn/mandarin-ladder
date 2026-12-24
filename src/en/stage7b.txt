@@ -1102,8 +1102,8 @@ Membaca kisah perjalanan Xuanzang ke India	Read about Xuanzang's journey to Indi
 去处|qùchù	place to go
 全程|quánchéng	the whole way
 热气球|rèqìqiú	hot-air balloon
-食宿|shísù	board and lodging
-入境|rùjìng	to enter a country
+食宿|shísù	to enter a country
+入境|rùjìng	board and lodging
 手册|shǒucè	handbook
 售票|shòupiào	to sell tickets
 睡袋|shuìdài	sleeping bag

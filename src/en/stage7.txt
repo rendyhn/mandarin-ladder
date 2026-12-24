@@ -75,7 +75,7 @@ Membaca kisah klasik tentang kejujuran pejabat	Read a classic story about an off
 虚|xū	empty; modest; unsound
 要强|yàoqiáng	eager to excel, ambitious
 以身作则|yǐ shēn zuò zé	to set an example by one's own action
-一言一行|yì yán yī xíng	every word and action
+一言一行|yì yán yì xíng	every word and action
 殷勤|yīnqín	attentive, solicitous
 优|yōu	excellent
 有两下子|yǒu liǎng xià zi	to know one's stuff
@@ -480,7 +480,7 @@ Membaca kisah 杯弓蛇影	Read the story of 杯弓蛇影
 愁眉苦脸|chóu méi kǔ liǎn	with a worried look
 触目惊心|chù mù jīng xīn	shocking to see
 垂头丧气|chuí tóu sàng qì	dejected, crestfallen
-大吃一惊|dà chī yī jīng	to be greatly startled
+大吃一惊|dà chī yì jīng	to be greatly startled
 大惊小怪|dà jīng xiǎo guài	to make a fuss over nothing
 妒忌|dùjì	to envy, to be jealous
 厄运|èyùn	misfortune, adversity
@@ -810,7 +810,7 @@ Membaca tentang surat-surat Fu Lei kepada putranya	Read about Fu Lei's letters t
 忘不了|wàngbuliǎo	can't forget
 忘掉|wàngdiào	to forget
 喂养|wèiyǎng	to feed, to raise
-下一代|xiàyīdài	the next generation
+下一代|xiàyídài	the next generation
 孝敬|xiàojìng	to show respect to one's elders
 丫头|yātou	girl (familiar)
 养活|yǎnghuo	to provide for
@@ -1426,7 +1426,7 @@ Membaca kisah 邯郸学步	Read the story of 邯郸学步
 一不小心|yí bù xiǎo xīn	with one careless move
 一动不动|yí dòng bú dòng	motionless
 倚|yǐ	to lean on
-一举一动|yì jǔ yī dòng	every movement
+一举一动|yì jǔ yí dòng	every movement
 一旁|yìpáng	side
 一头|yìtóu	one end, headlong
 迎|yíng	to welcome, to go to meet

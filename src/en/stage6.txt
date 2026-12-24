@@ -262,7 +262,7 @@ Gang enam kaki	Six Foot Lane
 藐视|miǎoshì	to treat with contempt
 蔑视|mièshì	to scorn
 贬低|biǎndī	to belittle, to run down
-不屑一顾|bú xiè yī gù	to disdain to look at
+不屑一顾|bú xiè yí gù	to disdain to look at
 肆无忌惮|sì wú jì dàn	unscrupulously, with no restraint
 败坏|bàihuài	to ruin (reputation, morals)
 堕落|duòluò	to degenerate, to sink low

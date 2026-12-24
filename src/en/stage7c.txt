@@ -536,3 +536,805 @@ Berpisah dengan timbal dan api	Goodbye to lead and fire
 用这个方法，海量的字变得很小很小，放进电脑里了。他还没有走当时流行的路，而是直接用激光把字“写”在底片上。	In this way the enormous mass of characters became tiny and fitted into the computer. And instead of taking the usual road of the time, he used a laser to “write” the characters straight onto film.
 一九七九年七月，第一张用激光排出来的中文报纸样张诞生了。几年以后，《经济日报》卖掉了全部铅字，印刷工人从此告别了铅与火。	In July 1979 the first sample page of a Chinese newspaper set by laser was born. Some years later the Economic Daily 《经济日报》 sold all its lead type, and the printers said goodbye to lead and fire.
 今天，我们在手机上打出每一个汉字，都应该记得他。	Today, whenever we type a Chinese character on our phones, we should remember him.
+Pabrik dan bahan	Factories and materials
+Menjelaskan proses pembuatan barang di pabrik	Explain how things are made in a factory
+Menamai bahan: logam, karet, serat sintetis	Name materials: metals, rubber, synthetic fibres
+Membaca kisah pesawat C919	Read the story of the C919 aircraft
+<p>Penerbangan komersial pertama C919 adalah MU9191 milik China Eastern dari Hongqiao, Shanghai, ke Beijing. Penumpang dengan pas naik di akhir bacaan adalah tokoh rekaan.</p>	<p>The first commercial flight of the C919 was China Eastern's MU9191 from Hongqiao, Shanghai, to Beijing. The passenger with the boarding pass at the end is a fictional character.</p>
+<p>Kosakata bantu: <b>刹车</b> (shāchē) rem, <b>轮胎</b> (lúntāi) ban, <b>加热</b> (jiārè) memanaskan, <b>燃烧</b> (ránshāo) terbakar, <b>插头</b> (chātóu) steker, <b>皇冠</b> (huángguān) mahkota, <b>误差</b> (wùchā) selisih, <b>首飞</b> (shǒufēi) penerbangan perdana, <b>登机牌</b> (dēngjīpái) pas naik pesawat.</p>	<p>Helper words: <b>刹车</b> (shāchē) brake, <b>轮胎</b> (lúntāi) tyre, <b>加热</b> (jiārè) to heat, <b>燃烧</b> (ránshāo) to burn, <b>插头</b> (chātóu) plug, <b>皇冠</b> (huángguān) crown, <b>误差</b> (wùchā) error, tolerance, <b>首飞</b> (shǒufēi) first flight, <b>登机牌</b> (dēngjīpái) boarding pass.</p>
+C919什么时候第一次载客？	When did the C919 first carry passengers?
+报废|bàofèi	to be scrapped
+备用|bèiyòng	spare, backup
+部件|bùjiàn	part, component
+采矿|cǎikuàng	to mine
+产|chǎn	to produce
+产物|chǎnwù	product, result
+车间|chējiān	workshop (factory)
+成型|chéngxíng	to take shape
+出厂|chūchǎng	to leave the factory
+出毛病|chūmáobìng	to break down, to go wrong
+打磨|dǎmó	to polish
+点火|diǎnhuǒ	to ignite
+阀门|fámén	valve
+钢|gāng	steel
+工序|gōngxù	work step
+焊|hàn	to weld
+化纤|huàxiān	chemical fibre
+精细|jīngxì	fine, delicate
+巨型|jùxíng	gigantic
+开动|kāidòng	to start (a machine)
+矿藏|kuàngcáng	mineral resources
+炼|liàn	to smelt, to temper
+铝|lǚ	aluminium
+螺丝|luósī	screw
+马力|mǎlì	horsepower
+煤矿|méikuàng	coal mine
+民用|mínyòng	for civilian use
+磨损|mósǔn	to wear out
+木材|mùcái	timber
+木匠|mùjiàng	carpenter
+尼龙|nílóng	nylon
+配件|pèijiàn	spare part
+铅|qiān	lead (metal)
+切割|qiēgē	to cut
+轻型|qīngxíng	light-duty
+失灵|shīlíng	to malfunction
+手动|shǒudòng	manual
+输送|shūsòng	to convey, to transport
+特制|tèzhì	specially made
+图纸|túzhǐ	blueprint, drawing
+锡|xī	tin (metal)
+橡胶|xiàngjiāo	rubber
+卸|xiè	to unload
+新式|xīnshì	new-style
+修补|xiūbǔ	to mend
+锈|xiù	rust
+选用|xuǎnyòng	to select
+原材料|yuáncáiliào	raw material
+原型|yuánxíng	prototype
+运转|yùnzhuǎn	to run (of machines)
+凿|záo	to chisel
+造价|zàojià	cost of manufacture
+制|zhì	to make
+制品|zhìpǐn	product
+质地|zhìdì	texture, quality of material
+中型|zhōngxíng	medium-sized
+重型|zhòngxíng	heavy-duty
+组装|zǔzhuāng	to assemble
+Di bengkel: 车间, 开动, 运转, 工序, 手动, 切割, 打磨, 焊, 出厂	In the workshop: 车间, 开动, 运转, 工序, 手动, 切割, 打磨, 焊, 出厂
+车间里的机器一开动，说话就听不见了。	Once the machines in the workshop start, you can't hear anyone speak.
+钢板先切割，再焊起来，最后打磨光滑。	The steel plate is first cut, then welded and finally polished smooth.
+这道工序很精细，机器做不了，只能手动。	This step is very delicate; a machine can't do it, only the human hand.
+产品出厂以前要检查三遍。	Products are checked three times before they leave the factory.
+工厂每天二十四小时运转，一天产一千辆自行车。	The factory runs round the clock and turns out a thousand bicycles a day.
+Logam: 钢, 铝, 铅, 锡, 炼, 点火, 成型, 锈, 特制	Metals: 钢, 铝, 铅, 锡, 炼, 点火, 成型, 锈, 特制
+炼钢的炉子一点火，就几年不停。	Once a steel furnace is lit, it runs for years without stopping.
+铝比钢轻，铅却很重。	Aluminium is lighter than steel, but lead is very heavy.
+锡很软，加热以后容易成型。	Tin is soft and easy to shape when heated.
+铁放在雨里会生锈，要涂一层特制的油。	Iron left in the rain rusts; it needs a coat of special oil.
+Suku cadang: 部件, 配件, 螺丝, 阀门, 组装, 修补, 备用, 卸, 民用	Parts: 部件, 配件, 螺丝, 阀门, 组装, 修补, 备用, 卸, 民用
+把旧轮子卸下来，换上备用的。	Take off the old wheel and put on the spare.
+少一颗螺丝，整台机器就装不起来。	If one screw is missing, the whole machine can't be put together.
+这些部件在三个城市生产，最后运到上海组装。	These parts are made in three cities and finally assembled in Shanghai.
+配件涨价了，修补旧车不划算。	Spare parts have gone up; repairing the old car isn't worth it.
+关上阀门，水就停了。	Close the valve and the water stops.
+这种技术原来是军用的，现在也民用了。	This technology was originally military; now it's in civilian use too.
+Rusak: 出毛病, 失灵, 磨损, 报废	Breaking down: 出毛病, 失灵, 磨损, 报废
+机器用久了会磨损，早晚要出毛病。	Machines wear out with use, and sooner or later something goes wrong.
+刹车失灵了，幸好车速不快。	The brakes failed; luckily the car wasn't going fast.
+这辆卡车太旧，只能报废。	This lorry is too old; it can only be scrapped.
+Bahan lain: 橡胶, 尼龙, 化纤, 木材, 原材料, 制品, 质地, 选用, 产物, 制	Other materials: 橡胶, 尼龙, 化纤, 木材, 原材料, 制品, 质地, 选用, 产物, 制
+轮胎是橡胶制品，绳子是尼龙的。	Tyres are made of rubber; the rope is nylon.
+这种布是化纤的，质地很轻，可是不透气。	This cloth is synthetic; it's light in texture but doesn't breathe.
+我们选用最好的木材，纯手工制成。	We choose the best timber and make everything by hand.
+原材料越来越贵，造价也提高了。	Raw materials are getting dearer, and so construction costs have gone up.
+二氧化碳是燃烧的产物。	Carbon dioxide is a product of burning.
+Tambang: 采矿, 矿藏, 煤矿, 输送	Mining: 采矿, 矿藏, 煤矿, 输送
+山西的矿藏很丰富，煤矿特别多。	Shanxi is rich in minerals and has a great many coal mines.
+从前采矿全靠人，现在用机器把煤输送到地面。	Mining used to be done by hand; now machines carry the coal to the surface.
+Ukuran dan rancangan: 图纸, 原型, 新式, 巨型, 重型, 中型, 轻型, 马力	Size and design: 图纸, 原型, 新式, 巨型, 重型, 中型, 轻型, 马力
+工程师先画图纸，再做一个小的原型。	The engineer first draws the plans and then makes a small prototype.
+重型卡车有五百马力，中型的有三百。	A heavy lorry has five hundred horsepower; a medium one has three hundred.
+这台新式机器像巨型的手，一次能举起二十吨。	This new machine is like a giant hand; it can lift twenty tons at a time.
+轻型飞机用不着这么长的跑道。	A light aircraft doesn't need such a long runway.
+Tukang kayu: 木匠, 凿	The carpenter: 木匠, 凿
+老木匠不用钉子，只在木头上凿几个洞，就把桌子做好了。	The old carpenter used no nails; he just chiselled a few holes in the wood, and the table was done.
+Mesin rusak	The broken machine
+老陈，机器出毛病了，不转了！	Lao Chen, the machine has broken down; it's not turning!
+别急。检查螺丝了吗？	Take it easy. Have you checked the screws?
+检查了，一颗也不少。	Yes, not one is missing.
+阀门呢？	And the valve?
+开着。配件也都是新的。	Open. And all the parts are new.
+那插头呢？	And the plug?
+……啊，我去叫它“上班”。	...Ah. I'll go and tell it to “start work”.
+Jutaan komponen pesawat besar	The millions of parts of a big aircraft
+一架大型客机有几百万个零件，从发动机到小小的螺丝，哪一个都不能出错。所以有人说，大飞机是“工业的皇冠”。	A large airliner has millions of parts, from the engines to the tiny screws, and not one may be faulty. That's why some call big aircraft “the crown of industry”.
+中国人的大飞机梦做了很久。一九八〇年，国产的“运-10”飞上了天空，可是因为种种原因，后来没有继续生产。	The Chinese dream of a big aircraft is an old one. In 1980 the home-built “Yun-10” took to the sky, but for various reasons production was not continued.
+二十多年以后，国家决定重新开始，新飞机叫C919。	More than twenty years later the country decided to start again. The new plane was called the C919.
+工程师画了无数张图纸，做了一个又一个试验。有一位老师傅，专门用手打磨机器做不了的部件，误差比一根头发还细。	Engineers drew countless plans and ran test after test. One master craftsman polished by hand the parts that no machine could make, to a tolerance finer than a hair.
+二〇一七年五月五日，C919在上海首飞成功，机场上很多人流下了眼泪。	On 5 May 2017 the C919 made its first flight in Shanghai, and many people at the airport wept.
+之后的五年，飞行员带着它去过最冷、最热、风最大的地方，检查它在各种情况下是不是安全。	For the next five years the pilots took it to the coldest, hottest and windiest places to check that it was safe in every condition.
+二〇二三年五月二十八日，它第一次载着乘客，从上海飞到北京。	On 28 May 2023 it carried paying passengers for the first time, from Shanghai to Beijing.
+一位乘客留下登机牌做纪念，他说：“我爸爸是造运-10的工人，这张票是替他买的。”	One passenger kept his boarding pass as a souvenir and said: “My father helped to build the Yun-10. I bought this ticket for him.”
+Mengelola perusahaan	Running a company
+Membicarakan pendirian, struktur dan strategi perusahaan	Talk about founding, structure and strategy
+Membedakan 创, 开办, 筹办 dan 组建	Tell 创, 开办, 筹办 and 组建 apart
+Membaca kisah toko obat Tongrentang	Read about the Tongrentang pharmacy
+<p>Tongrentang memasok obat istana dari tahun 1723 sampai runtuhnya Dinasti Qing, melewati delapan kaisar. Dua baris semboyannya berasal dari buku resep keluarga tahun 1706.</p>	<p>Tongrentang supplied the palace from 1723 until the fall of the Qing, through eight emperors. The two lines of its motto come from the family's book of prescriptions of 1706.</p>
+<p>Kosakata bantu: <b>设备</b> (shèbèi) peralatan, <b>空白</b> (kòngbái) kekosongan, <b>利润</b> (lìrùn) laba, <b>药铺</b> (yàopù) toko obat, <b>炮制</b> (páozhì) mengolah bahan obat, <b>繁</b> (fán) rumit, <b>修合</b> (xiūhé) meracik obat, <b>存心</b> (cúnxīn) niat hati, <b>皇宫</b> (huánggōng) istana kaisar.</p>	<p>Helper words: <b>设备</b> (shèbèi) equipment, <b>空白</b> (kòngbái) gap, blank, <b>利润</b> (lìrùn) profit, <b>药铺</b> (yàopù) pharmacy, <b>炮制</b> (páozhì) to prepare medicines, <b>繁</b> (fán) complicated, <b>修合</b> (xiūhé) to compound medicine, <b>存心</b> (cúnxīn) intention, <b>皇宫</b> (huánggōng) imperial palace.</p>
+并购|bìnggòu	merger and acquisition
+撤换|chèhuàn	to replace (a person)
+筹办|chóubàn	to prepare, to organise
+筹划|chóuhuà	to plan
+出任|chūrèn	to take up the post of
+创|chuàng	to create
+创始人|chuàngshǐrén	founder
+促成|cùchéng	to bring about
+带头人|dàitóurén	leader, pace-setter
+到位|dàowèi	in place, thorough
+调度|diàodù	to dispatch, to allocate
+董事|dǒngshì	director (board member)
+董事会|dǒngshìhuì	board of directors
+发起人|fāqǐrén	initiator
+孵化|fūhuà	to hatch, to incubate
+高效|gāoxiào	highly efficient
+管家|guǎnjiā	butler, housekeeper
+开办|kāibàn	to set up (a business)
+开发区|kāifāqū	development zone
+跨国|kuàguó	transnational
+理念|lǐniàn	concept, idea
+理事|lǐshì	council member
+领军|lǐngjūn	to lead the way
+流程|liúchéng	workflow
+拍板|pāibǎn	to have the final say
+牵头|qiāntóu	to take the lead
+人选|rénxuǎn	candidate
+商讨|shāngtǎo	to discuss
+设|shè	to set up
+剔除|tīchú	to weed out
+替换|tìhuàn	to replace
+填补|tiánbǔ	to fill (a gap)
+统筹|tǒngchóu	to plan as a whole
+妥|tuǒ	proper, settled
+拓展|tuòzhǎn	to expand
+外企|wàiqǐ	foreign company
+万无一失|wàn wú yì shī	absolutely safe
+稳妥|wěntuǒ	safe and sound (method)
+下海|xiàhǎi	to go into business
+协作|xiézuò	to cooperate
+一把手|yìbǎshǒu	number one, the boss
+引领|yǐnlǐng	to lead
+引入|yǐnrù	to bring in
+用人|yòngrén	to make use of people
+元老|yuánlǎo	founding member, veteran
+远见|yuǎnjiàn	foresight
+掌管|zhǎngguǎn	to be in charge of
+招募|zhāomù	to recruit
+召集|zhàojí	to call together
+照办|zhàobàn	to do as told
+征集|zhēngjí	to collect (contributions)
+整合|zhěnghé	to integrate
+重任|zhòngrèn	heavy responsibility
+重中之重|zhòng zhōng zhī zhòng	top priority
+主|zhǔ	main, host
+组建|zǔjiàn	to form (a team)
+Mendirikan: 创, 开办, 筹办, 组建, 创始人, 发起人, 元老, 下海, 孵化	Founding: 创, 开办, 筹办, 组建, 创始人, 发起人, 元老, 下海, 孵化
+<b>下海</b> secara harfiah “turun ke laut”: meninggalkan pekerjaan tetap untuk berdagang.	<b>下海</b>, literally “go into the sea”: to leave a steady job to go into business.
+八十年代，他辞掉工作下海，创了自己的品牌。	In the eighties he quit his job, went into business and created his own brand.
+公司的创始人有三位，最早的员工都成了元老。	The company had three founders, and its first employees are now its veterans.
+学校正在筹办一个孵化中心，帮助学生开办公司。	The university is setting up an incubator to help students start companies.
+活动的发起人提议组建一个新团队。	The initiator of the project suggested forming a new team.
+Pimpinan: 董事, 董事会, 理事, 一把手, 管家, 掌管, 拍板, 出任	Leadership: 董事, 董事会, 理事, 一把手, 管家, 掌管, 拍板, 出任
+董事会一共有七名董事，大事由他们拍板。	The board has seven directors; they have the final say on big matters.
+她出任总经理以后，成了公司的一把手。	When she became general manager she was the number one in the company.
+协会的理事每年选一次。	The council members of the association are elected once a year.
+从前，大家族里的钱由管家掌管。	In the old days the steward managed the money in a great household.
+Memimpin tim: 带头人, 牵头, 领军, 引领, 统筹, 调度, 协作, 高效, 流程	Leading a team: 带头人, 牵头, 领军, 引领, 统筹, 调度, 协作, 高效, 流程
+<b>调度</b> dibaca diàodù.	<b>调度</b> is read diàodù.
+这个项目由北京大学牵头，五家公司协作。	The project is led by Peking University with five companies taking part.
+她是这个行业的领军人物，引领了技术的方向。	She is a leading figure in the field and has set the direction of its technology.
+村里的致富带头人是个年轻姑娘。	The person who led the village to prosperity is a young woman.
+经理统筹安排，车辆统一调度，工作非常高效。	The manager plans everything centrally and the vehicles are dispatched together, so work is very efficient.
+新流程省了一半时间。	The new procedure saves half the time.
+Orang: 招募, 用人, 人选, 重任, 撤换, 替换, 到位, 召集	People: 招募, 用人, 人选, 重任, 撤换, 替换, 到位, 召集
+公司正在招募人才，经理的人选还没有定。	The company is recruiting; nobody has been chosen for manager yet.
+用人要看能力，不看关系。	Choose people for their ability, not their connections.
+他虽然年轻，却能担当重任。	Though young, he can take on heavy responsibilities.
+负责人被撤换了，新的人员三天内到位。	The person in charge was replaced, and the new staff will be in place within three days.
+他召集大家开会，说要替换旧设备。	He called everyone to a meeting and said the old equipment had to be replaced.
+Strategi: 筹划, 商讨, 征集, 理念, 远见, 重中之重, 主, 填补, 剔除	Strategy: 筹划, 商讨, 征集, 理念, 远见, 重中之重, 主, 填补, 剔除
+公司向顾客征集意见，然后一起商讨。	The company collects customers' opinions and then discusses them together.
+他们筹划了两年，产品填补了市场的空白。	They planned for two years, and their product filled a gap in the market.
+有远见的老板把质量看成重中之重。	A far-sighted boss treats quality as the top priority.
+这家店的理念是“顾客为主，利润为次”。	This shop's philosophy is “customers first, profit second”.
+不合格的产品要剔除，不能卖给顾客。	Substandard products must be taken out and not sold to customers.
+Memperbesar: 拓展, 并购, 跨国, 外企, 开发区, 引入, 整合, 设, 促成	Growing: 拓展, 并购, 跨国, 外企, 开发区, 引入, 整合, 设, 促成
+这家跨国公司在开发区设了一个新厂。	This multinational has set up a new plant in the development zone.
+她在外企工作，负责拓展中国市场。	She works for a foreign company and is in charge of expanding the Chinese market.
+两位老同学促成了这次并购。	Two old classmates brought about this merger.
+并购以后，先整合两边的团队，再引入新技术。	After the merger, first integrate the two teams, then bring in new technology.
+Hati-hati: 妥, 稳妥, 万无一失, 照办	Playing it safe: 妥, 稳妥, 万无一失, 照办
+合同要看三遍，这样才稳妥。	Read the contract three times, to be on the safe side.
+事情都办妥了，保证万无一失。	Everything has been taken care of; nothing can go wrong.
+老板说什么，他都照办，从来不问为什么。	He does whatever the boss says and never asks why.
+Rapat strategi	The strategy meeting
+王总，我有个想法，能让公司高效十倍。	Mr Wang, I have an idea that will make the company ten times more efficient.
+哦？说说看。	Oh? Let's hear it.
+少开会。每周只开一次。	Fewer meetings. Just one a week.
+好！这个理念有远见，我们马上商讨。	Excellent! A far-sighted idea. Let's discuss it at once.
+怎么商讨？	How shall we discuss it?
+明天开会，后天开会，周五再开个总结会。	A meeting tomorrow, another the day after, and a summing-up meeting on Friday.
+Toko obat berusia tiga ratus tahun lebih	A pharmacy more than three hundred years old
+北京有一家药铺，一六六九年开张，今天还在卖药，它就是同仁堂。	There's a pharmacy in Beijing that opened in 1669 and still sells medicine today: Tongrentang.
+创始人乐显扬是清朝宫里的医官。他说，“可以养生，可以救人”的事，只有医药最好。	Its founder, Yue Xianyang, was a physician at the Qing court. He said that for “nourishing life and helping people” nothing was better than medicine.
+后来，他的儿子整理了几百个药方，在书里写下了两句话：“炮制虽繁必不敢省人工，品味虽贵必不敢减物力。”	Later his son put several hundred prescriptions in order and wrote two lines in the book: “However complicated the preparation, never dare to save on labour; however costly the ingredients, never dare to cut the materials.”
+意思是，做药的过程再复杂，也不能偷懒；材料再贵，也不能少放。	That is: however complex the process, don't be lazy; however dear the ingredients, don't use less.
+可是，药放在瓶子里，少放一点儿，谁会知道呢？同仁堂的回答是：“修合无人见，存心有天知。”做药的时候没有人看见，但是你的心，天知道。	But the medicine is inside a bottle; if you put in a little less, who will know? Tongrentang's answer: “No one sees the mixing, but Heaven knows the heart.” When you make medicine nobody is watching, but Heaven knows what's in your heart.
+从一七二三年开始，皇宫里的药也由同仁堂供应，一做就是一百八十八年。	From 1723 it also supplied the medicine for the imperial palace, and went on doing so for one hundred and eighty-eight years.
+皇帝早就没有了，药铺还在。能让一家店活三百年的，不是秘方，是两个字：“不敢”。	The emperors are long gone; the pharmacy is still there. What keeps a shop alive for three hundred years isn't a secret recipe but two words: “not dare”.
+Karier dan pekerjaan	Careers and jobs
+Membicarakan lamaran, masa percobaan dan pergantian kerja	Talk about applying, probation and changing jobs
+Membedakan 辞职, 辞退, 离职 dan 下岗	Tell 辞职, 辞退, 离职 and 下岗 apart
+Membaca cerita tentang wawancara kerja	Read a story about a job interview
+<p>Cerita ini karangan, tetapi motif “ujian tersembunyi” seperti ini populer dalam buku bacaan Tiongkok tentang dunia kerja. <b>业精于勤</b> berasal dari esai Han Yu (768–824).</p>	<p>This story is invented, but the “hidden test” is a popular theme in Chinese stories about working life. <b>业精于勤</b> comes from an essay by Han Yu (768–824).</p>
+<p>Kosakata bantu: <b>走廊</b> (zǒuláng) lorong, <b>脚印</b> (jiǎoyìn) jejak kaki, <b>捡</b> (jiǎn) memungut, <b>录取</b> (lùqǔ) menerima (calon), <b>名片</b> (míngpiàn) kartu nama, <b>码头</b> (mǎtou) dermaga, <b>律师</b> (lǜshī) pengacara, <b>会计</b> (kuàijì) akuntan, <b>当一回事</b> (dàng yì huí shì) menganggap penting.</p>	<p>Helper words: <b>走廊</b> (zǒuláng) corridor, <b>脚印</b> (jiǎoyìn) footprint, <b>捡</b> (jiǎn) to pick up, <b>录取</b> (lùqǔ) to accept (a candidate), <b>名片</b> (míngpiàn) business card, <b>码头</b> (mǎtou) dock, <b>律师</b> (lǜshī) lawyer, <b>会计</b> (kuàijì) accountant, <b>当一回事</b> (dàng yì huí shì) to take seriously.</p>
+差错|chācuò	mistake, slip
+察看|chákàn	to look over
+出山|chūshān	to come out of retirement
+出头|chūtóu	to stand out, to take the lead
+穿小鞋|chuānxiǎoxié	to make life hard for someone (at work)
+辞|cí	to resign, to dismiss
+辞呈|cíchéng	letter of resignation
+辞去|cíqù	to quit (a post)
+辞退|cítuì	to dismiss
+从业|cóngyè	to work in a trade
+大包大揽|dà bāo dà lǎn	to take on everything oneself
+怠工|dàigōng	to go slow, to slack
+担负|dānfù	to shoulder
+递交|dìjiāo	to hand in
+第一线|dìyīxiàn	front line
+多劳多得|duō láo duō dé	more pay for more work
+繁重|fánzhòng	heavy and strenuous
+饭碗|fànwǎn	rice bowl, job
+负有|fùyǒu	to bear (responsibility)
+工会|gōnghuì	trade union
+工作量|gōngzuòliàng	workload
+公事|gōngshì	official business
+雇|gù	to hire
+雇员|gùyuán	employee
+雇主|gùzhǔ	employer
+过硬|guòyìng	really solid (skills)
+核对|héduì	to check against
+会场|huìchǎng	meeting place
+活儿|huór	job, work
+棘手|jíshǒu	thorny
+肩负|jiānfù	to shoulder (a task)
+兼|jiān	to hold concurrently
+兼顾|jiāngù	to take care of both
+兼任|jiānrèn	to hold two posts at once
+交接|jiāojiē	to hand over
+接班|jiēbān	to take over (a shift)
+接班人|jiēbānrén	successor
+接手|jiēshǒu	to take over
+接替|jiētì	to replace
+进度|jìndù	progress, pace
+苦力|kǔlì	hard labour, coolie
+劳累|láolèi	worn out from work
+离职|lízhí	to leave a job
+轮换|lúnhuàn	to take turns
+面面俱到|miàn miàn jù dào	to cover every aspect
+谋生|móushēng	to earn a living
+年薪|niánxīn	annual salary
+聘|pìn	to engage
+聘任|pìnrèn	to appoint
+聘用|pìnyòng	to employ
+前辈|qiánbèi	senior, older generation
+前任|qiánrèn	predecessor, former
+人手|rénshǒu	manpower
+任职|rènzhí	to hold a post
+上岗|shànggǎng	to start work, to go on duty
+上司|shàngsi	superior
+上头|shàngtou	the higher-ups
+生涯|shēngyá	career
+胜任|shèngrèn	to be up to (a job)
+时间表|shíjiānbiǎo	timetable
+使唤|shǐhuan	to order about
+试用|shìyòng	to try out
+试用期|shìyòngqī	probation period
+所属|suǒshǔ	affiliated, under one's command
+跳槽|tiàocáo	to change jobs
+头衔|tóuxián	title, rank
+下岗|xiàgǎng	to be laid off
+下级|xiàjí	subordinate
+业|yè	trade, line of business
+业绩|yèjì	achievement at work
+夜班|yèbān	night shift
+一技之长|yí jì zhī cháng	a special skill
+移交|yíjiāo	to transfer, to hand over
+在职|zàizhí	to be in employment
+职业病|zhíyèbìng	occupational disease
+职员|zhíyuán	office worker
+专人|zhuānrén	specially assigned person
+专职|zhuānzhí	full-time
+着落|zhuóluò	whereabouts, something to rely on
+资历|zīlì	qualifications and experience
+Merekrut: 聘, 聘用, 聘任, 雇, 雇员, 雇主, 试用, 试用期, 上岗	Hiring: 聘, 聘用, 聘任, 雇, 雇员, 雇主, 试用, 试用期, 上岗
+<b>聘用</b> lebih resmi daripada <b>雇</b>.	<b>聘用</b> is more formal than <b>雇</b>.
+公司聘用了五名新职员，试用期三个月。	The company has taken on five new clerks with three months' probation.
+先试用一个月，合格了才能正式上岗。	There's a one-month trial; only if you do well do you start properly.
+学校聘任她当教授。	The university has appointed her professor.
+雇主要跟雇员签合同，这是法律规定的。	Employers must sign a contract with their employees; it's the law.
+饭店雇了两个人洗碗，还想再聘一位厨师。	The restaurant hired two people to wash up and wants to take on another chef.
+Berhenti: 辞, 辞呈, 辞去, 辞退, 离职, 下岗, 跳槽, 炒鱿鱼	Leaving a job: 辞, 辞呈, 辞去, 辞退, 离职, 下岗, 跳槽, 炒鱿鱼
+<b>辞去</b> atas kemauan sendiri; <b>辞退</b> diberhentikan perusahaan.	<b>辞去</b> is your own choice; <b>辞退</b> is the company's.
+他向上司递交了辞呈，下个月离职。	He handed in his resignation to his boss and is leaving next month.
+她辞去了经理的职务，回家照顾孩子。	She resigned as manager to look after her children.
+他常常怠工，最后被公司辞退了。	He kept slacking, and in the end the company dismissed him.
+九十年代，很多工人下岗，只好重新谋生。	In the nineties many workers were laid off and had to find a new way to make a living.
+听说你要跳槽？那边的年薪高吗？	I hear you're changing jobs? Is the annual salary high there?
+那时候人人想要一个铁饭碗，辞职的人很少。	In those days everyone wanted an “iron rice bowl”, and few people resigned.
+Jabatan: 任职, 兼任, 兼, 头衔, 上司, 上头, 下级, 职员, 所属	Positions: 任职, 兼任, 兼, 头衔, 上司, 上头, 下级, 职员, 所属
+他在银行任职，还兼任大学的老师。	He works in a bank and also teaches at a university.
+她是校长兼语文老师。	She is head teacher and Chinese teacher at the same time.
+名片上的头衔很长，其实他只管一个人。	The title on his card is long, but in fact he is in charge of just one person.
+这是上头的决定，下级只能照办。	It was decided at the top; those below just have to do it.
+请写清你所属的部门。	Please state clearly which department you belong to.
+Beban kerja: 工作量, 繁重, 劳累, 苦力, 活儿, 夜班, 担负, 肩负, 第一线, 多劳多得	Workload: 工作量, 繁重, 劳累, 苦力, 活儿, 夜班, 担负, 肩负, 第一线, 多劳多得
+工作量太大，她劳累过度，病倒了。	The workload was too much; she was exhausted and fell ill.
+护士上夜班很辛苦，肩负的责任也重。	Night shifts are hard for nurses, and they carry a heavy responsibility.
+农忙的时候，地里的活儿十分繁重。	In the busy season the work in the fields is very heavy.
+从前，码头上的苦力一天只能吃一顿饱饭。	In the old days dock coolies had one full meal a day.
+厂里实行多劳多得，大家都有干劲。	The factory pays by results, so everyone is keen.
+他六十岁了，还站在生产的第一线。	At sixty he is still working on the production line.
+工程队担负着修桥的任务。	The engineering team is responsible for repairing the bridge.
+Mampu dan berprestasi: 胜任, 过硬, 资历, 一技之长, 业绩, 业, 从业, 生涯, 出头, 着落	Ability and results: 胜任, 过硬, 资历, 一技之长, 业绩, 业, 从业, 生涯, 出头, 着落
+她资历不深，可是技术过硬，完全能胜任。	She doesn't have long experience, but her skills are solid and she's quite up to the job.
+有一技之长，走到哪儿都有饭吃。	With a skill of your own, you can earn a living anywhere.
+他从业三十年，业绩一直是全公司第一。	In thirty years in the trade his results have always been the best in the company.
+俗话说“业精于勤”，运动员的生涯就是练习。	As the saying goes, “skill comes from diligence”: an athlete's career is practice.
+熬了十年，他终于出头了。	After ten hard years he finally made it.
+工作有了着落，父母也放心了。	Now that he had found a job, his parents could relax.
+公司里的前辈常常指点新来的人。	The senior staff often give the newcomers advice.
+Bekerja sehari-hari: 进度, 时间表, 核对, 差错, 公事, 会场, 察看, 专人, 专职, 人手	Everyday work: 进度, 时间表, 核对, 差错, 公事, 会场, 察看, 专人, 专职, 人手
+按照时间表，工程的进度慢了两周。	According to the schedule, the project is two weeks behind.
+会计把数字核对了三遍，没有差错。	The accountant checked the figures three times; there were no mistakes.
+明天开大会，领导先去会场察看了一下。	There's a big meeting tomorrow, so the manager went to look over the venue first.
+我们人手不够，没有专人负责打扫。	We're short of staff; there's nobody specially in charge of cleaning.
+她原来是兼职，现在是专职律师了。	She used to work part-time; now she's a full-time lawyer.
+公事公办，不能因为是朋友就照顾。	Business is business: no favours just because we're friends.
+在职学习虽然累，但是很有用。	Studying while working is tiring but useful.
+Serah terima: 交接, 移交, 接手, 接替, 接班, 接班人, 前任, 轮换	Handing over: 交接, 移交, 接手, 接替, 接班, 接班人, 前任, 轮换
+前任经理把文件都移交给了我。	The previous manager handed all the files over to me.
+早班的人走，夜班的人来接班，两个小时轮换一次。	The morning shift leaves and the night shift takes over; they rotate every two hours.
+老赵要退休了，正在培养接班人。	Lao Zhao is about to retire and is training his successor.
+谁来接替他，还没有决定，交接只好推迟。	Nobody has decided who will replace him, so the handover has to be put off.
+这个项目很棘手，没有人愿意接手。	This project is tricky, and nobody wants to take it on.
+Hubungan di kantor: 穿小鞋, 大包大揽, 面面俱到, 使唤, 工会, 兼顾, 职业病, 负有, 出山	Office relations: 穿小鞋, 大包大揽, 面面俱到, 使唤, 工会, 兼顾, 职业病, 负有, 出山
+<b>穿小鞋</b> “memakaikan sepatu sempit”: sengaja mempersulit seseorang.	<b>穿小鞋</b>, “give someone tight shoes to wear”: to make things hard for somebody on purpose.
+他批评过上司，后来总被穿小鞋。	He once criticised his boss and has had a hard time of it ever since.
+经理大包大揽，什么都自己做，结果哪件也没做好。	The manager took on everything himself, and in the end nothing was done well.
+报告要抓住重点，不必面面俱到。	A report should stick to the main points; it needn't cover everything.
+别把新来的人当佣人使唤。	Don't order the newcomer about like a servant.
+有问题可以找工会，工会负有保护工人的责任。	If there's a problem you can go to the union; it has a duty to protect workers.
+要兼顾工作和家庭，真不容易。	Balancing work and family is really not easy.
+老师咽喉常常疼，这是一种职业病。	Teachers often have sore throats; it's an occupational disease.
+老专家退休多年，这次又被请出山了。	The old expert retired years ago, but this time he was asked to come back.
+Wawancara	The interview
+你为什么从上一家公司离职？	Why did you leave your last company?
+公司搬家了。	The company moved.
+搬到很远的地方吗？	Did it move far away?
+不知道，他们没有告诉我地址。	I don't know. They didn't tell me the address.
+……那你有什么一技之长？	...I see. And what special skill do you have?
+我心态好。	I'm good at staying positive.
+Buku catatan yang terinjak	The notebook on the floor
+一家公司要招一名职员，来了三十多个人。小林是最后一个。	A company was looking for one clerk, and more than thirty people came. Xiao Lin was the last.
+她在走廊里看见地上有个本子，上面已经有好几个脚印。前面的人都从旁边走过去，好像没看见。	In the corridor she saw a notebook on the floor with several footprints on it. The people ahead had walked round it as if they hadn't seen it.
+小林把本子捡起来，擦干净，放在经理的桌子上，说：“这可能是哪位同事丢的。”	Xiao Lin picked it up, wiped it clean and put it on the manager's desk: “Perhaps one of your colleagues dropped this.”
+刘经理问了几个问题，她有的会，有的不会。不会的，她就老实说：“这个我不懂，不过我可以学。”	Manager Liu asked a few questions; some she could answer and some she couldn't. When she couldn't, she said honestly: “I don't know that, but I can learn.”
+第二天，她接到了电话：“你被录取了，下周上岗。”	The next day she had a phone call: “You've got the job. You start next week.”
+小林很吃惊：“别人的资历都比我好，为什么是我？”	Xiao Lin was amazed: “The others all had better experience. Why me?”
+经理笑了：“那个本子是我放的。技术可以在试用期里学，把别人的东西当一回事，这个很难教。”	The manager laughed: “I put the notebook there. Skills can be learned during probation. Caring about other people's things is hard to teach.”
+很多年以后，小林也当了经理。每次招人以前，她都会在走廊里放一个旧本子。	Many years later Xiao Lin became a manager herself. Whenever she was hiring, she would put an old notebook in the corridor.
+Jual beli	Buying and selling
+Menawar, membandingkan harga dan mengembalikan barang	Bargain, compare prices and return goods
+Membedakan 低价, 廉价, 平价 dan 划算	Tell 低价, 廉价, 平价 and 划算 apart
+Membaca kisah papan “Jangan menipu” di Hu Qing Yu Tang	Read about the “No cheating” board at Hu Qing Yu Tang
+<p>Papan <b>戒欺</b> ditulis Hu Xueyan pada 1878 dan masih tergantung di Hangzhou. Kisah tentang perang harga beredar dalam cerita rakyat setempat, jadi anggaplah sebagai legenda.</p>	<p>The <b>戒欺</b> board was written by Hu Xueyan in 1878 and still hangs in Hangzhou. The story of the price war comes from local tradition, so take it as a legend.</p>
+<p>Kosakata bantu: <b>匾</b> (biǎn) papan bertulisan, <b>戒</b> (jiè) menghindari, <b>欺骗</b> (qīpiàn) menipu, <b>柜台</b> (guìtái) meja toko, <b>伙计</b> (huǒji) pegawai toko, <b>降价</b> (jiàng jià) menurunkan harga, <b>批发</b> (pīfā) grosir, <b>发票</b> (fāpiào) faktur, <b>破产</b> (pò chǎn) bangkrut.</p>	<p>Helper words: <b>匾</b> (biǎn) inscribed board, <b>戒</b> (jiè) to refrain from, <b>欺骗</b> (qīpiàn) to cheat, <b>柜台</b> (guìtái) counter, <b>伙计</b> (huǒji) shop assistant, <b>降价</b> (jiàng jià) to cut prices, <b>批发</b> (pīfā) wholesale, <b>发票</b> (fāpiào) receipt, <b>破产</b> (pò chǎn) to go bankrupt.</p>
+保修|bǎoxiū	to guarantee, warranty
+暴利|bàolì	excessive profit
+标签|biāoqiān	label
+产地|chǎndì	place of origin
+厂家|chǎngjiā	manufacturer
+驰名|chímíng	famous
+大宗|dàzōng	bulk
+代理人|dàilǐrén	agent
+代言人|dàiyánrén	spokesperson
+倒卖|dǎomài	to resell at a profit
+低价|dījià	low price
+顶级|dǐngjí	top-class
+订单|dìngdān	order (goods)
+订购|dìnggòu	to place an order
+兜售|dōushòu	to hawk, to peddle
+返还|fǎnhuán	to give back
+仿制|fǎngzhì	to copy, imitation
+高昂|gāo'áng	exorbitant
+购|gòu	to purchase
+光顾|guānggù	to be a customer, to visit
+贵重|guìzhòng	valuable
+红火|hónghuo	booming
+划算|huásuàn	good value
+换成|huànchéng	to change into
+换取|huànqǔ	to exchange for
+回馈|huíkuì	to give back (to customers)
+货物|huòwù	goods
+假冒|jiǎmào	counterfeit
+价位|jiàwèi	price level
+贱|jiàn	cheap, lowly
+交付|jiāofù	to hand over
+开张|kāizhāng	to open for business
+看中|kànzhòng	to take a fancy to
+亏本|kuīběn	to lose money (in business)
+老字号|lǎozìhao	long-established shop
+礼品|lǐpǐn	gift
+连锁店|liánsuǒdiàn	chain store
+廉价|liánjià	cheap
+劣质|lièzhì	of poor quality
+零售|língshòu	retail
+买不起|mǎibuqǐ	cannot afford
+名贵|míngguì	rare and precious
+拍卖|pāimài	to auction
+赔钱|péiqián	to lose money, to pay compensation
+配送|pèisòng	to deliver
+平价|píngjià	moderate price
+契约|qìyuē	contract
+倾销|qīngxiāo	to dump (goods)
+清单|qīngdān	list
+商贩|shāngfàn	small trader
+实体|shítǐ	physical, entity
+实物|shíwù	actual object
+售价|shòujià	selling price
+水货|shuǐhuò	smuggled goods
+索赔|suǒpéi	to claim compensation
+掏钱|tāoqián	to pay out of one's own pocket
+特产|tèchǎn	local speciality
+甜头|tiántou	benefit, the taste of success
+退回|tuìhuí	to return, to send back
+违约|wéiyuē	to break a contract
+物流|wùliú	logistics
+销|xiāo	to sell
+销量|xiāoliàng	sales volume
+小贩|xiǎofàn	pedlar
+性价比|xìngjiàbǐ	value for money
+逾期|yúqī	overdue
+预售|yùshòu	advance sale
+展览会|zhǎnlǎnhuì	exhibition
+招揽|zhāolǎn	to attract (customers)
+招牌|zhāopai	signboard, reputation
+折扣|zhékòu	discount
+值钱|zhíqián	valuable, worth money
+专柜|zhuānguì	special counter
+专卖店|zhuānmàidiàn	exclusive shop
+做生意|zuòshēngyi	to do business
+Harga: 售价, 价位, 低价, 廉价, 平价, 高昂, 折扣, 划算, 性价比, 贱	Prices: 售价, 价位, 低价, 廉价, 平价, 高昂, 折扣, 划算, 性价比, 贱
+这台冰箱售价三千，打九折，很划算。	This fridge sells for three thousand; with ten per cent off it's a good deal.
+廉价的东西不一定差，要看性价比。	Cheap things aren't necessarily bad; look at value for money.
+你想买什么价位的？平价的在左边。	What price range are you looking for? The affordable ones are on the left.
+名贵的药材价格高昂，普通人买不起。	Rare medicinal herbs are very expensive; ordinary people can't afford them.
+苹果太多，卖得很贱，果农赔钱了。	There were too many apples, they went dirt cheap, and the growers lost money.
+“双十一”那天折扣大，很多人低价买了一堆用不着的东西。	On “Double Eleven” the discounts are big, and many people buy a pile of things they don't need at low prices.
+Merek dan mutu: 老字号, 招牌, 驰名, 顶级, 产地, 厂家, 标签, 特产, 代言人	Brands and quality: 老字号, 招牌, 驰名, 顶级, 产地, 厂家, 标签, 特产, 代言人
+这家老字号的招牌挂了一百多年，驰名中外。	The sign of this old firm has hung there for more than a hundred years; it's famous at home and abroad.
+标签上写着产地和厂家。	The label gives the place of origin and the manufacturer.
+这瓶酒是法国的特产，算是顶级的。	This wine is a French speciality, really top class.
+这个牌子请了明星做代言人，售价马上涨了一倍。	This brand got a celebrity to represent it, and the price doubled at once.
+Tempat berjualan: 专卖店, 连锁店, 专柜, 展览会, 商贩, 小贩, 零售, 实体, 红火	Places to shop: 专卖店, 连锁店, 专柜, 展览会, 商贩, 小贩, 零售, 实体, 红火
+网上生意红火，实体店却越来越少。	Online business is booming, while physical shops are fewer and fewer.
+这个品牌在商场有专柜，在步行街有专卖店。	This brand has a counter in the department store and its own shop in the pedestrian street.
+他从一个卖面的小贩，做到有五十家连锁店。	He started as a noodle hawker and now has a chain of fifty shops.
+市场里的商贩一边兜售，一边喊：“便宜了！”	The traders in the market hawk their goods and shout: “Cheap, cheap!”
+这里只批发，不零售。	Wholesale only here, no retail.
+展览会上可以看到实物，还能当场下订单。	At the trade fair you can see the actual goods and place an order on the spot.
+Memesan dan mengirim: 订单, 订购, 预售, 购, 配送, 物流, 清单, 交付, 货物, 大宗	Ordering and delivery: 订单, 订购, 预售, 购, 配送, 物流, 清单, 交付, 货物, 大宗
+新手机还在预售，订购以后两周才交付。	The new phone is still on pre-sale; it's delivered two weeks after ordering.
+物流很快，早上下的订单，晚上就配送到家。	Delivery is fast: order in the morning and it's at your home by evening.
+请按清单检查货物，少了请马上说。	Please check the goods against the list and tell us at once if anything is missing.
+购物时别忘了要发票。	Don't forget to ask for a receipt when you shop.
+这家公司只做大宗买卖。	This company deals only in bulk.
+Untung dan rugi: 做生意, 亏本, 赔钱, 暴利, 销量, 销, 倾销, 倒卖, 甜头	Profit and loss: 做生意, 亏本, 赔钱, 暴利, 销量, 销, 倾销, 倒卖, 甜头
+做生意有赚有赔，亏本也很正常。	In business you win some and lose some; making a loss is quite normal.
+他倒卖球票，赚的是暴利，后来被罚了。	He resold match tickets at a huge profit and was later fined.
+尝到了甜头，他又开了两家店。	Having tasted success, he opened two more shops.
+薄利多销，价格低了，销量就上去了。	Small profits, quick returns: when the price goes down, sales go up.
+为了抢市场，他们把产品倾销到国外。	To win the market they dumped their products abroad.
+Menarik pembeli: 光顾, 招揽, 开张, 礼品, 回馈, 看中, 掏钱, 值钱, 贵重	Attracting customers: 光顾, 招揽, 开张, 礼品, 回馈, 看中, 掏钱, 值钱, 贵重
+新店开张，免费送礼品招揽顾客。	The new shop has opened and is giving away presents to attract customers.
+欢迎光顾！为了回馈老顾客，今天全场八折。	Welcome! To thank our regular customers, everything is twenty per cent off today.
+太太看中了一条裙子，我只好掏钱。	My wife fell for a skirt, so I had to pay up.
+贵重物品请自己保管。	Please look after your valuables.
+这个旧花瓶看着不起眼，其实很值钱，拍卖的时候卖了十万。	This old vase looks nothing special, but it's worth a lot: it fetched a hundred thousand at auction.
+Palsu dan pengaduan: 假冒, 劣质, 水货, 仿制, 保修, 退回, 换取, 换成, 返还, 索赔, 违约, 逾期, 契约, 代理人	Fakes and complaints: 假冒, 劣质, 水货, 仿制, 保修, 退回, 换取, 换成, 返还, 索赔, 违约, 逾期, 契约, 代理人
+假冒的、劣质的产品可以退回，商店要返还全部的钱。	Fake or shoddy goods can be returned, and the shop must refund the full amount.
+水货便宜，可是没有保修。	Grey-market goods are cheap but have no warranty.
+这件不是真的，是仿制的。	This one isn't genuine; it's a copy.
+能不能换成大一号的？	Could I change it for a size larger?
+从前的人用粮食换取布和盐。	In the old days people exchanged grain for cloth and salt.
+对方逾期没有交货，已经违约，我们可以索赔。	They missed the delivery date and are in breach of contract; we can claim damages.
+代理人代替老板签了契约。	The agent signed the contract on the owner's behalf.
+Menawar	Bargaining
+老板，这件多少钱？	How much is this one?
+五百。不过看你有眼光，三百。	Five hundred. But since you have good taste, three hundred.
+八十。	Eighty.
+八十？那我要亏本了！	Eighty? I'd be losing money!
+那算了，我走了。	Never mind, then. I'm off.
+回来回来！八十就八十，我就当交个朋友。	Come back! All right, eighty it is. Let's say I've made a friend.
+既然是朋友，七十吧？	Well, if we're friends: seventy?
+Papan “Jangan menipu”	The “No cheating” board
+走进杭州的老药店胡庆余堂，你会看到很多匾，都朝着外面，是给顾客看的。	Go into the old pharmacy Hu Qing Yu Tang in Hangzhou and you will see many boards, all facing outward for the customers.
+只有一块匾朝着里面，对着店员的柜台。上面写着两个大字：“戒欺”。	Only one faces inward, towards the staff behind the counter. On it are two big characters: “戒欺”.
+“戒”是不许，“欺”是欺骗。写字的人是商人胡雪岩，他就是这家店的主人。	“戒” means “refrain from”, “欺” means “cheating”. The man who wrote it was the merchant Hu Xueyan, the owner of the shop.
+匾上说：做买卖都不能骗人，药关系到人的生命，更是万万不可。	The board says: cheating is wrong in any trade; and since medicine concerns people's lives, it must never, never happen there.
+店里还有一块匾，叫“真不二价”：东西是真的，价钱只有一个。	There is another board in the shop, “真不二价”: the goods are genuine, and there is only one price.
+据说，有一次，别的药店都降价抢生意，伙计很着急。胡雪岩说：“好药有好药的价钱，便宜了，就得少放东西。那不是降价，是骗人。”	The story goes that once the other pharmacies cut their prices to win customers, and the shop assistants were worried. Hu Xueyan said: “Good medicine has its price. To sell it cheaper you'd have to put less in. That isn't cutting prices; it's cheating.”
+胡雪岩后来破产了，可是药店留了下来，那块匾也留了下来。	Hu Xueyan later went bankrupt, but the pharmacy survived, and so did the board.
+给顾客看的话容易写，给自己看的话最难做到。	Words for customers are easy to write; words for yourself are the hardest to live up to.
+Uang pribadi dan bank	Personal money and banks
+Mengurus tabungan, pinjaman, pajak dan tagihan	Deal with savings, loans, tax and bills
+Membedakan 筹, 筹集, 筹措 dan 集资	Tell 筹, 筹集, 筹措 and 集资 apart
+Membaca cerita kakek yang belajar membayar lewat ponsel	Read a story about a grandfather learning to pay by phone
+<p>Cerita karangan. Di Tiongkok pembayaran dengan memindai kode QR lazim sampai ke pedagang kaki lima, tetapi menurut aturan bank sentral pedagang tidak boleh menolak uang tunai.</p>	<p>An invented story. In China paying by scanning a QR code is common even at street stalls, but under central bank rules shops may not refuse cash.</p>
+<p>Kosakata bantu: <b>信用卡</b> (xìnyòngkǎ) kartu kredit, <b>工资</b> (gōngzī) gaji, <b>医疗费</b> (yīliáofèi) biaya pengobatan, <b>报酬</b> (bàochóu) imbalan, <b>赌博</b> (dǔbó) berjudi, <b>零钱</b> (língqián) uang kecil, <b>扫码</b> (sǎo mǎ) memindai kode, <b>心意</b> (xīnyì) ketulusan hati.</p>	<p>Helper words: <b>信用卡</b> (xìnyòngkǎ) credit card, <b>工资</b> (gōngzī) wages, <b>医疗费</b> (yīliáofèi) medical fees, <b>报酬</b> (bàochóu) pay, <b>赌博</b> (dǔbó) to gamble, <b>零钱</b> (língqián) small change, <b>扫码</b> (sǎo mǎ) to scan a code, <b>心意</b> (xīnyì) kind feelings.</p>
+财力|cáilì	financial strength
+充|chōng	to top up, to charge
+筹|chóu	to raise (money)
+筹措|chóucuò	to raise (funds)
+筹集|chóují	to collect (funds)
+筹码|chóumǎ	bargaining chip
+出资|chūzī	to put up money
+存折|cúnzhé	bankbook
+大笔|dàbǐ	a large sum
+大款|dàkuǎn	moneybags
+抵消|dǐxiāo	to offset
+抵押|dǐyā	to mortgage
+定金|dìngjīn	deposit
+房地产|fángdìchǎn	real estate
+丰厚|fēnghòu	generous, rich
+富豪|fùháo	tycoon
+富翁|fùwēng	rich person
+富足|fùzú	well-off
+高额|gāo'é	large (amount)
+公积金|gōngjījīn	housing fund, reserve fund
+股民|gǔmín	shareholder
+股市|gǔshì	stock market
+挂失|guàshī	to report a loss
+管理费|guǎnlǐfèi	management fee
+行情|hángqíng	market conditions
+还款|huánkuǎn	to repay
+活期|huóqī	current (account)
+积蓄|jīxù	savings
+集资|jízī	to pool money
+减免|jiǎnmiǎn	to reduce or exempt
+交纳|jiāonà	to pay (fees)
+缴|jiǎo	to pay (over)
+缴费|jiǎofèi	to pay a fee
+借条|jiètiáo	IOU
+津贴|jīntiē	allowance
+巨额|jù'é	huge sum
+开销|kāixiāo	expenses
+扣除|kòuchú	to deduct
+款项|kuǎnxiàng	sum of money
+阔绰|kuòchuò	lavish
+利率|lìlǜ	interest rate
+免|miǎn	to exempt, to avoid
+免除|miǎnchú	to exempt from
+纳税|nàshuì	to pay tax
+纳税人|nàshuìrén	taxpayer
+凭证|píngzhèng	proof, voucher
+钱财|qiáncái	wealth
+欠条|qiàntiáo	IOU, bill for a debt
+倾家荡产|qīng jiā dàng chǎn	to lose one's whole fortune
+收支|shōuzhī	income and expenditure
+手头|shǒutóu	on hand, financial situation
+税收|shuìshōu	tax revenue
+税务|shuìwù	taxation
+算账|suànzhàng	to do the accounts, to get even
+透支|tòuzhī	to overdraw
+退休金|tuìxiūjīn	pension
+拖欠|tuōqiàn	to be in arrears
+网点|wǎngdiǎn	branch, outlet
+信贷|xìndài	credit
+养老金|yǎnglǎojīn	old-age pension
+一毛不拔|yì máo bù bá	extremely stingy
+英镑|yīngbàng	pound sterling
+硬币|yìngbì	coin
+余额|yú'é	balance
+债务|zhàiwù	debt
+账单|zhàngdān	bill
+折合|zhéhé	to be equivalent to
+总额|zǒng'é	total amount
+Menabung: 存折, 活期, 利率, 积蓄, 余额, 挂失, 硬币, 网点	Saving: 存折, 活期, 利率, 积蓄, 余额, 挂失, 硬币, 网点
+奶奶一辈子的积蓄都在这本存折里。	Grandma's life savings are all in this bank book.
+活期的利率低，不过随时可以取。	A current account pays little interest, but you can take the money out at any time.
+银行卡丢了，要马上挂失。	If you lose your bank card, report it at once.
+余额不够，请先充钱。	There isn't enough in the account; please top it up first.
+这家银行在全国有五千多个网点。	This bank has more than five thousand branches nationwide.
+孩子把硬币都放进小猪里。	The child puts all the coins into the piggy bank.
+Pengeluaran: 开销, 收支, 算账, 账单, 手头, 总额, 折合, 英镑, 免	Spending: 开销, 收支, 算账, 账单, 手头, 总额, 折合, 英镑, 免
+月底一算账，开销比收入还多。	When I did the accounts at the end of the month, I had spent more than I earned.
+这个月手头有点儿紧，账单总额是八千。	Money is a bit tight this month; the bills come to eight thousand in all.
+收支平衡，日子才过得安稳。	When income and spending balance, life is steady.
+一英镑折合人民币九块多。	One pound is worth a little over nine yuan.
+老顾客可以免管理费。	Regular customers don't pay the service charge.
+Berutang: 借条, 欠条, 债务, 拖欠, 还款, 透支, 抵押, 信贷, 凭证	Owing money: 借条, 欠条, 债务, 拖欠, 还款, 透支, 抵押, 信贷, 凭证
+朋友借钱也要写借条，欠条就是凭证。	Even when a friend borrows money, get an IOU: it's your proof.
+信用卡透支以后要按时还款。	When you overdraw on a credit card, you must pay it back on time.
+他用房子抵押，向银行借了五十万。	He mortgaged the house and borrowed half a million from the bank.
+公司拖欠工人的工资，债务越来越多。	The company owes its workers back pay, and its debts keep growing.
+信贷部门要先看你的收入。	The credit department will look at your income first.
+Menggalang dana: 筹, 筹集, 筹措, 集资, 出资, 款项, 筹码, 巨额	Raising money: 筹, 筹集, 筹措, 集资, 出资, 款项, 筹码, 巨额
+<b>筹码</b> semula keping judi; kiasannya alat tawar.	<b>筹码</b> was originally a gambling chip; figuratively, a bargaining chip.
+大家出资出力，为他筹医疗费。	Everyone gave money and effort to raise his medical fees.
+村民集资修路，三个月就筹集了二十万。	The villagers clubbed together to build a road and raised two hundred thousand in three months.
+这么巨额的款项，一时很难筹措。	Such a huge sum is hard to raise at short notice.
+技术是我们谈判的筹码。	Technology is our bargaining chip in the negotiations.
+Kaya: 富翁, 富豪, 大款, 富足, 丰厚, 财力, 钱财, 阔绰, 大笔, 高额	Wealth: 富翁, 富豪, 大款, 富足, 丰厚, 财力, 钱财, 阔绰, 大笔, 高额
+他年轻时很穷，老了却成了富翁。	He was poor when he was young but became a rich man in old age.
+那位富豪把大笔的钱送给了医院。	The tycoon gave a large sum of money to the hospital.
+他出手阔绰，别人以为他是大款，其实都是借的。	He spends lavishly and people take him for a rich man, but it's all borrowed.
+钱财是身外之物，生活富足不等于心里富足。	Money is only an external thing; a life of plenty isn't the same as a rich heart.
+公司的财力有限，付不起高额的广告费。	The company has limited means and can't pay large advertising fees.
+这份工作报酬丰厚，可是很累。	This job pays handsomely but is exhausting.
+Pajak dan tunjangan: 纳税, 纳税人, 税收, 税务, 缴, 缴费, 交纳, 扣除, 免除, 减免, 津贴	Tax and benefits: 纳税, 纳税人, 税收, 税务, 缴, 缴费, 交纳, 扣除, 免除, 减免, 津贴
+纳税是公民的义务，税收用来修路、办学校。	Paying tax is a citizen's duty; taxes pay for roads and schools.
+税务局的人耐心地给纳税人解释。	The staff at the tax office patiently explain things to taxpayers.
+工资扣除税和保险以后，还剩六千。	After tax and insurance are deducted, six thousand of the salary is left.
+每个月十号以前交纳水电费，可以在手机上缴。	Pay for water and electricity before the tenth of each month; you can do it on your phone.
+缴费的时候，请带上身份证。	Please bring your identity card when you pay.
+家庭困难的学生可以减免学费，特别困难的全部免除。	Students from poor families can have their fees reduced; in the hardest cases they are waived altogether.
+上夜班有津贴。	There's an allowance for night shifts.
+Masa tua dan rumah: 退休金, 养老金, 公积金, 房地产, 定金, 管理费	Old age and housing: 退休金, 养老金, 公积金, 房地产, 定金, 管理费
+爷爷每个月领退休金，奶奶有养老金。	Grandpa draws his pension every month, and Grandma has old-age support.
+买房可以用公积金，先付两万定金。	You can use your housing fund to buy a flat; first pay a deposit of twenty thousand.
+这几年房地产不好做。	Property has been a difficult business in recent years.
+Saham dan sifat boros: 股市, 股民, 行情, 抵消, 倾家荡产, 一毛不拔	Shares and spending habits: 股市, 股民, 行情, 抵消, 倾家荡产, 一毛不拔
+股市行情一好，人人都成了股民。	When the stock market does well, everyone becomes an investor.
+今年赚的和去年亏的正好抵消。	This year's profit just cancels out last year's loss.
+他赌博赌得倾家荡产。	He gambled until he had lost everything.
+那个有钱人一毛不拔，连一杯茶也不请。	That rich man is a miser: he won't even stand you a cup of tea.
+Pinjam uang	Borrowing money
+老吴，借我一千块，下个月还你。	Lao Wu, lend me a thousand and I'll pay you back next month.
+上个月借的还没还呢。	You haven't paid back last month's yet.
+所以我要借一千，好还你上个月的。	That's why I need a thousand: to pay you back for last month.
+那下个月呢？	And next month?
+下个月再借两千，把债务都算清楚。	Next month I'll borrow two thousand and settle everything.
+你应该去银行工作。	You ought to work in a bank.
+Kakek membayar	Grandpa pays
+爷爷今年七十八岁，出门还带着一个旧钱包，里面有硬币，有零钱，整整齐齐。	Grandpa is seventy-eight, and when he goes out he still carries an old purse with coins and small notes, all in neat order.
+有一天，他去买菜，小贩说：“大爷，我没有零钱找，您扫码吧。”爷爷看着那张黑白的小图，不知道怎么办，只好空着手回来了。	One day he went to buy vegetables, and the hawker said: “Sir, I've no change. Could you scan the code?” Grandpa looked at the little black and white picture, didn't know what to do and came home empty-handed.
+孙子小军知道了，说：“爷爷，我教您。”爷爷摇头：“钱摸得着才是钱。”	His grandson Xiaojun heard about it and said: “Grandpa, I'll teach you.” Grandpa shook his head: “Money is only money if you can touch it.”
+小军没有再劝，只是每天请爷爷“帮忙”买一瓶水，用他的手机付。第一次，爷爷按错了三遍；第十次，他已经比小军还快。	Xiaojun didn't press him. He just asked Grandpa every day to “help” him buy a bottle of water and pay with his phone. The first time Grandpa pressed the wrong key three times; by the tenth he was faster than Xiaojun.
+过年的时候，全家人坐在一起，小军的手机响了一声。他打开一看，是爷爷发来的红包，下面还有一行字：“摸不着的钱，也是爷爷的心意。”	At New Year, when the whole family was sitting together, Xiaojun's phone gave a ping. He opened it: a red packet from Grandpa, and below it a line: “Money you can't touch is still your grandpa's love.”
+小军抬头看，爷爷正得意地喝茶。那个旧钱包还放在桌上，里面装着全家人的照片。	Xiaojun looked up. Grandpa was drinking his tea, very pleased with himself. The old purse still lay on the table; in it was a photo of the whole family.
+Ekonomi negara	The national economy
+Menjelaskan naik turunnya ekonomi	Describe the ups and downs of an economy
+Memakai 上调, 下调, 攀升, 回落 untuk angka	Use 上调, 下调, 攀升 and 回落 for figures
+Membaca kisah Zhang Huamei, pedagang perorangan pertama	Read about Zhang Huamei, the first licensed sole trader
+<p>Zhang Huamei lahir sekitar 1960–1961; tahun lahirnya berbeda antarsumber. Izin nomor 10101 bertanggal 11 Desember 1980 dan mencatat tanggal mulai usaha 30 November 1979.</p>	<p>Zhang Huamei was born around 1960–1961; sources differ on the year. Licence number 10101 is dated 11 December 1980 and gives 30 November 1979 as the start of business.</p>
+<p>Kosakata bantu: <b>经济</b> (jīngjì) ekonomi, <b>货币</b> (huòbì) mata uang, <b>协议</b> (xiéyì) perjanjian, <b>投资</b> (tóuzī) berinvestasi, <b>差距</b> (chājù) kesenjangan, <b>政策</b> (zhèngcè) kebijakan, <b>纽扣</b> (niǔkòu) kancing, <b>针线</b> (zhēnxiàn) jarum dan benang, <b>营业执照</b> (yíngyè zhízhào) izin usaha, <b>个体工商户</b> (gètǐ gōngshānghù) usaha perorangan.</p>	<p>Helper words: <b>经济</b> (jīngjì) economy, <b>货币</b> (huòbì) currency, <b>协议</b> (xiéyì) agreement, <b>投资</b> (tóuzī) to invest, <b>差距</b> (chājù) gap, <b>政策</b> (zhèngcè) policy, <b>纽扣</b> (niǔkòu) button, <b>针线</b> (zhēnxiàn) needle and thread, <b>营业执照</b> (yíngyè zhízhào) business licence, <b>个体工商户</b> (gètǐ gōngshānghù) sole trader.</p>
+贬值|biǎnzhí	to devalue
+飙升|biāoshēng	to soar
+不景气|bùjǐngqì	slump, in recession
+财经|cáijīng	finance and economics
+产值|chǎnzhí	output value
+低迷|dīmí	sluggish
+短缺|duǎnquē	shortage
+恶性|èxìng	malignant, vicious
+翻番|fānfān	to double
+反弹|fǎntán	to rebound
+分割|fēngē	to carve up
+份额|fèn'é	share, portion
+富强|fùqiáng	prosperous and strong
+工商界|gōngshāngjiè	business circles
+供求|gōngqiú	supply and demand
+关税|guānshuì	customs duty
+观望|guānwàng	to wait and see
+国有|guóyǒu	state-owned
+过剩|guòshèng	surplus, excess
+合资|hézī	joint venture
+回落|huíluò	to fall back
+回升|huíshēng	to pick up again
+紧缺|jǐnquē	in short supply
+紧缩|jǐnsuō	to tighten
+进出口|jìnchūkǒu	import and export
+经贸|jīngmào	economy and trade
+巨头|jùtóu	giant, magnate
+崛起|juéqǐ	to rise (as a power)
+拉动|lādòng	to stimulate, to pull
+劳动力|láodònglì	labour force
+劳务|láowù	labour services
+流入|liúrù	to flow in
+流失|liúshī	to drain away, to be lost
+内需|nèixū	domestic demand
+攀升|pānshēng	to climb
+贫富|pínfù	rich and poor
+贫穷|pínqióng	poor
+强劲|qiángjìng	powerful
+人均|rénjūn	per capita
+弱势|ruòshì	weak, disadvantaged
+上调|shàngtiáo	to raise (prices)
+升温|shēngwēn	to heat up
+剩余|shèngyú	surplus, remainder
+失业率|shīyèlǜ	unemployment rate
+市场经济|shì chǎng jīng jì	market economy
+势头|shìtou	momentum
+水涨船高|shuǐ zhǎng chuán gāo	to rise with the tide
+顺差|shùnchā	trade surplus
+私营|sīyíng	privately run
+私有|sīyǒu	privately owned
+调控|tiáokòng	to regulate
+停业|tíngyè	to close down
+外贸|wàimào	foreign trade
+吸纳|xīnà	to absorb
+下跌|xiàdiē	to fall (of prices)
+下调|xiàtiáo	to lower (prices)
+萧条|xiāotiáo	depression, bleak
+小康|xiǎokāng	moderately prosperous
+一揽子|yìlǎnzi	package (deal)
+增收|zēngshōu	to increase income
+Naik: 上调, 升温, 攀升, 飙升, 翻番, 回升, 反弹, 水涨船高, 增收	Going up: 上调, 升温, 攀升, 飙升, 翻番, 回升, 反弹, 水涨船高, 增收
+<b>上调</b> dibaca shàngtiáo: menaikkan tarif.	<b>上调</b> is read shàngtiáo: to raise a rate.
+油价上调，运费也水涨船高。	The price of oil has been raised, and freight has gone up with it.
+夏天，西瓜的价格先飙升，后来又回落了。	In summer the price of watermelons first shot up and then fell back.
+十年里，这个城市的产值翻番了。	In ten years the city's output has doubled.
+旅游市场升温，酒店的收入不断攀升。	The tourist market is heating up, and hotel income keeps climbing.
+今年玉米的收成好，农民增收了。	The maize harvest was good this year, and farmers earned more.
+股市跌了一个月，今天终于反弹，经济也在回升。	After falling for a month the stock market rebounded today, and the economy is picking up too.
+Turun: 下调, 下跌, 回落, 贬值, 低迷, 萧条, 不景气, 停业, 弱势	Going down: 下调, 下跌, 回落, 贬值, 低迷, 萧条, 不景气, 停业, 弱势
+经济不景气，街上很多商店停业了。	The economy is depressed, and many shops in the street have closed.
+货币贬值，同样的钱买的东西少了。	The currency has lost value; the same money buys less.
+市场低迷，房价连续三个月下跌。	The market is weak, and house prices have fallen for three months running.
+为了帮助企业，政府下调了税率。	To help companies the government has cut the tax rate.
+三十年代的大萧条让千万人失去了工作。	The Great Depression of the thirties cost millions of people their jobs.
+社会应该帮助弱势的人。	Society should help the weak.
+Penawaran dan permintaan: 供求, 短缺, 紧缺, 过剩, 剩余, 市场经济, 恶性	Supply and demand: 供求, 短缺, 紧缺, 过剩, 剩余, 市场经济, 恶性
+在市场经济里，价格由供求决定。	In a market economy prices are set by supply and demand.
+东西短缺，价格就高；东西过剩，价格就低。	When goods are short, prices are high; when there's a surplus, they are low.
+那年煤很紧缺，家家把剩余的都存起来。	Coal was very short that year, and every family saved whatever was left over.
+两家公司不停地降价，变成了恶性竞争。	The two companies kept cutting prices, and it turned into destructive competition.
+Perdagangan luar negeri: 进出口, 外贸, 经贸, 关税, 顺差, 流入, 流失, 观望	Foreign trade: 进出口, 外贸, 经贸, 关税, 顺差, 流入, 流失, 观望
+出口比进口多，叫贸易顺差。	When exports are greater than imports it's called a trade surplus.
+降低关税以后，进出口都增加了。	After tariffs were lowered, both imports and exports grew.
+两国签了经贸合作的协议，外资大量流入。	The two countries signed a trade agreement, and foreign capital poured in.
+做外贸的企业都在观望，不敢投资。	The firms in foreign trade are all waiting to see and don't dare to invest.
+待遇太低，人才就会流失。	If conditions are poor, talented people will leave.
+Kepemilikan: 国有, 私有, 私营, 合资, 巨头, 份额, 分割, 工商界	Ownership: 国有, 私有, 私营, 合资, 巨头, 份额, 分割, 工商界
+这家私营企业比国有的还大。	This private company is bigger than the state-owned one.
+三大巨头分割了市场，小公司只有很少的份额。	Three giants have divided the market between them; small firms have only a tiny share.
+工商界的代表参观了那家合资工厂。	Representatives of business visited the joint venture factory.
+私有的财产受法律保护。	Private property is protected by law.
+Tenaga kerja dan kesejahteraan: 劳动力, 劳务, 吸纳, 失业率, 人均, 小康, 贫富, 贫穷, 富强	Labour and welfare: 劳动力, 劳务, 吸纳, 失业率, 人均, 小康, 贫富, 贫穷, 富强
+服务业吸纳了大量的劳动力，失业率下降了。	The service sector has absorbed a lot of labour, and unemployment has fallen.
+村里人出国做劳务，把钱寄回家。	People from the village work abroad and send money home.
+人均收入提高了，很多家庭过上了小康生活。	Income per head has risen, and many families are comfortably off.
+摆脱贫穷不容易，缩小贫富差距更难。	Getting out of poverty isn't easy; narrowing the gap between rich and poor is harder.
+国家富强，人民才能安居乐业。	Only when the country is prosperous and strong can people live in peace.
+Kebijakan: 调控, 紧缩, 内需, 拉动, 一揽子, 势头, 强劲, 崛起, 财经	Policy: 调控, 紧缩, 内需, 拉动, 一揽子, 势头, 强劲, 崛起, 财经
+政府推出一揽子计划，拉动内需。	The government has launched a package of measures to boost domestic demand.
+财经新闻说，今年的发展势头强劲。	The financial news says growth is strong this year.
+沿海城市的崛起，靠的是开放。	The coastal cities rose because they opened up.
+价格涨得太快，政府开始调控，实行紧缩政策。	Prices rose too fast, so the government stepped in with a tightening policy.
+Teori ekonomi	Economic theory
+老孙，你研究财经三十年，股市会涨吗？	Lao Sun, you've studied finance for thirty years. Will the market go up?
+会涨，也可能会跌。	It will go up; or it may go down.
+这谁不知道！那什么时候买呢？	Everyone knows that! So when should I buy?
+在低的时候买，高的时候卖。	Buy when it's low, sell when it's high.
+有道理！那你赚了多少？	That makes sense! So how much have you made?
+我？我在观望，已经观望了三十年。	Me? I'm waiting to see. I've been waiting for thirty years.
+Izin usaha nomor 10101	Licence number 10101
+一九七九年，温州姑娘章华妹十八九岁，家里很穷，找不到工作。她在家门口放了一张小桌子，卖纽扣和针线。	In 1979 Zhang Huamei, a girl in Wenzhou not yet twenty, came from a very poor family and could not find work. She put a little table outside the door and sold buttons, needles and thread.
+那时候，自己做买卖被人看不起。同学从门口经过，都装着不认识她。	In those days people looked down on private trade. Classmates who passed the door pretended not to know her.
+看见有人来检查，她就赶紧把东西收起来。她怕的不是没有生意，是第二天不让做了。	Whenever inspectors came she quickly put her things away. What she feared wasn't a lack of customers but that she would not be allowed to go on the next day.
+一九八〇年，有人告诉她，现在可以申请营业执照了。她半信半疑，填了表，交了照片。	In 1980 someone told her that you could now apply for a business licence. Half believing it, she filled in the form and handed in a photo.
+那年十二月十一日，她拿到了一张用毛笔写的执照，编号10101。后来人们才知道，这是中国第一张个体工商户的营业执照。	On 11 December that year she received a licence written with a brush, number 10101. Only later did people realise that it was China's first business licence for a sole trader.
+从那以后，她可以大大方方地做生意了。几十年后，她还在卖纽扣，不过小桌子变成了公司。	From then on she could do business openly. Decades later she was still selling buttons, but the little table had become a company.
+纽扣很小，却扣住了一个时代。	A button is a small thing, but these buttons fastened an era together.

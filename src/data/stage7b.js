@@ -101,7 +101,7 @@ S7.push(
       { t: 'Luka: 骨折, 流血, 出血, 鲜血, 伤势, 伤痕, 重伤', zh: '伤势很重 · 流血不止', p: '<b>流血</b> dalam bacaan resmi liúxuè; dalam percakapan sering liúxiě.',
         ex: `他骑车摔倒，腿骨折了，伤口还在流血。|Tā qíchē shuāidǎo, tuǐ gǔzhé le, shāngkǒu hái zài liúxuè.|Dia jatuh dari sepeda, kakinya patah, lukanya masih berdarah.
 医生给他包扎好伤口，手上缠着绷带。|Yīshēng gěi tā bāozā hǎo shāngkǒu, shǒu shang chán zhe bēngdài.|Dokter membalut lukanya, tangannya terlilit perban.
-白色的雪地上有几滴鲜血。|Báisè de xuě dìshang yǒu jǐ dī xiānxuè.|Di salju putih ada beberapa tetes darah segar.
+白色的雪地上有几滴鲜血。|Báisè de xuědì shang yǒu jǐ dī xiānxuè.|Di salju putih ada beberapa tetes darah segar.
 这次事故有两人重伤，其中一人伤势严重，已经休克。|Zhè cì shìgù yǒu liǎng rén zhòngshāng, qízhōng yì rén shāngshì yánzhòng, yǐjīng xiūkè.|Dalam kecelakaan ini dua orang luka berat, seorang di antaranya parah dan sudah syok.
 伤口很深，要缝合十针。|Shāngkǒu hěn shēn, yào fénghé shí zhēn.|Lukanya dalam, harus dijahit sepuluh jahitan.
 爷爷脸上的伤痕是当兵时留下的。|Yéye liǎn shang de shānghén shì dāng bīng shí liúxià de.|Bekas luka di wajah kakek berasal dari masa menjadi tentara.
@@ -127,7 +127,7 @@ S7.push(
 聋人用手语交流，和我们一样幽默。|Lóngrén yòng shǒuyǔ jiāoliú, hé wǒmen yíyàng yōumò.|Orang tuli berkomunikasi dengan bahasa isyarat dan sama jenakanya dengan kita.
 奶奶耳朵有点儿聋，跟她说话要大声。|Nǎinai ěrduo yǒudiǎnr lóng, gēn tā shuō huà yào dàshēng.|Telinga nenek agak tuli, bicara dengannya harus keras.
 那场事故以后他瘫在床上，靠妻子照顾。|Nà chǎng shìgù yǐhòu tā tān zài chuáng shang, kào qīzi zhàogù.|Sejak kecelakaan itu dia lumpuh di ranjang dan dirawat istrinya.
-她怀的是双胞胎，这是第二胎。|Tā huái de shì shuāngbāotāi, zhè shì dì-èr tāi.|Dia mengandung anak kembar, ini kehamilan kedua.` },
+她怀的是双胞胎，这是第二胎。|Tā huái de shì shuāngbāotāi, zhè shì dì èr tāi.|Dia mengandung anak kembar, ini kehamilan kedua.` },
       { t: 'Penyakit menular: 传染病, 瘟疫, 霍乱, 艾滋病, 阳性, 阴性, 防疫', zh: '检测呈阳性 · 致命的疾病', p: '',
         ex: `霍乱是一种传染病，跟喝不干净的水有关。|Huòluàn shì yì zhǒng chuánrǎnbìng, gēn hē bú gānjìng de shuǐ yǒuguān.|Kolera adalah penyakit menular yang berkaitan dengan minum air kotor.
 跟艾滋病人握手、吃饭，不会被传染。|Gēn àizībìng rén wòshǒu, chī fàn, bú huì bèi chuánrǎn.|Berjabat tangan atau makan bersama penderita AIDS tidak menularkan.
@@ -154,11 +154,11 @@ B|您的手指骨折了，所以按哪儿哪儿痛。|Nín de shǒuzhǐ gǔzhé 
     reading: { title: '戴上口罩', id: 'Kenakan masker', lines: `
 一九一〇年冬天，中国东北发生了可怕的瘟疫。患病的人先发热、咳嗽，很快就吐出带血的痰，几天之内死去。|Yī jiǔ yī líng nián dōngtiān, Zhōngguó Dōngběi fāshēng le kěpà de wēnyì. Huànbìng de rén xiān fārè, késou, hěn kuài jiù tǔchū dài xiě de tán, jǐ tiān zhī nèi sǐqù.|Musim dingin 1910, wabah mengerikan melanda Tiongkok Timur Laut. Penderita mula-mula demam dan batuk, segera memuntahkan dahak berdarah, dan meninggal dalam beberapa hari.
 政府派三十一岁的医生伍连德去哈尔滨。他出生在今天马来西亚的槟城，是剑桥大学的医学博士。|Zhèngfǔ pài sānshíyī suì de yīshēng Wǔ Liándé qù Hā'ěrbīn. Tā chūshēng zài jīntiān Mǎláixīyà de Bīnchéng, shì Jiànqiáo dàxué de yīxué bóshì.|Pemerintah mengirim dokter berumur tiga puluh satu tahun, Wu Lien-teh, ke Harbin. Dia lahir di Penang, kini Malaysia, dan bergelar doktor kedokteran dari Universitas Cambridge.
-当时人们认为这种病是老鼠传染的。伍连德检查以后却发现，它可以通过咳嗽和唾液，直接从人传给人。|Dāngshí rénmen rènwéi zhè zhǒng bìng shì lǎoshǔ chuánrǎn de. Wǔ Liándé jiǎnchá yǐhòu què fāxiàn, tā kěyǐ tōngguò késou hé tuòyè, zhíjiē cóng rén chuán gěi rén.|Saat itu orang mengira penyakit ini ditularkan tikus. Setelah memeriksa, Wu justru menemukan bahwa penyakit ini bisa menular langsung dari orang ke orang lewat batuk dan air liur.
+当时人们认为这种病是老鼠传染的。伍连德检查以后却发现，它可以通过咳嗽和唾液，直接从人传给人。|Dāngshí rénmen rènwéi zhè zhǒng bìng shì lǎoshǔ chuánrǎn de. Wǔ Liándé jiǎnchá yǐhòu què fāxiàn, tā kěyǐ tōngguò késou hé tuòyè, zhíjiē cóng rén zhuàn gěi rén.|Saat itu orang mengira penyakit ini ditularkan tikus. Setelah memeriksa, Wu justru menemukan bahwa penyakit ini bisa menular langsung dari orang ke orang lewat batuk dan air liur.
 于是，他用纱布做了简单的口罩，要求医生、护士和病人家属都戴上。|Yúshì, tā yòng shābù zuò le jiǎndān de kǒuzhào, yāoqiú yīshēng, hùshi hé bìngrén jiāshǔ dōu dàishang.|Maka dia membuat masker sederhana dari kain kasa dan meminta dokter, perawat serta keluarga pasien memakainya.
 一位法国医生不相信他的话，不戴口罩就走进病房，结果几天后就病死了。|Yí wèi Fǎguó yīshēng bù xiāngxìn tā dehuà, bú dài kǒuzhào jiù zǒujìn bìngfáng, jiéguǒ jǐ tiān hòu jiù bìngsǐ le.|Seorang dokter Prancis tidak percaya kepadanya, masuk ke bangsal tanpa masker, dan beberapa hari kemudian meninggal.
 伍连德把城市分成几个区，限制人们来往，隔离病人，还得到批准，把几千具尸体火化了。|Wǔ Liándé bǎ chéngshì fēnchéng jǐ ge qū, xiànzhì rénmen lái wǎng, gélí bìngrén, hái dédào pīzhǔn, bǎ jǐqiān jù shītǐ huǒhuà le.|Wu membagi kota menjadi beberapa zona, membatasi lalu lalang, mengisolasi pasien, dan setelah mendapat izin mengkremasi ribuan jenazah.
-第二年春天，瘟疫终于结束了。这场灾难夺去了大约六万人的生命，但如果没有他，后果会更可怕。|Dì-èr nián chūntiān, wēnyì zhōngyú jiéshù le. Zhè chǎng zāinàn duóqù le dàyuē liùwàn rén de shēngmìng, dàn rúguǒ méiyǒu tā, hòuguǒ huì gèng kěpà.|Musim semi berikutnya wabah akhirnya berakhir. Bencana ini merenggut sekitar enam puluh ribu nyawa, tetapi tanpa dia akibatnya akan lebih mengerikan.`,
+第二年春天，瘟疫终于结束了。这场灾难夺去了大约六万人的生命，但如果没有他，后果会更可怕。|Dì èr nián chūntiān, wēnyì zhōngyú jiéshù le. Zhè chǎng zāinàn duóqù le dàyuē liùwàn rén de shēngmìng, dàn rúguǒ méiyǒu tā, hòuguǒ huì gèng kěpà.|Musim semi berikutnya wabah akhirnya berakhir. Bencana ini merenggut sekitar enam puluh ribu nyawa, tetapi tanpa dia akibatnya akan lebih mengerikan.`,
       qs: [
         ['伍连德发现了什么？', '这种病能从人传给人', '老鼠不会得病', '这种病不传染', '天气太冷容易得病', 'Teks: 直接从人传给人。'],
         ['口罩是用什么做的？', '纱布', '纸', '皮', '塑料', 'Teks: 于是，他用纱布做了简单的口罩'],
@@ -246,7 +246,7 @@ B|您的手指骨折了，所以按哪儿哪儿痛。|Nín de shǒuzhǐ gǔzhé 
       { t: 'Berobat: 就医, 就诊, 求医, 诊所, 处方, 药方, 会诊', zh: '及时就医 · 开处方', p: '<b>就医</b> dan <b>就诊</b> ragam tulis untuk <b>看病</b>.',
         ex: `发烧三天不退，应该及时就医。|Fā shāo sān tiān bú tuì, yīnggāi jíshí jiùyī.|Kalau demam tiga hari tak turun, segeralah berobat.
 请带上身份证到二楼就诊。|Qǐng dàishàng shēnfènzhèng dào èr lóu jiùzhěn.|Silakan bawa KTP dan periksa di lantai dua.
-小病去诊所，大病去医院。|Xiǎo bìng qù zhěnsuǒ, dàbìng qù yīyuàn.|Sakit ringan ke klinik, sakit berat ke rumah sakit.
+小病去诊所，大病去医院。|Xiǎobìng qù zhěnsuǒ, dàbìng qù yīyuàn.|Sakit ringan ke klinik, sakit berat ke rumah sakit.
 这种药要凭医生的处方才能买。|Zhè zhǒng yào yào píng yīshēng de chǔfāng cáinéng mǎi.|Obat ini hanya bisa dibeli dengan resep dokter.
 为了给儿子治病，他们到处求医，还请了三位专家会诊。|Wèile gěi érzi zhì bìng, tāmen dàochù qiúyī, hái qǐng le sān wèi zhuānjiā huìzhěn.|Demi mengobati anaknya mereka mencari dokter ke mana-mana dan meminta tiga ahli berkonsultasi bersama.
 老中医给她开了一张药方，抓了七剂药。|Lǎozhōngyī gěi tā kāi le yì zhāng yàofāng, zhuā le qī jì yào.|Tabib tua menuliskan resep untuknya dan menyiapkan tujuh dosis ramuan.` },
@@ -297,7 +297,7 @@ B|您的手指骨折了，所以按哪儿哪儿痛。|Nín de shǒuzhǐ gǔzhé 
 A|大夫，我晚上睡不着，安眠药也不管用。|Dàifu, wǒ wǎnshang shuì bu zháo, ānmiányào yě bù guǎnyòng.|Dokter, malam saya tak bisa tidur, obat tidur pun tak manjur.
 B|睡前您都做什么？|Shuì qián nín dōu zuò shénme?|Sebelum tidur Anda melakukan apa?
 A|看看手机，喝杯咖啡，再想想工作。|Kànkan shǒujī, hē bēi kāfēi, zài xiǎngxiang gōngzuò.|Melihat ponsel, minum kopi, lalu memikirkan pekerjaan.
-B|我给您开个处方：手机放客厅，咖啡换成牛奶。|Wǒ gěi nín kāi ge chǔfāng: shǒujī fàng kètīng, kāfēi huàn chéng niúnǎi.|Saya beri resep: ponsel taruh di ruang tamu, kopi ganti susu.
+B|我给您开个处方：手机放客厅，咖啡换成牛奶。|Wǒ gěi nín kāi ge chǔfāng: shǒujī fàng kètīng, kāfēi huànchéng niúnǎi.|Saya beri resep: ponsel taruh di ruang tamu, kopi ganti susu.
 A|就这样？没有副作用吧？|Jiù zhèyàng? Méiyǒu fùzuòyòng ba?|Cuma itu? Tak ada efek sampingnya?
 B|有，您可能会听到太太跟您说话。|Yǒu, nín kěnéng huì tīngdào tàitai gēn nín shuō huà.|Ada. Anda mungkin akan mendengar istri berbicara dengan Anda.` }
     ],
@@ -317,7 +317,7 @@ B|有，您可能会听到太太跟您说话。|Yǒu, nín kěnéng huì tīngd�
       ] },
     note: `<p>Li Shizhen (1518–1593) bekerja sekitar 27 tahun untuk <b>《本草纲目》</b>; menurut hitungan yang lazim ada 1.892 bahan obat. Edisi pertama terbit di Nanjing tahun 1596, dan sejak 2011 kitab ini masuk daftar Memory of the World UNESCO.</p>
 <p>Kosakata bantu: <b>细菌</b> (xìjūn) bakteri, <b>肿瘤</b> (zhǒngliú) tumor, <b>流感</b> (liúgǎn) influenza, <b>化验</b> (huàyàn) tes laboratorium, <b>科举</b> (kējǔ) ujian negara kekaisaran, <b>筐</b> (kuāng) keranjang, <b>抓药</b> (zhuā yào) menebus ramuan. Pelajaran ini bukan nasihat medis.</p>
-<p>Kata dari pelajaran berikutnya: <b>祖传</b> (zǔchuán) warisan leluhur, <b>车祸</b> (chēhuò) kecelakaan mobil, <b>猎人</b> (lièrén) pemburu.</p>`
+<p>Kata dari pelajaran berikutnya: <b>祖传</b> (zǔchuán) warisan leluhur, <b>车祸</b> (chēhuò) kecelakaan mobil, <b>换成</b> (huànchéng) menukar menjadi, <b>猎人</b> (lièrén) pemburu.</p>`
   },
   {
     id: '7-13', title: 'Makanan dan dapur', zh: '火候足时他自美',
@@ -458,7 +458,7 @@ B|有，您可能会听到太太跟您说话。|Yǒu, nín kěnéng huì tīngd�
         ex: `面要发酵两个小时，才能做馒头。|Miàn yào fājiào liǎng ge xiǎoshí, cáinéng zuò mántou.|Adonan harus difermentasi dua jam baru bisa dibuat bakpao.
 酱油和酒都是用粮食酿造的。|Jiàngyóu hé jiǔdōu shì yòng liángshi niàngzào de.|Kecap dan arak dibuat dengan memfermentasi biji-bijian.
 罐头在常温下贮藏就行，保质期是两年。|Guàntou zài chángwēn xià zhùcáng jiù xíng, bǎozhìqī shì liǎng nián.|Makanan kaleng cukup disimpan pada suhu ruang, masa simpannya dua tahun.
-没吃完的肉可以冷冻，用保鲜袋装好。|Méi chīwán de ròu kěyǐ lěngdòng, yòng bǎoxiān dàizhuāng hǎo.|Daging yang tak habis bisa dibekukan, bungkus dengan kantong plastik penjaga kesegaran.
+没吃完的肉可以冷冻，用保鲜袋装好。|Méi chīwán de ròu kěyǐ lěngdòng, yòng bǎoxiāndài zhuānghǎo.|Daging yang tak habis bisa dibekukan, bungkus dengan kantong plastik penjaga kesegaran.
 这是浓缩果汁，要加水才能喝；打开以后请尽快食用。|Zhè shì nóngsuō guǒzhī, yào jiā shuǐ cáinéng hē; dǎkāi yǐhòu qǐng jǐnkuài shíyòng.|Ini jus konsentrat, harus ditambah air; setelah dibuka harap segera dikonsumsi.` },
       { t: 'Camilan dan minuman: 瓜子, 糖果, 口香糖, 冰棍儿, 易拉罐, 沏, 茶道', zh: '嗑瓜子 · 沏茶', p: '',
         ex: `客人来了，先沏一壶茶，再端上瓜子和糖果。|Kèrén lái le, xiān qī yì hú chá, zài duānshàng guāzǐ hé tángguǒ.|Tamu datang, seduh dulu sepoci teh, lalu suguhkan kuaci dan permen.
@@ -479,8 +479,8 @@ B|切掉以后，就只剩葱了。|Qiēdiào yǐhòu, jiù zhǐ shèng cōng le
     ],
     reading: { title: '火候足时他自美', id: 'Bila apinya pas, lezat dengan sendirinya', lines: `
 苏东坡是宋代的大诗人，也是一位爱吃又会做菜的人。|Sū Dōngpō shì Sòngdài de dà shīrén, yě shì yí wèi ài chī yòu huì zuò cài de rén.|Su Dongpo adalah penyair besar zaman Song, juga orang yang gemar makan dan pandai memasak.
-他被贬到黄州以后，日子过得很苦。可是他发现，那里的猪肉又好又便宜，有钱人不肯吃，穷人不知道怎么煮。|Tā bèi biǎndào Huángzhōu yǐhòu, rìzi guò de hěn kǔ. Kěshì tā fāxiàn, nàlǐ de zhūròu yòu hǎo yòu piányi, yǒu qián rén bù kěn chī, qióngrén bù zhīdào zěnme zhǔ.|Setelah diturunkan jabatannya ke Huangzhou, hidupnya susah. Namun dia menemukan daging babi di sana bagus dan murah: orang kaya tak mau makan, orang miskin tak tahu cara memasaknya.
-于是他自己动手，把锅洗干净，少放水，用小火慢慢炖，还写了一首有趣的《猪肉颂》。|Yúshì tā zìjǐ dòngshǒu, bǎ guō xǐ gānjìng, shǎo fàng shuǐ, yòng xiǎohuǒ mànmàn dùn, hái xiě le yì shǒu yǒuqù de zhūròu sòng.|Maka dia turun tangan sendiri: mencuci bersih wajan, memakai sedikit air, merebus perlahan dengan api kecil, bahkan menulis 《猪肉颂》 yang jenaka.
+他被贬到黄州以后，日子过得很苦。可是他发现，那里的猪肉又好又便宜，有钱人不肯吃，穷人不知道怎么煮。|Tā bèi biǎndào Huángzhōu yǐhòu, rìzi guò de hěn kǔ. Kěshì tā fāxiàn, nàlǐ de zhūròu yòu hǎo yòu piányi, yǒu qián rén bùkěn chī, qióngrén bù zhīdào zěnme zhǔ.|Setelah diturunkan jabatannya ke Huangzhou, hidupnya susah. Namun dia menemukan daging babi di sana bagus dan murah: orang kaya tak mau makan, orang miskin tak tahu cara memasaknya.
+于是他自己动手，把锅洗干净，少放水，用小火慢慢炖，还写了一首有趣的《猪肉颂》。|Yúshì tā zìjǐ dòngshǒu, bǎ guō xǐ gānjìng, shǎo fàngshuǐ, yòng xiǎohuǒ mànmàn dùn, hái xiě le yì shǒu yǒuqù de zhūròu sòng.|Maka dia turun tangan sendiri: mencuci bersih wajan, memakai sedikit air, merebus perlahan dengan api kecil, bahkan menulis 《猪肉颂》 yang jenaka.
 诗里说：“待他自熟莫催他，火候足时他自美。”意思是：别着急，等它自己熟，火候够了，味道自然就好。|Shī li shuō: "Dài tā zì shú mò cuī tā, huǒhou zú shí tā zì měi." Yìsi shì: bié zháojí, děng tā zìjǐ shú, huǒhou gòu le, wèidào zìrán jiù hǎo.|Dalam syairnya tertulis: “待他自熟莫催他，火候足时他自美。” Artinya: jangan terburu-buru, tunggu matang sendiri; bila apinya sudah cukup, rasanya pasti lezat.
 后来，他到杭州做官，带着老百姓治理西湖。传说，人们为了感谢他，给他送来了很多猪肉。|Hòulái, tā dào Hángzhōu zuò guān, dài zhe lǎobǎixìng zhìlǐ Xīhú. Chuánshuō, rénmen wèile gǎnxiè tā, gěi tā sòng lái le hěn duō zhūròu.|Kemudian dia menjabat di Hangzhou dan memimpin rakyat menata Danau Barat. Konon, sebagai terima kasih rakyat mengiriminya banyak daging babi.
 苏东坡叫家人把肉切成方块，用酒和酱油慢慢煮，煮得又红又香，再一家一家地送给修湖的工人。|Sū Dōngpō jiào jiārén bǎ ròu qiēchéng fāngkuài, yòng jiǔ hé jiàngyóu mànmàn zhǔ, zhǔ de yòu hóng yòu xiāng, zài yì jiā yi jiā de sònggěi xiū hú de gōngrén.|Su Dongpo menyuruh keluarganya memotong daging jadi kotak-kotak, memasaknya perlahan dengan arak dan kecap sampai merah dan harum, lalu membagikannya kepada para pekerja danau.
@@ -494,7 +494,7 @@ B|切掉以后，就只剩葱了。|Qiēdiào yǐhòu, jiù zhǐ shèng cōng le
       ] },
     note: `<p>Su Dongpo (1037–1101), nama asli <b>苏轼</b> (Sū Shì), memang menulis <b>《猪肉颂》</b> di Huangzhou. Kisah daging untuk pekerja Danau Barat adalah legenda setempat, tetapi tanggul yang dibangunnya, <b>苏堤</b> (Sū Dī), masih ada sampai sekarang.</p>
 <p>Kosakata bantu: <b>醋</b> (cù) cuka, <b>年糕</b> (niángāo) kue beras ketan, <b>酱油</b> (jiàngyóu) kecap asin, <b>馒头</b> (mántou) bakpao tanpa isi, <b>贬</b> (biǎn) menurunkan jabatan, <b>莫</b> (mò) jangan (sastra), <b>肥而不腻</b> (féi ér bú nì) berlemak tetapi tak enek, <b>软糯</b> (ruǎnnuò) lembut kenyal.</p>
-<p>Kata dari pelajaran berikutnya: <b>粘</b> (zhān) menempelkan.</p>`
+<p>Kata dari pelajaran berikutnya: <b>粘</b> (zhān) menempelkan, <b>不肯</b> (bùkěn) tak mau, <b>放水</b> (fàngshuǐ) sengaja mengalah.</p>`
   },
   {
     id: '7-14', title: 'Kehidupan sehari-hari', zh: '成都的茶馆儿',
@@ -765,7 +765,7 @@ B|是啊，她三缺一。|Shì a, tā sānquēyī.|Iya, dia kurang satu pemain.
 他买来一筒漆，把旧门涂成了绿色。|Tā mǎi lái yì tǒng qī, bǎ jiù mén túchéng le lǜsè.|Dia membeli sekaleng cat dan mengecat pintu lama jadi hijau.
 从前的窗户是用纸糊的，风一吹就响。|Cóngqián de chuānghu shì yòng zhǐ hú de, fēng yì chuī jiù xiǎng.|Dulu jendela dilapisi kertas, tertiup angin langsung berbunyi.
 照片粘在相册里，不会丢掉。|Zhàopiàn zhān zài xiàngcè li, bú huì diūdiào.|Foto direkatkan di album supaya tidak hilang.
-屋顶的瓦破碎了几块，一下雨就漏水。|Wūdǐng de wǎ pòsuì le jǐ kuài, yíxià yǔ jiù lòushuǐ.|Beberapa genting atap pecah, begitu hujan langsung bocor.
+屋顶的瓦破碎了几块，一下雨就漏水。|Wūdǐng de wǎ pòsuì le jǐ kuài, yí xiàyǔ jiù lòushuǐ.|Beberapa genting atap pecah, begitu hujan langsung bocor.
 这个盒子的盖子上镶着金子。|Zhège hézi de gàizi shang xiāng zhe jīnzi.|Tutup kotak ini bertatahkan emas.` },
       { t: 'Menutup dan melindungi: 帘子, 蚊帐, 帐子, 罩, 遮, 遮盖, 罗, 透气', zh: '拉上帘子 · 遮太阳', p: '',
         ex: `把帘子拉上，遮一遮太阳。|Bǎ liánzi lāshàng, zhē yi zhē tàiyáng.|Tutup tirainya, halangi sinar matahari.
@@ -784,7 +784,7 @@ B|是啊，她三缺一。|Shì a, tā sānquēyī.|Iya, dia kurang satu pemain.
         ex: `哥哥的房间乱七八糟，衣服横七竖八地堆着。|Gēge de fángjiān luàn qī bā zāo, yīfu héng qī shù bā de duī zhe.|Kamar kakak berantakan, bajunya bertumpuk malang melintang.
 妈妈不到一小时就把它收拾得整洁了，垃圾也扔得一干二净。|Māma bú dào yì xiǎoshí jiù bǎ tā shōushi de zhěngjié le, lājī yě rēng de yì gān èr jìng.|Kurang dari sejam ibu merapikannya, sampah pun dibuang sampai bersih tuntas.
 文件存放得杂乱无章，要用的时候什么也找不到。|Wénjiàn cúnfàng de zá luàn wú zhāng, yào yòng de shíhou shénme yě zhǎobudào.|Berkas disimpan tak beraturan, saat perlu tak ada yang ketemu.
-水把厨房弄得一塌糊涂，他拿着抹布不知从哪儿开始。|Shuǐ bǎ chúfáng nòng de yì tā hú tú, tā ná zhe mābù bù zhī cóng nǎr kāishǐ.|Air membuat dapur kacau balau; dia memegang lap, tak tahu mulai dari mana.
+水把厨房弄得一塌糊涂，他拿着抹布不知从哪儿开始。|Shuǐ bǎ chúfáng nòng de yì tā hú tú, tā ná zhe mābù bùzhī cóng nǎr kāishǐ.|Air membuat dapur kacau balau; dia memegang lap, tak tahu mulai dari mana.
 东西搬走以后，屋里空荡荡的，像个窟窿。|Dōngxi bānzǒu yǐhòu, wū li kōngdàngdàng de, xiàng ge kūlong.|Setelah barang dipindahkan, rumah kosong melompong seperti lubang.
 过年前要大扫除，家里洁净了，心情也好。|Guò nián qián yào dà sǎochú, jiā li jiéjìng le, xīnqíng yě hǎo.|Sebelum tahun baru rumah dibersihkan besar-besaran; rumah bersih, hati pun senang.` },
       { t: 'Menata dan membeli: 折叠, 放置, 置, 腾, 家用, 省事, 像样, 一应俱全, 完好, 简易', zh: '腾出地方 · 置了新家具', p: '',
@@ -805,7 +805,7 @@ A|好……你看，稳稳的……哎呀！|Hǎo… nǐ kàn, wěnwěn de… ā
 B|现在我知道钉子是做什么用的了。|Xiànzài wǒ zhīdào dīngzi shì zuò shénme yòng de le.|Sekarang aku tahu paku itu untuk apa.` }
     ],
     reading: { title: '陋室不陋', id: 'Gubuk yang tidak hina', lines: `
-唐代诗人刘禹锡写过一篇只有八十一个字的短文，叫《陋室铭》。“陋室”就是又小又破旧的房子。|Tángdài shīrén Liú Yǔxī xiě guo yì piān zhǐyǒu bāshíyí ge zì de duǎnwén, jiào Lòushì Míng. "Lòushì" jiù shì yòu xiǎo yòu pòjiù de fángzi.|Penyair Tang Liu Yuxi pernah menulis esai pendek yang hanya delapan puluh satu huruf, berjudul 《陋室铭》. “陋室” berarti rumah kecil dan usang.
+唐代诗人刘禹锡写过一篇只有八十一个字的短文，叫《陋室铭》。“陋室”就是又小又破旧的房子。|Tángdài shīrén Liú Yǔxī xiě guo yì piān zhǐyǒu bāshíyī ge zì de duǎnwén, jiào Lòushì Míng. "Lòushì" jiù shì yòu xiǎo yòu pòjiù de fángzi.|Penyair Tang Liu Yuxi pernah menulis esai pendek yang hanya delapan puluh satu huruf, berjudul 《陋室铭》. “陋室” berarti rumah kecil dan usang.
 文章一开头就说：“山不在高，有仙则名；水不在深，有龙则灵。”|Wénzhāng yì kāi tóu jiù shuō: "Shān bú zài gāo, yǒu xiān zé míng; shuǐ bú zài shēn, yǒu lóng zé líng."|Pembukaannya: “Gunung tak perlu tinggi, bila ada dewa ia termasyhur; air tak perlu dalam, bila ada naga ia keramat.”
 意思是，一个地方好不好，不看它大不大、贵不贵，要看里面有什么。|Yìsi shì, yí ge dìfang hǎo bu hǎo, bú kàn tā dà bu dà, guì bu guì, yào kàn lǐmiàn yǒu shénme.|Maksudnya, baik tidaknya suatu tempat bukan dilihat dari besar atau mahalnya, melainkan dari apa yang ada di dalamnya.
 他的房子没有像样的摆设，台阶上长着绿苔，帘子外面是青草。|Tā de fángzi méiyǒu xiàngyàng de bǎishe, táijiē shang zhǎng zhe lǜtái, liánzi wàimiàn shì qīngcǎo.|Rumahnya tak punya perabot bagus; lumut hijau tumbuh di tangga, di luar tirai rumput menghijau.
@@ -820,7 +820,7 @@ B|现在我知道钉子是做什么用的了。|Xiànzài wǒ zhīdào dīngzi s
       ] },
     note: `<p>Kalimat <b>“何陋之有”</b> berasal dari 《论语》: Konghucu berkata bahwa bila orang berbudi tinggal di suatu tempat, tempat itu tidak akan hina.</p>
 <p>Kosakata bantu: <b>堵</b> (dǔ) mampet, <b>抹布</b> (mābù) lap, <b>相册</b> (xiàngcè) album foto, <b>现成</b> (xiànchéng) sudah jadi, <b>仙</b> (xiān) dewa, <b>灵</b> (líng) keramat, <b>苔</b> (tái) lumut, <b>简陋</b> (jiǎnlòu) sederhana dan buruk.</p>
-<p>Kata dari pelajaran berikutnya: <b>停电</b> (tíngdiàn) mati listrik, <b>屋顶</b> (wūdǐng) atap, <b>蚊子</b> (wénzi) nyamuk, <b>拴</b> (shuān) menambatkan, <b>厂家</b> (chǎngjiā) produsen, <b>哎呀</b> (āiyā) aduh.</p>`
+<p>Kata dari pelajaran berikutnya: <b>停电</b> (tíngdiàn) mati listrik, <b>屋顶</b> (wūdǐng) atap, <b>蚊子</b> (wénzi) nyamuk, <b>拴</b> (shuān) menambatkan, <b>不知</b> (bùzhī) tidak tahu, <b>厂家</b> (chǎngjiā) produsen, <b>哎呀</b> (āiyā) aduh.</p>`
   },
   {
     id: '7-16', title: 'Kota dan lingkungan tempat tinggal', zh: '胡同里的四合院',
@@ -891,7 +891,7 @@ B|现在我知道钉子是做什么用的了。|Xiànzài wǒ zhīdào dīngzi s
         ex: `大楼去年三月开工，年底就封顶了。|Dàlóu qùnián sānyuè kāigōng, niándǐ jiù fēngdǐng le.|Gedung itu mulai dibangun Maret tahun lalu, akhir tahun sudah tutup atap.
 新图书馆下个月动工，预计明年竣工。|Xīn túshūguǎn xià ge yuè dònggōng, yùjì míngnián jùngōng.|Perpustakaan baru mulai dibangun bulan depan, diperkirakan rampung tahun depan.
 前面正在施工，请走旁边的便道。|Qiánmiàn zhèngzài shīgōng, qǐngzǒu pángbiān de biàndào.|Di depan sedang ada pekerjaan, silakan lewat jalan samping.
-工地上，工人们正在用混凝土筑墙。|Gōng dìshang, gōngrénmen zhèngzài yòng hùnníngtǔ zhù qiáng.|Di lokasi proyek para pekerja sedang membangun tembok beton.
+工地上，工人们正在用混凝土筑墙。|Gōngdì shang, gōngrénmen zhèngzài yòng hùnníngtǔ zhù qiáng.|Di lokasi proyek para pekerja sedang membangun tembok beton.
 他们用木板搭建了一间临时住处。|Tāmen yòng mùbǎn dājiàn le yì jiān línshí zhùchù.|Mereka mendirikan tempat tinggal sementara dari papan.` },
       { t: 'Gedung: 建筑物, 建筑师, 居民楼, 底层, 屋顶, 烟囱, 耸立, 坐落', zh: '坐落在… · 高楼耸立', p: '',
         ex: `这位建筑师设计了城里最高的建筑物。|Zhè wèi jiànzhùshī shèjì le chéng li zuì gāo de jiànzhùwù.|Arsitek ini merancang bangunan tertinggi di kota.
@@ -924,7 +924,7 @@ B|现在我知道钉子是做什么用的了。|Xiànzài wǒ zhīdào dīngzi s
       { t: 'Ramai dan sepi: 熙熙攘攘, 喧闹, 清静, 僻静, 家家户户', zh: '人来人往，熙熙攘攘', p: '',
         ex: `步行街上熙熙攘攘，十分喧闹。|Bùxíngjiē shang xī xī rǎng rǎng, shífēn xuānnào.|Jalan pejalan kaki penuh sesak dan sangat riuh.
 他喜欢清静，就在山边找了个僻静的地方住下。|Tā xǐhuan qīngjìng, jiù zài shānbiān zhǎo le ge pìjìng de dìfang zhùxià.|Dia suka ketenangan, maka mencari tempat sepi di tepi gunung untuk tinggal.
-到了中秋，家家户户都吃月饼。|Dào le zhōngqiū, jiā jiā hù hù dōu chī yuèbing.|Saat Pertengahan Musim Gugur, setiap keluarga makan kue bulan.` }
+到了中秋，家家户户都吃月饼。|Dào le Zhōngqiū, jiā jiā hù hù dōu chī yuèbing.|Saat Pertengahan Musim Gugur, setiap keluarga makan kue bulan.` }
     ],
     dialogs: [
       { title: 'Rumah impian', lines: `
@@ -1109,7 +1109,7 @@ B|水要等到您付了钱才开。|Shuǐ yào děngdào nín fù le qián cái 
       { title: 'Ujian SIM', lines: `
 A|教练，我开得怎么样？|Jiàoliàn, wǒ kāi de zěnmeyàng?|Pelatih, bagaimana cara saya mengemudi?
 B|很稳。时速十公里，路人都超过我们了。|Hěn wěn. Shísù shí gōnglǐ, lùrén dōu chāoguò wǒmen le.|Stabil sekali. Sepuluh kilometer per jam, pejalan kaki pun menyalip kita.
-A|安全第一嘛！前面是十字路口，绿灯。|Ānquán dì-yī ma! Qiánmiàn shì shí zì lù kǒu, lǜdēng.|Kan keselamatan nomor satu! Di depan perempatan, lampu hijau.
+A|安全第一嘛！前面是十字路口，绿灯。|Ānquán dì yī ma! Qiánmiàn shì shí zì lù kǒu, lǜdēng.|Kan keselamatan nomor satu! Di depan perempatan, lampu hijau.
 B|那你为什么停下来？|Nà nǐ wèishénme tíng xiàlai?|Lalu kenapa kamu berhenti?
 A|我怕它马上变红。|Wǒ pà tā mǎshàng biàn hóng.|Saya takut sebentar lagi jadi merah.
 B|好吧……现在它真的红了。|Hǎo ba… xiànzài tā zhēn de hóng le.|Baiklah... sekarang benar-benar merah.` }
@@ -1214,7 +1214,7 @@ B|好吧……现在它真的红了。|Hǎo ba… xiànzài tā zhēn de hóng l
         ex: `坐缆车上山，沿途的美景看不完。|Zuò lǎnchē shàng shān, yántú de měijǐng kàn bu wán.|Naik kereta gantung ke gunung, pemandangan indah sepanjang jalan tak habis dilihat.
 云南的民族风情和自然景观都很有名。|Yúnnán de mínzú fēngqíng hé zìrán jǐngguān dōu hěn yǒumíng.|Budaya suku dan pemandangan alam Yunnan sama-sama terkenal.
 周末带孩子去儿童乐园，是个好去处。|Zhōumò dài háizi qù értóng lèyuán, shì ge hǎo qùchù.|Akhir pekan membawa anak ke taman hiburan anak, tempat yang bagus.
-全程有导游讲解，让人领略到历史的魅力。|Quánchéng yǒu dǎoyóu jiǎng jiě, ràng rén lǐnglüè dào lìshǐ de mèilì.|Sepanjang perjalanan pemandu menjelaskan, membuat orang merasakan pesona sejarah.` },
+全程有导游讲解，让人领略到历史的魅力。|Quánchéng yǒu dǎoyóu jiǎngjiě, ràng rén lǐnglüè dào lìshǐ de mèilì.|Sepanjang perjalanan pemandu menjelaskan, membuat orang merasakan pesona sejarah.` },
       { t: 'Alam bebas: 露天, 野外, 野餐, 野炊, 野营, 睡袋, 徒步, 探险, 郊外, 郊游', zh: '去郊外野餐 · 徒步旅行', p: '',
         ex: `春天，学校组织学生去郊外郊游、野餐。|Chūntiān, xuéxiào zǔzhī xuésheng qù jiāowài jiāoyóu, yěcān.|Musim semi sekolah mengadakan tamasya dan piknik ke luar kota.
 我们背着睡袋徒步进山，在野外野营了三天。|Wǒmen bēi zhe shuìdài túbù jìn shān, zài yěwài yěyíng le sān tiān.|Kami memanggul kantong tidur, berjalan kaki masuk gunung dan berkemah tiga hari di alam bebas.
@@ -1266,7 +1266,7 @@ B|……五星级酒店其实也不算贵。|… Wǔxīngjí jiǔdiàn qíshí y
       ] },
     note: `<p>Xuanzang (sekitar 602–664) berangkat tahun 627 atau 629 menurut sumber yang berbeda, dan pulang tahun 645 membawa 657 kitab. Kalimat “lebih baik mati menuju barat” berasal dari biografinya yang ditulis murid-muridnya.</p>
 <p>Kosakata bantu: <b>旅行社</b> (lǚxíngshè) biro perjalanan, <b>帐篷</b> (zhàngpeng) tenda, <b>柴</b> (chái) kayu bakar, <b>沙漠</b> (shāmò) gurun, <b>唐僧</b> (Tángsēng) Biksu Tang, <b>佛经</b> (fójīng) kitab Buddha, <b>考古学家</b> (kǎogǔxuéjiā) arkeolog.</p>
-<p>Kata dari pelajaran berikutnya: <b>许</b> (xǔ) mengizinkan.</p>`
+<p>Kata dari pelajaran berikutnya: <b>讲解</b> (jiǎngjiě) menerangkan, <b>许</b> (xǔ) mengizinkan.</p>`
   },
   {
     id: '7-19', title: 'Bentang alam', zh: '八八四八点八六',
@@ -1360,7 +1360,7 @@ B|……五星级酒店其实也不算贵。|… Wǔxīngjí jiǔdiàn qíshí y
 小溪从山上流淌下来，流水的声音像音乐。|Xiǎoxī cóng shān shang liútǎng xiàlai, liúshuǐ de shēngyīn xiàng yīnyuè.|Anak sungai mengalir turun dari gunung, bunyi airnya seperti musik.
 黄河下游带来大量的泥沙。|Huáng Hé xiàyóu dài lái dàliàng de níshā.|Hilir Sungai Kuning membawa banyak lumpur dan pasir.
 傍晚，老人们在河畔散步。|Bàngwǎn, lǎo rénmen zài hépàn sàn bù.|Sore hari para lansia berjalan-jalan di tepi sungai.
-长江沿岸有很多大城市，这条江是它们的生命线。|Cháng Jiāng yán'àn yǒu hěn duō dà chéngshì, zhè tiáo Jiāng shì tāmen de shēngmìngxiàn.|Di sepanjang Sungai Yangtze banyak kota besar; sungai ini urat nadi mereka.
+长江沿岸有很多大城市，这条江是它们的生命线。|Chángjiāng yán'àn yǒu hěn duō dà chéngshì, zhè tiáo Jiāng shì tāmen de shēngmìngxiàn.|Di sepanjang Sungai Yangtze banyak kota besar; sungai ini urat nadi mereka.
 河中间有旋涡，千万别下去游泳。|Hé zhōngjiān yǒu xuánwō, qiānwàn bié xiàqu yóu yǒng.|Di tengah sungai ada pusaran, jangan sekali-kali turun berenang.
 逆水行船，不进则退。|Nìshuǐ xíngchuán, bú jìn zé tuì.|Berperahu melawan arus, tak maju berarti mundur.` },
       { t: 'Laut: 海面, 海域, 海峡, 海岸, 滨海, 半岛, 岛, 礁石, 港, 浪', zh: '海面平静 · 滨海城市', p: '',
@@ -1372,12 +1372,12 @@ B|……五星级酒店其实也不算贵。|… Wǔxīngjí jiǔdiàn qíshí y
 船进了港，海岸上的人向我们招手。|Chuán jìn le gǎng, hǎi'àn shang de rén xiàng wǒmen zhāo shǒu.|Kapal masuk pelabuhan, orang di pantai melambai kepada kami.
 树叶在水上漂，一直漂向汪洋大海。|Shùyè zài shuǐ shang piāo, yìzhí piāoxiàng wāngyáng dàhǎi.|Daun hanyut di air, terus hanyut ke samudra luas.` },
       { t: 'Air dan cahaya: 水面, 荡漾, 波澜, 映, 溢, 漫, 渗, 淌, 涌, 曙光', zh: '湖水荡漾 · 泪水涌了出来', p: '',
-        ex: `湖水轻轻荡漾，水面上映着雪山的影子。|Húshuǐ qīngqīng dàngyàng, shuǐmiàn shang yìng zhe xuěshān de yǐngzi.|Air danau beriak lembut, di permukaannya terpantul bayangan gunung salju.
+        ex: `湖水轻轻荡漾，水面上映着雪山的影子。|Húshuǐ qīngqīng dàngyàng, shuǐmiàn shàngyìng zhe xuěshān de yǐngzi.|Air danau beriak lembut, di permukaannya terpantul bayangan gunung salju.
 大雨过后，河水漫过了小桥。|Dàyǔ guòhòu, héshuǐ màn guò le xiǎoqiáo.|Setelah hujan lebat, air sungai meluap melewati jembatan kecil.
 水从地下涌出来，慢慢渗进泥土里。|Shuǐ cóng dìxià yǒng chūlai, mànmàn shènjìn nítǔ li.|Air menyembur dari dalam tanah, perlahan merembes ke dalam tanah liat.
 杯子太满，水都溢出来了。|Bēizi tài mǎn, shuǐ dōu yì chūlai le.|Gelasnya terlalu penuh, airnya meluber.
 汗水从他脸上淌下来。|Hànshuǐ cóng tā liǎn shang tǎng xiàlai.|Keringat mengucur dari wajahnya.
-天边露出了第一道曙光。|Tiānbiān lùchū le dì-yī dào shǔguāng.|Di ufuk muncul seberkas cahaya fajar pertama.
+天边露出了第一道曙光。|Tiānbiān lùchū le dì yī dào shǔguāng.|Di ufuk muncul seberkas cahaya fajar pertama.
 听到这个消息，他心里起了波澜。|Tīngdào zhège xiāoxi, tā xīnli qǐ le bōlán.|Mendengar kabar itu, hatinya bergejolak.` },
       { t: 'Tanah dan iklim: 大地, 国土, 地域, 戈壁, 丛林, 热带, 火山, 泥潭, 交界', zh: '热带丛林 · 两省交界', p: '',
         ex: `春风吹绿了大地。|Chūnfēng chuī lǜ le dàdì.|Angin musim semi menghijaukan bumi.
@@ -1422,7 +1422,7 @@ B|早说嘛，我在家里也能用心看！|Zǎo shuō ma, wǒ zài jiā li yě
       ] },
     note: `<p>Tinggi 8.848,86 m diumumkan bersama pada 8 Desember 2020. Pengukuran Tiongkok tahun 2005 menghasilkan 8.844,43 m karena yang diukur adalah batu di puncak, tanpa lapisan salju.</p>
 <p>Kosakata bantu: <b>泥沙</b> (níshā) lumpur dan pasir, <b>溅</b> (jiàn) memercik, <b>候鸟</b> (hòuniǎo) burung migran, <b>盘旋</b> (pánxuán) berputar di udara, <b>雾</b> (wù) kabut, <b>金属</b> (jīnshǔ) logam, <b>缺氧</b> (quē yǎng) kekurangan oksigen, <b>操作</b> (cāozuò) mengoperasikan.</p>
-<p>Kata dari pelajaran berikutnya: <b>发光</b> (fāguāng) bercahaya, <b>泥土</b> (nítǔ) tanah, <b>汗水</b> (hànshuǐ) keringat, <b>同年</b> (tóngnián) tahun yang sama.</p>`
+<p>Kata dari pelajaran berikutnya: <b>发光</b> (fāguāng) bercahaya, <b>上映</b> (shàngyìng) tayang, <b>泥土</b> (nítǔ) tanah, <b>汗水</b> (hànshuǐ) keringat, <b>同年</b> (tóngnián) tahun yang sama.</p>`
   },
   {
     id: '7-20', title: 'Cuaca dan bencana', zh: '水旱从人的都江堰',
@@ -1502,7 +1502,7 @@ B|早说嘛，我在家里也能用心看！|Zǎo shuō ma, wǒ zài jiā li yě
       { t: 'Dingin dan panas: 刺骨, 结冰, 霜, 瑞雪, 暖烘烘, 灼热, 水温, 湿度', zh: '寒风刺骨 · 湿度很大', p: '',
         ex: `寒风刺骨，河面都结冰了。|Hánfēng cìgǔ, hémiàn dōu jiébīng le.|Angin dingin menusuk tulang, permukaan sungai membeku.
 早晨，草地上有一层白霜。|Zǎochén, cǎodì shang yǒu yì céng báishuāng.|Pagi hari di rumput ada selapis embun beku putih.
-俗话说“瑞雪兆丰年”，农民最喜欢冬天的雪。|Súhuà shuō "ruìxuězhàofēngnián", nóngmín zuì xǐhuan dōngtiān de xuě.|Kata pepatah “salju baik pertanda panen baik”; petani paling suka salju musim dingin.
+俗话说“瑞雪兆丰年”，农民最喜欢冬天的雪。|Súhuàshuō "ruìxuězhàofēngnián", nóngmín zuì xǐhuan dōngtiān de xuě.|Kata pepatah “salju baik pertanda panen baik”; petani paling suka salju musim dingin.
 屋里暖烘烘的，外面却是灼热的反面。|Wū li nuǎnhōnghōng de, wàimiàn què shì zhuórè de fǎnmiàn.|Di dalam rumah hangat, di luar justru kebalikan dari panas terik.
 南方湿度大，水温二十度也觉得冷。|Nánfāng shīdù dà, shuǐwēn èrshí dù yě juéde lěng.|Di selatan kelembapannya tinggi, air dua puluh derajat pun terasa dingin.` },
       { t: 'Angin dan hujan: 暴风骤雨, 风雨, 风力, 风浪, 风沙, 朦胧, 阴暗', zh: '风力八级 · 经历风雨', p: '',
@@ -1547,7 +1547,7 @@ A|没有，我相信天气预报。|Méiyǒu, wǒ xiāngxìn tiānqì yùbào.|T
 B|幸好我不信，来，一起躲避吧。|Xìnghǎo wǒ bú xìn, lái, yìqǐ duǒbì ba.|Untung aku tidak percaya. Sini, berteduh bersama.` }
     ],
     reading: { title: '水旱从人的都江堰', id: 'Dujiangyan, air tunduk pada manusia', lines: `
-两千多年以前，四川的岷江常常带来灾难：雨季大水淹没田地，旱季又没有水种庄稼。|Liǎngqiān duō nián yǐqián, Sìchuān de Mín Jiāng chángcháng dài lái zāinàn: yǔjì dà shuǐ yānmò tiándì, hànjì yòu méiyǒu shuǐ zhòng zhuāngjia.|Lebih dari dua ribu tahun lalu Sungai Min di Sichuan sering membawa bencana: musim hujan banjir merendam sawah, musim kering tak ada air untuk bertanam.
+两千多年以前，四川的岷江常常带来灾难：雨季大水淹没田地，旱季又没有水种庄稼。|Liǎngqiān duō nián yǐqián, Sìchuān de Mín Jiāng chángcháng dài lái zāinàn: yǔjì dàshuǐ yānmò tiándì, hànjì yòu méiyǒu shuǐ zhòng zhuāngjia.|Lebih dari dua ribu tahun lalu Sungai Min di Sichuan sering membawa bencana: musim hujan banjir merendam sawah, musim kering tak ada air untuk bertanam.
 战国末年，李冰来到这里做官。他和儿子沿着江走了很远，仔细研究水的流向。|Zhànguó mònián, Lǐ Bīng láidào zhèlǐ zuò guān. Tā hé érzi yán zhe Jiāng zǒu le hěn yuǎn, zǐxì yánjiū shuǐ de liúxiàng.|Pada akhir zaman Negara Berperang Li Bing menjabat di sini. Dia dan putranya menyusuri sungai jauh-jauh, meneliti arah aliran air.
 一般人治水，会建一座大坝把水拦住。李冰却没有拦水，而是请水“分家”。|Yìbān rén zhì shuǐ, huì jiàn yí zuò dàbà bǎ shuǐ lánzhù. Lǐ Bīng què méiyǒu lán shuǐ, ér shì qǐng shuǐ "fēnjiā".|Orang biasa mengatasi air dengan membangun bendungan. Li Bing justru tidak membendung, melainkan menyuruh air “berpisah rumah”.
 他在江中间修了一道堤，前面像鱼的嘴，所以叫“鱼嘴”。鱼嘴把江水分成两半：外江排洪水，内江引水灌田。|Tā zài jiāng zhōngjiān xiū le yí dào dī, qiánmiàn xiàng yú de zuǐ, suǒyǐ jiào "yú zuǐ". Yú zuǐ bǎ jiāngshuǐ fēnchéng liǎng bàn: wàijiāng pái hóngshuǐ, nèijiāng yǐn shuǐ guàn tián.|Di tengah sungai dia membangun tanggul yang ujungnya seperti mulut ikan, maka disebut “鱼嘴”. Ia membelah air jadi dua: sungai luar membuang banjir, sungai dalam mengairi sawah.
@@ -1562,6 +1562,6 @@ B|幸好我不信，来，一起躲避吧。|Xìnghǎo wǒ bú xìn, lái, yìq�
       ] },
     note: `<p>Dujiangyan dibangun sekitar tahun 256 SM. Ungkapan <b>“水旱从人”</b> berasal dari catatan sejarah 《华阳国志》 (Huáyáng Guó Zhì) dari abad ke-4. Tokoh putra Li Bing, Erlang, lebih banyak hidup dalam legenda.</p>
 <p>Kosakata bantu: <b>警报</b> (jǐngbào) alarm, <b>洪水</b> (hóngshuǐ) banjir, <b>烟雾</b> (yānwù) asap, <b>灾区</b> (zāiqū) daerah bencana, <b>坝</b> (bà) bendungan, <b>堤</b> (dī) tanggul, <b>炸药</b> (zhàyào) bahan peledak, <b>浇</b> (jiāo) menyiram, <b>灌</b> (guàn) mengairi, <b>富饶</b> (fùráo) subur makmur.</p>
-<p>Kata dari pelajaran berikutnya: <b>度</b> (dù) derajat, <b>连夜</b> (liányè) malam itu juga.</p>`
+<p>Kata dari pelajaran berikutnya: <b>俗话说</b> (súhuàshuō) kata pepatah, <b>度</b> (dù) derajat, <b>连夜</b> (liányè) malam itu juga.</p>`
   }
 );

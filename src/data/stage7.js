@@ -75,7 +75,7 @@ const S7 = [
 虚|xū|kosong; rendah hati; tidak pasti|7
 要强|yàoqiáng|tak mau kalah, gigih|7
 以身作则|yǐ shēn zuò zé|memberi contoh dengan perbuatan|7
-一言一行|yì yán yī xíng|setiap ucapan dan tindakan|7
+一言一行|yì yán yì xíng|setiap ucapan dan tindakan|7
 殷勤|yīnqín|penuh perhatian, ramah melayani|7
 优|yōu|unggul|7
 有两下子|yǒu liǎng xià zi|punya kebolehan|7
@@ -100,7 +100,7 @@ const S7 = [
 他性子耿直，有棱角，说话从不拐弯。|Tā xìngzi gěngzhí, yǒu léngjiǎo, shuō huà cóng bù guǎiwān.|Tabiatnya blak-blakan dan tegas, bicaranya tak pernah berputar-putar.
 武侠小说里的英雄都有一副侠义心肠。|Wǔxiá xiǎoshuō li de yīngxióng dōu yǒu yí fù xiáyì xīncháng.|Para pahlawan dalam novel silat semuanya berjiwa kesatria.` },
       { t: 'Teladan: 楷模, 典范, 表率, 以身作则, 风范', zh: '为…做出表率 · 堪称楷模', p: '<b>楷模</b> dan <b>典范</b> ragam tulis. <b>表率</b> untuk pemimpin atau orang tua.',
-        ex: `父母的一言一行都影响着孩子，所以要以身作则。|Fùmǔ de yì yán yī xíng dōu yǐngxiǎng zhe háizi, suǒyǐ yào yǐ shēn zuò zé.|Setiap ucapan dan tindakan orang tua memengaruhi anak, jadi harus memberi contoh.
+        ex: `父母的一言一行都影响着孩子，所以要以身作则。|Fùmǔ de yì yán yì xíng dōu yǐngxiǎng zhe háizi, suǒyǐ yào yǐ shēn zuò zé.|Setiap ucapan dan tindakan orang tua memengaruhi anak, jadi harus memberi contoh.
 队长带头工作，给大家做出了表率。|Duìzhǎng dàitóu gōngzuò, gěi dàjiā zuòchū le biǎoshuài.|Ketua tim memelopori bekerja dan menjadi teladan semua orang.
 他大公无私、顾全大局，是公务员的楷模。|Tā dà gōng wú sī, gù quán dà jú, shì gōngwùyuán de kǎimó.|Dia adil dan mengutamakan kepentingan bersama, panutan para pegawai negeri.
 老教授的大家风范，堪称学界典范。|Lǎo jiàoshòu de dàjiā fēngfàn, kānchēng xuéjiè diǎnfàn.|Wibawa profesor tua itu patut disebut teladan dunia akademik.
@@ -124,7 +124,7 @@ const S7 = [
 她从小要强，十八岁就自立了。|Tā cóngxiǎo yàoqiáng, shíbā suì jiù zìlì le.|Sejak kecil dia gigih, umur delapan belas sudah mandiri.
 有错就认错，这才是有担当。|Yǒu cuò jiù rèncuò, zhè cái shì yǒu dāndāng.|Kalau salah mengaku salah, itulah berani bertanggung jawab.
 这种布很耐穿，做人也需要这样的韧性。|Zhè zhǒng bù hěn nàichuān, zuò rén yě xūyào zhèyàng de rènxìng.|Kain ini tahan dipakai; manusia pun perlu keuletan seperti itu.
-教小孩子要有耐性，不能只要求他们顺从。|Jiāo xiǎoháizi yào yǒu nàixìng, bù néng zhǐ yāoqiú tāmen shùncóng.|Mengajar anak kecil butuh kesabaran, tak bisa hanya menuntut mereka patuh.` },
+教小孩子要有耐性，不能只要求他们顺从。|Jiào xiǎoháizi yào yǒu nàixìng, bù néng zhǐ yāoqiú tāmen shùncóng.|Mengajar anak kecil butuh kesabaran, tak bisa hanya menuntut mereka patuh.` },
       { t: 'Sifat dasar: 本性, 天性, 特质, 本分, 本色', zh: '人之初，性本善 · 守本分', p: '',
         ex: `“人之初，性本善”，说的是人的本性是好的。|"Rén zhī chū, xìng běn shàn", shuō de shì rén de běnxìng shì hǎo de.|“Pada mulanya sifat manusia itu baik”: sifat dasar manusia adalah baik.
 爱玩是孩子的天性，大大咧咧是她的本色。|Àiwán shì háizi de tiānxìng, dà da liē liē shì tā de běnsè.|Suka bermain adalah pembawaan anak; santai adalah jati dirinya.
@@ -160,7 +160,7 @@ A|我已经说了：你是好心人，就是袜子乱放。|Wǒ yǐjīng shuō l
       ] },
     note: `<p>Kisah ini dari <b>《后汉书·杨震传》</b> dan melahirkan ungkapan <b>四知</b> (sì zhī), “empat yang tahu”.</p>
 <p>Kosakata bantu: <b>长官</b> (zhǎngguān) kepala pemerintahan, <b>清官</b> (qīngguān) pejabat bersih, <b>拐弯</b> (guǎi wān) berbelok, <b>武侠</b> (wǔxiá) silat, <b>合租</b> (hézū) menyewa bersama, <b>公务员</b> (gōngwùyuán) pegawai negeri.</p>
-<p>Kata dari pelajaran berikutnya: <b>堪称</b> (kānchēng) patut disebut, <b>坏事</b> (huàishì) hal buruk, <b>官员</b> (guānyuán) pejabat, <b>怀里</b> (huáili) dalam pelukan, <b>金子</b> (jīnzi) emas, <b>心意</b> (xīnyì) niat baik, <b>深夜</b> (shēnyè) tengah malam, <b>羞愧</b> (xiūkuì) malu karena salah, <b>子孙</b> (zǐsūn) anak cucu, <b>后人</b> (hòurén) generasi kemudian, <b>丰厚</b> (fēnghòu) besar.</p>`
+<p>Kata dari pelajaran berikutnya: <b>堪称</b> (kānchēng) patut disebut, <b>坏事</b> (huàishì) hal buruk, <b>官员</b> (guānyuán) pejabat, <b>怀里</b> (huáili) dalam pelukan, <b>金子</b> (jīnzi) emas, <b>心意</b> (xīnyì) niat baik, <b>深夜</b> (shēnyè) tengah malam, <b>羞愧</b> (xiūkuì) malu karena salah, <b>子孙</b> (zǐsūn) anak cucu, <b>后人</b> (hòurén) generasi kemudian, <b>丰厚</b> (fēnghòu) besar, berlimpah.</p>`
   },
   {
     id: '7-2', title: 'Watak yang tercela', zh: '吹竽的人',
@@ -284,16 +284,16 @@ A|我已经说了：你是好心人，就是袜子乱放。|Wǒ yǐjīng shuō l
         ex: `他就爱出风头，到处卖弄自己的学问。|Tā jiù ài chūfēngtou, dàochù màinong zìjǐ de xuéwen.|Dia memang suka cari perhatian, memamerkan ilmunya di mana-mana.
 别逞能了，搬不动就叫人帮忙，出了洋相多丢脸！|Bié chěngnéng le, bān bu dòng jiù jiào rén bāng máng, chū le yángxiàng duō diūliǎn!|Jangan sok mampu, kalau tak kuat minta tolong; jadi bahan tertawaan kan malu!
 这件事先别张扬，太高调容易惹人眼红。|Zhè jiàn shìxiān bié zhāngyáng, tài gāodiào róngyì rě rén yǎnhóng.|Hal ini jangan digembar-gemborkan dulu, terlalu menonjol gampang membuat orang iri.
-不懂却爱面子，结果当众出丑、出洋相。|Bù dǒng què àimiànzi, jiéguǒ dāng zhòng chūchǒu, chūyángxiàng.|Tak paham tetapi gengsi, akhirnya mempermalukan diri di depan umum.
+不懂却爱面子，结果当众出丑、出洋相。|Bù dǒng què àimiànzi, jiéguǒ dāngzhòng chūchǒu, chūyángxiàng.|Tak paham tetapi gengsi, akhirnya mempermalukan diri di depan umum.
 有的人做好事是为了沽名钓誉，夸耀自己。|Yǒude rén zuò hǎoshì shì wèile gū míng diào yù, kuāyào zìjǐ.|Ada orang berbuat baik demi nama dan pamer diri.` },
       { t: 'Bohong dan licik: 说谎, 谎言, 瞒, 忽悠, 奸诈, 算计', zh: '说谎话 · 瞒着家人 · 被人算计', p: '',
         ex: `一句谎话要用十句谎言来掩盖。|Yí jù huǎnghuà yào yòng shí jù huǎngyán lái yǎngài.|Satu kebohongan harus ditutup dengan sepuluh dusta.
 别想瞒我，你一说谎就脸红。|Bié xiǎng mán wǒ, nǐ yì shuōhuǎng jiù liǎnhóng.|Jangan coba menyembunyikan dariku, tiap berbohong mukamu merah.
 那个黑心老板见钱眼开，专门忽悠老人。|Nàge hēixīn lǎobǎn jiàn qián yǎn kāi, zhuānmén hūyou lǎorén.|Bos berhati busuk itu mata duitan, khusus mengelabui lansia.
 他表面热情，暗地里却在算计别人，真是奸诈的小人。|Tā biǎomiàn rèqíng, àndìlǐ què zài suànjì biérén, zhēn shì jiānzhà de xiǎorén.|Di luar dia ramah, diam-diam memperdaya orang; sungguh orang licik.
-下棋输了就耍赖，没意思！|Xià qí shū le jiù shuǎlài, méiyìsi!|Kalah main catur lalu curang, tidak seru!
+下棋输了就耍赖，没意思！|Xiàqí shū le jiù shuǎlài, méiyìsi!|Kalah main catur lalu curang, tidak seru!
 有人专门钻空子，做损人利己的事。|Yǒu rén zhuānmén zuānkòngzi, zuò sǔn rén lì jǐ de shì.|Ada yang khusus memanfaatkan celah untuk merugikan orang demi dirinya.
-俗话说：“邪不压正。”|Súhuà shuō: "Xié bù yā zhèng."|Kata pepatah: “Yang jahat takkan mengalahkan yang benar.”` },
+俗话说：“邪不压正。”|Súhuàshuō: "Xié bù yā zhèng."|Kata pepatah: “Yang jahat takkan mengalahkan yang benar.”` },
       { t: 'Kasar dan pemarah: 暴躁, 火暴, 粗暴, 鲁莽, 放肆', zh: '脾气火暴 · 性格暴躁 · 态度粗暴', p: '',
         ex: `他脾气火暴，一点儿小事就能惹他生气。|Tā píqi huǒbào, yìdiǎnr xiǎoshì jiù néng rě tā shēng qì.|Dia berangasan, hal kecil pun bisa memancing marahnya.
 在长辈面前别放肆，也别胡闹。|Zài zhǎngbèi miànqián bié fàngsì, yě bié húnào.|Di depan orang tua jangan kurang ajar, jangan pula bikin onar.
@@ -313,7 +313,7 @@ A|我已经说了：你是好心人，就是袜子乱放。|Wǒ yǐjīng shuō l
 我懒得跟他说，他总是没完没了地纠缠。|Wǒ lǎnde gēn tā shuō, tā zǒngshì méi wán méi liǎo de jiūchán.|Aku malas bicara dengannya, dia selalu merecoki tak habis-habis.
 别总是随大溜，迎合别人，要有自己的看法。|Bié zǒngshì suídàliù, yínghé biérén, yào yǒu zìjǐ de kànfǎ.|Jangan selalu ikut-ikutan dan mengambil hati orang, punyailah pendapat sendiri.` },
       { t: 'Egois dan serakah: 贪, 自私自利, 名利, 纵容, 放纵', zh: '贪小便宜 · 追求名利', p: '',
-        ex: `贪小便宜吃大亏，名利不是一切。|Tān xiǎo piányi chī dà kuī, mínglì bú shì yíqiè.|Serakah untung kecil malah rugi besar; nama dan harta bukan segalanya.
+        ex: `贪小便宜吃大亏，名利不是一切。|Tānxiǎo piányi chī dà kuī, mínglì bú shì yíqiè.|Serakah untung kecil malah rugi besar; nama dan harta bukan segalanya.
 父母太纵容他，他才变得自私自利。|Fùmǔ tài zòngróng tā, tā cái biàndé zì sī zì lì.|Orang tua terlalu membiarkannya, maka dia jadi egois.
 你再放纵自己，不懂得收敛，会祸害全家的。|Nǐ zài fàngzòng zìjǐ, bù dǒngde shōuliǎn, huì huòhai quán jiā de.|Kalau terus memanjakan diri tanpa menahan diri, kamu akan merusak seluruh keluarga.
 他的所作所为，邻居们都看在眼里。|Tā de suǒ zuò suǒ wéi, línjūmen dōu kàn zài yǎn li.|Segala perbuatannya dilihat para tetangga.` },
@@ -342,7 +342,7 @@ A|两个！你可别想忽悠我。|Liǎng ge! Nǐ kě bié xiǎng hūyou wǒ.|D
 每次演奏，南郭先生就坐在队伍里，鼓着脸，摇着头，装得比谁都认真。三百个人的声音那么大，谁也没发现他在说谎。|Měi cì yǎnzòu, Nánguō xiānsheng jiù zuò zài duìwu li, gǔ zhe liǎn, yáo zhe tóu, zhuāng de bǐ shéi dōu rènzhēn. Sānbǎi gèrén de shēngyīn nàme dà, shéi yě méi fāxiàn tā zài shuōhuǎng.|Setiap pertunjukan, Tuan Nanguo duduk di barisan, menggembungkan pipi dan menggelengkan kepala, berpura-pura lebih serius dari siapa pun. Suara tiga ratus orang begitu keras sehingga tak ada yang tahu dia berbohong.
 就这样，他轻轻松松过了好几年。|Jiù zhèyàng, tā qīngqīng sōngsong guo le hǎo jǐ nián.|Begitulah dia hidup enak beberapa tahun.
 后来，齐宣王死了，他的儿子当了王。新大王也喜欢听吹竽，不过有一点不同：他喜欢让人一个一个地吹给他听。|Hòulái, Qí Xuānwáng sǐ le, tā de érzi dāng le Wáng. Xīn dàwáng yě xǐhuan tīng chuī yú, búguò yǒu yì diǎn bù tóng: tā xǐhuan ràng rén yí ge yi ge de chuī gěi tā tīng.|Kemudian Raja Xuan wafat dan putranya naik takhta. Raja baru juga suka yu, tetapi ada satu bedanya: dia suka mendengar satu per satu.
-南郭先生听到这个消息，急得睡不着觉。第二天天还没亮，他就收拾东西逃走了。|Nánguō xiānsheng tīngdào zhège xiāoxi, jí de shuì bu zháo jiào. Dì-èr tiāntiān hái méi liàng, tā jiù shōushi dōngxi táozǒu le.|Mendengar kabar itu Tuan Nanguo cemas tak bisa tidur. Esoknya sebelum fajar dia berkemas dan kabur.
+南郭先生听到这个消息，急得睡不着觉。第二天天还没亮，他就收拾东西逃走了。|Nánguō xiānsheng tīngdào zhège xiāoxi, jí de shuì bu zháo jiào. Dì èr tiān tiān hái méi liàng, tā jiù shōushi dōngxi táozǒu le.|Mendengar kabar itu Tuan Nanguo cemas tak bisa tidur. Esoknya sebelum fajar dia berkemas dan kabur.
 人群可以帮你藏一时，但是真本事，总有一天要一个人拿出来。|Rénqún kěyǐ bāng nǐ cáng yì shí, dànshì zhēn běnshi, zǒng yǒu yì tiān yào yí ge rén náchū lái.|Kerumunan bisa menyembunyikanmu sesaat, tetapi kemampuan sejati suatu hari harus ditunjukkan sendirian.`,
       qs: [
         ['齐宣王喜欢怎么听？', '三百个人一起吹', '一个一个地吹', '自己吹', '只听南郭先生吹', 'Teks: 而且喜欢听三百个人一起吹.'],
@@ -352,7 +352,7 @@ A|两个！你可别想忽悠我。|Liǎng ge! Nǐ kě bié xiǎng hūyou wǒ.|D
       ] },
     note: `<p>Idiom <b>滥竽充数</b> (làn yú chōng shù) dari <b>《韩非子》</b>: orang tak cakap yang menyelinap di antara para ahli. <b>竽</b> (yú) adalah alat tiup bambu kuno.</p>
 <p>Kosakata bantu: <b>王宫</b> (wánggōng) istana, <b>高手</b> (gāoshǒu) ahli, <b>发抖</b> (fādǒu) menggigil, <b>情绪</b> (qíngxù) emosi, <b>团队</b> (tuánduì) tim, <b>哼</b> (hēng) huh.</p>
-<p>Kata dari pelajaran berikutnya: <b>一眼</b> (yìyǎn) sekilas pandang, <b>棋</b> (qí) catur, <b>没意思</b> (méiyìsi) membosankan, <b>人情</b> (rénqíng) perasaan, utang budi.</p>`
+<p>Kata dari pelajaran berikutnya: <b>一眼</b> (yìyǎn) sekilas pandang, <b>当众</b> (dāngzhòng) di depan umum, <b>下棋</b> (xiàqí) bermain catur, <b>没意思</b> (méiyìsi) membosankan, <b>俗话说</b> (súhuàshuō) kata pepatah, <b>人情</b> (rénqíng) perasaan, utang budi.</p>`
   },
   {
     id: '7-3', title: 'Gembira dan tenteram', zh: '雪夜访友',
@@ -431,7 +431,7 @@ A|两个！你可别想忽悠我。|Liǎng ge! Nǐ kě bié xiǎng hūyou wǒ.|D
         ex: `春节到了，一家人欢聚在一起，屋里充满欢声笑语。|Chūn Jié dào le, yìjiārén huānjù zài yìqǐ, wū li chōngmǎn huān shēng xiào yǔ.|Tahun Baru Imlek tiba, sekeluarga berkumpul gembira, rumah penuh canda tawa.
 大街上到处喜洋洋的，节日的氛围很浓。|Dàjiē shang dàochù xǐyángyáng de, jiérì de fēnwéi hěn nóng.|Di jalan semua serba riang, suasana hari raya terasa kental.
 球队赢了，球迷们欢呼着，狂欢了一夜。|Qiúduì yíng le, qiúmímen huānhū zhe, kuánghuān le yí yè.|Tim menang, para suporter bersorak dan berpesta semalaman.
-孩子们在雪地里尽情地嬉笑、奔跑。|Háizimen zài xuě dìli jìnqíng de xīxiào, bēnpǎo.|Anak-anak bercanda dan berlari sepuasnya di salju.
+孩子们在雪地里尽情地嬉笑、奔跑。|Háizimen zài xuědì li jìnqíng de xīxiào, bēnpǎo.|Anak-anak bercanda dan berlari sepuasnya di salju.
 音乐越来越欢快，她情不自禁地跳起舞来。|Yīnyuè yuè lái yuè huānkuài, tā qíng bú zì jīn de tiàoqǐ wǔ lái.|Musiknya makin riang, dia tak kuasa menahan diri lalu menari.
 “有朋自远方来，不亦乐乎”，我们聊得不亦乐乎。|"Yǒu péng zì yuǎnfāng lái, búyìlèhū", wǒmen liáo de bú yì lè hū.|“Ada kawan datang dari jauh, bukankah menyenangkan?” Kami mengobrol dengan asyik.` },
       { t: 'Hati bergembira: 美滋滋, 得意扬扬, 欣喜, 喜出望外', zh: '心里美滋滋的 · 欣喜若狂', p: '',
@@ -474,11 +474,11 @@ B|我盼了两年的签证终于下来了！|Wǒ pàn le liǎng nián de qiānzh
 A|太好了！什么时候出发？|Tài hǎo le! Shénme shíhou chūfā?|Bagus sekali! Kapan berangkat?
 B|下个月。昨晚兴致一来，我把行李都收拾好了。|Xià ge yuè. Zuówǎn xìngzhì yì lái, wǒ bǎ xínglǐ dōu shōushi hǎo le.|Bulan depan. Semalam karena bersemangat, koper sudah kubereskan semua.
 A|哈哈，还有三十天，你的牙刷也收进去了吧？|Hāhā, hái yǒu sānshí tiān, nǐ de yáshuā yě shōu jìnqu le ba?|Haha, masih tiga puluh hari, sikat gigimu ikut dikemas juga ya?
-B|别提了，今天早上我又把箱子打开了，真可笑！|Bié tí le, jīntiān zǎoshang wǒ yòu bǎ xiāngzi dǎkāi le, zhēn kěxiào!|Jangan ditanya, tadi pagi kubuka lagi kopernya, menggelikan!` }
+B|别提了，今天早上我又把箱子打开了，真可笑！|Biétíle, jīntiān zǎoshang wǒ yòu bǎ xiāngzi dǎkāi le, zhēn kěxiào!|Jangan ditanya, tadi pagi kubuka lagi kopernya, menggelikan!` }
     ],
     reading: { title: '雪夜访友', id: 'Mengunjungi teman di malam bersalju', lines: `
 东晋时候，有个人叫王子猷，是大书法家王羲之的儿子，性情自由自在，做事随心所欲。|Dōngjìn shíhou, yǒu gèrén jiào Wáng Zǐyóu, shì dà shūfǎjiā WángXīzhī de érzi, xìngqíng zì yóu zì zài, zuò shì suí xīn suǒ yù.|Pada zaman Jin Timur ada orang bernama Wang Ziyou, putra kaligrafer besar Wang Xizhi, yang berjiwa bebas dan berbuat sesuka hati.
-他住在山阴。一天夜里，下了一场大雪，他醒来打开门，看见四周一片洁白，非常欣喜，就让人倒酒，一边喝一边念诗。|Tā zhù zài Shānyīn. Yì tiān yè li, xià le yì chǎng dàxuě, tā xǐnglai dǎkāi mén, kànjiàn sì zhōuyī piàn jiébái, fēicháng xīnxǐ, jiù ràng rén dào jiǔ, yìbiān hē yìbiān niànshī.|Dia tinggal di Shanyin. Suatu malam turun salju lebat. Dia terbangun, membuka pintu, melihat sekeliling putih bersih dan sangat gembira, lalu menyuruh orang menuang arak sambil membaca puisi.
+他住在山阴。一天夜里，下了一场大雪，他醒来打开门，看见四周一片洁白，非常欣喜，就让人倒酒，一边喝一边念诗。|Tā zhù zài Shānyīn. Yì tiān yè li, xià le yì chǎng dàxuě, tā xǐnglai dǎkāi mén, kànjiàn sìzhōu yí piàn jiébái, fēicháng xīnxǐ, jiù ràng rén dào jiǔ, yìbiān hē yìbiān niànshī.|Dia tinggal di Shanyin. Suatu malam turun salju lebat. Dia terbangun, membuka pintu, melihat sekeliling putih bersih dan sangat gembira, lalu menyuruh orang menuang arak sambil membaca puisi.
 忽然，他想起了好朋友戴逵。戴逵住在很远的地方，他却情不自禁地想马上见到朋友，于是连夜坐上小船出发了。|Hūrán, tā xiǎngqǐ le hǎo péngyou Dài Kuí. Dài Kuí zhù zài hěn yuǎn de dìfang, tā què qíng bú zì jīn de xiǎng mǎshàng jiàndào péngyou, yúshì liányè zuòshàng xiǎochuán chūfā le.|Tiba-tiba dia teringat sahabatnya Dai Kui yang tinggal jauh. Tak kuasa menahan keinginan bertemu, malam itu juga dia berangkat naik perahu kecil.
 船走了整整一夜，天亮的时候才到戴逵家门口。可是，王子猷没有敲门，转身就回去了。|Chuán zǒu le zhěngzheng yí yè, tiānliàng de shíhou cái dào Dài Kuí jiā ménkǒu. Kěshì, Wáng Zǐyóu méiyǒu qiāo mén, zhuǎnshēn jiù huíqu le.|Perahu berjalan semalam penuh dan baru tiba di depan rumah Dai Kui saat fajar. Tetapi Wang Ziyou tidak mengetuk pintu; dia berbalik pulang.
 船夫哭笑不得，问他为什么不进去。|Chuánfū kū xiào bù dé, wèn tā wèishénme bú jìnqu.|Tukang perahu serba salah dan bertanya mengapa dia tak masuk.
@@ -492,7 +492,7 @@ B|别提了，今天早上我又把箱子打开了，真可笑！|Bié tí le, j
       ] },
     note: `<p>Dari <b>《世说新语》</b>, kumpulan kisah tokoh abad ke-2 sampai ke-5. Kalimat aslinya melahirkan ungkapan <b>乘兴而来，兴尽而返</b>: datang karena bergairah, pulang saat gairah habis.</p>
 <p>Kosakata bantu: <b>工匠</b> (gōngjiàng) perajin, <b>船夫</b> (chuánfū) tukang perahu, <b>心满意足</b> (xīn mǎn yì zú) puas sepenuhnya, <b>懒觉</b> (lǎnjiào) tidur sampai siang, <b>签证</b> (qiānzhèng) visa.</p>
-<p>Kata dari pelajaran berikutnya: <b>迎</b> (yíng) menyambut, <b>一家人</b> (yìjiārén) satu keluarga, <b>棋</b> (qí) catur, <b>乡下</b> (xiāngxia) desa, <b>情</b> (qíng) perasaan, <b>醒来</b> (xǐnglai) terbangun, <b>连夜</b> (liányè) malam itu juga.</p>`
+<p>Kata dari pelajaran berikutnya: <b>迎</b> (yíng) menyambut, <b>一家人</b> (yìjiārén) satu keluarga, <b>棋</b> (qí) catur, <b>乡下</b> (xiāngxia) desa, <b>情</b> (qíng) perasaan, <b>别提了</b> (biétíle) jangan ditanya lagi, <b>醒来</b> (xǐnglai) terbangun, <b>连夜</b> (liányè) malam itu juga.</p>`
   },
   {
     id: '7-4', title: 'Sedih, takut, dan gelisah', zh: '酒杯里的蛇',
@@ -511,7 +511,7 @@ B|别提了，今天早上我又把箱子打开了，真可笑！|Bié tí le, j
 愁眉苦脸|chóu méi kǔ liǎn|bermuka murung|7
 触目惊心|chù mù jīng xīn|mengerikan dilihat|7
 垂头丧气|chuí tóu sàng qì|lesu putus asa|7
-大吃一惊|dà chī yī jīng|sangat terkejut|7
+大吃一惊|dà chī yì jīng|sangat terkejut|7
 大惊小怪|dà jīng xiǎo guài|heboh berlebihan|7
 妒忌|dùjì|iri dengki|7
 厄运|èyùn|nasib buruk|7
@@ -591,7 +591,7 @@ B|别提了，今天早上我又把箱子打开了，真可笑！|Bié tí le, j
 走投无路|zǒu tóu wú lù|buntu tak ada jalan|7`,
     grammar: [
       { t: 'Terkejut dan takut: 大吃一惊, 惊慌失措, 恐慌, 提心吊胆', zh: '惊慌失措 · 引起恐慌 · 脸色惨白', p: '<b>惊诧</b> lebih tertulis daripada <b>吃惊</b>. <b>受惊</b> dipakai untuk orang maupun hewan.',
-        ex: `听到爆炸声，大家大吃一惊，脸色惨白。|Tīngdào bàozhàshēng, dàjiā dà chī yī jīng, liǎnsè cǎnbái.|Mendengar ledakan, semua sangat terkejut dan pucat pasi.
+        ex: `听到爆炸声，大家大吃一惊，脸色惨白。|Tīngdào bàozhàshēng, dàjiā dà chī yì jīng, liǎnsè cǎnbái.|Mendengar ledakan, semua sangat terkejut dan pucat pasi.
 地震来了不要惊慌，更不要惊慌失措地乱跑。|Dìzhèn lái le bú yào jīnghuāng, gèng bú yào jīng huāng shī cuò de luànpǎo.|Kalau gempa jangan panik, apalagi berlarian tak tentu arah.
 谣言引起了恐慌，超市里一片慌乱。|Yáoyán yǐnqǐ le kǒnghuāng, chāoshì li yí piàn huāngluàn.|Rumor memicu kepanikan, supermarket kacau balau.
 马受惊了，突然跑起来，样子很吓人。|Mǎ shòujīng le, tūrán pǎo qǐlai, yàngzi hěn xiàrén.|Kudanya kaget dan tiba-tiba lari, sungguh menakutkan.
@@ -607,7 +607,7 @@ B|别提了，今天早上我又把箱子打开了，真可笑！|Bié tí le, j
 去还是不去？她犹豫不决，心里有很多疑虑。|Qù háishi bú qù? Tā yóu yù bù jué, xīnli yǒu hěn duō yílǜ.|Pergi atau tidak? Dia bimbang, hatinya penuh keraguan.
 学费的事让父亲犯愁，他整天愁眉苦脸的。|Xuéfèi de shì ràng fùqīn fànchóu, tā zhěngtiān chóu méi kǔ liǎn de.|Soal uang sekolah membuat ayah cemas, seharian mukanya murung.` },
       { t: 'Marah: 发火, 发脾气, 气愤, 恼羞成怒, 红眼', zh: '向…发火 · 感到气愤 · 恼羞成怒', p: '',
-        ex: `有话好好说，别动不动就发脾气。|Yǒu huà hǎohǎo shuō, bié dòng bu dòng jiù fāpíqi.|Bicaralah baik-baik, jangan sedikit-sedikit marah.
+        ex: `有话好好说，别动不动就发脾气。|Yǒu huà hǎo hǎoshuō, bié dòng bu dòng jiù fāpíqi.|Bicaralah baik-baik, jangan sedikit-sedikit marah.
 经理一发火，谁都不敢说话。|Jīnglǐ yì fāhuǒ, shéi dōu bù gǎn shuō huà.|Begitu manajer naik darah, tak ada yang berani bicara.
 谎话被人说破，他恼羞成怒，面红耳赤地走了。|Huǎnghuà bèi rén shuō pò, tā nǎo xiū chéng nù, miàn hóng ěr chì de zǒu le.|Kebohongannya terbongkar, dia malu lalu marah dan pergi dengan muka merah padam.
 看到这种可耻的行为，大家都很气愤。|Kàndào zhè zhǒng kěchǐ de xíngwéi, dàjiā dōu hěn qìfèn.|Melihat perbuatan memalukan ini, semua orang geram.
@@ -639,7 +639,7 @@ B|别提了，今天早上我又把箱子打开了，真可笑！|Bié tí le, j
 “完蛋了，我把作业忘在家里了！”|"Wándàn le, wǒ bǎ zuòyè wàng zài jiā li le!"|“Habislah, PR-ku tertinggal di rumah!”
 接二连三的厄运没有打倒她。|Jiē èr lián sān de èyùn méiyǒu dǎdǎo tā.|Nasib buruk yang bertubi-tubi tak merobohkannya.` },
       { t: 'Malu: 害臊, 难为情, 羞愧, 窘迫, 苦笑', zh: '觉得难为情 · 感到羞愧 · 神情窘迫', p: '',
-        ex: `第一次上台，她有点儿难为情，脸都红了。|Dì-yī cì shàngtái, tā yǒudiǎnr nánwéiqíng, liǎn dōu hóng le.|Pertama kali naik panggung dia agak malu, mukanya merah.
+        ex: `第一次上台，她有点儿难为情，脸都红了。|Dì yī cì shàngtái, tā yǒudiǎnr nánwéiqíng, liǎn dōu hóng le.|Pertama kali naik panggung dia agak malu, mukanya merah.
 这么大了还让妈妈洗袜子，你不害臊吗？|Zhème dà le hái ràng māma xǐ wàzi, nǐ bú hàisào ma?|Sudah sebesar ini masih menyuruh ibu mencuci kaus kaki, tidak malu?
 钱包忘带了，他窘迫地苦笑了一下。|Qiánbāo wàng dài le, tā jiǒngpò de kǔxiào le yíxià.|Dompetnya tertinggal, dia tersenyum pahit dengan kikuk.
 他为自己说过的话感到羞愧，一直很自责。|Tā wèi zìjǐ shuō guo dehuà gǎndào xiūkuì, yìzhí hěn zìzé.|Dia malu atas ucapannya dan terus menyalahkan diri.` },
@@ -664,7 +664,7 @@ B|你这是安抚我，还是吓我？|Nǐ zhè shì ānfǔ wǒ, háishi xià w�
 晋朝有一位官员叫乐广，他有个好朋友，常来家里喝酒聊天。可是有一段时间，朋友很久没有来了。|Jìncháo yǒu yí wèi guānyuán jiào Yuè Guǎng, tā yǒu ge hǎo péngyou, cháng lái jiā li hē jiǔ liáo tiān. Kěshì yǒu yí duàn shíjiān, péngyou hěn jiǔ méiyǒu lái le.|Pada zaman Jin ada pejabat bernama Yue Guang. Seorang sahabatnya sering datang minum dan mengobrol, tetapi sudah lama tak muncul.
 乐广很奇怪，就去看他，发现他脸色惨白，躺在床上，愁眉苦脸的。|Yuè Guǎng hěn qíguài, jiù qù kàn tā, fāxiàn tā liǎnsè cǎnbái, tǎng zài chuáng shang, chóu méi kǔ liǎn de.|Yue Guang heran dan menjenguknya; ternyata dia terbaring dengan wajah pucat pasi dan murung.
 朋友犹豫了很久才说：“上次在您家喝酒，我正要喝，忽然看见杯子里有一条小蛇。我心里很害怕，又不好意思说，勉强喝了下去。回来以后就病了。”|Péngyou yóuyù le hěn jiǔ cái shuō: "Shàngcì zài nín jiā hē jiǔ, wǒ zhèngyào hē, hūrán kànjiàn bēizi li yǒu yì tiáo xiǎo shé. Wǒ xīnli hěn hàipà, yòu bù hǎoyìsi shuō, miǎnqiǎng hē le xiàqu. Huílai yǐhòu jiù bìng le."|Setelah lama ragu sahabatnya berkata: “Terakhir di rumah Anda, saat hendak minum, tiba-tiba saya melihat ular kecil dalam cawan. Saya takut tetapi segan mengatakannya, lalu memaksakan diri meminumnya. Pulang dari situ saya sakit.”
-乐广也大吃一惊。回家以后，他坐在朋友坐过的地方，倒了一杯酒，看来看去，忽然笑了。|Yuè Guǎng yě dà chī yī jīng. Huíjiā yǐhòu, tā zuò zài péngyou zuò guo de dìfang, dào le yì bēijiǔ, kànlái kàn qù, hūrán xiào le.|Yue Guang juga sangat terkejut. Sepulangnya, dia duduk di tempat sahabatnya dulu, menuang arak, mengamati, lalu tiba-tiba tertawa.
+乐广也大吃一惊。回家以后，他坐在朋友坐过的地方，倒了一杯酒，看来看去，忽然笑了。|Yuè Guǎng yě dà chī yì jīng. Huíjiā yǐhòu, tā zuò zài péngyou zuò guo de dìfang, dào le yì bēijiǔ, kànlái kàn qù, hūrán xiào le.|Yue Guang juga sangat terkejut. Sepulangnya, dia duduk di tempat sahabatnya dulu, menuang arak, mengamati, lalu tiba-tiba tertawa.
 原来，墙上挂着一张弓，弓上画着花纹，影子落在酒里，真像一条蛇。|Yuánlái, qiáng shang guà zhe yì zhāng gōng, gōngshàng huà zhe huāwén, yǐngzi luò zài jiǔ li, zhēn xiàng yì tiáo shé.|Ternyata di dinding tergantung busur berhias lukisan; bayangannya jatuh di arak dan sungguh mirip ular.
 他马上又请朋友来，让他坐在原来的地方，问：“你再看看，杯子里有什么？”朋友叫起来：“还是那条蛇！”|Tā mǎshàng yòu qǐng péngyou lái, ràng tā zuò zài yuánlái de dìfang, wèn: "Nǐ zài kànkan, bēizi li yǒu shénme?" Péngyou jiào qǐlai: "Háishi nà tiáo shé!"|Dia segera mengundang sahabatnya duduk di tempat yang sama: “Lihat lagi, ada apa di cawan?” Sahabatnya berseru: “Ular yang itu lagi!”
 乐广指着墙上的弓，把道理讲给他听。朋友难为情地笑了，心病一下子没有了，身体也好了。|Yuè Guǎng zhǐ zhe qiáng shang de gōng, bǎ dàolǐ jiǎng gěi tā tīng. Péngyou nánwéiqíng de xiào le, xīnbìng yíxià zi méiyǒu le, shēntǐ yě hǎo le.|Yue Guang menunjuk busur di dinding dan menjelaskannya. Sahabatnya tertawa malu, beban pikirannya lenyap seketika dan badannya pun sembuh.
@@ -677,7 +677,7 @@ B|你这是安抚我，还是吓我？|Nǐ zhè shì ānfǔ wǒ, háishi xià w�
       ] },
     note: `<p>Idiom <b>杯弓蛇影</b> (bēi gōng shé yǐng): takut pada bayangan yang diciptakan pikiran sendiri. Kisah ini tercatat dalam <b>《晋书·乐广传》</b>. Marga 乐 di sini dibaca Yuè.</p>
 <p>Kosakata bantu: <b>噩耗</b> (èhào) kabar duka, <b>弓</b> (gōng) busur, <b>花纹</b> (huāwén) motif, <b>魔术师</b> (móshùshī) pesulap, <b>接二连三</b> (jiē èr lián sān) bertubi-tubi.</p>
-<p>Kata dari pelajaran berikutnya: <b>外婆</b> (wàipó) nenek, <b>官员</b> (guānyuán) pejabat.</p>`
+<p>Kata dari pelajaran berikutnya: <b>好说</b> (hǎoshuō) mudah dibicarakan, <b>外婆</b> (wàipó) nenek, <b>打倒</b> (dǎdǎo) menggulingkan, <b>官员</b> (guānyuán) pejabat.</p>`
   },
   {
     id: '7-5', title: 'Cinta dan pernikahan', zh: '化作蝴蝶',
@@ -746,7 +746,7 @@ B|你这是安抚我，还是吓我？|Nǐ zhè shì ānfǔ wǒ, háishi xià w�
 姐姐订婚了，正在挑婚纱。|Jiějie dìnghūn le, zhèngzài tiāo hūnshā.|Kakak sudah bertunangan dan sedang memilih gaun pengantin.
 同事结婚，请我们喝喜酒，还发了喜糖。|Tóngshì jié hūn, qǐng wǒmen hē xǐjiǔ, hái fā le xǐtáng.|Rekan kerja menikah, mengundang kami ke pesta dan membagikan permen.
 结婚是喜事，不要为嫁妆的多少争吵。|Jié hūn shì xǐshì, bú yào wèi jiàzhuang de duōshao zhēngchǎo.|Pernikahan itu peristiwa bahagia, jangan bertengkar soal banyaknya harta bawaan.
-以前结婚讲究门当户对，现在更看重真心。|Yǐqián jié hūn jiǎngjiu mén dāng hù duì, xiànzài gèng kàn zhòng zhēnxīn.|Dulu pernikahan mementingkan kesetaraan keluarga, kini lebih mementingkan ketulusan.
+以前结婚讲究门当户对，现在更看重真心。|Yǐqián jié hūn jiǎngjiu mén dāng hù duì, xiànzài gèng kànzhòng zhēnxīn.|Dulu pernikahan mementingkan kesetaraan keluarga, kini lebih mementingkan ketulusan.
 他们去海边度蜜月，天天都很甜蜜。|Tāmen qù hǎibiān dù mìyuè, tiāntiān dōu hěn tiánmì.|Mereka berbulan madu di tepi laut, tiap hari manis mesra.
 儿子三十岁成家，父母终于放心了。|Érzi sānshí suì chéngjiā, fùmǔ zhōngyú fàng xīn le.|Anaknya berumah tangga di usia tiga puluh, orang tua akhirnya lega.` },
       { t: 'Hidup bersama: 相伴, 相依为命, 温馨, 天长地久, 忠贞', zh: '相伴一生 · 温馨的家', p: '',
@@ -790,7 +790,7 @@ A|下周六，你可一定要来！|Xià zhōuliù, nǐ kě yídìng yào lái!|
       ] },
     note: `<p>Legenda <b>梁祝</b> (Liáng Zhù) termasuk empat cerita rakyat besar Tiongkok, bersama Si Gembala dan Gadis Penenun, Meng Jiangnü, dan Ular Putih. Konserto biola dengan judul yang sama (1959) terkenal di seluruh dunia.</p>
 <p>Kosakata bantu: <b>坟墓</b> (fénmù) makam, <b>花轿</b> (huājiào) tandu pengantin, <b>闪婚</b> (shǎnhūn) nikah kilat, <b>出嫁</b> (chūjià) menikah (perempuan), <b>友情</b> (yǒuqíng) persahabatan.</p>
-<p>Kata dari pelajaran berikutnya: <b>雪山</b> (xuěshān) gunung bersalju, <b>争吵</b> (zhēngchǎo) bertengkar, <b>风雨</b> (fēngyǔ) angin dan hujan, <b>病床</b> (bìngchuáng) ranjang pasien.</p>`
+<p>Kata dari pelajaran berikutnya: <b>雪山</b> (xuěshān) gunung bersalju, <b>争吵</b> (zhēngchǎo) bertengkar, <b>看重</b> (kànzhòng) menghargai, mementingkan, <b>风雨</b> (fēngyǔ) angin dan hujan, <b>病床</b> (bìngchuáng) ranjang pasien.</p>`
   },
   {
     id: '7-6', title: 'Keluarga', zh: '远方的信',
@@ -859,7 +859,7 @@ A|下周六，你可一定要来！|Xià zhōuliù, nǐ kě yídìng yào lái!|
 忘不了|wàngbuliǎo|tak terlupakan|7
 忘掉|wàngdiào|melupakan|7
 喂养|wèiyǎng|memberi makan, membesarkan|7
-下一代|xiàyīdài|generasi berikutnya|7
+下一代|xiàyídài|generasi berikutnya|7
 孝敬|xiàojìng|berbakti|7
 丫头|yātou|anak gadis|7
 养活|yǎnghuo|menghidupi|7
@@ -876,14 +876,14 @@ A|下周六，你可一定要来！|Xià zhōuliù, nǐ kě yídìng yào lái!|
       { t: 'Kerabat: 伯伯, 伯父, 姨, 姥爷, 外婆, 岳父, 女婿', zh: '大伯伯 · 小姨 · 岳父岳母', p: '<b>伯父</b> lebih resmi daripada <b>伯伯</b>. <b>爹</b> dan <b>娘</b> terdengar kedaerahan atau kuno; sehari-hari dipakai 爸 dan 妈.',
         ex: `我们家是个大家庭，过年时伯伯、姨、舅舅都来了。|Wǒmen jiā shì ge dàjiātíng, guònián shí bóbo, yí, jiùjiu dōu lái le.|Keluarga kami keluarga besar; saat tahun baru pakde, bibi dan paman semua datang.
 姥爷和外婆住在南方，一年才能见一次。|Lǎoye hé wàipó zhù zài nánfāng, yì nián cáinéng jiàn yí cì.|Kakek dan nenek dari ibu tinggal di selatan, setahun hanya bertemu sekali.
-岳父对女婿很满意，两个人常一起下棋。|Yuèfù duì nǚxu hěn mǎnyì, liǎng ge rén cháng yìqǐ xià qí.|Ayah mertua puas dengan menantunya, keduanya sering main catur bersama.
+岳父对女婿很满意，两个人常一起下棋。|Yuèfù duì nǚxu hěn mǎnyì, liǎng ge rén cháng yìqǐ xiàqí.|Ayah mertua puas dengan menantunya, keduanya sering main catur bersama.
 这家的老大是个闺女，老二、老三是一对孪生兄弟。|Zhè jiā de lǎodà shì ge guīnü, lǎo'èr, lǎosān shì yí duì luánshēng xiōngdì.|Anak sulung keluarga ini perempuan, yang kedua dan ketiga saudara kembar.
 “爹，娘，我回来了！”那个丫头一进门就喊。|"Diē, niáng, wǒ huílai le!" Nàge yātou yí jìn mén jiù hǎn.|“Ayah, Ibu, aku pulang!” seru gadis itu begitu masuk.
 伯父是我们家族里年纪最大的人。|Bófù shì wǒmen jiāzú li niánjì zuì dà de rén.|Pakde adalah orang tertua di marga kami.` },
       { t: 'Sayang dan manja: 宠爱, 宠, 娇惯, 惯, 呵护, 怜惜', zh: '宠坏了孩子 · 细心呵护', p: '<b>娇惯</b> dan <b>惯</b> selalu bernada negatif; <b>呵护</b> selalu positif.',
         ex: `宠爱孩子可以，但不能娇惯他。|Chǒng'ài háizi kěyǐ, dàn bù néng jiāoguàn tā.|Menyayangi anak boleh, tetapi jangan memanjakannya.
 你别老宠着他，会把他惯坏的。|Nǐ bié lǎo chǒng zhe tā, huì bǎ tā guànhuài de.|Jangan selalu memanjakannya, nanti dia jadi manja.
-孩子的好奇心需要大人的呵护。|Háizi de hàoqí xīn xūyào dàren de hēhù.|Rasa ingin tahu anak perlu dijaga oleh orang dewasa.
+孩子的好奇心需要大人的呵护。|Háizi de hàoqíxīn xūyào dàren de hēhù.|Rasa ingin tahu anak perlu dijaga oleh orang dewasa.
 她怜惜地把受伤的小鸟抱在怀里。|Tā liánxī de bǎ shòu shāng de xiǎoniǎo bào zài huáili.|Dengan iba dia mendekap burung kecil yang terluka itu.
 宝宝在摇篮里哭，一到妈妈的怀抱就不哭了。|Bǎobǎo zài yáolán li kū, yí dào māma de huáibào jiù bù kū le.|Bayi menangis di buaian, begitu di pelukan ibu langsung diam.
 小女儿又乖巧又听话，特别懂事。|Xiǎo nǚ'ér yòu guāiqiǎo yòu tīnghuà, tèbié dǒngshì.|Putri bungsu manis dan penurut, sangat pengertian.` },
@@ -891,7 +891,7 @@ A|下周六，你可一定要来！|Xià zhōuliù, nǐ kě yídìng yào lái!|
         ex: `他家家教很严，父亲管教孩子从不马虎。|Tā jiā jiājiào hěn yán, fùqīn guǎnjiào háizi cóng bù mǎhu.|Didikan keluarganya ketat, ayahnya tak pernah asal dalam mendisiplinkan anak.
 到了青春期，孩子不爱跟父母谈私事了。|Dào le qīngchūnqī, háizi bú ài gēn fùmǔ tán sīshì le.|Memasuki masa puber, anak tak suka membicarakan urusan pribadi dengan orang tua.
 长大以后，我才理解父母的苦心。|Zhǎngdà yǐhòu, wǒ cái lǐjiě fùmǔ de kǔxīn.|Setelah dewasa barulah aku memahami jerih payah orang tua.
-未成年人需要监护，成年以后就要对自己负责。|Wèi chéngnián rén xūyào jiānhù, chéngnián yǐhòu jiù yào duì zìjǐ fùzé.|Anak di bawah umur perlu perwalian; setelah dewasa harus bertanggung jawab sendiri.
+未成年人需要监护，成年以后就要对自己负责。|Wèi chéng nián rén xūyào jiānhù, chéngnián yǐhòu jiù yào duì zìjǐ fùzé.|Anak di bawah umur perlu perwalian; setelah dewasa harus bertanggung jawab sendiri.
 妈妈每周给我二十块零花钱。|Māma měi zhōu gěi wǒ èrshí kuài línghuāqián.|Ibu memberiku uang jajan dua puluh yuan tiap minggu.` },
       { t: 'Membesarkan: 哺育, 喂养, 养活, 领养, 亲生, 继父, 继母', zh: '养活一家人 · 哺育下一代', p: '',
         ex: `父亲一个人工作，养活一家人。|Fùqīn yí ge rén gōngzuò, yǎnghuo yìjiārén.|Ayah bekerja sendirian menghidupi satu keluarga.
@@ -900,7 +900,7 @@ A|下周六，你可一定要来！|Xià zhōuliù, nǐ kě yídìng yào lái!|
 这对夫妻领养了一个被遗弃的孩子。|Zhè duì fūqī lǐngyǎng le yí ge bèi yíqì de háizi.|Pasangan ini mengadopsi anak yang ditelantarkan.
 离婚以后，他每月按时付抚养费。|Lí hūn yǐhòu, tā měi yuè ànshí fù fǔyǎngfèi.|Setelah bercerai dia membayar nafkah anak tepat waktu tiap bulan.
 是乡亲们的喂养救了这个孤儿的命。|Shì xiāngqīnmen de wèiyǎng jiù le zhège gū'ér de mìng.|Pemberian makan dari orang sekampung menyelamatkan nyawa yatim piatu ini.
-母亲用乳汁哺育孩子，老师用知识培养下一代。|Mǔqīn yòng rǔzhī bǔyù háizi, lǎoshī yòng zhīshi péiyǎng xiàyīdài.|Ibu membesarkan anak dengan air susu, guru membina generasi berikutnya dengan pengetahuan.` },
+母亲用乳汁哺育孩子，老师用知识培养下一代。|Mǔqīn yòng rǔzhī bǔyù háizi, lǎoshī yòng zhīshi péiyǎng xiàyídài.|Ibu membesarkan anak dengan air susu, guru membina generasi berikutnya dengan pengetahuan.` },
       { t: 'Rukun dan bertengkar: 争吵, 吵嘴, 裂痕, 分担, 风风雨雨', zh: '分担家务 · 感情出现裂痕', p: '',
         ex: `夫妻吵嘴很平常，一家人哪有不争吵的？|Fūqī chǎozuǐ hěn píngcháng, yìjiārén nǎ yǒu bù zhēngchǎo de?|Suami istri cekcok itu biasa, keluarga mana yang tak pernah bertengkar?
 因为没有人分担家务，两人的感情出现了裂痕。|Yīnwèi méiyǒu rén fēndān jiāwù, liǎng rén de gǎnqíng chūxiàn le lièhén.|Karena tak ada yang berbagi pekerjaan rumah, hubungan keduanya mulai retak.
@@ -915,7 +915,7 @@ A|下周六，你可一定要来！|Xià zhōuliù, nǐ kě yídìng yào lái!|
       { t: 'Rindu: 牵挂, 挂念, 念念不忘, 忘不了, 忘掉, 团聚, 探亲', zh: '牵挂家人 · 回国探亲 · 全家团聚', p: '',
         ex: `他在国外工作，心里总是牵挂着家人。|Tā zài guówài gōngzuò, xīnli zǒngshì qiānguà zhe jiārén.|Dia bekerja di luar negeri, hatinya selalu memikirkan keluarga.
 我身体很好，请不要挂念。|Wǒ shēntǐ hěn hǎo, qǐng bú yào guàniàn.|Aku sehat, jangan khawatirkan aku.
-战争让他们分开了三十年，生死不知，直到去年才团聚。|Zhànzhēng ràng tāmen fēnkāi le sānshí nián, shēngsǐ bù zhī, zhí dào qùnián cái tuánjù.|Perang memisahkan mereka tiga puluh tahun, tak tahu hidup atau mati, baru tahun lalu berkumpul kembali.
+战争让他们分开了三十年，生死不知，直到去年才团聚。|Zhànzhēng ràng tāmen fēnkāi le sānshí nián, shēngsǐ bùzhī, zhí dào qùnián cái tuánjù.|Perang memisahkan mereka tiga puluh tahun, tak tahu hidup atau mati, baru tahun lalu berkumpul kembali.
 奶奶做的饺子，我到现在还念念不忘。|Nǎinai zuò de jiǎozi, wǒ dào xiànzài hái niàn niàn bú wàng.|Pangsit buatan nenek sampai sekarang masih selalu kuingat.
 不愉快的事就忘掉吧，但亲人的爱忘不了。|Bù yúkuài de shì jiù wàngdiào ba, dàn qīnrén de ài wàngbuliǎo.|Hal tak menyenangkan lupakan saja, tetapi kasih keluarga tak terlupakan.
 春节前，火车上都是回家探亲的人。|Chūn Jié qián, huǒchē shang dōu shì huíjiā tànqīn de rén.|Menjelang Imlek kereta penuh orang yang pulang menjenguk keluarga.
@@ -946,7 +946,7 @@ B|是吗？那我再多给他点儿零花钱！|Shì ma? Nà wǒ zài duō gěi 
       ] },
     note: `<p>Fu Lei (1908–1966) menerjemahkan antara lain karya Balzac dan Romain Rolland. Fu Cong (1934–2020), dikenal sebagai Fou Ts'ong, meraih juara ketiga Kompetisi Chopin di Warsawa tahun 1955.</p>
 <p>Kosakata bantu: <b>乳汁</b> (rǔzhī) air susu, <b>秋裤</b> (qiūkù) celana panjang dalam untuk cuaca dingin, <b>漂泊</b> (piāobó) mengembara, <b>翻译家</b> (fānyìjiā) penerjemah, <b>挨骂</b> (ái mà) dimarahi.</p>
-<p>Kata dari pelajaran berikutnya: <b>棋</b> (qí) catur, <b>乡亲</b> (xiāngqīn) orang sekampung.</p>`
+<p>Kata dari pelajaran berikutnya: <b>下棋</b> (xiàqí) bermain catur, <b>好奇心</b> (hàoqíxīn) rasa ingin tahu, <b>未成年人</b> (wèi chéng nián rén) anak di bawah umur, <b>乡亲</b> (xiāngqīn) orang sekampung, <b>不知</b> (bùzhī) tidak tahu.</p>`
   },
   {
     id: '7-7', title: 'Persahabatan dan pergaulan', zh: '桃花潭水',
@@ -1051,7 +1051,7 @@ B|是吗？那我再多给他点儿零花钱！|Shì ma? Nà wǒ zài duō gěi 
         ex: `我去买菜，碰巧遇上了小学同学。|Wǒ qù mǎi cài, pèngqiǎo yùshang le xiǎoxué tóngxué.|Aku pergi belanja dan kebetulan bertemu teman SD.
 真不凑巧，你来的时候我刚出门。|Zhēn bú còuqiǎo, nǐ lái de shíhou wǒ gāng chū mén.|Sayang sekali, waktu kamu datang aku baru saja keluar.
 他们俩同一天生日，完全是巧合。|Tāmen liǎ tóngyī tiān shēngrì, wánquán shì qiǎohé.|Mereka berdua berulang tahun di hari yang sama, murni kebetulan.
-我们萍水相逢，他却帮了我大忙。|Wǒmen píng shuǐ xiāng féng, tā què bāng le wǒ dà máng.|Kami baru bertemu tak sengaja, tetapi dia banyak menolongku.
+我们萍水相逢，他却帮了我大忙。|Wǒmen píng shuǐ xiāng féng, tā què bāng le wǒ dàmáng.|Kami baru bertemu tak sengaja, tetapi dia banyak menolongku.
 在素不相识的城市碰上老朋友，这就是缘分。|Zài sù bù xiāng shí de chéngshì pèngshang lǎopéngyǒu, zhè jiù shì yuánfèn.|Bertemu teman lama di kota yang asing, itulah jodoh.
 两人在火车上相遇，相识，最后成了知己。|Liǎng rén zài huǒchē shang xiāngyù, xiāngshí, zuìhòu chéng le zhījǐ.|Keduanya berjumpa di kereta, saling mengenal, dan akhirnya menjadi sahabat sejati.
 很遗憾，我和他无缘再见。|Hěn yíhàn, wǒ hé tā wúyuán zàijiàn.|Sayang sekali, aku dan dia tak berjodoh untuk bertemu lagi.` },
@@ -1065,7 +1065,7 @@ B|是吗？那我再多给他点儿零花钱！|Shì ma? Nà wǒ zài duō gěi 
       { t: 'Bergaul: 社交, 圈子, 人缘儿, 亲和力, 礼仪, 世故', zh: '社交圈子 · 人缘儿很好', p: '',
         ex: `他人缘儿特别好，因为很有亲和力。|Tā rényuánr tèbié hǎo, yīnwèi hěn yǒu qīnhélì.|Dia disukai banyak orang karena sangat ramah.
 我不太喜欢社交，圈子很小。|Wǒ bú tài xǐhuan shèjiāo, quānzi hěn xiǎo.|Aku kurang suka bergaul, lingkaranku kecil.
-年轻人学点儿社交礼仪是好事，但不要太世故。|Niánqīng rénxué diǎnr shèjiāo lǐyí shì hǎoshì, dàn bú yào tài shìgu.|Baik bila anak muda belajar tata krama pergaulan, tetapi jangan terlalu lihai.
+年轻人学点儿社交礼仪是好事，但不要太世故。|Niánqīng rén xué diǎnr shèjiāo lǐyí shì hǎoshì, dàn bú yào tài shìgu.|Baik bila anak muda belajar tata krama pergaulan, tetapi jangan terlalu lihai.
 书店每周办一次读书沙龙，由同人们轮流主持。|Shūdiàn měi zhōu bàn yí cì dú shū shālóng, yóu tóng rénmen lúnliú zhǔchí.|Toko buku mengadakan salon baca tiap minggu, dipandu bergiliran oleh rekan-rekan.
 他们性格不同，但有一个交集：都爱爬山。|Tāmen xìnggé bù tóng, dàn yǒu yí ge jiāojí: dōu ài pá shān.|Sifat mereka berbeda, tetapi ada satu titik temu: sama-sama suka naik gunung.
 春节时，亲友们互相串门，挨家挨户地拜年。|Chūn Jié shí, qīnyǒumen hùxiāng chuànmén, āi jiā āi hù de bàinián.|Saat Imlek sanak saudara saling bertandang, mengucapkan selamat dari rumah ke rumah.` },
@@ -1275,7 +1275,7 @@ B|太得体了！得体到我以为你一直就是这样的。|Tài détǐ le! D
 西施有胸口疼的毛病。有一天，她又疼了，就用手按着胸口，皱着眉头从村里走过。|Xīshī yǒu xiōngkǒu téng de máobìng. Yǒu yì tiān, tā yòu téng le, jiù yòng shǒu àn zhe xiōngkǒu, zhòu zhe méitóu cóng cūn li zǒu guo.|Xi Shi punya penyakit nyeri dada. Suatu hari sakitnya kambuh; dia memegangi dada dan mengernyitkan alis sambil berjalan melewati desa.
 村里的人看见了，都说：“她皱眉的样子更美了！”|Cūn li de rén kànjiàn le, dōu shuō: "Tā zhòu méi de yàngzi gèng měi le!"|Orang desa yang melihat berkata: “Saat mengernyit dia malah makin cantik!”
 同村有个姑娘，外貌不太好看，大家叫她东施。她听到这话，心想：原来美就是这么简单！|Tóngcūn yǒu ge gūniang, wàimào bú tài hǎokàn, dàjiā jiào tā Dōngshī. Tā tīngdào zhè huà, xīnxiǎng: yuánlái měi jiù shì zhème jiǎndān!|Di desa yang sama ada gadis yang wajahnya kurang cantik; orang menyebutnya Dong Shi. Mendengar itu dia berpikir: ternyata cantik semudah itu!
-第二天，她也用手按着胸口，紧紧地皱着眉头，慢慢地在村里走来走去。|Dì-èr tiān, tā yě yòng shǒu àn zhe xiōngkǒu, jǐnjǐn de zhòu zhe méitóu, mànmàn de zài cūn li zǒu lái zǒu qù.|Keesokan harinya dia pun memegangi dada, mengernyit kuat-kuat, dan berjalan perlahan mondar-mandir di desa.
+第二天，她也用手按着胸口，紧紧地皱着眉头，慢慢地在村里走来走去。|Dì èr tiān, tā yě yòng shǒu àn zhe xiōngkǒu, jǐnjǐn de zhòu zhe méitóu, mànmàn de zài cūn li zǒu lái zǒu qù.|Keesokan harinya dia pun memegangi dada, mengernyit kuat-kuat, dan berjalan perlahan mondar-mandir di desa.
 结果，有钱人看见她，赶紧关上大门不出来；穷人看见她，拉着妻子和孩子就跑。|Jiéguǒ, yǒu qián rén kànjiàn tā, gǎnjǐn guānshàng dàmén bù chūlai; qióngrén kànjiàn tā, lā zhe qīzi hé háizi jiù pǎo.|Akibatnya, orang kaya yang melihatnya buru-buru menutup gerbang; orang miskin menarik anak istrinya lalu lari.
 她只知道皱眉很美，却不知道皱眉为什么美。|Tā zhǐ zhīdào zhòu méi hěn měi, què bù zhīdào zhòu méi wèishénme měi.|Dia hanya tahu mengernyit itu indah, tetapi tak tahu mengapa mengernyit itu indah.`,
       qs: [
@@ -1389,7 +1389,7 @@ B|太得体了！得体到我以为你一直就是这样的。|Tài détǐ le! D
 儿子在窗户纸上捅了一个洞，往里看。|Érzi zài chuānghùzhǐ shang tǒng le yí ge dòng, wǎng li kàn.|Anakku melubangi kertas jendela dan mengintip ke dalam.
 工人抡起大锤，用力砸下去。|Gōngrén lūnqǐ dà chuí, yònglì zá xiàqu.|Pekerja mengayunkan palu besar dan menghantam sekuat tenaga.
 父亲后悔打了儿子一记耳光。|Fùqīn hòuhuǐ dǎ le érzi yí jì ěrguāng.|Ayah menyesal telah menampar anaknya sekali.
-空瓶子一挤压就变扁了。|Kōng píngzi yì jǐyā jiù biàn biǎn le.|Botol kosong begitu ditekan langsung gepeng.` },
+空瓶子一挤压就变扁了。|Kōng píngzi yì jǐyā jiù biànbiǎn le.|Botol kosong begitu ditekan langsung gepeng.` },
       { t: 'Menyentuh: 触摸, 触觉, 抹, 沾, 挠, 抠, 捂', zh: '触摸屏 · 挠痒痒', p: '',
         ex: `盲人靠触觉读书，用手指触摸小点。|Mángrén kào chùjué dú shū, yòng shǒuzhǐ chùmō xiǎo diǎn.|Tunanetra membaca dengan indra peraba, menyentuh titik-titik kecil dengan jari.
 面包上抹了果酱，沾得满手都是。|Miànbāo shang mǒ le guǒjiàng, zhān de mǎn shǒu dōu shì.|Rotinya dioles selai, menempel di seluruh tangan.
@@ -1512,7 +1512,7 @@ B|以前我是做面条的，面比您的脖子还硬。|Yǐqián wǒ shì zuò 
 一不小心|yí bù xiǎo xīn|tak hati-hati sedikit|7
 一动不动|yí dòng bú dòng|tak bergerak sama sekali|7
 倚|yǐ|bersandar|7
-一举一动|yì jǔ yī dòng|setiap gerak-gerik|7
+一举一动|yì jǔ yí dòng|setiap gerak-gerik|7
 一旁|yìpáng|samping|7
 一头|yìtóu|satu ujung, langsung|7
 迎|yíng|menyambut|7
@@ -1529,7 +1529,7 @@ B|以前我是做面条的，面比您的脖子还硬。|Yǐqián wǒ shì zuò 
     grammar: [
       { t: 'Arah: 朝着, 向着, 顺着, 直奔, 奔, 指向, 迎', zh: '顺着河走 · 直奔目的地', p: '<b>奔</b> bernada keempat (bèn) bila berarti menuju suatu tempat.',
         ex: `顺着这条路一直走，就能看见车站。|Shùnzhe zhè tiáo lù yìzhí zǒu, jiù néng kànjiàn chēzhàn.|Susuri jalan ini lurus terus, nanti terlihat stasiunnya.
-他一下班就直奔医院。|Tā yíxià bān jiù zhíbèn yīyuàn.|Begitu pulang kerja dia langsung menuju rumah sakit.
+他一下班就直奔医院。|Tā yí xiàbān jiù zhíbèn yīyuàn.|Begitu pulang kerja dia langsung menuju rumah sakit.
 孩子向着妈妈跑过去，妈妈笑着迎上来。|Háizi xiàngzhe māma pǎo guòqu, māma xiào zhe yíng shànglai.|Anak itu berlari ke arah ibunya, ibunya menyambut sambil tersenyum.
 船朝着太阳落下的方向开去。|Chuán cháozhe tàiyáng luòxià de fāngxiàng kāi qù.|Kapal berlayar ke arah matahari terbenam.
 时针指向十二，新的一年到了。|Shízhēn zhǐxiàng shí'èr, xīn de yì nián dào le.|Jarum jam menunjuk angka dua belas, tahun baru tiba.
@@ -1537,9 +1537,9 @@ B|以前我是做面条的，面比您的脖子还硬。|Yǐqián wǒ shì zuò 
       { t: 'Datang mendekat: 走近, 穿过, 越过, 踏上, 重返, 归来', zh: '穿过马路 · 踏上旅途', p: '',
         ex: `穿过这片树林，越过一座小山，就到了。|Chuānguò zhè piàn shùlín, yuèguò yí zuò xiǎoshān, jiù dào le.|Lintasi hutan ini, lewati satu bukit, lalu sampai.
 走近一看，才发现那是一只睡着的猫。|Zǒujìn yí kàn, cái fāxiàn nà shì yì zhī shuì zháo de māo.|Setelah didekati baru ketahuan itu kucing yang tertidur.
-离家二十年后，他重返故乡，踏上了熟悉的小路。|Líjiā èrshí nián hòu, tā chóngfǎn gùxiāng, tàshang le shúxi de xiǎolù.|Dua puluh tahun setelah pergi, dia kembali ke kampung halaman dan menginjak jalan setapak yang akrab.
+离家二十年后，他重返故乡，踏上了熟悉的小路。|Líjiā èrshí nián hòu, tā chóngfǎn gùxiāng, tàshang le shúxi de Xiǎo Lù.|Dua puluh tahun setelah pergi, dia kembali ke kampung halaman dan menginjak jalan setapak yang akrab.
 欢迎英雄们平安归来！|Huānyíng yīngxióngmen píng'ān guīlái!|Selamat datang kembali para pahlawan dengan selamat!
-明星在大家的簇拥下走进会场。|Míngxīng zài dàjiā de cùyōng xià zǒujìn huì chǎng.|Sang bintang masuk ke aula dikerumuni orang banyak.` },
+明星在大家的簇拥下走进会场。|Míngxīng zài dàjiā de cùyōng xià zǒujìn huìchǎng.|Sang bintang masuk ke aula dikerumuni orang banyak.` },
       { t: 'Berhenti dan mundur: 后退, 掉头, 止步, 原地, 一动不动', zh: '游客止步 · 原地不动', p: '',
         ex: `前面的路不通，司机只好掉头。|Qiánmiàn de lù bù tōng, sījī zhǐhǎo diàotóu.|Jalan di depan buntu, sopir terpaksa berbalik arah.
 “游客止步”的意思是不能再往前走了。|"Yóukè zhǐbù" de yìsi shì bù néng zài wǎng qián zǒu le.|“游客止步” artinya tidak boleh maju lagi.
@@ -1551,7 +1551,7 @@ B|以前我是做面条的，面比您的脖子还硬。|Yǐqián wǒ shì zuò 
         ex: `她匆匆吃了几口，顾不上洗碗就走了。|Tā cōngcōng chī le jǐ kǒu, gùbushàng xǐwǎn jiù zǒu le.|Dia makan beberapa suap dengan tergesa dan pergi tanpa sempat mencuci piring.
 为了找工作，他东奔西走了一个月。|Wèile zhǎo gōngzuò, tā dōng bēn xī zǒu le yí ge yuè.|Demi mencari kerja dia ke sana kemari selama sebulan.
 下大雨了，他顾不得打伞，追赶那辆公交车。|Xià dàyǔ le, tā gùbude dǎ sǎn, zhuīgǎn nà liàng gōngjiāochē.|Hujan deras, tak sempat membuka payung dia mengejar bus itu.
-你走得太快了，我跟不上。慢点儿，让大家跟上，别让人掉队。|Nǐ zǒu de tài kuài le, wǒ gēn bu shàng. Màn diǎnr, ràng dàjiā gēnshang, bié ràng rén diàoduì.|Jalanmu terlalu cepat, aku tak bisa mengikuti. Pelan-pelan agar semua bisa ikut, jangan ada yang tertinggal.
+你走得太快了，我跟不上。慢点儿，让大家跟上，别让人掉队。|Nǐ zǒu de tài kuài le, wǒ gēnbushàng. Màn diǎnr, ràng dàjiā gēnshang, bié ràng rén diàoduì.|Jalanmu terlalu cepat, aku tak bisa mengikuti. Pelan-pelan agar semua bisa ikut, jangan ada yang tertinggal.
 两只小狗在草地上追逐，跑得真利索。|Liǎng zhī xiǎogǒu zài cǎodì shang zhuīzhú, pǎo de zhēn lìsuo.|Dua anak anjing berkejaran di rumput, larinya gesit.` },
       { t: 'Goyah dan jatuh: 摇晃, 晃荡, 摇摇欲坠, 倒下, 垮, 滚动, 陷', zh: '左右摇晃 · 陷进泥里', p: '',
         ex: `地震时，楼房左右摇晃，墙差点儿垮了。|Dìzhèn shí, lóufáng zuǒyòu yáohuàng, qiáng chàdiǎnr kuǎ le.|Saat gempa gedung bergoyang kiri kanan, dindingnya hampir ambruk.
@@ -1569,7 +1569,7 @@ B|以前我是做面条的，面比您的脖子还硬。|Yǐqián wǒ shì zuò 
       { t: 'Sikap badan: 站立, 行走, 卧, 倚, 垂, 拱, 抖, 踹', zh: '站立行走 · 倚着门', p: '',
         ex: `手术以后，他慢慢地能站立、行走了。|Shǒushù yǐhòu, tā mànmàn de néng zhànlì, xíngzǒu le.|Setelah operasi perlahan dia bisa berdiri dan berjalan.
 她倚着门，望着远处的山，看着看着就发愣了。|Tā yǐ zhe mén, wàng zhe yuǎnchù de shān, kàn zhe kàn zhe jiù fālèng le.|Dia bersandar di pintu memandang gunung di kejauhan, lama-lama bengong.
-老牛卧在树下，尾巴垂在地上。|Lǎoniú wò zài shùxià, wěiba chuí zài dìshang.|Sapi tua berbaring di bawah pohon, ekornya terkulai di tanah.
+老牛卧在树下，尾巴垂在地上。|Lǎo Niú wò zài shùxià, wěiba chuí zài dìshang.|Sapi tua berbaring di bawah pohon, ekornya terkulai di tanah.
 猫把背拱起来，全身的毛都在抖。|Māo bǎ bēi gǒng qǐlai, quán shēn de máo dōu zài dǒu.|Kucing itu melengkungkan punggung, seluruh bulunya bergetar.
 门打不开，他急得踹了一脚。|Mén dǎ bu kāi, tā jí de chuài le yì jiǎo.|Pintu tak bisa dibuka, saking kesalnya dia menendangnya.
 看他那架势，好像要跟人打架。|Kàn tā nà jiàshi, hǎoxiàng yào gēn rén dǎjià.|Melihat gayanya, dia seperti mau berkelahi.` },
@@ -1578,7 +1578,7 @@ B|以前我是做面条的，面比您的脖子还硬。|Yǐqián wǒ shì zuò 
 醒来的时候，太阳已经缓缓升起来了。|Xǐnglai de shíhou, tàiyáng yǐjīng huǎnhuǎn shēng qǐlai le.|Saat terbangun, matahari sudah perlahan naik.
 会开得太长，他半路想走，可是无法脱身。|Huì kāi de tài cháng, tā bànlù xiǎng zǒu, kěshì wúfǎ tuōshēn.|Rapatnya terlalu lama, di tengah jalan dia ingin pergi tetapi tak bisa lolos.
 什么困难也阻挡不了我们前进。|Shénme kùnnan yě zǔdǎng bù le wǒmen qiánjìn.|Kesulitan apa pun tak bisa menghalangi kemajuan kami.
-别老跟自己过不去，也别注意别人的一举一动。|Bié lǎo gēn zìjǐ guòbuqù, yě bié zhùyì biérén de yì jǔ yī dòng.|Jangan terus mempersulit diri sendiri, jangan pula memperhatikan setiap gerak-gerik orang.
+别老跟自己过不去，也别注意别人的一举一动。|Bié lǎo gēn zìjǐ guòbuqù, yě bié zhùyì biérén de yì jǔ yí dòng.|Jangan terus mempersulit diri sendiri, jangan pula memperhatikan setiap gerak-gerik orang.
 孩子一头扎进水里，母亲在一旁看着。|Háizi yìtóu zhājìn shuǐ li, mǔqīn zài yìpáng kàn zhe.|Anak itu langsung menyelam ke air, ibunya menonton di samping.` }
     ],
     dialogs: [
@@ -1588,11 +1588,11 @@ B|加油，越过前面那个坡就到了！|Jiāyóu, yuèguò qiánmiàn nàge
 A|半路上你就这么说，已经越过五个坡了。|Bàn lùshang nǐ jiù zhème shuō, yǐjīng yuèguò wǔ ge pō le.|Dari tengah jalan kamu bilang begitu, sudah lima tanjakan kita lewati.
 B|那是为了让你跟上啊。来，喝口水。|Nà shì wèile ràng nǐ gēnshang a. Lái, hē kǒushuǐ.|Itu supaya kamu bisa mengikuti. Ini, minum dulu.
 A|前面那个老爷爷怎么走得那么利索？|Qiánmiàn nàge lǎoyéyé zěnme zǒu de nàme lìsuo?|Kakek di depan itu kok jalannya gesit sekali?
-B|他每天早上来，说今天已经是第二趟了。|Tā měi tiān zǎoshang lái, shuō jīntiān yǐjīng shì dì-èr tàng le.|Dia datang tiap pagi, katanya hari ini sudah yang kedua kali.` }
+B|他每天早上来，说今天已经是第二趟了。|Tā měi tiān zǎoshang lái, shuō jīntiān yǐjīng shì dì èr tàng le.|Dia datang tiap pagi, katanya hari ini sudah yang kedua kali.` }
     ],
     reading: { title: '邯郸学步', id: 'Belajar berjalan di Handan', lines: `
 战国时候，燕国寿陵有个少年，家里不缺吃，不缺穿，可是他总觉得自己什么都不如别人。|Zhànguó shíhou, Yānguó Shòulíng yǒu ge shàonián, jiā li bù quē chī, bù quē chuān, kěshì tā zǒng juéde zìjǐ shénme dōu bùrú biérén.|Pada Zaman Negara Berperang, di Shouling negeri Yan ada seorang remaja. Keluarganya tak kekurangan pangan maupun sandang, tetapi dia selalu merasa kalah dari orang lain dalam segala hal.
-有一天，他听说赵国的都城邯郸，人们走路的姿势特别好看，就决定去学习。|Yǒu yì tiān, tā tīngshuō Zhàoguó de dū chéng Hándān, rénmen zǒulù de zīshì tèbié hǎokàn, jiù juédìng qù xuéxí.|Suatu hari dia mendengar bahwa di Handan, ibu kota Zhao, cara orang berjalan sangat indah; maka dia memutuskan pergi belajar.
+有一天，他听说赵国的都城邯郸，人们走路的姿势特别好看，就决定去学习。|Yǒu yì tiān, tā tīngshuō Zhàoguó de dūchéng Hándān, rénmen zǒulù de zīshì tèbié hǎokàn, jiù juédìng qù xuéxí.|Suatu hari dia mendengar bahwa di Handan, ibu kota Zhao, cara orang berjalan sangat indah; maka dia memutuskan pergi belajar.
 他顾不得家人的反对，匆匆踏上了路，走了很多天才到。|Tā gùbude jiārén de fǎnduì, cōngcōng tàshang le lù, zǒu le hěn duō tiāncái dào.|Tak menghiraukan tentangan keluarga, dia bergegas berangkat dan baru tiba setelah berhari-hari.
 一到邯郸，他就站在街上看：孩子走路活泼，他学；老人走路稳，他学；姑娘走路轻，他也学。|Yí dào Hándān, tā jiù zhàn zài jiē shang kàn: háizi zǒulù huópo, tā xué; lǎorén zǒulù wěn, tā xué; gūniang zǒulù qīng, tā yě xué.|Begitu tiba dia berdiri di jalan dan mengamati: anak-anak berjalan lincah, dia tiru; orang tua berjalan mantap, dia tiru; gadis-gadis berjalan ringan, dia tiru juga.
 他越学越糊涂，每走一步都要想：脚怎么抬，手怎么摆。几个月以后，他不但没有学会，连自己原来怎么走路也忘了。|Tā yuè xué yuè hútu, měi zǒu yí bù dōu yào xiǎng: jiǎo zěnme tái, shǒu zěnme bǎi. Jǐ ge yuè yǐhòu, tā búdàn méiyǒu xuéhuì, lián zìjǐ yuánlái zěnme zǒulù yě wàng le.|Makin belajar makin bingung; tiap langkah harus dipikir: bagaimana mengangkat kaki, bagaimana mengayun tangan. Beberapa bulan kemudian bukan hanya tak bisa, cara berjalannya yang semula pun dia lupa.
@@ -1606,6 +1606,6 @@ B|他每天早上来，说今天已经是第二趟了。|Tā měi tiān zǎoshan
       ] },
     note: `<p>Idiom <b>邯郸学步</b> (Hándān xué bù) dari <b>《庄子·秋水》</b>: meniru orang lain sampai kehilangan kemampuan sendiri. Kota Handan sekarang berada di provinsi Hebei; di sana ada Jembatan Belajar Berjalan (<b>学步桥</b>).</p>
 <p>Kosakata bantu: <b>坑</b> (kēng) lubang, <b>坡</b> (pō) tanjakan, <b>扎</b> (zhā) menukik masuk, <b>时针</b> (shízhēn) jarum jam, <b>重活儿</b> (zhònghuór) kerja berat, <b>都城</b> (dūchéng) ibu kota (kuno).</p>
-<p>Kata dari pelajaran berikutnya: <b>小路</b> (xiǎolù) jalan setapak, <b>水面</b> (shuǐmiàn) permukaan air, <b>头晕</b> (tóuyūn) pusing, <b>车轮</b> (chēlún) roda, <b>活儿</b> (huór) pekerjaan.</p>`
+<p>Kata dari pelajaran berikutnya: <b>落下</b> (luòxia) jatuh, tertinggal, <b>小路</b> (xiǎolù) jalan setapak, <b>会场</b> (huìchǎng) tempat rapat, <b>跟不上</b> (gēnbúshàng) tak bisa mengikuti, <b>水面</b> (shuǐmiàn) permukaan air, <b>头晕</b> (tóuyūn) pusing, <b>车轮</b> (chēlún) roda, <b>活儿</b> (huór) pekerjaan.</p>`
   }
 ];

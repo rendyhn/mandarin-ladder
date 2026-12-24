@@ -74,7 +74,7 @@ S6.push(
 扩张太快，管理就会出问题。|Kuòzhāng tài kuài, guǎnlǐ jiù huì chū wèntí.|Ekspansi terlalu cepat, pengelolaannya akan bermasalah.
 图书馆又扩充了三万册书。|Túshūguǎn yòu kuòchōng le sānwàn cè shū.|Perpustakaan menambah lagi tiga puluh ribu buku.` },
       { t: 'Rencana dan aturan: 规划, 方针, 宗旨, 规章, 章程', zh: '制定规划 · 按照规章', p: '',
-        ex: `我们的宗旨是“顾客第一”，这也是公司的方针。|Wǒmen de zōngzhǐ shì "gùkè dì-yī", zhè yě shì gōngsī de fāngzhēn.|Prinsip pokok kami “pelanggan nomor satu”, itu juga haluan perusahaan.
+        ex: `我们的宗旨是“顾客第一”，这也是公司的方针。|Wǒmen de zōngzhǐ shì "gùkè dì yī", zhè yě shì gōngsī de fāngzhēn.|Prinsip pokok kami “pelanggan nomor satu”, itu juga haluan perusahaan.
 董事长说，规划发展战略要统筹兼顾，不能只看眼前。|Dǒngshìzhǎng shuō, guīhuà fāzhǎn zhànlüè yào tǒng chóu jiān gù, bù néng zhǐ kàn yǎnqián.|Ketua dewan berkata, merencanakan strategi pengembangan harus menyeluruh, tidak hanya melihat saat ini.
 公司的规章和章程都很完备。|Gōngsī de guīzhāng hé zhāngchéng dōu hěn wánbèi.|Peraturan dan anggaran dasar perusahaan sudah lengkap.
 报告先搭好框架，写得要有条理。|Bàogào xiān dāhǎo kuàngjià, xiě de yào yǒu tiáolǐ.|Laporan dibuat kerangkanya dulu dan harus ditulis runtut.
@@ -101,7 +101,7 @@ B|上午九点。我去门口接他们。|Shàngwǔ jiǔ diǎn. Wǒ qù ménkǒu
 张瑞敏带人去仓库检查，四百多台冰箱里，竟然有七十六台不合格。|Zhāng Ruìmǐn dài rén qù cāngkù jiǎnchá, sìbǎi duō tái bīngxiāng li, jìngrán yǒu qīshíliù tái bù hégé.|Zhang membawa orang memeriksa gudang; dari empat ratus lebih kulkas, ternyata tujuh puluh enam tidak memenuhi syarat.
 那时候冰箱非常贵，一台的价格差不多是工人两年的收入。有人建议：“便宜一点儿，卖给自己的员工吧。”|Nà shíhou bīngxiāng fēicháng guì, yì tái de jiàgé chàbuduō shì gōngrén liǎng nián de shōurù. Yǒu rén jiànyì: "Piányi yìdiǎnr, mài gěi zìjǐ de yuángōng ba."|Waktu itu kulkas sangat mahal, harganya kira-kira dua tahun penghasilan buruh. Ada yang mengusulkan: “Jual murah saja kepada karyawan sendiri.”
 张瑞敏却说：“我要是同意卖这七十六台，明天就会有七百六十台！”|Zhāng Ruìmǐn quèshuō: "Wǒ yàoshi tóngyì mài zhè qīshíliù tái, míngtiān jiù huì yǒu qībǎi liùshí tái!"|Namun Zhang berkata: “Kalau saya setuju menjual tujuh puluh enam ini, besok akan ada tujuh ratus enam puluh!”
-他把工人们叫到一起，宣布：把这些冰箱全部砸掉，谁做的，谁来砸。他自己先拿起大锤，砸了第一下。很多工人一边砸，一边流眼泪。|Tā bǎ gōngrénmen jiào dào yìqǐ, xuānbù: bǎ zhèxiē bīngxiāng quánbù zádiào, shéi zuò de, shéi lái zá. Tā zìjǐ xiān náqǐ dà chuí, zá le dì yíxià. Hěn duō gōngrén yìbiān zá, yìbiān liúyǎnlèi.|Dia mengumpulkan para pekerja dan mengumumkan: semua kulkas itu dihancurkan, oleh yang membuatnya sendiri. Dia mengambil palu besar dan memukul pertama kali. Banyak pekerja memukul sambil menangis.
+他把工人们叫到一起，宣布：把这些冰箱全部砸掉，谁做的，谁来砸。他自己先拿起大锤，砸了第一下。很多工人一边砸，一边流眼泪。|Tā bǎ gōngrénmen jiào dào yìqǐ, xuānbù: bǎ zhèxiē bīngxiāng quánbù zádiào, shéi zuò de, shéi lái zá. Tā zìjǐ xiān náqǐ dà chuí, zá le dì yī xià. Hěn duō gōngrén yìbiān zá, yìbiān liúyǎnlèi.|Dia mengumpulkan para pekerja dan mengumumkan: semua kulkas itu dihancurkan, oleh yang membuatnya sendiri. Dia mengambil palu besar dan memukul pertama kali. Banyak pekerja memukul sambil menangis.
 从那以后，大家都明白了：质量不好的产品，就是废品。|Cóng nà yǐhòu, dàjiā dōu míngbai le: zhìliàng bù hǎo de chǎnpǐn, jiù shì fèipǐn.|Sejak itu semua paham: produk bermutu buruk adalah barang rongsokan.
 三年以后，这家工厂得到了全国质量金奖。后来，它发展成了世界有名的海尔集团。|Sān nián yǐhòu, zhè jiā gōngchǎng dédào le quán guó zhìliàng jīnjiǎng. Hòulái, tā fāzhǎn chéng le shìjiè yǒumíng de Hǎi'ěr jítuán.|Tiga tahun kemudian pabrik itu meraih medali emas mutu nasional, lalu berkembang menjadi Haier Group yang terkenal di dunia.`,
       qs: [
@@ -205,7 +205,7 @@ A|我是来给公司采购的，预算不多。四块行不行？|Wǒ shì lái 
 B|您真会精打细算！四块五，不能再低了。|Nín zhēn huì jīng dǎ xì suàn! Sì kuài wǔ, bù néng zài dī le.|Pintar sekali berhitung! Empat setengah, tidak bisa turun lagi.
 A|好，成交！有现成的吗？|Hǎo, chéngjiāo! Yǒu xiànchéng de ma?|Oke, deal! Barangnya ready?
 B|仓库里有，今天就能送。|Cāngkù li yǒu, jīntiān jiù néng sòng.|Ada di gudang, hari ini bisa dikirim.
-A|第一次交易，希望合作愉快。|Dì-yī cì jiāoyì, xīwàng hézuò yúkuài.|Transaksi pertama, semoga kerja samanya menyenangkan.
+A|第一次交易，希望合作愉快。|Dì yī cì jiāoyì, xīwàng hézuò yúkuài.|Transaksi pertama, semoga kerja samanya menyenangkan.
 B|您放心，我从来不推销质量差的东西。|Nín fàng xīn, wǒ cónglái bù tuīxiāo zhìliàng chà de dōngxi.|Tenang, saya tidak pernah menawarkan barang jelek.` }
     ],
     reading: { title: '买椟还珠', id: 'Membeli kotaknya, mengembalikan mutiaranya', lines: `
@@ -327,7 +327,7 @@ B|那我可等着。|Nà wǒ kě děng zhe.|Kalau begitu Ibu tunggu.` }
 那时候用的是银子。商人要到很远的地方买东西，就得带着一箱一箱的银子，又慢又危险，路上还可能遇到强盗。|Nà shíhou yòng de shì yínzi. Shāngrén yào dào hěn yuǎn de dìfang mǎi dōngxi, jiù děi dài zhe yì xiāng yi xiāng de yínzi, yòu màn yòu wēixiǎn, lùshang hái kěnéng yùdào qiángdào.|Waktu itu yang dipakai perak. Pedagang yang belanja ke tempat jauh harus membawa berpeti-peti perak; lambat, berbahaya, dan bisa bertemu perampok.
 山西平遥有一家卖颜料的商店，在北京也有分店。有的朋友在北京把银子交给他们，然后写信到平遥，家里人就能在平遥拿到钱。|Shānxī Píngyáo yǒu yì jiā mài yánliào de shāngdiàn, zài Běijīng yě yǒu fēndiàn. Yǒude péngyou zài Běijīng bǎ yínzi jiāogěi tāmen, ránhòu xiě xìn dào Píngyáo, jiā li rén jiù néng zài Píngyáo nádào qián.|Di Pingyao, Shanxi, ada toko cat warna yang punya cabang di Beijing. Ada teman yang menitipkan perak di Beijing, lalu menyurati Pingyao, dan keluarganya bisa mengambil uang di Pingyao.
 这个办法很受欢迎。商店的经理雷履泰想：为什么不专门做这种生意呢？|Zhège bànfǎ hěn shòu huānyíng. Shāngdiàn de jīnglǐ LéiLǚtài xiǎng: wèishénme bù zhuānmén zuò zhè zhǒng shēngyi ne?|Cara ini sangat disukai. Manajer toko, Lei Lütai, berpikir: mengapa tidak khusus menjalankan usaha ini?
-一八二三年左右，“日升昌”成立了，它是中国第一家“票号”。人们在一个城市交钱，拿一张汇票，到另一个城市就能换成银子。|Yī bā èr sān nián zuǒyòu, "Rìshēngchāng" chénglì le, tā shì Zhōngguó dì-yī jiā "piàohào". Rénmen zài yí ge chéngshì jiāoqián, ná yì zhāng huìpiào, dào lìng yí ge chéngshì jiù néng huàn chéng yínzi.|Sekitar tahun 1823 berdirilah “Rishengchang”, piaohao pertama di Tiongkok. Orang menyetor uang di satu kota, menerima selembar wesel, dan menukarnya dengan perak di kota lain.
+一八二三年左右，“日升昌”成立了，它是中国第一家“票号”。人们在一个城市交钱，拿一张汇票，到另一个城市就能换成银子。|Yī bā èr sān nián zuǒyòu, "Rìshēngchāng" chénglì le, tā shì Zhōngguó dì yī jiā "piàohào". Rénmen zài yí ge chéngshì jiāoqián, ná yì zhāng huìpiào, dào lìng yí ge chéngshì jiù néng huànchéng yínzi.|Sekitar tahun 1823 berdirilah “Rishengchang”, piaohao pertama di Tiongkok. Orang menyetor uang di satu kota, menerima selembar wesel, dan menukarnya dengan perak di kota lain.
 怎么防止别人伪造汇票呢？他们用特别的纸，还用汉字代替数字，编成秘密的暗号，并且常常更换。|Zěnme fángzhǐ biérén wěizào huìpiào ne? Tāmen yòng tèbié de zhǐ, hái yòng Hànzì dàitì shùzì, biānchéng mìmì de ànhào, bìngqiě chángcháng gēng huàn.|Bagaimana mencegah wesel palsu? Mereka memakai kertas khusus dan mengganti angka dengan hanzi menjadi sandi rahasia yang sering diubah.
 后来，山西人的票号越开越多，分店遍布全国。今天，日升昌的旧房子成了一座博物馆，人们叫它“中国银行的祖父”。|Hòulái, Shānxī rén de piàohào yuè kāi yuè duō, fēndiàn biànbù quán guó. Jīntiān, Rìshēngchāng de jiù fángzi chéng le yí zuò bówùguǎn, rénmen jiào tā "Zhōngguó yínháng de zǔfù".|Kemudian piaohao orang Shanxi makin banyak, cabangnya tersebar di seluruh negeri. Kini bangunan lama Rishengchang menjadi museum dan dijuluki “kakek bank Tiongkok”.`,
       qs: [
@@ -516,7 +516,7 @@ A|我们有自己的机动车队。|Wǒmen yǒu zìjǐ de jīdòng chēduì.|Kam
 问世|wènshì|terbit, muncul|6`,
     grammar: [
       { t: 'Membuka informasi: 透露, 泄露, 揭露, 曝光', zh: '透露消息 · 泄露机密 · 揭露真相 · 被曝光', p: '<b>透露</b> netral. <b>泄露</b> tidak boleh dilakukan. <b>揭露</b> membongkar kejahatan.',
-        ex: `她透露，新书下个月问世。|Tā tòulù, xīn shū xià ge yuè wènshì.|Dia mengungkapkan buku barunya terbit bulan depan.
+        ex: `她透露，新书下个月问世。|Tā tòulù, xīnshū xià ge yuè wènshì.|Dia mengungkapkan buku barunya terbit bulan depan.
 不要泄露别人的隐私和公司的机密。|Bú yào xièlòu biérén de yǐnsī hé gōngsī de jīmì.|Jangan membocorkan privasi orang dan rahasia perusahaan.
 记者揭露了事件的真相，内幕被曝光了。|Jìzhě jiēlù le shìjiàn de zhēnxiàng, nèimù bèi bàoguāng le.|Wartawan membongkar duduk perkaranya, cerita di balik layarnya terungkap.` },
       { t: 'Menutupi: 掩盖, 掩饰, 隐瞒, 回避', zh: '掩盖事实 · 掩饰紧张 · 隐瞒病情 · 回避问题', p: '',
@@ -645,7 +645,7 @@ B|以后看时事新闻，要找可靠的媒体。|Yǐhòu kàn shíshì xīnwé
 这个国家从前是殖民地，后来通过革命得到了解放。|Zhège guójiā cóngqián shì zhímíndì, hòulái tōngguò gémìng dédào le jiěfàng.|Negara ini dulu koloni, lalu merdeka lewat revolusi.
 清朝统治了中国两百多年，一九一二年灭亡。|Qīngcháo tǒngzhì le Zhōngguó liǎngbǎi duō nián, yī jiǔ yī èr nián mièwáng.|Dinasti Qing memerintah Tiongkok dua ratus tahun lebih dan runtuh pada 1912.
 音乐在他心里占据着重要的位置。|Yīnyuè zài tā xīnli zhànjù zhe zhòngyào de wèizhi.|Musik menempati tempat penting di hatinya.
-秦始皇消灭了六国，成了中国第一位皇帝。|Qín Shǐhuáng xiāomiè le liù guó, chéng le Zhōngguó dì-yī wèi huángdì.|Qin Shi Huang memusnahkan enam negara dan menjadi kaisar pertama Tiongkok.` },
+秦始皇消灭了六国，成了中国第一位皇帝。|Qín Shǐhuáng xiāomiè le liù guó, chéng le Zhōngguó dì yī wèi huángdì.|Qin Shi Huang memusnahkan enam negara dan menjadi kaisar pertama Tiongkok.` },
       { t: 'Wafat dan mengenang: 逝世, 追悼, 埋葬, 瞻仰', zh: '逝世 (hormat) · 举行追悼会', p: '',
         ex: `这位科学家逝世以后，人们为他举行了追悼会。|Zhè wèi kēxuéjiā shìshì yǐhòu, rénmen wèi tā jǔxíng le zhuīdàohuì.|Setelah ilmuwan itu wafat, orang mengadakan acara mengenangnya.
 皇帝和皇后埋葬在同一座坟墓里。|Huángdì hé huánghòu máizàng zài tóngyī zuò fénmù li.|Kaisar dan permaisuri dikuburkan di makam yang sama.
@@ -785,7 +785,7 @@ B|我大学学的是考古！|Wǒ dàxué xué de shì kǎogǔ!|Aku kuliah arkeo
       { title: 'Main catur', lines: `
 A|你又输了！我包围了你的将军。|Nǐ yòu shū le! Wǒ bāowéi le nǐ de jiāngjūn.|Kamu kalah lagi! Jenderalmu kukepung.
 B|等等，我还没投降呢！|Děngděng, wǒ hái méi tóuxiáng ne!|Tunggu, aku belum menyerah!
-A|下棋跟打仗一样，要果断。你想得太久了。|Xià qí gēn dǎzhàng yíyàng, yào guǒduàn. Nǐ xiǎng de tài jiǔ le.|Main catur seperti berperang, harus tegas. Kamu berpikir terlalu lama.
+A|下棋跟打仗一样，要果断。你想得太久了。|Xiàqí gēn dǎzhàng yíyàng, yào guǒduàn. Nǐ xiǎng de tài jiǔ le.|Main catur seperti berperang, harus tegas. Kamu berpikir terlalu lama.
 B|再来一盘！这次你的阵容我看明白了。|Zài lái yì pán! Zhè cì nǐ de zhènróng wǒ kàn míngbai le.|Sekali lagi! Kali ini aku paham susunanmu.
 A|来就来，还是争夺冠军？|Lái jiù lái, háishi zhēngduó guànjūn?|Ayo, memperebutkan juara lagi?
 B|对，谁输谁洗碗！|Duì, shéi shū shéi xǐwǎn!|Ya, yang kalah cuci piring!` }
@@ -797,7 +797,7 @@ B|对，谁输谁洗碗！|Duì, shéi shū shéi xǐwǎn!|Ya, yang kalah cuci p
 他让士兵把旗子都收起来，不许大声说话，又把四个城门全部打开，每个门口派二十个人扮成老百姓扫地。|Tā ràng shìbīng bǎ qízi dōu shōu qǐlai, bù xǔ dàshēng shuō huà, yòu bǎ sì ge chéngmén quánbù dǎkāi, měi ge ménkǒu pài èrshí gèrén bànchéng lǎobǎixìng sǎodì.|Dia menyuruh menurunkan semua bendera, melarang bicara keras, membuka keempat gerbang, dan menempatkan dua puluh orang menyamar sebagai rakyat yang menyapu di tiap gerbang.
 他自己呢，带着一把琴坐到城楼上，不慌不忙地弹了起来。|Tā zìjǐ ne, dài zhe yì bǎ qín zuòdào chénglóu shang, bù huāng bù máng de tán le qǐlai.|Dia sendiri membawa qin, duduk di menara kota, dan memetiknya dengan tenang.
 司马懿来到城下，看见诸葛亮笑着弹琴，心里很怀疑：“他一生小心，从来不冒险。城门开着，里面一定有埋伏！”|Sīmǎ Yì láidào chéng xià, kànjiàn Zhūgě Liàng xiào zhe tánqín, xīnli hěn huáiyí: "Tā yì shēng xiǎoxīn, cónglái bú màoxiǎn. Chéngmén kāi zhe, lǐmiàn yídìng yǒu máifú!"|Sima Yi tiba di bawah kota dan melihat Zhuge Liang memetik qin sambil tersenyum. Dia curiga: “Seumur hidup dia hati-hati, tak pernah ambil risiko. Gerbang terbuka, pasti ada jebakan!”
-于是，他果断地下令：“快撤退！”十五万人马上走了。|Yúshì, tā guǒduàn dìxià lìng: "Kuài chètuì!" Shíwǔ wàn rén mǎshàng zǒu le.|Maka dia segera memerintahkan: “Cepat mundur!” Seratus lima puluh ribu orang pun pergi.
+于是，他果断地下令：“快撤退！”十五万人马上走了。|Yúshì, tā guǒduàn de xiàlìng: "Kuài chètuì!" Shíwǔ wàn rén mǎshàng zǒu le.|Maka dia segera memerintahkan: “Cepat mundur!” Seratus lima puluh ribu orang pun pergi.
 诸葛亮擦擦手上的汗，对大家说：“他太了解我了，所以才不敢进来。”|Zhūgě Liàng cāca shǒu shang de hàn, duì dàjiā shuō: "Tā tài liǎojiě wǒ le, suǒyǐ cái bù gǎn jìnlai."|Zhuge Liang menyeka keringat di tangannya dan berkata: “Dia terlalu mengenalku, justru karena itu dia tak berani masuk.”`,
       qs: [
         ['诸葛亮身边有多少士兵？', '两千多', '十五万', '二十个', '一个也没有', 'Teks: 身边只有两千多个士兵.'],
@@ -869,7 +869,7 @@ B|对，谁输谁洗碗！|Duì, shéi shū shéi xǐwǎn!|Ya, yang kalah cuci p
 校长给获奖的学生颁发了证书。|Xiàozhǎng gěi huòjiǎng de xuésheng bānfā le zhèngshū.|Kepala sekolah menganugerahkan sertifikat kepada siswa pemenang.
 大学授予他博士学位。|Dàxué shòuyǔ tā bóshì xuéwèi.|Universitas memberinya gelar doktor.` },
       { t: 'Memilih: 选举, 竞选, 投票, 当选, 表决, 否决', zh: '参加竞选 · 投票选举 · 当选为… · 以…票通过', p: '',
-        ex: `今年有五位候选人竞选总统。|Jīnnián yǒu wǔ wèi hòuxuǎn rén jìngxuǎn zǒngtǒng.|Tahun ini ada lima calon berkampanye menjadi presiden.
+        ex: `今年有五位候选人竞选总统。|Jīnnián yǒu wǔ wèi hòuxuǎnrén jìngxuǎn zǒngtǒng.|Tahun ini ada lima calon berkampanye menjadi presiden.
 全国选举每五年举行一次。|Quán guó xuǎnjǔ měi wǔ nián jǔxíng yí cì.|Pemilihan umum nasional diadakan lima tahun sekali.
 十八岁以上的公民都可以投票。|Shíbā suì yǐshàng de gōngmín dōu kěyǐ tóupiào.|Warga berusia delapan belas tahun ke atas boleh memberikan suara.
 她当选为班长。|Tā dāngxuǎn wéi bānzhǎng.|Dia terpilih menjadi ketua kelas.
@@ -909,7 +909,7 @@ A|你真上进！需要我帮忙吗？|Nǐ zhēn shàngjìn! Xūyào wǒ bāng m
 B|需要一个人负责公关，你最会说话了。|Xūyào yí ge rén fùzé gōngguān, nǐ zuì huì shuō huà le.|Butuh orang untuk urusan humas, kamu paling pandai bicara.
 A|没问题！投票是哪天？|Méi wèntí! Tóupiào shì nǎ tiān?|Beres! Pemungutan suaranya hari apa?
 B|下周三。校长出差办公务，由李老师主持。|Xià zhōusān. Xiàozhǎng chū chāi bàn gōngwù, yóu Lǐ lǎoshī zhǔchí.|Rabu depan. Kepala sekolah sedang dinas, dipimpin guru Li.
-A|好，我第一个投你！|Hǎo, wǒ dì-yī ge tóu nǐ!|Oke, aku orang pertama yang memilihmu!` }
+A|好，我第一个投你！|Hǎo, wǒ dì yī ge tóu nǐ!|Oke, aku orang pertama yang memilihmu!` }
     ],
     reading: { title: '一根木头和五十两金子', id: 'Sebatang kayu dan lima puluh tahil emas', lines: `
 两千三百多年前，秦国还不强大。大臣商鞅准备颁布新的法律，可是他担心老百姓不相信。|Liǎngqiān sānbǎi duō nián qián, Qínguó hái bù qiángdà. Dàchén Shāng Yāng zhǔnbèi bānbù xīn de fǎlǜ, kěshì tā dān xīn lǎobǎixìng bù xiāngxìn.|Lebih dari dua ribu tiga ratus tahun lalu Qin belum kuat. Menteri Shang Yang hendak mengundangkan hukum baru, tetapi khawatir rakyat tidak percaya.
@@ -1103,7 +1103,7 @@ B|行，那我签了。|Xíng, nà wǒ qiān le.|Oke, saya tanda tangan.` }
     grammar: [
       { t: 'Menghalangi: 阻拦, 阻挠, 阻碍, 障碍', zh: '阻拦 + orang · 阻挠 + usaha · 阻碍 + perkembangan · 克服障碍', p: '',
         ex: `他要去救火，谁也阻拦不了。|Tā yào qù jiù huǒ, shéi yě zǔlán bù liǎo.|Dia mau menolong memadamkan api, tak ada yang bisa menghalangi.
-有人暗中阻挠这次调查。|Yǒu rén àn zhōng zǔnáo zhè cì diàochá.|Ada yang diam-diam merintangi penyelidikan ini.
+有人暗中阻挠这次调查。|Yǒu rén ànzhōng zǔnáo zhè cì diàochá.|Ada yang diam-diam merintangi penyelidikan ini.
 坏习惯会阻碍你的发展。|Huài xíguàn huì zǔ'ài nǐ de fāzhǎn.|Kebiasaan buruk menghambat perkembanganmu.
 语言不是交朋友的障碍。|Yǔyán bú shì jiāopéngyǒu de zhàng'ài.|Bahasa bukan rintangan untuk berteman.` },
       { t: 'Sadar: 清醒, 觉悟, 觉醒, 冲动', zh: '头脑清醒 · 一时冲动', p: '',

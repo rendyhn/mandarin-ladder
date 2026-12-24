@@ -77,7 +77,7 @@ S6.push(
 这家纺织厂生产各种天然纤维。|Zhè jiā fǎngzhīchǎng shēngchǎn gè zhǒng tiānrán xiānwéi.|Pabrik tekstil ini memproduksi berbagai serat alami.
 奶奶给我编织了一条粉色的围巾。|Nǎinai gěi wǒ biānzhī le yì tiáo fěnsè de wéijīn.|Nenek merajutkan saya syal merah muda.
 舞台上的灯光耀眼，演员们的衣裳华丽极了。|Wǔtái shang de dēngguāng yàoyǎn, yǎnyuánmen de yīshang huálì jí le.|Lampu panggung menyilaukan, kostum para pemain gemerlap.
-小时候的他斯斯文文的，现在完全变了模样。|Xiǎoshíhou de tā sīsīwén Wén de, xiànzài wánquán biàn le múyàng.|Waktu kecil dia kalem, sekarang sudah berubah sama sekali.
+小时候的他斯斯文文的，现在完全变了模样。|Xiǎoshíhou de tā sīsīwén wén de, xiànzài wánquán biàn le múyàng.|Waktu kecil dia kalem, sekarang sudah berubah sama sekali.
 盒子被压扁了，里面的蛋糕也坏了。|Hézi bèi yābiǎn le, lǐmiàn de dàngāo yě huài le.|Kotaknya tergencet gepeng, kuenya pun rusak.
 能代表学校参加比赛，他觉得脸上很有光彩。|Néng dàibiǎo xuéxiào cānjiā bǐsài, tā juéde liǎn shang hěn yǒu guāngcǎi.|Dia bangga bisa mewakili sekolah dalam lomba.` }
     ],
@@ -170,7 +170,7 @@ B|别急，我会！你先去化妆，十分钟就好。|Bié jí, wǒ huì! Nǐ
       { t: 'Ramai: 繁华, 川流不息, 络绎不绝', zh: '车辆川流不息 · 游客络绎不绝', p: '<b>川流不息</b> untuk arus kendaraan atau orang, <b>络绎不绝</b> untuk orang yang datang silih berganti.',
         ex: `这条街很繁华，车辆川流不息。|Zhè tiáo jiē hěn fánhuá, chēliàng chuān liú bù xī.|Jalan ini ramai, kendaraan mengalir tiada henti.
 来参观的游客络绎不绝。|Lái cānguān de yóukè luò yì bù jué.|Wisatawan yang berkunjung datang silih berganti.
-这座桥梁连接着两座城市。|Zhè zuò qiáoliáng lián jiēzhe liǎng zuò chéngshì.|Jembatan ini menghubungkan dua kota.
+这座桥梁连接着两座城市。|Zhè zuò qiáoliáng liánjiē zhe liǎng zuò chéngshì.|Jembatan ini menghubungkan dua kota.
 都说杭州的风景像人间天堂。|Dōu shuō Hángzhōu de fēngjǐng xiàng rénjiān tiāntáng.|Kata orang pemandangan Hangzhou bagaikan surga dunia.
 灯会的场面真热闹！|Dēnghuì de chǎngmiàn zhēn rènao!|Suasana festival lampion ramai sekali!` },
       { t: 'Berangkat dan tiba: 动身, 启程, 抵达', zh: '动身 (lisan) · 启程 / 抵达 (tulisan)', p: '<b>抵达</b> langsung diikuti tempat. <b>途径</b> (cara, jalan) sering kiasan: 通过各种途径.',
@@ -215,7 +215,7 @@ B|也行，明天再来取车。|Yě xíng, míngtiān zài lái qǔ chē.|Boleh
 那时候没有水泥，也没有机器，人们只用石头，就造出了一座六十多米长的大桥。|Nà shíhou méiyǒu shuǐní, yě méiyǒu jīqì, rénmen zhǐ yòng shítou, jiù zàochū le yí zuò liùshí duō mǐ cháng de dàqiáo.|Waktu itu belum ada semen maupun mesin; hanya dengan batu orang membangun jembatan sepanjang enam puluh meter lebih.
 最特别的是，桥下面没有柱子，只有一个大拱，像天上的彩虹。|Zuì tèbié de shì, qiáo xiàmiàn méiyǒu zhùzi, zhǐyǒu yí ge dà gǒng, xiàng tiānshàng de cǎihóng.|Yang paling istimewa, di bawahnya tidak ada tiang, hanya satu lengkung besar seperti pelangi.
 大拱的两边，还各有两个小拱。|Dà gǒng de liǎngbiān, hái gè yǒu liǎng ge xiǎo gǒng.|Di kiri dan kanan lengkung besar itu masing-masing ada dua lengkung kecil.
-这个设计非常聪明：平时可以节省石头，让桥轻一些；发大水的时候，水可以从小拱流过去，桥就不容易被冲坏。|Zhège shèjì fēicháng cōngming: píngshí kěyǐ jiéshěng shítou, ràng qiáo qīng yìxiē; fā dà shuǐ de shíhou, shuǐ kěyǐ cóngxiǎo gǒng liú guòqù, qiáo jiù bù róngyì bèi chōnghuài.|Rancangan ini cerdik: menghemat batu dan meringankan jembatan; saat banjir, air lewat lengkung kecil sehingga jembatan tidak mudah rusak.
+这个设计非常聪明：平时可以节省石头，让桥轻一些；发大水的时候，水可以从小拱流过去，桥就不容易被冲坏。|Zhège shèjì fēicháng cōngming: píngshí kěyǐ jiéshěng shítou, ràng qiáo qīng yìxiē; fā dàshuǐ de shíhou, shuǐ kěyǐ cóngxiǎo gǒng liú guòqù, qiáo jiù bù róngyì bèi chōnghuài.|Rancangan ini cerdik: menghemat batu dan meringankan jembatan; saat banjir, air lewat lengkung kecil sehingga jembatan tidak mudah rusak.
 一千多年来，它经历了很多次洪水和地震，一直站在那里。|Yìqiān duō nián lái, tā jīnglì le hěn duō cì hóngshuǐ hé dìzhèn, yìzhí zhàn zài nàlǐ.|Selama seribu tahun lebih ia melewati banyak banjir dan gempa, tetapi tetap berdiri.
 从前，桥上车马川流不息；今天，它成了一个公园的主角，来看它的人络绎不绝。|Cóngqián, qiáo shàng chēmǎ chuān liú bù xī; jīntiān, tā chéng le yí ge gōngyuán de zhǔjué, lái kàn tā de rén luò yì bù jué.|Dulu kereta kuda mengalir tiada henti di atasnya; kini ia menjadi bintang sebuah taman dan pengunjungnya silih berganti.`,
       qs: [
@@ -286,7 +286,7 @@ B|也行，明天再来取车。|Yě xíng, míngtiān zài lái qǔ chē.|Boleh
       { t: 'Megah: 雄伟, 宏伟, 壮观, 壮丽', zh: '雄伟的高山 · 宏伟的宫殿 · 壮观的瀑布 · 壮丽的山河', p: '<b>雄伟</b> untuk gunung dan bangunan, <b>宏伟</b> juga untuk rencana, <b>壮观</b> untuk pemandangan yang mengesankan, <b>壮丽</b> indah sekaligus agung.',
         ex: `这座宫殿非常宏伟，每天有几万人来观光。|Zhè zuò gōngdiàn fēicháng hóngwěi, měi tiān yǒu jǐwàn rén lái guānguāng.|Istana ini sangat megah, tiap hari puluhan ribu orang datang bertamasya.
 雄伟的山脉从东向西，看不到头。|Xióngwěi de shānmài cóng dōng xiàng xī, kàn bu dào tóu.|Pegunungan yang gagah membentang dari timur ke barat tanpa ujung.
-瀑布从悬崖峭壁上落下来，十分壮观。|Pùbù cóng xuán yá qiào bì shang là xiàlai, shífēn zhuàngguān.|Air terjun jatuh dari tebing curam, sangat spektakuler.
+瀑布从悬崖峭壁上落下来，十分壮观。|Pùbù cóng xuán yá qiào bì shang luòxià lái, shífēn zhuàngguān.|Air terjun jatuh dari tebing curam, sangat spektakuler.
 祖国的山河多么壮丽！|Zǔguó de shānhé duōme zhuànglì!|Alam tanah air sungguh megah dan indah!` },
       { t: 'Luas: 辽阔, 广阔, 开阔', zh: '辽阔的草原 · 广阔的田野 · 视野开阔', p: '<b>开阔</b> juga untuk pandangan dan pikiran: 开阔眼界.',
         ex: `飞机飞过辽阔的平原和一片片湖泊。|Fēijī fēi guò liáokuò de píngyuán hé yí piànpiàn húpō.|Pesawat terbang di atas dataran luas dan danau-danau.
@@ -329,7 +329,7 @@ B|你说得我也想去了。|Nǐ shuō de wǒ yě xiǎng qù le.|Mendengar ceri
 不管多累，他晚上都要把当天看到的写下来。|Bùguǎn duō lèi, tā wǎnshang dōu yào bǎ dàngtiān kàndào de xiě xiàlai.|Selelah apa pun, malamnya dia menuliskan yang dilihat hari itu.
 五十多岁时，他还去了遥远的云南，后来双脚生病，不能走路了，才被人送回家乡。|Wǔshí duō suì shí, tā hái qù le yáoyuǎn de Yúnnán, hòulái shuāngjiǎo shēng bìng, bù néng zǒulù le, cái bèi rén sònghuí jiāxiāng.|Pada usia lima puluhan dia masih pergi ke Yunnan yang jauh; kemudian kedua kakinya sakit dan tak bisa berjalan, barulah dia diantar pulang.
 他写的日记后来成了一本书，叫《徐霞客游记》。书里不但有美丽的风光，还有很多对山水的科学观察。|Tā xiě de rìjì hòulái chéng le yì běnshū, jiào Xú Xiákè yóujì. Shū li búdàn yǒu měilì de fēngguāng, hái yǒu hěn duō duì shānshuǐ de kēxué guānchá.|Catatan hariannya kelak menjadi buku “Catatan Perjalanan Xu Xiake”. Isinya bukan hanya pemandangan indah, tetapi juga banyak pengamatan ilmiah tentang gunung dan air.
-这本书的第一篇写于五月十九日，所以今天这一天是“中国旅游日”。|Zhè běnshū de dì-yī piān xiě yú wǔyuè shíjiǔ rì, suǒyǐ jīntiān zhè yì tiān shì "Zhōngguó lǚyóu rì".|Tulisan pertama buku itu bertanggal 19 Mei, maka kini tanggal itu menjadi “Hari Wisata Tiongkok”.`,
+这本书的第一篇写于五月十九日，所以今天这一天是“中国旅游日”。|Zhè běnshū de dì yī piān xiě yú wǔyuè shíjiǔ rì, suǒyǐ jīntiān zhè yì tiān shì "Zhōngguó lǚyóu rì".|Tulisan pertama buku itu bertanggal 19 Mei, maka kini tanggal itu menjadi “Hari Wisata Tiongkok”.`,
       qs: [
         ['徐霞客开始时为什么没有去旅行？', '舍不得离开母亲', '没有钱', '身体不好', '父亲不同意', 'Teks: 他舍不得离开母亲.'],
         ['母亲的态度怎么样？', '支持他出去看看', '让他留在家里', '要跟他一起去', '很生气', 'Teks: 好男儿应该到外面去看看.'],
@@ -439,7 +439,7 @@ A|辛苦了，要继续注意天气变化。|Xīnkǔ le, yào jìxù zhùyì ti�
 经过长期研究，他在公元一三二年做成了地动仪。|Jīngguò chángqī yánjiū, tā zài gōngyuán yī sān èr nián zuò chéng le dìdòngyí.|Setelah lama meneliti, pada tahun 132 dia berhasil membuat alat pendeteksi gempa.
 史书上说，这个仪器像一个大酒桶，外面有八条龙，对着八个方向，每条龙的嘴里都有一个铜球。|Shǐshū shang shuō, zhège yíqì xiàng yí ge dà jiǔtǒng, wàimiàn yǒu bā tiáo lóng, duì zhe bā ge fāngxiàng, měi tiáo lóng de zuǐ li dōu yǒu yí ge tóngqiú.|Menurut catatan sejarah, alat itu seperti tong arak besar; di luarnya ada delapan naga menghadap delapan arah, masing-masing menggigit bola perunggu.
 龙的下面蹲着八只蟾蜍，张着大嘴。哪个方向发生地震，那边的龙就会张开嘴，球就掉到蟾蜍的嘴里。|Lóng de xiàmiàn dūn zhe bā zhī chánchú, zhāng zhe dà zuǐ. Nǎge fāngxiàng fāshēng dìzhèn, nàbiān de lóng jiù huì zhāngkāi zuǐ, qiú jiù diào dào chánchú de zuǐ li.|Di bawahnya delapan katak menganga. Di arah mana gempa terjadi, naga di sisi itu membuka mulut dan bolanya jatuh ke mulut katak.
-有一天，西边的龙突然张开了嘴，可是洛阳城里谁也没有感觉到地震，有人就说地动仪不准。|Yǒu yì tiān, xībian de lóng tūrán zhāngkāi le zuǐ, kěshì Luòyáng chéng li shéi yě méiyǒu gǎnjué dào dìzhèn, yǒu rén jiù shuō dìdòngyí bù zhǔn.|Suatu hari naga sebelah barat tiba-tiba membuka mulut, padahal di Luoyang tak seorang pun merasakan gempa; ada yang bilang alatnya tidak tepat.
+有一天，西边的龙突然张开了嘴，可是洛阳城里谁也没有感觉到地震，有人就说地动仪不准。|Yǒu yì tiān, xībian de lóng tūrán zhāngkāi le zuǐ, kěshì Luòyáng chéng li shéi yě méiyǒu gǎnjué dào dìzhèn, yǒu rén jiù shuō dìdòngyí bùzhǔn.|Suatu hari naga sebelah barat tiba-tiba membuka mulut, padahal di Luoyang tak seorang pun merasakan gempa; ada yang bilang alatnya tidak tepat.
 几天以后，有人骑马赶来报告：陇西发生了地震！大家这才相信了张衡。|Jǐ tiān yǐhòu, yǒu rén qímǎ gǎnlái bàogào: Lǒngxī fāshēng le dìzhèn! Dàjiā zhè cái xiāngxìn le Zhāng Héng.|Beberapa hari kemudian seorang penunggang kuda datang melapor: di Longxi terjadi gempa! Barulah semua percaya pada Zhang Heng.
 可惜，真正的地动仪没有留下来。它里面是什么样子，科学家们到今天还在讨论。|Kěxī, zhēnzhèng de dìdòngyí méiyǒu liúxià lái. Tā lǐmiàn shì shénme yàngzi, kēxuéjiāmen dào jīntiān hái zài tǎolùn.|Sayangnya, alat aslinya tidak tersisa. Seperti apa bagian dalamnya masih diperdebatkan ilmuwan sampai kini.`,
       qs: [
@@ -548,7 +548,7 @@ A|那我们要好好儿保护它们。|Nà wǒmen yào hǎohāor bǎohù tāmen.
 他很着急，心想：我得想个办法，帮它们长快一点儿。|Tā hěn zháojí, xīnxiǎng: wǒ děi xiǎng ge bànfǎ, bāng tāmen zhǎng kuài yìdiǎnr.|Dia tidak sabar dan berpikir: aku harus cari cara supaya tumbuh lebih cepat.
 有一天，他终于想出了一个“好办法”。他来到地里，把禾苗一株一株地往上拔高。|Yǒu yì tiān, tā zhōngyú xiǎngchū le yí ge "hǎo bànfǎ". Tā láidào dìli, bǎ hémiáo yì zhū yi zhū de wǎng shàng bágāo.|Suatu hari dia menemukan “cara bagus”. Dia ke ladang dan menarik bibit itu ke atas satu per satu.
 从早上一直忙到黄昏，他累得腰都直不起来，但是心里非常高兴。|Cóng zǎoshang yìzhí mángdào huánghūn, tā lèi de yāo dōu zhí bù qǐlai, dànshì xīnli fēicháng gāoxìng.|Dari pagi sampai senja dia bekerja sampai pinggangnya tak bisa tegak, tetapi hatinya senang.
-回到家里，他对家人说：“今天累坏了！不过，我帮禾苗长高了一大截！”|Huídào jiā li, tā duì jiārén shuō: "Jīntiān lèi huài le! Búguò, wǒ bāng hémiáo zhǎnggāo le yí dà jié!"|Di rumah dia berkata: “Capek sekali hari ini! Tapi aku sudah membantu bibit bertambah tinggi banyak!”
+回到家里，他对家人说：“今天累坏了！不过，我帮禾苗长高了一大截！”|Huídào jiā li, tā duì jiārén shuō: "Jīntiān lèihuài le! Búguò, wǒ bāng hémiáo zhǎnggāo le yí dà jié!"|Di rumah dia berkata: “Capek sekali hari ini! Tapi aku sudah membantu bibit bertambah tinggi banyak!”
 儿子听了觉得很奇怪，赶快跑到地里去看，发现所有的禾苗都枯萎了。|Érzi tīng le juéde hěn qíguài, gǎnkuài pǎodào dìli qù kàn, fāxiàn suǒyǒu de hémiáo dōu kūwěi le.|Anaknya heran dan cepat berlari ke ladang; ternyata semua bibit sudah layu.
 做事情应该按照规律来。只想快，不管规律，结果往往更糟。|Zuò shìqing yīnggāi ànzhào guīlǜ lái. Zhǐ xiǎng kuài, bùguǎn guīlǜ, jiéguǒ wǎngwǎng gèng zāo.|Segala sesuatu harus mengikuti hukumnya. Hanya ingin cepat tanpa peduli aturannya, hasilnya sering lebih buruk.`,
       qs: [
@@ -652,7 +652,7 @@ A|那我们要好好儿保护它们。|Nà wǒmen yào hǎohāor bǎohù tāmen.
       { title: 'Memilah sampah', lines: `
 A|妈，这些瓶子别扔，可以回收。|Mā, zhèxiē píngzi bié rēng, kěyǐ huíshōu.|Bu, botol-botol ini jangan dibuang, bisa didaur ulang.
 B|对对，现在小区也分类了。|Duìduì, xiànzài xiǎoqū yě fēnlèi le.|Betul, sekarang kompleks kita juga memilah sampah.
-A|我们老师说，维护生态环境要从小事做起。|Wǒmen lǎoshī shuō, wéihù shēngtài huánjìng yào cóngxiǎo shì zuò qǐ.|Kata guru, menjaga lingkungan mulai dari hal kecil.
+A|我们老师说，维护生态环境要从小事做起。|Wǒmen lǎoshī shuō, wéihù shēngtài huánjìng yào cóng xiǎoshì zuò qǐ.|Kata guru, menjaga lingkungan mulai dari hal kecil.
 B|说得好。你们环保课有意思吗？|Shuō de hǎo. Nǐmen huánbǎo kè yǒu yìsi ma?|Betul. Pelajaran lingkungannya menarik?
 A|开始我觉得有点儿枯燥，后来去看了一条河，才明白多重要。|Kāishǐ wǒ juéde yǒudiǎnr kūzào, hòulái qù kàn le yì tiáo hé, cái míngbai duō zhòngyào.|Awalnya agak membosankan, tetapi setelah melihat sungai aku baru paham pentingnya.
 B|怎么了？|Zěnme le?|Kenapa?
@@ -733,7 +733,7 @@ B|我女儿长大了！|Wǒ nǚ'ér zhǎngdà le!|Anak Ibu sudah besar!` }
 性能|xìngnéng|kinerja (mesin)|6`,
     grammar: [
       { t: 'Bentuk dan posisi: 平行, 垂直, 对称, 倾斜', zh: 'A 跟 B 平行 / 垂直 · 左右对称', p: 'Dipakai dengan <b>跟</b> atau <b>与</b>.',
-        ex: `这两条线互相平行，跟第三条线垂直。|Zhè liǎng tiáo xiàn hùxiāng píngxíng, gēn dì-sān tiáo xiàn chuízhí.|Dua garis ini saling sejajar dan tegak lurus dengan garis ketiga.
+        ex: `这两条线互相平行，跟第三条线垂直。|Zhè liǎng tiáo xiàn hùxiāng píngxíng, gēn dì sān tiáo xiàn chuízhí.|Dua garis ini saling sejajar dan tegak lurus dengan garis ketiga.
 故宫的建筑左右对称。|Gùgōng de jiànzhù zuǒyòu duìchèn.|Bangunan Kota Terlarang simetris kiri dan kanan.
 这座塔有点儿倾斜，但是重心很稳。|Zhè zuò tǎ yǒudiǎnr qīngxié, dànshì zhòngxīn hěn wěn.|Menara ini agak miring, tetapi titik beratnya stabil.
 地球围绕太阳旋转，轨道是椭圆的。|Dìqiú wéirào tàiyáng xuánzhuǎn, guǐdào shì tuǒyuán de.|Bumi berputar mengelilingi matahari, orbitnya elips.
@@ -895,10 +895,10 @@ B|好，听完再回家。|Hǎo, tīngwán zài huíjiā.|Oke, selesai itu baru 
 今天，中国的月球探测器就用了她的名字。|Jīntiān, Zhōngguó de yuèqiú tàncèqì jiù yòng le tā de míngzi.|Kini wahana penjelajah bulan Tiongkok memakai namanya.
 月球总是用同一面对着地球，它的另一面，我们在地球上永远看不到。|Yuèqiú zǒngshì yòng tóngyī miàn duì zhe dìqiú, tā de lìng yí miàn, wǒmen zài dìqiú shang yǒngyuǎn kàn bu dào.|Bulan selalu menghadapkan sisi yang sama ke bumi; sisi lainnya tak pernah terlihat dari bumi.
 二〇二四年五月三日，嫦娥六号从海南发射。它的任务是：去月球背面取土，再带回来。|Èr líng èr sì nián wǔyuè sān rì, Cháng'é liù hào cóng Hǎinán fāshè. Tā de rènwu shì: qù yuèqiú bèimiàn qǔtǔ, zài dài huílai.|Pada 3 Mei 2024 Chang'e 6 diluncurkan dari Hainan. Tugasnya: mengambil tanah di sisi jauh bulan lalu membawanya pulang.
-这件事非常难，因为在月球背面，地球上的信号直接到不了，要靠一颗卫星来传。|Zhè jiàn shì fēicháng nán, yīnwèi zài yuèqiú bèimiàn, dìqiú shang de xìnhào zhíjiē dào bu le, yào kào yì kē wèixīng lái chuán.|Ini sangat sulit karena sinyal dari bumi tidak bisa langsung sampai ke sisi jauh bulan; harus dibantu satu satelit.
+这件事非常难，因为在月球背面，地球上的信号直接到不了，要靠一颗卫星来传。|Zhè jiàn shì fēicháng nán, yīnwèi zài yuèqiú bèimiàn, dìqiú shang de xìnhào zhíjiē dào bu le, yào kào yì kē wèixīng lái zhuàn.|Ini sangat sulit karena sinyal dari bumi tidak bisa langsung sampai ke sisi jauh bulan; harus dibantu satu satelit.
 六月初，它成功落在月球背面，用了两天左右的时间，取到了土和小石头。|Liù yuè chū, tā chénggōng luò zài yuèqiú bèimiàn, yòng le liǎng tiān zuǒyòu de shíjiān, qǔdào le tǔ hé xiǎo shítou.|Awal Juni ia berhasil mendarat di sisi jauh bulan dan dalam sekitar dua hari mengambil tanah dan batu kecil.
 六月二十五日，返回器落在内蒙古的草原上，带回了一千九百三十五点三克样品。整个任务用了五十三天。|Liù yuè èrshíwǔ rì, fǎnhuí qì luò zài Nèi Měnggǔ de cǎoyuán shang, dàihuí le yìqiān jiǔbǎi sānshíwǔ diǎn sān kè yàngpǐn. Zhěnggè rènwu yòng le wǔshísān tiān.|Pada 25 Juni kapsulnya mendarat di padang rumput Mongolia Dalam membawa 1.935,3 gram sampel. Seluruh misi berlangsung lima puluh tiga hari.
-这是人类第一次从月球背面取回样品。科学家们说，探索宇宙的路还很长，这只是新的开始。|Zhè shì rénlèi dì-yī cì cóng yuèqiú bèimiàn qǔhuí yàngpǐn. Kēxuéjiāmen shuō, tànsuǒ yǔzhòu de lù hái hěn cháng, zhè zhǐshì xīn de kāishǐ.|Inilah pertama kalinya manusia membawa pulang sampel dari sisi jauh bulan. Kata para ilmuwan, jalan menjelajahi alam semesta masih panjang; ini baru awal.`,
+这是人类第一次从月球背面取回样品。科学家们说，探索宇宙的路还很长，这只是新的开始。|Zhè shì rénlèi dì yī cì cóng yuèqiú bèimiàn qǔhuí yàngpǐn. Kēxuéjiāmen shuō, tànsuǒ yǔzhòu de lù hái hěn cháng, zhè zhǐshì xīn de kāishǐ.|Inilah pertama kalinya manusia membawa pulang sampel dari sisi jauh bulan. Kata para ilmuwan, jalan menjelajahi alam semesta masih panjang; ini baru awal.`,
       qs: [
         ['“嫦娥”本来是谁？', '传说中飞到月亮上的女子', '一位科学家', '一位航天员', '一个城市', 'Teks: 一位叫嫦娥的女子吃了神药，飞到了月亮上.'],
         ['嫦娥六号的任务是什么？', '去月球背面取土', '给月球拍照片', '送人去月球', '修理卫星', 'Teks: 去月球背面取土，再带回来.'],
@@ -972,7 +972,7 @@ B|好，听完再回家。|Hǎo, tīngwán zài huíjiā.|Oke, selesai itu baru 
       { t: 'Membedakan: 辨认, 鉴别, 鉴定, 检验', zh: '辨认笔迹 · 鉴别真假 · 鉴定文物 · 检验质量', p: '<b>鉴定</b> menghasilkan keputusan resmi ahli.',
         ex: `这幅画是真是假，要请权威专家来鉴定。|Zhè fú huà shì zhēn shì jiǎ, yào qǐng quánwēi zhuānjiā lái jiàndìng.|Lukisan ini asli atau palsu harus dinilai pakar.
 字写得太乱，很难辨认。|Zì xiě de tài luàn, hěn nán biànrèn.|Tulisannya terlalu berantakan, sulit dikenali.
-他能很快鉴别茶叶的好坏。|Tā néng hěn kuài jiànbié cháyè de hǎo huài.|Dia cepat membedakan teh yang bagus dan yang jelek.
+他能很快鉴别茶叶的好坏。|Tā néng hěn kuài jiànbié cháyè de hǎohuài.|Dia cepat membedakan teh yang bagus dan yang jelek.
 产品都要经过检验才能卖。|Chǎnpǐn dōu yào jīngguò jiǎnyàn cáinéng mài.|Semua produk harus diuji sebelum dijual.` },
       { t: 'Menulis ilmiah: 著作, 文献, 摘要, 刊登, 发布', zh: '在刊物上刊登 · 发布结果', p: '<b>刊登</b> untuk media cetak, <b>发布</b> untuk pengumuman resmi.',
         ex: `他的文章刊登在一家有名的刊物上。|Tā de wénzhāng kāndēng zài yì jiā yǒumíng de kānwù shang.|Tulisannya dimuat di jurnal ternama.
@@ -993,7 +993,7 @@ B|好，听完再回家。|Hǎo, tīngwán zài huíjiā.|Oke, selesai itu baru 
 这三个数的总和是一百。|Zhè sān ge shǔ de zǒnghé shì yìbǎi.|Jumlah ketiga bilangan itu seratus.
 若干年后，他把旧书统统送给了图书馆。|Ruògān nián hòu, tā bǎ jiùshū tǒngtǒng sònggěi le túshūguǎn.|Beberapa tahun kemudian dia memberikan semua buku lamanya ke perpustakaan.
 由于操作失误，结果出现了偏差。|Yóuyú cāozuò shīwù, jiéguǒ chūxiàn le piānchā.|Karena salah operasi, hasilnya menyimpang.
-俗话说：“四海之内皆兄弟。”|Súhuà shuō: "Sì hǎi zhī nèi jiē xiōngdì."|Kata pepatah: “Di empat penjuru dunia semua bersaudara.”` }
+俗话说：“四海之内皆兄弟。”|Súhuàshuō: "Sì hǎi zhī nèi jiē xiōngdì."|Kata pepatah: “Di empat penjuru dunia semua bersaudara.”` }
     ],
     dialogs: [
       { title: 'Memilih topik skripsi', lines: `
@@ -1009,7 +1009,7 @@ B|写作是你的特长，没问题！|Xiězuò shì nǐ de tècháng, méi wèn
     reading: { title: '袁隆平的梦', id: 'Mimpi Yuan Longping', lines: `
 袁隆平是中国有名的农业科学家，人们叫他“杂交水稻之父”。|Yuán Lóngpíng shì Zhōngguó yǒumíng de nóngyè kēxuéjiā, rénmen jiào tā "zájiāo shuǐdào zhīfù".|Yuan Longping adalah ilmuwan pertanian ternama Tiongkok yang dijuluki “Bapak Padi Hibrida”.
 年轻的时候，他见过人们挨饿，心里很难受。他想：要是稻谷的产量更高，大家就都能吃饱了。|Niánqīng de shíhou, tā jiàn guo rénmen ái'è, xīnli hěn nánshòu. Tā xiǎng: yàoshi dàogǔ de chǎnliàng gèng gāo, dàjiā jiù dōu néng chī bǎo le.|Waktu muda dia melihat orang kelaparan dan hatinya sedih. Pikirnya: kalau hasil padi lebih tinggi, semua orang bisa kenyang.
-二十世纪六十年代初，他在田里发现了一株长得特别好的水稻。第二年，他把它的种子种下去，长出来的却高的高、矮的矮。|Èrshí shìjì liùshí niándài chū, tā zài tián li fāxiàn le yì zhū zhǎng de tèbié hǎo de shuǐdào. Dì-èr nián, tā bǎ tā de zhǒngzi zhòng xiàqu, zhǎngchū lái de què gāo de gāo, ǎi de ǎi.|Awal 1960-an, di sawah dia menemukan setangkai padi yang tumbuh sangat bagus. Tahun berikutnya benihnya ditanam, tetapi hasilnya ada yang tinggi, ada yang pendek.
+二十世纪六十年代初，他在田里发现了一株长得特别好的水稻。第二年，他把它的种子种下去，长出来的却高的高、矮的矮。|Èrshí shìjì liùshí niándài chū, tā zài tián li fāxiàn le yì zhū zhǎng de tèbié hǎo de shuǐdào. Dì èr nián, tā bǎ tā de zhǒngzi zhòng xiàqu, zhǎngchū lái de què gāo de gāo, ǎi de ǎi.|Awal 1960-an, di sawah dia menemukan setangkai padi yang tumbuh sangat bagus. Tahun berikutnya benihnya ditanam, tetapi hasilnya ada yang tinggi, ada yang pendek.
 别人都觉得失败了，他却从中得到了启示：那株水稻很可能是天然杂交的！|Biérén dōu juéde shībài le, tā què cóng zhōng dédào le qǐshì: nà zhū shuǐdào hěn kěnéng shì tiānrán zájiāo de!|Orang lain menganggap itu gagal, tetapi dia justru mendapat ilham: padi itu sangat mungkin hasil persilangan alami!
 那时候，很多权威都认为水稻杂交没有前景。袁隆平不相信，他和学生们在稻田里一株一株地找，找了很多年。|Nà shíhou, hěn duō quánwēi dōu rènwéi shuǐdào zájiāo méiyǒu qiánjǐng. Yuán Lóngpíng bù xiāngxìn, tā hé xuéshengmen zài dàotián li yì zhū yi zhū de zhǎo, zhǎo le hěn duō nián.|Waktu itu banyak pakar menganggap persilangan padi tak punya masa depan. Yuan tidak percaya; bersama murid-muridnya dia mencari di sawah satu per satu selama bertahun-tahun.
 一九七〇年，他的助手在海南找到了一株特别的野生水稻，研究这才有了大的突破。几年以后，杂交水稻开始在全国种植。|Yī jiǔ qī líng nián, tā de zhùshǒu zài Hǎinán zhǎodào le yì zhū tèbié de yěshēng shuǐdào, yánjiū zhè cái yǒu le dà de tūpò. Jǐ nián yǐhòu, zájiāo shuǐdào kāishǐ zài quán guó zhòngzhí.|Pada 1970 asistennya menemukan setangkai padi liar istimewa di Hainan, barulah penelitian mendapat terobosan besar. Beberapa tahun kemudian padi hibrida mulai ditanam di seluruh negeri.
@@ -1127,7 +1127,7 @@ B|真的？奶奶一定去看！|Zhēn de? Nǎinai yídìng qù kàn!|Sungguh? N
     reading: { title: '端午节的来历', id: 'Asal-usul Festival Perahu Naga', lines: `
 农历五月初五是端午节。这一天，人们吃粽子、赛龙舟，非常热闹。|Nónglì wǔyuè chūwǔ shì Duānwǔ Jié. Zhè yì tiān, rénmen chī zòngzi, sàilóngzhōu, fēicháng rènao.|Tanggal lima bulan lima kalender lunar adalah Festival Perahu Naga. Hari itu orang makan bakcang dan lomba perahu naga, ramai sekali.
 关于端午节的来历，民间有不同的说法，最有名的是纪念诗人屈原。|Guānyú Duānwǔ Jié de láilì, mínjiān yǒu bù tóng de shuōfǎ, zuì yǒumíng de shì jìniàn shīrén Qū Yuán.|Tentang asal-usulnya ada beberapa versi di kalangan rakyat; yang paling terkenal adalah mengenang penyair Qu Yuan.
-屈原是两千三百年前楚国的大臣。他爱国家，也爱老百姓，可是国王听了坏人的话，把他赶出了首都。|Qū Yuán shì liǎngqiān sānbǎi nián qián Chǔguó de dàchén. Tā àiguó jiā, yě ài lǎobǎixìng, kěshì guówáng tīng le huàirén dehuà, bǎ tā gǎnchū le shǒudū.|Qu Yuan adalah menteri negeri Chu dua ribu tiga ratus tahun lalu. Dia mencintai negara dan rakyat, tetapi raja mendengarkan orang jahat dan mengusirnya dari ibu kota.
+屈原是两千三百年前楚国的大臣。他爱国家，也爱老百姓，可是国王听了坏人的话，把他赶出了首都。|Qū Yuán shì liǎngqiān sānbǎi nián qián Chǔguó de dàchén. Tā ài guójiā, yě ài lǎobǎixìng, kěshì guówáng tīng le huàirén dehuà, bǎ tā gǎnchū le shǒudū.|Qu Yuan adalah menteri negeri Chu dua ribu tiga ratus tahun lalu. Dia mencintai negara dan rakyat, tetapi raja mendengarkan orang jahat dan mengusirnya dari ibu kota.
 后来，楚国的首都被敌人占领了。屈原非常悲痛，跳进了汨罗江。|Hòulái, Chǔguó de shǒudū bèi dírén zhànlǐng le. Qū Yuán fēicháng bēitòng, tiàojìn le Mìluó Jiāng.|Kemudian ibu kota Chu diduduki musuh. Qu Yuan sangat berduka dan menerjunkan diri ke Sungai Miluo.
 传说老百姓马上划着船去救他，可是没有找到。人们怕鱼吃他的身体，就把米饭扔进江里。|Chuánshuō lǎobǎixìng mǎshàng huá zhe chuán qù jiù tā, kěshì méiyǒu zhǎodào. Rénmen pà yú chī tā de shēntǐ, jiù bǎ mǐfàn rēngjìn Jiāng li.|Konon rakyat segera mendayung perahu untuk menolongnya, tetapi tidak menemukannya. Karena takut ikan memakan tubuhnya, mereka melemparkan nasi ke sungai.
 据说，这就是赛龙舟和吃粽子的来历。|Jùshuō, zhè jiù shì sài lóngzhōu hé chī zòngzi de láilì.|Konon inilah asal mula lomba perahu naga dan makan bakcang.

@@ -107,7 +107,7 @@ B|留下吃饭吧，可不许谢绝！|Liúxià chī fàn ba, kě bù xǔ xièju
 刘备就带着关羽和张飞，拿着礼物去拜访。可是诸葛亮不在家，他们只好回去了。|Liú Bèi jiù dài zhe Guān Yǔ hé Zhāng Fēi, ná zhe lǐwù qù bàifǎng. Kěshì Zhūgě Liàng bú zài jiā, tāmen zhǐhǎo huíqu le.|Liu Bei membawa Guan Yu dan Zhang Fei serta hadiah untuk berkunjung. Namun Zhuge Liang tidak di rumah, terpaksa mereka pulang.
 过了一段时间，天气非常冷，还下着大雪，他们又去了，结果诸葛亮出门了。张飞生气地说：“这家伙太没礼貌了，哥哥何必再去！”|Guò le yí duàn shíjiān, tiānqì fēicháng lěng, hái xià zhe dàxuě, tāmen yòu qù le, jiéguǒ Zhūgě Liàng chū mén le. Zhāng Fēi shēng qì de shuō: "Zhè jiāhuo tài méi lǐmào le, gēge hébì zài qù!"|Beberapa waktu kemudian, dalam dingin dan salju lebat, mereka datang lagi, tetapi dia sedang pergi. Zhang Fei berkata marah: “Orang ini tak sopan, untuk apa Kakak datang lagi!”
 刘备却说：“请有本领的人，要有诚意。”|Liú Bèi quèshuō: "Qǐng yǒu běnlǐng de rén, yào yǒu chéngyì."|Namun Liu Bei berkata: “Mengundang orang hebat harus dengan ketulusan.”
-第三次去的时候，诸葛亮正在睡觉。刘备不让人叫醒他，恭敬地站在门外等。|Dì-sān cì qù de shíhou, Zhūgě Liàng zhèngzài shuìjiào. Liú Bèi bú ràng rén jiào xǐng tā, gōngjìng de zhàn zài mén wài děng.|Kali ketiga, Zhuge Liang sedang tidur. Liu Bei melarang orang membangunkannya dan berdiri menunggu dengan hormat di luar.
+第三次去的时候，诸葛亮正在睡觉。刘备不让人叫醒他，恭敬地站在门外等。|Dì sān cì qù de shíhou, Zhūgě Liàng zhèngzài shuìjiào. Liú Bèi bú ràng rén jiào xǐng tā, gōngjìng de zhàn zài mén wài děng.|Kali ketiga, Zhuge Liang sedang tidur. Liu Bei melarang orang membangunkannya dan berdiri menunggu dengan hormat di luar.
 等了很久，诸葛亮才醒。他非常感动，随即请刘备进屋，给他分析了天下的情况，并答应帮助他。|Děng le hěn jiǔ, Zhūgě Liàng cái xǐng. Tā fēicháng gǎndòng, suíjí qǐng Liú Bèi jìnwū, gěi tā fēnxī le tiān xià de qíngkuàng, bìng dāying bāngzhù tā.|Lama kemudian barulah dia bangun. Dia sangat terharu, segera mempersilakan Liu Bei masuk, menjelaskan keadaan negeri, dan bersedia membantunya.
 后来，人们用“三顾茅庐”来形容非常诚恳地邀请别人。|Hòulái, rénmen yòng "sān gù máolú" lái xíngróng fēicháng chéngkěn de yāoqǐng biérén.|Kemudian orang memakai “tiga kali mengunjungi pondok” untuk menggambarkan undangan yang sangat tulus.`,
       qs: [
@@ -225,12 +225,12 @@ B|哦，对了，谁去买？|Ò, duì le, shéi qù mǎi?|Oh ya, siapa yang bel
 有一天，一个人急急忙忙地跑来找苏格拉底，嚷着说：“嘿，我要告诉你一件事，是关于你朋友的！”|Yǒu yì tiān, yí ge rén jí jímáng máng de pǎo lái zhǎo Sūgélādǐ, rǎng zhe shuō: "Hēi, wǒ yào gàosu nǐ yí jiàn shì, shì guānyú nǐ péngyou de!"|Suatu hari seseorang berlari tergopoh-gopoh mencari Socrates sambil berseru: “Hei, ada sesuatu yang harus kuceritakan tentang temanmu!”
 “等一下，”苏格拉底说，“你的话用三个筛子筛过了吗？”|"Děng yíxià," Sūgélādǐ shuō, "nǐ dehuà yòng sān ge shāizi shāi guo le ma?"|“Tunggu,” kata Socrates, “sudahkah kata-katamu disaring dengan tiga saringan?”
 “什么三个筛子？”那个人反问。|"Shénme sān ge shāizi?" Nàge rén fǎnwèn.|“Tiga saringan apa?” orang itu balik bertanya.
-“第一个是‘真实’。你说的事，是真的吗？”|"Dì-yī ge shì 'zhēnshí'. Nǐ shuō de shì, shì zhēn de ma?"|“Yang pertama ‘kebenaran’. Apakah hal itu benar?”
+“第一个是‘真实’。你说的事，是真的吗？”|"Dì yī ge shì 'zhēnshí'. Nǐ shuō de shì, shì zhēn de ma?"|“Yang pertama ‘kebenaran’. Apakah hal itu benar?”
 “不知道，我是在街上听别人说的。”|"Bù zhīdào, wǒ shì zài jiē shang tīng biérén shuō de."|“Tidak tahu, saya dengar dari orang di jalan.”
-“那再用第二个，‘善意’。这是一件好事吗？”|"Nà zài yòng dì-èr ge, 'shànyì'. Zhè shì yí jiàn hǎoshì ma?"|“Kalau begitu yang kedua, ‘kebaikan’. Apakah ini hal yang baik?”
+“那再用第二个，‘善意’。这是一件好事吗？”|"Nà zài yòng dì èr ge, 'shànyì'. Zhè shì yí jiàn hǎoshì ma?"|“Kalau begitu yang kedua, ‘kebaikan’. Apakah ini hal yang baik?”
 那个人吞吞吐吐地说：“不，正好相反……”|Nàge rén tūn tūn tǔ tǔ de shuō: "Bù, zhènghǎo xiāngfǎn…"|Orang itu menjawab ragu: “Bukan, justru sebaliknya…”
-“还有第三个，‘重要’。你一定要告诉我，是因为它很重要吗？”|"Hái yǒu dì-sān ge, 'zhòngyào'. Nǐ yídìng yào gàosu wǒ, shì yīnwèi tā hěn zhòngyào ma?"|“Masih ada yang ketiga, ‘penting’. Kamu harus memberitahuku karena ini penting?”
-“也不是很重要。”他不好意思地低下了头。|"Yě bú shì hěn zhòngyào." Tā bù hǎoyìsi de dī xià le tóu.|“Tidak terlalu penting juga.” Dia menunduk malu.
+“还有第三个，‘重要’。你一定要告诉我，是因为它很重要吗？”|"Hái yǒu dì sān ge, 'zhòngyào'. Nǐ yídìng yào gàosu wǒ, shì yīnwèi tā hěn zhòngyào ma?"|“Masih ada yang ketiga, ‘penting’. Kamu harus memberitahuku karena ini penting?”
+“也不是很重要。”他不好意思地低下了头。|"Yě bú shì hěn zhòngyào." Tā bù hǎoyìsi de dīxià le tóu.|“Tidak terlalu penting juga.” Dia menunduk malu.
 苏格拉底笑了：“既然不一定是真的，不是善意的，也不重要，那就别说了吧。这样，它就不会影响你和我了。”|Sūgélādǐ xiào le: "Jìrán bù yídìng shì zhēn de, bú shì shànyì de, yě bú zhòngyào, nà jiù bié shuō le ba. Zhèyàng, tā jiù bú huì yǐngxiǎng nǐ hé wǒ le."|Socrates tersenyum: “Kalau belum tentu benar, tidak baik, dan tidak penting, tak usah diceritakan. Dengan begitu, ia tidak akan mengganggu kamu dan aku.”`,
       qs: [
         ['那个人想说什么？', '关于苏格拉底朋友的事', '自己的病', '一本新书', '天气的变化', 'Teks: 我要告诉你一件事，是关于你朋友的！'],
@@ -813,7 +813,7 @@ A|明白了，我回去就改。|Míngbai le, wǒ huíqu jiù gǎi.|Paham, nanti
 他想得太入迷，没看见前面来了一队人马，一下子撞了上去。坐在车里的是大官韩愈，也是有名的作家。|Tā xiǎng de tài rùmí, méi kànjiàn qiánmiàn lái le yí duì rénmǎ, yíxià zi zhuàng le shàngqu. Zuò zài chē li de shì dàguān Hán Yù, yě shì yǒumíng de zuòjiā.|Saking asyiknya dia tak melihat rombongan di depan dan menabraknya. Yang duduk di kereta adalah Han Yu, pejabat tinggi sekaligus penulis terkenal.
 韩愈问他为什么不让路，贾岛就把事情说了一遍。韩愈不但没有生气，反而停下来想了半天，说：“还是‘敲’字好。夜里去别人家，敲门有礼貌；而且安静的晚上有了敲门声，诗就更生动了。”|Hán Yù wèn tā wèishénme bú ràng lù, Jiǎ Dǎo jiù bǎ shìqing shuō le yí biàn. Hán Yù búdàn méiyǒu shēng qì, fǎn'ér tíng xiàlai xiǎng le bàntiān, shuō: "Háishi 'qiāo' zì hǎo. Yè li qù biérén jiā, qiāo mén yǒu lǐmào; érqiě ānjìng de wǎnshang yǒu le qiāo mén shēng, shī jiù gèng shēngdòng le."|Han Yu bertanya mengapa tidak menyingkir, dan Jia Dao menceritakannya. Han Yu bukannya marah, malah berhenti berpikir lama lalu berkata: “Lebih baik ‘mengetuk’. Berkunjung malam hari, mengetuk itu sopan; lagi pula suara ketukan di malam sunyi membuat puisi lebih hidup.”
 贾岛听了，恍然大悟，两个人从此成了好朋友。|Jiǎ Dǎo tīng le, huǎng rán dà wù, liǎng ge rén cóngcǐ chéng le hǎo péngyou.|Jia Dao tiba-tiba paham, dan sejak itu keduanya bersahabat.
-后来，人们把写文章时反复地选择、修改字词叫作“推敲”。|Hòulái, rénmen bǎ xiě wénzhāng shí fǎnfù de xuǎnzé, xiūgǎi zì cí jiào zuò "tuī qiāo".|Kemudian, memilih dan memperbaiki kata berulang-ulang saat menulis disebut “tuīqiāo” (mendorong-mengetuk).`,
+后来，人们把写文章时反复地选择、修改字词叫作“推敲”。|Hòulái, rénmen bǎ xiě wénzhāng shí fǎnfù de xuǎnzé, xiūgǎi zì cí jiào zuò "tuīqiāo".|Kemudian, memilih dan memperbaiki kata berulang-ulang saat menulis disebut “tuīqiāo” (mendorong-mengetuk).`,
       qs: [
         ['贾岛在街上想什么？', '用“推”还是用“敲”', '去哪儿吃饭', '怎么买驴', '韩愈住在哪儿', 'Teks: 他觉得“推”字也可以改成“敲”字，可是不知道哪个更好.'],
         ['贾岛为什么撞上了韩愈的队伍？', '想得太入迷', '驴跑得太快', '他故意的', '天太黑', 'Teks: 他想得太入迷，没看见前面来了一队人马.'],
@@ -886,7 +886,7 @@ A|明白了，我回去就改。|Míngbai le, wǒ huíqu jiù gǎi.|Paham, nanti
       { t: 'Memuji keahlian: 高超, 高明, 手艺, 爱不释手', zh: '手艺高超 · 爱不释手', p: '<b>高超</b> untuk keahlian, <b>高明</b> untuk cara dan pendapat.',
         ex: `这位老人雕刻的手艺非常高超。|Zhè wèi lǎorén diāokè de shǒuyì fēicháng gāochāo.|Keterampilan mengukir orang tua ini sangat tinggi.
 这件陶瓷工艺品太精致了，我爱不释手。|Zhè jiàn táocí gōngyìpǐn tài jīngzhì le, wǒ ài bú shì shǒu.|Kerajinan keramik ini begitu halus, saya tak mau melepasnya.
-他用的手法很高明，没人看得出魔术的秘密。|Tā yòng de shǒufǎ hěn gāomíng, méi rén kàn déchū móshù de mìmì.|Tekniknya hebat, tak ada yang bisa melihat rahasia sulapnya.
+他用的手法很高明，没人看得出魔术的秘密。|Tā yòng de shǒufǎ hěn gāomíng, méi rén kàndechū móshù de mìmì.|Tekniknya hebat, tak ada yang bisa melihat rahasia sulapnya.
 景德镇的陶瓷有辉煌的历史。|Jǐngdézhèn de táocí yǒu huīhuáng de lìshǐ.|Keramik Jingdezhen punya sejarah gemilang.` },
       { t: 'Acara: 主办, 承办, 直播, 轰动', zh: '由 A 主办，B 承办', p: '<b>主办</b> penyelenggara utama, <b>承办</b> pelaksana.',
         ex: `这次音乐节由市政府主办，由一家公司承办，电视台直播。|Zhè cì yīnyuèjié yóu shìzhèngfǔ zhǔbàn, yóu yì jiā gōngsī chéngbàn, diànshìtái zhíbō.|Festival musik ini diselenggarakan pemerintah kota, dilaksanakan sebuah perusahaan, dan disiarkan langsung.
@@ -1025,7 +1025,7 @@ A|今天的田径竞赛你看了吗？|Jīntiān de tiánjìng jìngsài nǐ kà
 B|看了！咱们班拿了一个冠军、一个亚军。|Kàn le! Zánmen bān ná le yí ge guànjūn, yí ge yàjūn.|Nonton! Kelas kita dapat satu juara pertama dan satu juara kedua.
 A|跳高呢？|Tiào gāo ne?|Lompat tinggi?
 B|小王是季军，就差一厘米，太可惜了。|Xiǎo Wáng shì jìjūn, jiù chà yì límǐ, tài kěxī le.|Xiao Wang juara ketiga, cuma kurang satu sentimeter, sayang sekali.
-A|没关系，他第一次参加，已经很棒了。|Méi guānxi, tā dì-yī cì cānjiā, yǐjīng hěn bàng le.|Tidak apa-apa, baru pertama ikut, sudah hebat.
+A|没关系，他第一次参加，已经很棒了。|Méi guānxi, tā dì yī cì cānjiā, yǐjīng hěn bàng le.|Tidak apa-apa, baru pertama ikut, sudah hebat.
 B|裁判也这么说，说他很有潜力。|Cáipàn yě zhème shuō, shuō tā hěn yǒu qiánlì.|Wasit juga bilang begitu, katanya dia berpotensi.
 A|明天是足球赛，咱们早点儿去占座位！|Míngtiān shì zúqiúsài, zánmen zǎo diǎnr qù zhàn zuòwèi!|Besok pertandingan sepak bola, ayo datang awal cari tempat duduk!` }
     ],
@@ -1035,8 +1035,8 @@ A|明天是足球赛，咱们早点儿去占座位！|Míngtiān shì zúqiúsà
 国王每一等的马都比田忌的快一点儿，所以田忌每次都输。|Guówáng měi yì děng de mǎ dōu bǐ Tián Jì de kuài yìdiǎnr, suǒyǐ Tián Jì měi cì dōu shū.|Kuda raja di setiap kelas sedikit lebih cepat, jadi Tian Ji selalu kalah.
 他的朋友孙膑看了比赛，发现双方的马其实差得不多，就对他说：“再比一次吧，我有办法让你赢。”|Tā de péngyou Sūn Bìn kàn le bǐsài, fāxiàn shuāngfāng de mǎ qíshí chà de bù duō, jiù duì tā shuō: "Zài bǐ yí cì ba, wǒ yǒu bànfǎ ràng nǐ yíng."|Sahabatnya, Sun Bin, melihat bahwa kuda mereka sebenarnya tak jauh beda, lalu berkata: “Bertandinglah sekali lagi, aku punya cara agar kamu menang.”
 第一场，孙膑让田忌用下等马对国王的上等马，结果当然输了。国王得意地笑了。|Dì yī chǎng, Sūn Bìn ràng Tián Jì yòng xià děng mǎ duì guówáng de shang děng mǎ, jiéguǒ dāngrán shū le. Guówáng déyì de xiào le.|Babak pertama, Sun Bin menyuruhnya memakai kuda kelas bawah melawan kuda kelas atas raja; tentu saja kalah. Raja tertawa puas.
-第二场，用上等马对国王的中等马，田忌赢了。国王有点儿吃惊。|Dì-èr chǎng, yòng shang děng mǎ duì guówáng de zhōngděng mǎ, Tián Jì yíng le. Guówáng yǒudiǎnr chī jīng.|Babak kedua, kuda kelas atas melawan kuda menengah raja, Tian Ji menang. Raja agak terkejut.
-第三场，用中等马对国王的下等马，田忌又赢了。三场赢了两场！|Dì-sān chǎng, yòng zhōngděng mǎ duì guówáng de xià děng mǎ, Tián Jì yòu yíng le. Sān chǎng yíng le liǎng chǎng!|Babak ketiga, kuda menengah melawan kuda kelas bawah raja, Tian Ji menang lagi. Dua dari tiga babak!
+第二场，用上等马对国王的中等马，田忌赢了。国王有点儿吃惊。|Dì èr chǎng, yòng shang děng mǎ duì guówáng de zhōngděng mǎ, Tián Jì yíng le. Guówáng yǒudiǎnr chī jīng.|Babak kedua, kuda kelas atas melawan kuda menengah raja, Tian Ji menang. Raja agak terkejut.
+第三场，用中等马对国王的下等马，田忌又赢了。三场赢了两场！|Dì sān chǎng, yòng zhōngděng mǎ duì guówáng de xià děng mǎ, Tián Jì yòu yíng le. Sān chǎng yíng le liǎng chǎng!|Babak ketiga, kuda menengah melawan kuda kelas bawah raja, Tian Ji menang lagi. Dua dari tiga babak!
 马还是原来的马，只是改变了比赛的顺序，结果就完全不一样了。|Mǎ háishi yuánlái de mǎ, zhǐshì gǎibiàn le bǐsài de shùnxù, jiéguǒ jiù wánquán bù yíyàng le.|Kudanya tetap sama, hanya urutannya yang diubah, tetapi hasilnya berbeda sama sekali.`,
       qs: [
         ['田忌以前为什么总是输？', '每一等的马都比国王的慢一点儿', '他不会骑马', '他只有一匹马', '他故意输', 'Teks: 国王每一等的马都比田忌的快一点儿，所以田忌每次都输.'],
@@ -1126,7 +1126,7 @@ A|明天是足球赛，咱们早点儿去占座位！|Míngtiān shì zúqiúsà
         ex: `门口贴着一张寻人启事。|Ménkǒu tiē zhe yì zhāng xúnrén qǐshì.|Di pintu tertempel selebaran pencarian orang.
 政府发布公告，说明了机构的职能。|Zhèngfǔ fābù gōnggào, shuōmíng le jīgòu de zhínéng.|Pemerintah mengeluarkan pengumuman yang menjelaskan fungsi lembaga itu.
 双方签署了合同，都应该认真履行。|Shuāngfāng qiānshǔ le hétong, dōu yīnggāi rènzhēn lǚxíng.|Kedua pihak menandatangani kontrak dan harus melaksanakannya sungguh-sungguh.
-委员会的委员一共有九位，候选人有十五位。|Wěiyuánhuì de wěiyuán yígòng yǒu jiǔ wèi, hòuxuǎn rén yǒu shíwǔ wèi.|Anggota komite ada sembilan, calonnya lima belas.
+委员会的委员一共有九位，候选人有十五位。|Wěiyuánhuì de wěiyuán yígòng yǒu jiǔ wèi, hòuxuǎnrén yǒu shíwǔ wèi.|Anggota komite ada sembilan, calonnya lima belas.
 他出身普通，和朋友合伙创立了这家公司。|Tā chūshēn pǔtōng, hé péngyou héhuǒ chuànglì le zhè jiā gōngsī.|Latar belakangnya biasa, bersama teman dia mendirikan perusahaan ini.
 他工作作风认真，作息也很规律。|Tā gōngzuò zuòfēng rènzhēn, zuòxī yě hěn guīlǜ.|Gaya kerjanya serius, jadwal hidupnya pun teratur.
 很多大学生担心就业问题。|Hěn duō dàxuéshēng dān xīn jiùyè wèntí.|Banyak mahasiswa khawatir soal pekerjaan.

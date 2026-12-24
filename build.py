@@ -19,7 +19,7 @@ root = pathlib.Path(__file__).parent
 src = root / 'src'
 read = lambda name: (src / name).read_text(encoding='utf-8')
 
-DATA = ['data/foundation.js', 'data/stage1.js', 'data/stage2.js', 'data/stage3.js', 'data/stage3b.js', 'data/stage4.js', 'data/stage4b.js', 'data/stage4c.js', 'data/stage5.js', 'data/stage5b.js', 'data/stage5c.js', 'data/stage5d.js', 'data/stage5e.js', 'data/stage6.js', 'data/stage6b.js', 'data/stage6c.js', 'data/stage6d.js', 'data/stage6e.js', 'data/stage7.js', 'data/stage7b.js', 'data/stage7c.js', 'data/advanced.js', 'data/advanced2.js', 'data/exams.js', 'data/speaking.js']
+DATA = ['data/foundation.js', 'data/stage1.js', 'data/stage2.js', 'data/stage3.js', 'data/stage3b.js', 'data/stage4.js', 'data/stage4b.js', 'data/stage4c.js', 'data/stage5.js', 'data/stage5b.js', 'data/stage5c.js', 'data/stage5d.js', 'data/stage5e.js', 'data/stage6.js', 'data/stage6b.js', 'data/stage6c.js', 'data/stage6d.js', 'data/stage6e.js', 'data/stage7.js', 'data/stage7b.js', 'data/stage7c.js', 'data/stage7d.js', 'data/stage7e.js', 'data/advanced.js', 'data/advanced2.js', 'data/exams.js', 'data/speaking.js']
 JS = ['core.js'] + DATA + ['subjects.js', 'widgets.js', 'app.js']
 
 

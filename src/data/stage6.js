@@ -214,7 +214,7 @@ A|你们的感情真挚，真让人羡慕。|Nǐmen de gǎnqíng zhēnzhì, zhē
 在安徽桐城，有一条小巷，只有一百多米长，两米宽，名字叫“六尺巷”。|Zài Ānhuī Tóngchéng, yǒu yì tiáo xiǎoxiàng, zhǐyǒu yìbǎi duō mǐ cháng, liǎng mǐ kuān, míngzi jiào "liù chǐ xiàng".|Di Tongcheng, Anhui, ada sebuah gang kecil yang panjangnya hanya seratus meter lebih dan lebarnya dua meter, bernama “Gang Enam Kaki”.
 关于它，有一个流传了很久的故事。|Guānyú tā, yǒu yí ge liúchuán le hěn jiǔ de gùshi.|Tentang gang ini ada cerita yang sudah lama beredar.
 三百多年前，张英在北京做大官。他老家的邻居姓吴，想盖房子，占了两家中间的地方。|Sānbǎi duō nián qián, Zhāng Yīng zài Běijīng zuò dàguān. Tā lǎojiā de línjū xìng Wú, xiǎng gài fángzi, zhàn le liǎng jiā zhōngjiān de dìfang.|Lebih dari tiga ratus tahun lalu Zhang Ying menjadi pejabat tinggi di Beijing. Tetangga di kampungnya, bermarga Wu, ingin membangun rumah dan memakai lahan di antara kedua rumah.
-两家人谁也不肯让，吵了起来。张家人很生气，马上给张英写信，希望他出面解决。|Liǎng jiārén shéi yě bù kěn ràng, chǎo le qǐlai. Zhāng jiārén hěn shēng qì, mǎshàng gěi Zhāng Yīng xiě xìn, xīwàng tā chūmiàn jiějué.|Kedua keluarga tidak mau mengalah dan bertengkar. Keluarga Zhang marah dan segera menulis surat agar Zhang Ying turun tangan.
+两家人谁也不肯让，吵了起来。张家人很生气，马上给张英写信，希望他出面解决。|Liǎng jiārén shéi yě bùkěn ràng, chǎo le qǐlai. Zhāng jiārén hěn shēng qì, mǎshàng gěi Zhāng Yīng xiě xìn, xīwàng tā chūmiàn jiějué.|Kedua keluarga tidak mau mengalah dan bertengkar. Keluarga Zhang marah dan segera menulis surat agar Zhang Ying turun tangan.
 张英读了信，从容地写了四句诗寄回去。|Zhāng Yīng dú le xìn, cóngróng de xiě le sì jù shī jì huíqu.|Zhang Ying membaca surat itu, lalu dengan tenang mengirim balasan berupa puisi empat baris.
 诗的意思是：写信来只是为了一道墙，让他三尺又有什么关系呢？长城今天还在，可是谁还见得到当年的秦始皇？|Shī de yìsi shì: xiě xìn lái zhǐshì wèile yí dào qiáng, ràng tā sān chǐ yòu yǒu shénme guānxi ne? Chángchéng jīntiān hái zài, kěshì shéi hái jiàn dédào dāngnián de Qín Shǐhuáng?|Isinya: surat ini hanya demi sebuah tembok, apa salahnya memberinya tiga kaki? Tembok Besar masih berdiri, tetapi siapa yang masih bisa melihat Qin Shihuang?
 家里人看了，觉得很惭愧，毅然把墙往后退了三尺。|Jiā li rén kàn le, juéde hěn cánkuì, yìrán bǎ qiáng wǎng hòu tuì le sān chǐ.|Keluarganya merasa malu dan dengan tegas memundurkan tembok tiga kaki.
@@ -280,7 +280,7 @@ A|你们的感情真挚，真让人羡慕。|Nǐmen de gǎnqíng zhēnzhì, zhē
 藐视|miǎoshì|meremehkan, memandang rendah|6
 蔑视|mièshì|menghina, memandang rendah|6
 贬低|biǎndī|merendahkan (nilai)|6
-不屑一顾|bú xiè yī gù|tidak sudi melirik|6
+不屑一顾|bú xiè yí gù|tidak sudi melirik|6
 肆无忌惮|sì wú jì dàn|bertindak seenaknya tanpa takut|6
 败坏|bàihuài|merusak (nama baik, moral)|6
 堕落|duòluò|merosot moralnya|6`,
@@ -290,7 +290,7 @@ A|你们的感情真挚，真让人羡慕。|Nǐmen de gǎnqíng zhēnzhì, zhē
 藐视法律的人最后会受到法律的惩罚。|Miǎoshì fǎlǜ de rén zuìhòu huì shòudào fǎlǜ de chéngfá.|Orang yang meremehkan hukum akhirnya akan dihukum.
 他用蔑视的眼光看着敌人。|Tā yòng mièshì de yǎnguāng kàn zhe dírén.|Dia menatap musuh dengan pandangan merendahkan.
 任何人都不应该因为肤色而受到歧视。|Rènhé rén dōu bù yīnggāi yīnwèi fūsè ér shòudào qíshì.|Tidak seorang pun boleh didiskriminasi karena warna kulit.
-对别人的批评，他总是不屑一顾。|Duì biérén de pīpíng, tā zǒngshì bú xiè yī gù.|Kritik orang selalu dianggapnya angin lalu.` },
+对别人的批评，他总是不屑一顾。|Duì biérén de pīpíng, tā zǒngshì bú xiè yí gù.|Kritik orang selalu dianggapnya angin lalu.` },
       { t: 'Mengejek dan merendahkan: 嘲笑, 讥笑, 贬低', zh: '嘲笑 · 讥笑 · 贬低', p: '<b>嘲笑</b> umum; <b>讥笑</b> lebih tajam. <b>贬低</b> + 别人/作用.',
         ex: `同学们嘲笑他笨拙，他因此很自卑。|Tóngxuémen cháoxiào tā bènzhuō, tā yīncǐ hěn zìbēi.|Teman-teman mengejeknya kikuk, sehingga dia rendah diri.
 别讥笑反应迟钝的人，他们也很努力。|Bié jīxiào fǎnyìng chídùn de rén, tāmen yě hěn nǔlì.|Jangan mencemooh orang yang lamban, mereka juga berusaha.
@@ -316,7 +316,7 @@ A|你们的感情真挚，真让人羡慕。|Nǐmen de gǎnqíng zhēnzhì, zhē
     dialogs: [
       { title: 'Bos baru', lines: `
 A|你们新来的经理怎么样？|Nǐmen xīn lái de jīnglǐ zěnmeyàng?|Bagaimana manajer barumu?
-B|别提了！他又固执又霸道，谁的意见都不听。|Bié tí le! Tā yòu gùzhi yòu bàdào, shéi de yìjiàn dōu bù tīng.|Aduh, jangan tanya! Keras kepala dan sewenang-wenang, tidak mau dengar siapa pun.
+B|别提了！他又固执又霸道，谁的意见都不听。|Biétíle! Tā yòu gùzhi yòu bàdào, shéi de yìjiàn dōu bù tīng.|Aduh, jangan tanya! Keras kepala dan sewenang-wenang, tidak mau dengar siapa pun.
 A|对员工呢？|Duì yuángōng ne?|Terhadap karyawan?
 B|很粗鲁，动不动就骂人。发奖金的时候却特别吝啬。|Hěn cūlǔ, dòng bu dòng jiù màrén. Fā jiǎngjīn de shíhou què tèbié lìnsè.|Kasar, sedikit-sedikit memaki. Giliran membagi bonus, kikirnya minta ampun.
 A|也许他是嫉妒你们比他能干吧。|Yěxǔ tā shì jídù nǐmen bǐ tā nénggàn ba.|Mungkin dia iri karena kalian lebih cakap.
@@ -415,7 +415,7 @@ B|对，心胸别太狭隘，跟庸俗的人生气不值得。|Duì, xīnxiōng 
 电脑又坏了，真让人恼火。|Diànnǎo yòu huài le, zhēn ràng rén nǎohuǒ.|Komputernya rusak lagi, menjengkelkan.` },
       { t: 'Takut: 恐惧, 畏惧, 胆怯, 恐吓', zh: '恐惧 · 畏惧 · 胆怯', p: '<b>毫不畏惧</b> = tidak gentar sedikit pun. <b>恐吓</b> + orang = mengancam.',
         ex: `面对困难，他毫不畏惧。|Miànduì kùnnan, tā háo bú wèijù.|Menghadapi kesulitan, dia tidak gentar.
-第一次上台，她有些胆怯。|Dì-yī cì shàngtái, tā yǒuxiē dǎnqiè.|Pertama kali naik panggung, dia agak ciut.
+第一次上台，她有些胆怯。|Dì yī cì shàngtái, tā yǒuxiē dǎnqiè.|Pertama kali naik panggung, dia agak ciut.
 有人打电话恐吓他，要他交钱。|Yǒu rén dǎ diànhuà kǒnghè tā, yào tā jiāoqián.|Ada yang menelepon mengancamnya agar menyerahkan uang.
 那部恐怖电影让我恐惧得睡不着。|Nà bù kǒngbù diànyǐng ràng wǒ kǒngjù de shuì bu zháo.|Film horor itu membuat saya ketakutan sampai tidak bisa tidur.` },
       { t: 'Sedih dan lelah: 沮丧, 绝望, 疲惫, 无精打采', zh: '感到 + 沮丧 / 绝望 / 空虚', p: 'Perasaan ini sering memakai <b>感到</b> atau <b>觉得</b>. <b>无精打采</b> menggambarkan penampilan.',
@@ -455,7 +455,7 @@ B|他向我道了歉。可是整个下午，办公室里气氛都很沉闷。|T�
 外面下着大雨，屋里静得让人害怕。|Wàimiàn xià zhe dàyǔ, wū li jìng de ràng rén hàipà.|Di luar hujan deras, di rumah sunyi menakutkan.
 十一点左右，我忽然听见厨房的门后有声音：“咚，咚，咚……”|Shíyī diǎn zuǒyòu, wǒ hūrán tīngjiàn chúfáng de mén hòu yǒu shēngyīn: "Dōng, dōng, dōng…"|Sekitar pukul sebelas tiba-tiba kudengar suara di balik pintu dapur: “Duk, duk, duk…”
 我憋住气，一动也不敢动，恐惧像一只手抓住了我。|Wǒ biēzhù qì, yí dòng yě bù gǎn dòng, kǒngjù xiàng yì zhī shǒu zhuāzhù le wǒ.|Kutahan napas, tidak berani bergerak; rasa takut mencengkeramku.
-是小偷吗？我焦急地找手机，手抖得连号码都按不准。|Shì xiǎotōu ma? Wǒ jiāojí de zhǎo shǒujī, shǒu dǒu de lián hàomǎ dōu àn bù zhǔn.|Pencuri? Dengan cemas kucari ponsel, tanganku gemetar sampai salah menekan nomor.
+是小偷吗？我焦急地找手机，手抖得连号码都按不准。|Shì xiǎotōu ma? Wǒ jiāojí de zhǎo shǒujī, shǒu dǒu de lián hàomǎ dōu àn bùzhǔn.|Pencuri? Dengan cemas kucari ponsel, tanganku gemetar sampai salah menekan nomor.
 声音越来越大。我拿起一把雨伞，胆怯地向厨房走去。|Shēngyīn yuè lái yuè dà. Wǒ náqǐ yì bǎ yǔsǎn, dǎnqiè de xiàng chúfáng zǒu qù.|Suaranya makin keras. Kuambil payung dan dengan takut-takut berjalan ke dapur.
 我鼓起勇气，猛地推开门，大吼一声：“谁？”|Wǒ gǔqǐ yǒngqì, měng de tuīkāi mén, dà hǒu yì shēng: "Shéi?"|Kukumpulkan keberanian, kudorong pintu dan berteriak: “Siapa?”
 一双圆圆的眼睛惊讶地看着我——原来是邻居家的小猫！|Yì shuāng yuányuán de yǎnjing jīngyà de kàn zhe wǒ – yuánlái shì línjū jiā de xiǎo māo!|Sepasang mata bulat menatapku kaget: ternyata kucing tetangga!
@@ -691,9 +691,9 @@ B|是啊，可爷爷剪指甲的样子，我还记得清清楚楚。|Shì a, kě
 战国时候，齐国有一位大臣叫邹忌。他身材高大，容貌出众。|Zhànguó shíhou, Qíguó yǒu yí wèi dàchén jiào Zōu Jì. Tā shēncái gāodà, róngmào chūzhòng.|Pada Zaman Negara-Negara Berperang, di Qi ada menteri bernama Zou Ji. Tubuhnya tinggi, parasnya menonjol.
 一天早上，他穿好衣服，照着镜子问妻子：“我和城北的徐公比，谁更好看？”|Yì tiān zǎoshang, tā chuān hǎo yīfu, zhào zhe jìngzi wèn qīzi: "Wǒ hé chéngběi de Xú gōng bǐ, shéi gèng hǎokàn?"|Suatu pagi, selesai berpakaian, dia bercermin dan bertanya kepada istrinya: “Dibanding Tuan Xu di utara kota, siapa yang lebih tampan?”
 妻子说：“当然是您，徐公怎么比得上您呢？”|Qīzi shuō: "Dāngrán shì nín, Xú gōng zěnme bǐ de shang nín ne?"|Istrinya berkata: “Tentu Anda, mana bisa Tuan Xu menyamai Anda?”
-徐公是齐国有名的美男子，邹忌不太相信，又去问家里别的人和来访的客人，他们的回答都一样。|Xú gōng shì Qíguó yǒumíng de měinánzǐ, Zōu Jì bú tài xiāngxìn, yòu qù wèn jiā li biéde rén hé lái fǎng de kèrén, tāmen de huídá dōu yíyàng.|Tuan Xu terkenal sebagai pria tampan di Qi. Zou Ji kurang percaya, lalu bertanya kepada orang lain di rumah dan tamunya; jawaban mereka sama.
-第二天，徐公来了。邹忌仔细地盯着他看，觉得自己不如他；再照照镜子，更觉得差远了。|Dì-èr tiān, Xú gōng lái le. Zōu Jì zǐxì de dīng zhe tā kàn, juéde zìjǐ bùrú tā; zài zhàozhào jìngzi, gèng juéde chà yuǎn le.|Besoknya Tuan Xu datang. Zou Ji menatapnya baik-baik dan merasa kalah; bercermin lagi, terasa makin jauh bedanya.
-晚上躺在床上，他想明白了：“妻子说我好看，是因为爱我；家里人说我好看，是因为怕我；客人说我好看，是因为有事求我。”|Wǎnshang tǎng zài chuáng shang, tā xiǎng míngbai le: "Qīzi shuō wǒ hǎokàn, shì yīnwèi ài wǒ; jiā li rén shuō wǒ hǎokàn, shì yīnwèi pà wǒ; kèrén shuō wǒ hǎokàn, shì yīnwèi yǒu shì qiú wǒ."|Malamnya di tempat tidur dia paham: “Istriku bilang aku tampan karena cinta; orang rumah karena takut; tamu karena ada maunya.”
+徐公是齐国有名的美男子，邹忌不太相信，又去问家里别的人和来访的客人，他们的回答都一样。|Xú gōng shì Qíguó yǒumíng de měinánzǐ, Zōu Jì bú tài xiāngxìn, yòu qù wèn jiā li biéde rén hé láifǎng de kèrén, tāmen de huídá dōu yíyàng.|Tuan Xu terkenal sebagai pria tampan di Qi. Zou Ji kurang percaya, lalu bertanya kepada orang lain di rumah dan tamunya; jawaban mereka sama.
+第二天，徐公来了。邹忌仔细地盯着他看，觉得自己不如他；再照照镜子，更觉得差远了。|Dì èr tiān, Xú gōng lái le. Zōu Jì zǐxì de dīng zhe tā kàn, juéde zìjǐ bùrú tā; zài zhàozhào jìngzi, gèng juéde chà yuǎn le.|Besoknya Tuan Xu datang. Zou Ji menatapnya baik-baik dan merasa kalah; bercermin lagi, terasa makin jauh bedanya.
+晚上躺在床上，他想明白了：“妻子说我好看，是因为爱我；家里人说我好看，是因为怕我；客人说我好看，是因为有事求我。”|Wǎnshang tǎng zài chuáng shang, tā xiǎng míngbai le: "Qīzi shuō wǒ hǎokàn, shì yīnwèi ài wǒ; jiā li rén shuō wǒ hǎokàn, shì yīnwèi pà wǒ; kèrén shuō wǒ hǎokàn, shì yīnwèi yǒushì qiú wǒ."|Malamnya di tempat tidur dia paham: “Istriku bilang aku tampan karena cinta; orang rumah karena takut; tamu karena ada maunya.”
 于是，他去见齐威王，把这件事讲了一遍，然后说：“您身边的人，没有不爱您、不怕您、不求您的。看来，您听到的真话更少！”|Yúshì, tā qù jiàn Qí Wēiwáng, bǎ zhè jiàn shì jiǎng le yí biàn, ránhòu shuō: "Nín shēnbiān de rén, méiyǒu bú ài nín, bú pà nín, bù qiú nín de. Kànlái, nín tīngdào de zhēnhuà gèng shǎo!"|Maka dia menghadap Raja Wei dan menceritakannya, lalu berkata: “Orang di sekitar Anda semuanya mencintai, takut, atau punya permintaan. Tampaknya Anda lebih jarang lagi mendengar kebenaran!”
 国王认真地听着，说：“你说得好！”|Guówáng rènzhēn de tīng zhe, shuō: "Nǐ shuō de hǎo!"|Raja mendengarkan dengan serius dan berkata: “Tepat sekali!”
 他马上让人告诉全国：谁能指出国王的错误，就能得到奖励。|Tā mǎshàng ràng rén gàosu quán guó: shéi néng zhǐ chū guówáng de cuòwù, jiù néng dédào jiǎnglì.|Dia segera mengumumkan ke seluruh negeri: siapa yang bisa menunjukkan kesalahan raja akan diberi hadiah.
@@ -769,7 +769,7 @@ B|是啊，可爷爷剪指甲的样子，我还记得清清楚楚。|Shì a, kě
 她把饼掰成两块，给了我一半。|Tā bǎ bǐng bāichéng liǎng kuài, gěi le wǒ yíbàn.|Dia membelah kue itu dan memberiku separuh.
 别揉眼睛，手上有细菌。|Bié róu yǎnjing, shǒu shang yǒu xìjūn.|Jangan mengucek mata, tanganmu ada kumannya.
 天太冷了，他不停地搓手。|Tiān tài lěng le, tā bù tíng de cuō shǒu.|Terlalu dingin, dia terus menggosok tangan.
-弟弟掐了一朵花，被爸爸揍了一顿。|Dìdi qiā le yì duǒ huā, bèi bàba zòu le yí dùn.|Adik memetik setangkai bunga lalu dipukul ayah.
+弟弟掐了一朵花，被爸爸揍了一顿。|Dìdi qiā le yì duǒhuā, bèi bàba zòu le yí dùn.|Adik memetik setangkai bunga lalu dipukul ayah.
 药太苦，妹妹捏着鼻子喝了下去。|Yào tài kǔ, mèimei niē zhe bízi hē le xiàqu.|Obatnya pahit, adik meminumnya sambil memencet hidung.` },
       { t: 'Membawa: 扛, 挎, 捧, 捎, 搀', zh: '扛 (bahu) · 挎 (lengan) · 捧 (dua tangan)', p: 'Bahasa Mandarin membedakan cara membawa: 扛 di bahu, 挎 di lengan, 捧 dengan dua telapak, 叼 di mulut.',
         ex: `他扛着一袋米上了楼。|Tā káng zhe yí dài mǐ shang le lóu.|Dia memanggul sekarung beras ke lantai atas.
@@ -933,7 +933,7 @@ B|可以。不过最重要的还是别熬夜！|Kěyǐ. Búguò zuì zhòngyào 
 据史书记载，他发明了一种药，叫“麻沸散”。|Jù shǐshū jìzǎi, tā fāmíng le yì zhǒng yào, jiào "má fèi sàn".|Menurut catatan sejarah, dia menemukan obat bernama “mafeisan”.
 手术以前，先让患者用酒喝下去。患者很快就像喝醉了一样，什么也不知道了。|Shǒushù yǐqián, xiān ràng huànzhě yòng jiǔ hē xiàqu. Huànzhě hěn kuài jiù xiàng hēzuì le yíyàng, shénme yě bù zhīdào le.|Sebelum operasi pasien meminumnya dengan arak. Sebentar saja pasien seperti mabuk dan tidak sadar apa-apa.
 这时候，华佗才开始动刀，把坏的地方去掉，洗干净，再缝好。|Zhè shíhou, Huà Tuó cái kāishǐ dòngdāo, bǎ huài de dìfang qùdiào, xǐ gānjìng, zài fénghǎo.|Barulah Hua Tuo membedah, membuang bagian yang rusak, membersihkan, lalu menjahitnya.
-这大概是世界上很早的麻醉手术。可惜药方没有传下来。|Zhè dàgài shì shìjiè shang hěn zǎo de mázuì shǒushù. Kěxī yàofāng méiyǒu chuán xiàlai.|Barangkali ini salah satu operasi dengan bius yang paling awal di dunia. Sayang resepnya tidak diwariskan.
+这大概是世界上很早的麻醉手术。可惜药方没有传下来。|Zhè dàgài shì shìjiè shang hěn zǎo de mázuì shǒushù. Kěxī yàofāng méiyǒu zhuàn xiàlai.|Barangkali ini salah satu operasi dengan bius yang paling awal di dunia. Sayang resepnya tidak diwariskan.
 华佗还认为，预防比治疗更重要。|Huà Tuó hái rènwéi, yùfáng bǐ zhìliáo gèng zhòngyào.|Hua Tuo juga berpendapat bahwa mencegah lebih penting daripada mengobati.
 他说：“人的身体要常常活动，血脉通了，就不容易生病。就像门轴，天天转动，就不会坏。”|Tā shuō: "Rén de shēntǐ yào chángcháng huódòng, xuèmài tōng le, jiù bù róngyì shēng bìng. Jiù xiàng mén zhóu, tiāntiān zhuǎndòng, jiù bú huì huài."|Katanya: “Tubuh harus sering bergerak; kalau aliran darah lancar, orang tidak mudah sakit. Seperti engsel pintu yang tiap hari berputar tidak akan rusak.”
 他学习虎、鹿、熊、猿和鸟的动作，编了一套体操，叫“五禽戏”。|Tā xuéxí hǔ, lù, xióng, yuán hé niǎo de dòngzuò, biān le yí tào tǐcāo, jiào "wǔ qín xì".|Dia meniru gerakan harimau, rusa, beruang, kera dan burung, lalu menyusun senam bernama “wuqinxi”.
@@ -1026,7 +1026,7 @@ B|可以。不过最重要的还是别熬夜！|Kěyǐ. Búguò zuì zhòngyào 
         ex: `你想吃啥就说，甭客气！|Nǐ xiǎng chī shá jiù shuō, béng kèqi!|Mau makan apa bilang saja, tak usah sungkan!
 这菜咋这么咸？|Zhè cài zǎ zhème xián?|Masakannya kok seasin ini?
 中午没时间做饭，随便凑合一顿吧。|Zhōngwǔ méi shíjiān zuò fàn, suíbiàn còuhe yí dùn ba.|Siang ini tidak sempat masak, makan seadanya saja.
-俗话说：“饭后百步走，活到九十九。”|Súhuà shuō: "Fànhòu bǎi bù zǒu, huódào jiǔshíjiǔ."|Kata pepatah: “Seratus langkah setelah makan, hidup sampai sembilan puluh sembilan.”` },
+俗话说：“饭后百步走，活到九十九。”|Súhuàshuō: "Fànhòu bǎi bù zǒu, huódào jiǔshíjiǔ."|Kata pepatah: “Seratus langkah setelah makan, hidup sampai sembilan puluh sembilan.”` },
       { t: 'Membeli dan menakar: 筐, 粒, 秤, 罐', zh: '一筐苹果 · 一粒米 · 一罐茶叶', p: 'Ketiganya bisa menjadi satuan.',
         ex: `这筐橘子放到秤上，正好十公斤。|Zhè kuāng júzi fàngdào chèng shang, zhènghǎo shí gōngjīn.|Sekeranjang jeruk ini ditimbang pas sepuluh kilogram.
 每一粒米都是农民辛苦种出来的。|Měi yí lìmǐ dōu shì nóngmín xīnkǔ zhǒng chūlai de.|Setiap butir beras adalah hasil jerih payah petani.

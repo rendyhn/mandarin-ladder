@@ -80,7 +80,7 @@ S6.push(
 文化多元化是世界的主流。|Wénhuà duōyuánhuà shì shìjiè de zhǔliú.|Keberagaman budaya adalah arus utama dunia.
 病人要隔离两个星期。|Bìngrén yào gélí liǎng ge xīngqī.|Pasien harus diisolasi dua minggu.` },
       { t: 'Lainnya', zh: '并列第一 · 陈列 · 对照 · 解体', p: '',
-        ex: `两个学生并列第一。|Liǎng ge xuésheng bìngliè dì-yī.|Dua siswa berbagi peringkat pertama.
+        ex: `两个学生并列第一。|Liǎng ge xuésheng bìngliè dì yī.|Dua siswa berbagi peringkat pertama.
 博览会上陈列着各国的产品。|Bólǎnhuì shang chénliè zhe gè guó de chǎnpǐn.|Di pameran dipajang produk berbagai negara.
 请对照答案，列举三个例子。|Qǐng duìzhào dá'àn, lièjǔ sān ge lìzi.|Cocokkan dengan jawabannya dan sebutkan tiga contoh.
 这个词没有完全对应的翻译。|Zhège cí méiyǒu wánquán duìyìng de fānyì.|Kata ini tak punya terjemahan yang benar-benar sepadan.
@@ -182,8 +182,8 @@ A|周末来我家吃饭吧，我妈做的菜也不错！|Zhōumò lái wǒ jiā 
 这本书影响了一代以至几代人。|Zhè běnshū yǐngxiǎng le yí dài yǐzhì jǐ dài rén.|Buku ini memengaruhi satu bahkan beberapa generasi.` },
       { t: 'Tak sadar: 不由得, 不禁, 不免, 未免', zh: '不由得笑了 · 不禁哭了 · 不免紧张 · 未免太…了', p: '<b>未免</b> menyatakan keberatan halus.',
         ex: `想起往事，她不由得哭了。|Xiǎngqǐ wǎngshì, tā bùyóude kū le.|Teringat masa lalu, tanpa sadar dia menangis.
-看到这儿，我不禁笑出声来。|Kàndào zhèr, wǒ bùjīn xiào chūshēng lái.|Membaca sampai sini saya tak tahan untuk tertawa.
-第一次上台，不免有些紧张。|Dì-yī cì shàngtái, bùmiǎn yǒuxiē jǐnzhāng.|Pertama kali naik panggung, wajar agak gugup.
+看到这儿，我不禁笑出声来。|Kàndào zhèr, wǒ bùjīn xiàochū shēng lái.|Membaca sampai sini saya tak tahan untuk tertawa.
+第一次上台，不免有些紧张。|Dì yī cì shàngtái, bùmiǎn yǒuxiē jǐnzhāng.|Pertama kali naik panggung, wajar agak gugup.
 你这样说，未免太过分了。|Nǐ zhèyàng shuō, wèimiǎn tài guòfèn le.|Bicara begitu, agak keterlaluan.` },
       { t: 'Penalaran: 况且, 尚且, 倘若, 无非, 终究', zh: 'A 尚且…，何况 B… · 倘若…，就…', p: '<b>况且</b> menambah alasan. <b>尚且…何况</b> = A saja…, apalagi B.',
         ex: `大人尚且害怕，何况孩子呢？|Dàren shàngqiě hàipà, hékuàng háizi ne?|Orang dewasa saja takut, apalagi anak-anak?
@@ -354,7 +354,7 @@ A|别客气，请我吃碗面就行。|Bié kèqi, qǐng wǒ chī wǎn miàn ji�
 树林的尽头是一座山，山上有个小洞。他下了船，从洞口走进去。开始的时候很狭窄，只能走一个人；又走了几十步，前面忽然开阔起来。|Shùlín de jìntóu shì yí zuò shān, shān shang yǒu ge xiǎo dòng. Tā xià le chuán, cóng dòngkǒu zǒu jìnqu. Kāishǐ de shíhou hěn xiázhǎi, zhǐ néng zǒu yí ge rén; yòu zǒu le jǐshí bù, qiánmiàn hūrán kāikuò qǐlai.|Di ujung hutan ada gunung dengan lubang kecil. Dia turun dari perahu dan masuk. Mula-mula sempit, hanya cukup seorang; beberapa puluh langkah kemudian, di depannya tiba-tiba terbuka luas.
 土地平坦，房子整齐，田里有人种地，老人和孩子都很快乐。|Tǔdì píngtǎn, fángzi zhěngqí, tián li yǒu rén zhòng dì, lǎorén hé háizi dōu hěn kuàilè.|Tanahnya datar, rumah-rumahnya rapi, orang bertani di ladang, orang tua dan anak-anak gembira.
 村里人看见他，非常惊讶，马上请他到家里喝酒吃饭。他们说：“我们的祖先为了躲避战争，带着家人来到这里，再也没有出去过。现在外面是什么朝代？”|Cūn li rén kànjiàn tā, fēicháng jīngyà, mǎshàng qǐng tā dào jiā li hē jiǔ chī fàn. Tāmen shuō: "Wǒmen de zǔxiān wèile duǒbì zhànzhēng, dài zhe jiārén láidào zhèlǐ, zài yě méiyǒu chūqu guo. Xiànzài wàimiàn shì shénme cháodài?"|Penduduk desa terkejut melihatnya dan segera mengundangnya makan minum. Kata mereka: “Leluhur kami membawa keluarga ke sini untuk menghindari perang dan tak pernah keluar lagi. Sekarang di luar dinasti apa?”
-渔民住了几天才离开。村里人说：“这里的事，不值得对外面的人说。”|Yúmín zhù le jǐ tiāncái líkāi. Cūn li rén shuō: "Zhèlǐ de shì, bù zhídé duì wàimiàn de rén shuō."|Nelayan itu tinggal beberapa hari lalu pergi. Penduduk berkata: “Tentang tempat ini, tak perlu diceritakan kepada orang luar.”
+渔民住了几天才离开。村里人说：“这里的事，不值得对外面的人说。”|Yúmín zhù le jǐ tiān cái líkāi. Cūn li rén shuō: "Zhèlǐ de shì, bù zhídé duì wàimiàn de rén shuō."|Nelayan itu tinggal beberapa hari lalu pergi. Penduduk berkata: “Tentang tempat ini, tak perlu diceritakan kepada orang luar.”
 可是他一路上做了记号，回去就告诉了别人。奇怪的是，后来谁也找不到那条路了。|Kěshì tā yí lùshang zuò le jìhao, huíqu jiù gàosu le biérén. Qíguài de shì, hòulái shéi yě zhǎobudào nà tiáo lù le.|Namun sepanjang jalan dia membuat tanda dan sepulangnya bercerita kepada orang lain. Anehnya, kemudian tak seorang pun bisa menemukan jalan itu.
 直到今天，中国人还把美好、安静的地方叫作“世外桃源”。|Zhí dào jīntiān, Zhōngguó rén hái bǎ měihǎo, ānjìng de dìfang jiào zuò "shì wài táoyuán".|Sampai sekarang orang Tiongkok menyebut tempat yang indah dan tenang “negeri persik di luar dunia”.`,
       qs: [
@@ -478,8 +478,8 @@ A|明白了，谢谢您！|Míngbai le, xièxie nín!|Paham, terima kasih!` }
 早上九点，新来的助理小田跑上来：“请给这份合同盖个章！”可是经理还没签字。她只好跑回一楼。|Zǎoshang jiǔ diǎn, xīn lái de zhùlǐ Xiǎo Tián pǎo shànglai: "Qǐng gěi zhè fèn hétong gài ge zhāng!" Kěshì jīnglǐ hái méi qiān zì. Tā zhǐhǎo pǎohuí yì lóu.|Pukul sembilan pagi, asisten baru Xiao Tian berlari naik: “Tolong cap kontrak ini!” Padahal manajer belum tanda tangan. Terpaksa dia lari kembali ke lantai satu.
 十点，她又来了。这次签字有了，附件却忘在了桌子上。|Shí diǎn, tā yòu lái le. Zhè cì qiān zì yǒu le, fùjiàn què wàng zài le zhuōzi shang.|Pukul sepuluh dia datang lagi. Kali ini tanda tangannya ada, tetapi lampirannya tertinggal di meja.
 十一点，附件拿来了，日期又写错了。小田一天跑了八次楼梯，累得坐在地上，差点儿泄气。|Shíyī diǎn, fùjiàn ná lái le, rìqī yòu xiěcuò le. Xiǎo Tián yì tiān pǎo le bā cì lóutī, lèi de zuò zài dìshang, chàdiǎnr xièqì.|Pukul sebelas lampirannya dibawa, tanggalnya salah tulis. Xiao Tian delapan kali naik turun tangga sehari, duduk di lantai kelelahan, nyaris patah semangat.
-晚上，她没有回家，而是动手写了一张纸：第一步做什么，第二步找谁，需要哪些附件，画得一目了然。|Wǎnshang, tā méiyǒu huíjiā, ér shì dòngshǒu xiě le yì zhāng zhǐ: dì-yī bù zuò shénme, dì-èr bù zhǎo shéi, xūyào nǎxiē fùjiàn, huà de yí mù liǎo rán.|Malamnya dia tidak pulang, tetapi menulis selembar kertas: langkah pertama apa, langkah kedua menemui siapa, lampiran apa yang perlu, semuanya jelas sekali.
-第二天，这张纸贴在了我的抽屉上面。从此以后，再也没有人白跑一次。|Dì-èr tiān, zhè zhāng zhǐ tiē zài le wǒ de chōuti shàngmiàn. Cóngcǐ yǐhòu, zài yě méiyǒu rén bái pǎo yí cì.|Keesokan harinya kertas itu ditempel di atas laciku. Sejak itu tak ada lagi yang naik sia-sia.
+晚上，她没有回家，而是动手写了一张纸：第一步做什么，第二步找谁，需要哪些附件，画得一目了然。|Wǎnshang, tā méiyǒu huíjiā, ér shì dòngshǒu xiě le yì zhāng zhǐ: dì yī bù zuò shénme, dì èr bù zhǎo shéi, xūyào nǎxiē fùjiàn, huà de yí mù liǎo rán.|Malamnya dia tidak pulang, tetapi menulis selembar kertas: langkah pertama apa, langkah kedua menemui siapa, lampiran apa yang perlu, semuanya jelas sekali.
+第二天，这张纸贴在了我的抽屉上面。从此以后，再也没有人白跑一次。|Dì èr tiān, zhè zhāng zhǐ tiē zài le wǒ de chōuti shàngmiàn. Cóngcǐ yǐhòu, zài yě méiyǒu rén bái pǎo yí cì.|Keesokan harinya kertas itu ditempel di atas laciku. Sejak itu tak ada lagi yang naik sia-sia.
 经理看了很高兴，说：“遭遇麻烦的人很多，动手解决麻烦的人很少。”|Jīnglǐ kàn le hěn gāoxìng, shuō: "Zāoyù máfan de rén hěn duō, dòngshǒu jiějué máfan de rén hěn shǎo."|Manajer senang melihatnya: “Orang yang mengalami kerepotan banyak, yang turun tangan menyelesaikannya sedikit.”
 我也很高兴。不过，小田现在很少来看我了，我有点儿想她。|Wǒ yě hěn gāoxìng. Búguò, Xiǎo Tián xiànzài hěn shǎo lái kàn wǒ le, wǒ yǒudiǎnr xiǎng tā.|Aku juga senang. Hanya saja, Xiao Tian sekarang jarang menjengukku. Aku agak merindukannya.`,
       qs: [
@@ -913,7 +913,7 @@ A|好，再给我拿一张名片，以后我再来。|Hǎo, zài gěi wǒ ná y�
       { t: '局: 局部, 全局, 局限, 布局, 格局', zh: '局部地区 · 影响全局 · 局限于 · 城市布局', p: '',
         ex: `明天局部地区有雨。|Míngtiān júbù dìqū yǒu yǔ.|Besok sebagian daerah hujan.
 这一步棋影响全局，举足轻重。|Zhè yí bù qí yǐngxiǎng quánjú, jǔ zú qīng zhòng.|Langkah catur ini memengaruhi keseluruhan, sangat menentukan.
-学习不要局限于课本。|Xuéxí bú yào júxiàn yú kèběn.|Belajar jangan terbatas pada buku pelajaran.
+学习不要局限于课本。|Xuéxí bú yào júxiànyú kèběn.|Belajar jangan terbatas pada buku pelajaran.
 新机场改变了城市的布局，也改变了交通的格局。|Xīn jīchǎng gǎibiàn le chéngshì de bùjú, yě gǎibiàn le jiāotōng de géjú.|Bandara baru mengubah tata kota dan tatanan transportasi.` },
       { t: 'Perubahan: 演变, 更新, 扭转, 急剧, 停滞, 与日俱增', zh: '急剧下降 · 停滞不前 · 扭转局面', p: '',
         ex: `汉字是从图画演变来的。|Hànzì shì cóng túhuà yǎnbiàn lái de.|Hanzi berkembang dari gambar.
@@ -1084,8 +1084,8 @@ B|周日没问题，我请客！|Zhōurì méi wèntí, wǒ qǐngkè!|Minggu bis
     reading: { title: '曾子杀猪', id: 'Zengzi menyembelih babi', lines: `
 曾子是孔子的学生。有一天，他的妻子要去市场，孩子哭着要一起去。|Zēngzǐ shì Kǒngzǐ de xuésheng. Yǒu yì tiān, tā de qīzi yào qù shìchǎng, háizi kū zhe yào yìqǐ qù.|Zengzi adalah murid Konfusius. Suatu hari istrinya mau ke pasar, anaknya menangis minta ikut.
 妻子没有办法，就随便说了一句：“你在家好好儿等着，妈妈回来就杀猪给你吃肉！”孩子听了，高兴地回家了。|Qīzi méiyǒu bànfǎ, jiù suíbiàn shuō le yí jù: "Nǐ zài jiā hǎohāor děng zhe, māma huílai jiù shā zhū gěi nǐ chī ròu!" Háizi tīng le, gāoxìng de huíjiā le.|Karena kewalahan, sang istri berkata sekenanya: “Tunggu baik-baik di rumah, pulang nanti ibu sembelih babi supaya kamu makan daging!” Anak itu pulang dengan gembira.
-妻子从市场回来，不料看见曾子拿着刀，正准备杀猪。她急忙拦住他：“我只是跟孩子开玩笑，你怎么当真了？”|Qīzi cóng shìchǎng huílai, búliào kànjiàn Zēngzǐ ná zhe dāo, zhèng zhǔnbèi shā zhū. Tā jímáng lánzhù tā: "Wǒ zhǐshì gēn háizi kāi wánxiào, nǐ zěnme dàng zhēn le?"|Sepulang dari pasar, tak disangka dia melihat Zengzi memegang pisau, siap menyembelih babi. Dia buru-buru mencegah: “Aku cuma bercanda dengan anak, kok kamu anggap sungguhan?”
-曾子斩钉截铁地说：“跟孩子不能开这种玩笑！孩子还小，什么都是向父母学的。今天你骗他，就是教他骗人。母亲骗了孩子，孩子以后就不相信母亲了，这样怎么能教育好他呢？”|Zēngzǐ zhǎn dīng jié tiě de shuō: "Gēn háizi bù néng kāi zhè zhǒng wánxiào! Háizi hái xiǎo, shénme dōu shì xiàng fùmǔ xué de. Jīntiān nǐ piàn tā, jiù shì jiāo tā piàn rén. Mǔqīn piàn le háizi, háizi yǐhòu jiù bù xiāngxìn mǔqīn le, zhèyàng zěnme néng jiàoyù hǎo tā ne?"|Zengzi berkata tegas: “Dengan anak tak boleh bercanda begini! Anak masih kecil, semua dipelajarinya dari orang tua. Hari ini kamu menipunya, berarti mengajarinya menipu. Kalau ibu menipu anak, kelak anak tak percaya lagi pada ibunya. Mana bisa mendidiknya dengan baik?”
+妻子从市场回来，不料看见曾子拿着刀，正准备杀猪。她急忙拦住他：“我只是跟孩子开玩笑，你怎么当真了？”|Qīzi cóng shìchǎng huílai, búliào kànjiàn Zēngzǐ ná zhe dāo, zhèng zhǔnbèi shā zhū. Tā jímáng lánzhù tā: "Wǒ zhǐshì gēn háizi kāi wánxiào, nǐ zěnme dàngzhēn le?"|Sepulang dari pasar, tak disangka dia melihat Zengzi memegang pisau, siap menyembelih babi. Dia buru-buru mencegah: “Aku cuma bercanda dengan anak, kok kamu anggap sungguhan?”
+曾子斩钉截铁地说：“跟孩子不能开这种玩笑！孩子还小，什么都是向父母学的。今天你骗他，就是教他骗人。母亲骗了孩子，孩子以后就不相信母亲了，这样怎么能教育好他呢？”|Zēngzǐ zhǎn dīng jié tiě de shuō: "Gēn háizi bù néng kāi zhè zhǒng wánxiào! Háizi hái xiǎo, shénme dōu shì xiàng fùmǔ xué de. Jīntiān nǐ piàn tā, jiù shì jiào tā piàn rén. Mǔqīn piàn le háizi, háizi yǐhòu jiù bù xiāngxìn mǔqīn le, zhèyàng zěnme néng jiàoyù hǎo tā ne?"|Zengzi berkata tegas: “Dengan anak tak boleh bercanda begini! Anak masih kecil, semua dipelajarinya dari orang tua. Hari ini kamu menipunya, berarti mengajarinya menipu. Kalau ibu menipu anak, kelak anak tak percaya lagi pada ibunya. Mana bisa mendidiknya dengan baik?”
 妻子愣住了，想了想，觉得他说得有道理。|Qīzi lèngzhù le, xiǎng le xiǎng, juéde tā shuō de yǒu dàolǐ.|Istrinya tertegun, berpikir sejenak, dan merasa dia benar.
 那天晚上，孩子真的吃到了猪肉。更重要的是，他知道了：爸爸妈妈说的话，是算数的。|Nà tiān wǎnshang, háizi zhēn de chīdào le zhūròu. Gèng zhòngyào de shì, tā zhīdào le: bàba māma shuō dehuà, shì suànshù de.|Malam itu anak mereka sungguh makan daging babi. Yang lebih penting, dia tahu: kata-kata ayah ibunya bisa dipegang.`,
       qs: [
@@ -1172,7 +1172,7 @@ B|周日没问题，我请客！|Zhōurì méi wèntí, wǒ qǐngkè!|Minggu bis
       { t: 'Isyarat dan gerak: 示意, 手势, 停顿, 视线, 迈', zh: '用手势示意 · 停顿一下 · 迈开步伐', p: '',
         ex: `他用手势示意我坐下。|Tā yòng shǒushì shìyì wǒ zuòxià.|Dia memberi isyarat tangan agar aku duduk.
 她停顿了一下，陷入了沉思。|Tā tíngdùn le yíxià, xiànrù le chénsī.|Dia berhenti sejenak dan tenggelam dalam renungan.
-孩子勇敢地迈出了第一步。|Háizi yǒnggǎn de màichū le dì-yī bù.|Anak itu dengan berani melangkahkan langkah pertama.
+孩子勇敢地迈出了第一步。|Háizi yǒnggǎn de màichū le dì yī bù.|Anak itu dengan berani melangkahkan langkah pertama.
 大树挡住了我的视线。|Dàshù dǎngzhù le wǒ de shìxiàn.|Pohon besar menghalangi pandanganku.
 运动员加快了步伐。|Yùndòngyuán jiākuài le bùfá.|Atlet mempercepat langkahnya.` },
       { t: 'Hormat dan misi: 崇拜, 崇敬, 使命, 称号, 树立, 鞭策', zh: '崇拜明星 · 树立榜样 · 获得称号', p: '',
@@ -1187,7 +1187,7 @@ B|周日没问题，我请客！|Zhōurì méi wèntí, wǒ qǐngkè!|Minggu bis
 在大海面前，人显得很渺小。|Zài dàhǎi miànqián, rén xiǎnde hěn miǎoxiǎo.|Di hadapan laut, manusia tampak sangat kecil.
 这个网站的用户已经超过一亿。|Zhège wǎngzhàn de yònghù yǐjīng chāoguò yíyì.|Pengguna situs ini sudah melebihi seratus juta.
 爷爷见多识广，用通俗的比喻讲科学。|Yéye jiàn duō shí guǎng, yòng tōngsú de bǐyù jiǎng kēxué.|Kakek luas pengalamannya, menjelaskan sains dengan perumpamaan yang mudah.
-我的第一位启蒙老师是妈妈。|Wǒ de dì-yī wèi qǐméng lǎoshī shì māma.|Guru pertamaku adalah ibu.
+我的第一位启蒙老师是妈妈。|Wǒ de dì yī wèi qǐméng lǎoshī shì māma.|Guru pertamaku adalah ibu.
 不要总是依靠别人，自己说的话要算数。|Bú yào zǒngshì yīkào biérén, zìjǐ shuō dehuà yào suànshù.|Jangan selalu mengandalkan orang lain, kata-kata sendiri harus dipegang.
 中国的变化举世瞩目，让人觉得不可思议。|Zhōngguó de biànhuà jǔ shì zhǔ mù, ràng rén juéde bù kě sīyì.|Perubahan Tiongkok menjadi perhatian dunia, terasa menakjubkan.
 旅行能开阔视野。|Lǚxíng néng kāikuò shìyě.|Bepergian memperluas cakrawala.

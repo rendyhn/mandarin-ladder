@@ -64,21 +64,14 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 长期|chángqī|jangka panjang|5
 所谓|suǒwèi|yang disebut|5
 摒弃|bìngqì|meninggalkan, membuang|6
-传承|chuánchéng|mewariskan|6
-淡化|dànhuà|meredupkan|6
-颠覆|diānfù|menjungkirbalikkan|6
 机制|jīzhì|mekanisme|6
 可持续|kě chíxù|berkelanjutan|6
-理念|lǐniàn|filosofi, konsep|6
-权益|quányì|hak dan kepentingan|6
 融合|rónghé|berpadu|6
-深远|shēnyuǎn|jangka panjang (pengaruh)|6
-统筹|tǒngchóu|mengoordinasikan|6
-衍生|yǎnshēng|turunan|6`
+深远|shēnyuǎn|jangka panjang (pengaruh)|6`
 });
 
 stage({
-  id: 's7', no: 7, guide: true, lessons: S7, soon: 'Baru 24 dari 55 pelajaran Tahap 7 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Profesional', zh: '高等', lv: 'var(--lv7)',
+  id: 's7', no: 7, guide: true, lessons: S7, soon: 'Baru 50 dari 55 pelajaran Tahap 7 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Profesional', zh: '高等', lv: 'var(--lv7)',
   targets: ['HSK 3.0 · 7–9'],
   blurb: 'Level baru HSK 3.0: ±11.000 kata, 3.000+ hanzi. Satu ujian, skor menentukan level 7, 8 atau 9. Termasuk berbicara dan menerjemahkan.',
   html: () => `
@@ -123,7 +116,6 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Pelajara
 秉持|bǐngchí|memegang teguh|7
 诚然|chéngrán|memang benar|7
 充斥|chōngchì|dipenuhi (hal negatif)|7
-筹措|chóucuò|menggalang (dana)|7
 雏形|chúxíng|bentuk awal|7
 殆尽|dàijìn|hampir habis|7
 诋毁|dǐhuǐ|memfitnah|7
@@ -132,27 +124,19 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Pelajara
 斐然|fěirán|gemilang|7
 亘古|gèngǔ|sejak zaman dahulu|7
 归根结底|guī gēn jié dǐ|pada akhirnya|7
-涵盖|hángài|mencakup|7
-毫不犹豫|háo bù yóuyù|tanpa ragu|7
 讳言|huìyán|enggan menyebut|7
 汲取|jíqǔ|menimba (pelajaran)|7
 践行|jiànxíng|mempraktikkan|7
-截然不同|jiérán bù tóng|sama sekali berbeda|7
-精髓|jīngsuǐ|intisari|7
 可圈可点|kě quān kě diǎn|patut dipuji|7
 匮乏|kuìfá|kekurangan|7
-滥用|lànyòng|menyalahgunakan|7
 屡见不鲜|lǚ jiàn bù xiān|sudah sering terjadi|7
 秉性|bǐngxìng|watak|7
-蓬勃|péngbó|bergairah, berkembang pesat|7
 迄今|qìjīn|hingga kini|7
 倾注|qīngzhù|mencurahkan|7
 诠释|quánshì|menafsirkan|7
 甄别|zhēnbié|menyaring, memilah|7
 推崇|tuīchóng|menjunjung|7
-微妙|wēimiào|halus, pelik|7
 相得益彰|xiāng dé yì zhāng|saling menonjolkan|7
-一概而论|yígài ér lùn|menyamaratakan|7
 因地制宜|yīn dì zhì yí|menyesuaikan dengan kondisi setempat|7
 蕴含|yùnhán|mengandung (makna)|7
 运筹帷幄|yùn chóu wéi wò|menyusun strategi dari balik layar|7
