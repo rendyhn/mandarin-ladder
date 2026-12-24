@@ -731,7 +731,7 @@ A|好，这个结论我同意！|Hǎo, zhège jiélùn wǒ tóngyì!|Baik, kesim
         ['孔子最后怎么样？', '没有得出结论', '赞成第一个孩子', '赞成第二个孩子', '生气地走了', 'Teks: 也没有得出结论.'],
         ['这个故事说明什么？', '有学问的人也有不知道的事', '孩子不应该争论', '太阳很大', '中午不要出门', 'Teks: 再有学问的人，也有不知道的事.']
       ] },
-    note: `<p>Kisah ini dari <b>《列子》</b>, bab 汤问. Jawaban ilmu sekarang: jarak matahari pagi dan siang praktis sama. Matahari di ufuk tampak besar karena <b>ilusi mata</b>, dan siang lebih panas karena sinarnya jatuh lebih tegak.</p>
+    note: `<p>Kisah ini dari <b>《列子》</b>, bab 汤问. Jawaban ilmu sekarang: jarak matahari pagi dan siang praktis sama. Matahari di ufuk tampak besar karena <b>ilusi mata</b>, dan siang lebih panas karena sinarnya jatuh lebih tegak. <b>要命</b> (yào mìng) = setengah mati, sangat: 热得要命.</p>
 <p>Membantah dengan sopan: <b>我不太同意你的看法</b>, <b>我理解你的意思，不过……</b>, <b>换个角度想……</b>. Bedakan <b>观点</b> (pendapat tentang satu hal) dan <b>观念</b> (cara pandang yang mengakar).</p>`
   },
   {

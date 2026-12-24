@@ -96,7 +96,7 @@ B|别急，我会！你先去化妆，十分钟就好。|Bié jí, wǒ huì! Nǐ
 说到中国女性的衣裳，很多人首先想到的是旗袍。|Shuōdào Zhōngguó nǚxìng de yīshang, hěn duō rén shǒuxiān xiǎngdào de shì qípáo.|Bicara busana perempuan Tiongkok, banyak orang pertama-tama teringat qipao.
 旗袍跟清代满族人的长袍有一定的关系，但是样子已经很不一样了。|Qípáo gēn Qīngdài Mǎnzú rén de chángpáo yǒu yídìng de guānxi, dànshì yàngzi yǐjīng hěn bù yíyàng le.|Qipao ada kaitannya dengan jubah panjang orang Manchu pada zaman Qing, tetapi bentuknya sudah jauh berbeda.
 从前的长袍又宽又大，从外面看不出身材。|Cóngqián de chángpáo yòu kuān yòu dà, cóng wàimiàn kàn bu chū shēncái.|Jubah dulu lebar dan besar, bentuk tubuh tidak terlihat dari luar.
-二十世纪二十年代，上海的女学生和女演员开始穿一种新的旗袍。|Èrshí shìjì èrshí niándài, Shànghǎi de nǚ xuésheng hé nǚ yǎnyuán kāishǐ chuān yì zhǒng xīn de qípáo.|Pada 1920-an, para siswi dan aktris Shanghai mulai mengenakan qipao jenis baru.
+二十世纪二十年代，上海的女学生和女演员开始穿一种新的旗袍。|Èrshí shìjì èrshí niándài, Shànghǎi de nǚ xuésheng hé nǚyǎnyuán kāishǐ chuān yì zhǒng xīn de qípáo.|Pada 1920-an, para siswi dan aktris Shanghai mulai mengenakan qipao jenis baru.
 裁缝们学习了西方的办法，把衣服做得越来越合身。|Cáifeng men xuéxí le xīfāng de bànfǎ, bǎ yīfu zuò de yuè lái yuè héshēn.|Para penjahit belajar teknik Barat dan membuatnya makin pas di badan.
 到了三十年代，旗袍的款式几乎年年都在变：一会儿长，一会儿短；领子一会儿高，一会儿低。|Dào le sānshí niándài, qípáo de kuǎnshì jīhū niánnián dōu zài biàn: yíhuìr cháng, yíhuìr duǎn; lǐngzi yíhuìr gāo, yíhuìr dī.|Pada 1930-an modelnya hampir berubah tiap tahun: kadang panjang, kadang pendek; kerahnya kadang tinggi, kadang rendah.
 做一件好旗袍很不容易。裁缝要量很多尺寸，连一个小小的纽扣儿也要用手慢慢地做。|Zuò yí jiàn hǎo qípáo hěn bù róngyì. Cáifeng yào liàng hěn duō chǐcùn, lián yí ge xiǎoxiǎo de niǔkòur yě yào yòng shǒu mànmàn de zuò.|Membuat qipao yang bagus tidak mudah. Penjahit mengukur banyak bagian, bahkan kancing kecil pun dibuat perlahan dengan tangan.
@@ -110,7 +110,7 @@ B|别急，我会！你先去化妆，十分钟就好。|Bié jí, wǒ huì! Nǐ
       ] },
     note: `<p>Asal-usul qipao masih dibahas para ahli: sebagian menekankan jubah Manchu, sebagian menekankan busana baru Shanghai tahun 1920-an.</p>
 <p>Kosakata bantu: <b>满族</b> (Mǎnzú) suku Manchu, <b>长袍</b> (chángpáo) jubah panjang, <b>领子</b> (lǐngzi) kerah, <b>合身</b> (héshēn) pas di badan, <b>尺寸</b> (chǐcùn) ukuran.</p>
-<p>Kata dari pelajaran berikutnya: <b>嘛</b> (ma) dong, kan (partikel), <b>场合</b> (chǎnghé) kesempatan, acara.</p>`
+<p>Kata dari pelajaran berikutnya: <b>嘛</b> (ma) dong, kan, <b>场合</b> (chǎnghé) kesempatan, acara.</p>`
   },
   {
     id: '6-12', title: 'Kota dan lalu lintas', zh: '赵州桥',
@@ -194,7 +194,7 @@ B|别急，我会！你先去化妆，十分钟就好。|Bié jí, wǒ huì! Nǐ
 指南针是航行的好帮手。|Zhǐnánzhēn shì hángxíng de hǎo bāng shǒu.|Kompas adalah penolong yang baik dalam pelayaran.
 老鹰在天空中盘旋。|Lǎoyīng zài tiānkōng zhōng pánxuán.|Elang berputar-putar di langit.
 飞机舱里很安静。|Fēijī cāng li hěn ānjìng.|Kabin pesawat sunyi.
-新的团队需要一段时间磨合。|Xīn de tuánduì xūyào yí duànshíjiān móhé.|Tim baru butuh waktu untuk saling menyesuaikan.
+新的团队需要一段时间磨合。|Xīn de tuánduì xūyào yí duàn shíjiān móhé.|Tim baru butuh waktu untuk saling menyesuaikan.
 他的成绩超越了所有对手。|Tā de chéngjì chāoyuè le suǒyǒu duìshǒu.|Hasilnya melampaui semua lawan.
 公共场所不能抽烟。|Gōnggòng chǎngsuǒ bù néng chōu yān.|Dilarang merokok di tempat umum.` }
     ],
@@ -210,7 +210,7 @@ A|不如咱们先乘公共汽车进城吧。|Bùrú zánmen xiān chéng gōngg�
 B|也行，明天再来取车。|Yě xíng, míngtiān zài lái qǔ chē.|Boleh juga, besok baru ambil mobilnya.` }
     ],
     reading: { title: '赵州桥', id: 'Jembatan Zhaozhou', lines: `
-河北省有一座非常古老的石桥，叫赵州桥，也叫安济桥。|Héběishěng yǒu yí zuò fēicháng gǔlǎo de shíqiáo, jiào Zhàozhōu Qiáo, yě jiào ānjìqiáo.|Di Provinsi Hebei ada jembatan batu yang sangat tua bernama Zhaozhou, disebut juga Jembatan Anji.
+河北省有一座非常古老的石桥，叫赵州桥，也叫安济桥。|Héběishěng yǒu yí zuò fēicháng gǔlǎo de shíqiáo, jiào Zhàozhōu Qiáo, yě jiào Ānjì Qiáo.|Di Provinsi Hebei ada jembatan batu yang sangat tua bernama Zhaozhou, disebut juga Jembatan Anji.
 它是隋代一位叫李春的工匠设计的，到现在已经有一千四百年左右了。|Tā shì Suídài yí wèi jiào Lǐ Chūn de gōngjiàng shèjì de, dào xiànzài yǐjīng yǒu yìqiān sìbǎi nián zuǒyòu le.|Jembatan ini dirancang Li Chun, seorang ahli bangunan zaman Sui, sekitar 1.400 tahun lalu.
 那时候没有水泥，也没有机器，人们只用石头，就造出了一座六十多米长的大桥。|Nà shíhou méiyǒu shuǐní, yě méiyǒu jīqì, rénmen zhǐ yòng shítou, jiù zàochū le yí zuò liùshí duō mǐ cháng de dàqiáo.|Waktu itu belum ada semen maupun mesin; hanya dengan batu orang membangun jembatan sepanjang enam puluh meter lebih.
 最特别的是，桥下面没有柱子，只有一个大拱，像天上的彩虹。|Zuì tèbié de shì, qiáo xiàmiàn méiyǒu zhùzi, zhǐyǒu yí ge dà gǒng, xiàng tiānshàng de cǎihóng.|Yang paling istimewa, di bawahnya tidak ada tiang, hanya satu lengkung besar seperti pelangi.
@@ -450,7 +450,7 @@ A|辛苦了，要继续注意天气变化。|Xīnkǔ le, yào jìxù zhùyì ti�
       ] },
     note: `<p>Kisah ini berasal dari <b>《后汉书·张衡传》</b>. Karena uraian di buku itu singkat dan alat aslinya hilang, cara kerja dan ketepatannya masih diperdebatkan.</p>
 <p>Kosakata bantu: <b>蟾蜍</b> (chánchú) katak buduk, <b>岩浆</b> (yánjiāng) lava, <b>彗星</b> (huìxīng) komet, <b>灭绝</b> (mièjué) punah, <b>大坝</b> (dàbà) bendungan, <b>喷发</b> (pēnfā) meletus, <b>浓雾</b> (nóngwù) kabut tebal, <b>铜球</b> (tóngqiú) bola perunggu.</p>
-<p>Kata dari pelajaran berikutnya: <b>分明</b> (fēnmíng) jelas, <b>庄稼</b> (zhuāngjià) tanaman pangan, <b>能量</b> (néngliàng) energi, <b>仪器</b> (yíqì) alat, instrumen.</p>`
+<p>Kata dari pelajaran berikutnya: <b>分明</b> (fēnmíng) jelas, tegas, <b>庄稼</b> (zhuāngjià) tanaman pangan, <b>能量</b> (néngliàng) energi, <b>仪器</b> (yíqì) alat, instrumen.</p>`
   },
   {
     id: '6-15', title: 'Hewan dan tumbuhan', zh: '拔苗助长',
@@ -513,7 +513,7 @@ A|辛苦了，要继续注意天气变化。|Xīnkǔ le, yào jìxù zhùyì ti�
 桃花的花蕾一夜之间都盛开了。|Táohuā de huālěi yí yè zhījiān dōu shèngkāi le.|Kuncup bunga persik mekar semua dalam semalam.
 天气太干，花都枯萎了。|Tiānqì tài gān, huā dōu kūwěi le.|Cuacanya terlalu kering, bunganya layu semua.` },
       { t: 'Satuan tanaman: 株, 丛, 枝', zh: '一株树 · 一丛草 · 一枝花', p: '<b>株</b> untuk pohon/tanaman utuh, <b>丛</b> untuk rumpun, <b>枝</b> untuk setangkai.',
-        ex: `院子里有两株苹果树和一丛竹子。|Yuànzi li yǒu liǎng zhū píngguǒ shù hé yì cóng zhúzi.|Di halaman ada dua pohon apel dan serumpun bambu.
+        ex: `院子里有两株苹果树和一丛竹子。|Yuànzi li yǒu liǎng zhū píngguǒshù hé yì cóng zhúzi.|Di halaman ada dua pohon apel dan serumpun bambu.
 她手里拿着一枝花，树梢上有两只鸟。|Tā shǒu li ná zhe yì zhī huā, shùshāo shang yǒu liǎng zhī niǎo.|Dia memegang setangkai bunga; di pucuk pohon ada dua burung.` },
       { t: 'Memelihara dan menanam: 饲养, 种植, 栽培, 培育', zh: '饲养牲畜 · 种植稻谷 · 培育新品种', p: '<b>饲养</b> untuk hewan, <b>种植</b> dan <b>栽培</b> untuk tanaman, <b>培育</b> untuk varietas baru atau orang.',
         ex: `他们家饲养牲畜，也种植庄稼。|Tāmen jiā sìyǎng shēngchù, yě zhòngzhí zhuāngjia.|Keluarga mereka memelihara ternak dan juga bertani.
@@ -534,7 +534,7 @@ A|辛苦了，要继续注意天气变化。|Xīnkǔ le, yào jìxù zhùyì ti�
     ],
     dialogs: [
       { title: 'Di museum alam', lines: `
-A|哇，这儿有这么多动物标本！|Wa, zhèr yǒu zhème duō dòngwù biāoběn!|Wah, spesimen hewannya banyak sekali!
+A|哇，这儿有这么多动物标本！|Wā, zhèr yǒu zhème duō dòngwù biāoběn!|Wah, spesimen hewannya banyak sekali!
 B|是啊，飞禽走兽什么都有。你看那只鸽子，跟真的一样。|Shì a, fēi qín zǒu shòu shénme dōu yǒu. Nǐ kàn nà zhī gēzi, gēn zhēn de yíyàng.|Iya, segala burung dan binatang ada. Lihat merpati itu, seperti hidup.
 A|这些贝壳真漂亮，是从哪儿来的？|Zhèxiē bèiké zhēn piàoliang, shì cóng nǎr lái de?|Kerang-kerang ini cantik sekali, dari mana?
 B|是从南海收集来的，有几百个品种呢。|Shì cóng Nán Hǎi shōují lái de, yǒu jǐbǎi ge pǐnzhǒng ne.|Dikumpulkan dari Laut Cina Selatan, ada ratusan jenis.
@@ -756,12 +756,12 @@ B|我女儿长大了！|Wǒ nǚ'ér zhǎngdà le!|Anak Ibu sudah besar!` }
 他的论文论证得非常严密。|Tā de lùnwén lùnzhèng de fēicháng yánmì.|Pembuktian dalam makalahnya sangat ketat.
 测量越精确，结果越可靠。|Cèliáng yuè jīngquè, jiéguǒ yuè kěkào.|Makin akurat pengukurannya, makin andal hasilnya.` },
       { t: 'Cahaya, gelombang, gaya', zh: '反射 · 放射 · 频率 · 摩擦', p: '',
-        ex: `镜子可以反射光。|Jìngzi kěyǐ fǎnshè guāng.|Cermin bisa memantulkan cahaya.
+        ex: `镜子可以反射光。|Jìngzi kěyǐ fǎnshèguāng.|Cermin bisa memantulkan cahaya.
 太阳放射出耀眼的光芒。|Tàiyáng fàngshè chū yàoyǎn de guāngmáng.|Matahari memancarkan cahaya yang menyilaukan.
 声音的频率越高，听起来越尖。|Shēngyīn de pínlǜ yuè gāo, tīng qǐlai yuè jiān.|Makin tinggi frekuensi suara, makin melengking terdengarnya.
 两只手互相摩擦，就会变热。|Liǎng zhī shǒu hùxiāng mócā, jiù huì biàn rè.|Kalau dua tangan digesekkan, akan menjadi hangat.
 空气可以被压缩，水很难被压缩。|Kōngqì kěyǐ bèi yāsuō, shuǐ hěn nán bèi yāsuō.|Udara bisa dimampatkan, air sulit dimampatkan.
-用杠杆，一个人也能抬起大石头。|Yòng gànggǎn, yí ge rén yě néng táiqǐ dà shítou.|Dengan tuas, satu orang pun bisa mengangkat batu besar.
+用杠杆，一个人也能抬起大石头。|Yòng gànggǎn, yí ge rén yě néng táiqǐ dàshítou.|Dengan tuas, satu orang pun bisa mengangkat batu besar.
 教育经费占很大的比重，数额每年都在增加。|Jiàoyù jīngfèi zhàn hěn dà de bǐzhòng, shù'é měi nián dōu zài zēngjiā.|Dana pendidikan mengambil porsi besar, jumlahnya naik setiap tahun.
 这纯粹是运气，不是我的本领。|Zhè chúncuì shì yùnqi, bú shì wǒ de běnlǐng.|Ini semata-mata keberuntungan, bukan kemampuan saya.` }
     ],
@@ -773,7 +773,7 @@ A|器材在哪儿？|Qìcái zài nǎr?|Peralatannya di mana?
 B|在那边的柜子里。用完仪器要放回原来的地方。|Zài nàbiān de guìzi li. Yòngwán yíqì yào fànghuí yuánlái de dìfang.|Di lemari sebelah sana. Setelah dipakai, alatnya dikembalikan ke tempat semula.
 A|咦，油怎么在上面？|Yí, yóu zěnme zài shàngmiàn?|Lo, kok minyaknya di atas?
 B|因为油的密度比较小。你再用放大镜看看这些盐。|Yīnwèi yóu de mìdù bǐjiào xiǎo. Nǐ zài yòng fàngdà jìng kànkan zhèxiē yán.|Karena massa jenis minyak lebih kecil. Sekarang lihat garam ini dengan kaca pembesar.
-A|哇，放大以后，一粒一粒的都是小方块！|Wa, fàngdà yǐhòu, yí lì yi lì de dōu shì xiǎo fāngkuài!|Wah, setelah diperbesar, tiap butirnya kotak-kotak kecil!
+A|哇，放大以后，一粒一粒的都是小方块！|Wā, fàngdà yǐhòu, yí lì yi lì de dōu shì xiǎo fāngkuài!|Wah, setelah diperbesar, tiap butirnya kotak-kotak kecil!
 B|对，这就是结晶。|Duì, zhè jiù shì jiéjīng.|Betul, itulah kristal.` }
     ],
     reading: { title: '阿基米德与王冠', id: 'Archimedes dan mahkota', lines: `
@@ -907,7 +907,7 @@ B|好，听完再回家。|Hǎo, tīngwán zài huíjiā.|Oke, selesai itu baru 
       ] },
     note: `<p>Data misi dari Xinhua dan Badan Antariksa Nasional Tiongkok (2024). Sisi bulan yang tak terlihat disebut <b>月球背面</b> (sisi jauh), bukan “sisi gelap”: ia juga disinari matahari.</p>
 <p>Kosakata bantu: <b>月球</b> (yuèqiú) bulan (astronomi), <b>探测器</b> (tàncèqì) wahana penjelajah, <b>信号</b> (xìnhào) sinyal, <b>返回器</b> (fǎnhuíqì) kapsul pulang, <b>航天员</b> (hángtiānyuán) astronaut, <b>讲座</b> (jiǎngzuò) kuliah umum.</p>
-<p>Kata dari pelajaran berikutnya: <b>事业</b> (shìyè) usaha, bidang karya, <b>模型</b> (móxíng) model.</p>`
+<p>Kata dari pelajaran berikutnya: <b>事业</b> (shìyè) karier, usaha besar, <b>模型</b> (móxíng) model.</p>`
   },
   {
     id: '6-19', title: 'Biologi dan riset', zh: '袁隆平的梦',
@@ -1127,10 +1127,10 @@ B|真的？奶奶一定去看！|Zhēn de? Nǎinai yídìng qù kàn!|Sungguh? N
     reading: { title: '端午节的来历', id: 'Asal-usul Festival Perahu Naga', lines: `
 农历五月初五是端午节。这一天，人们吃粽子、赛龙舟，非常热闹。|Nónglì wǔyuè chūwǔ shì Duānwǔ Jié. Zhè yì tiān, rénmen chī zòngzi, sàilóngzhōu, fēicháng rènao.|Tanggal lima bulan lima kalender lunar adalah Festival Perahu Naga. Hari itu orang makan bakcang dan lomba perahu naga, ramai sekali.
 关于端午节的来历，民间有不同的说法，最有名的是纪念诗人屈原。|Guānyú Duānwǔ Jié de láilì, mínjiān yǒu bù tóng de shuōfǎ, zuì yǒumíng de shì jìniàn shīrén Qū Yuán.|Tentang asal-usulnya ada beberapa versi di kalangan rakyat; yang paling terkenal adalah mengenang penyair Qu Yuan.
-屈原是两千三百年前楚国的大臣。他爱国家，也爱老百姓，可是国王听了坏人的话，把他赶出了首都。|Qū Yuán shì liǎngqiān sānbǎi nián qián Chǔguó de dàchén. Tā ài guójiā, yě ài lǎobǎixìng, kěshì guówáng tīng le huàirén dehuà, bǎ tā gǎnchū le shǒudū.|Qu Yuan adalah menteri negeri Chu dua ribu tiga ratus tahun lalu. Dia mencintai negara dan rakyat, tetapi raja mendengarkan orang jahat dan mengusirnya dari ibu kota.
+屈原是两千三百年前楚国的大臣。他爱国家，也爱老百姓，可是国王听了坏人的话，把他赶出了首都。|Qū Yuán shì liǎngqiān sānbǎi nián qián Chǔguó de dàchén. Tā àiguó jiā, yě ài lǎobǎixìng, kěshì guówáng tīng le huàirén dehuà, bǎ tā gǎnchū le shǒudū.|Qu Yuan adalah menteri negeri Chu dua ribu tiga ratus tahun lalu. Dia mencintai negara dan rakyat, tetapi raja mendengarkan orang jahat dan mengusirnya dari ibu kota.
 后来，楚国的首都被敌人占领了。屈原非常悲痛，跳进了汨罗江。|Hòulái, Chǔguó de shǒudū bèi dírén zhànlǐng le. Qū Yuán fēicháng bēitòng, tiàojìn le Mìluó Jiāng.|Kemudian ibu kota Chu diduduki musuh. Qu Yuan sangat berduka dan menerjunkan diri ke Sungai Miluo.
 传说老百姓马上划着船去救他，可是没有找到。人们怕鱼吃他的身体，就把米饭扔进江里。|Chuánshuō lǎobǎixìng mǎshàng huá zhe chuán qù jiù tā, kěshì méiyǒu zhǎodào. Rénmen pà yú chī tā de shēntǐ, jiù bǎ mǐfàn rēngjìn Jiāng li.|Konon rakyat segera mendayung perahu untuk menolongnya, tetapi tidak menemukannya. Karena takut ikan memakan tubuhnya, mereka melemparkan nasi ke sungai.
-据说，这就是赛龙舟和吃粽子的来历。|Jùshuō, zhè jiù shì sàilóngzhōu hé chī zòngzi de láilì.|Konon inilah asal mula lomba perahu naga dan makan bakcang.
+据说，这就是赛龙舟和吃粽子的来历。|Jùshuō, zhè jiù shì sài lóngzhōu hé chī zòngzi de láilì.|Konon inilah asal mula lomba perahu naga dan makan bakcang.
 不过，也有学者认为，这些习俗在屈原以前就有了，跟古人对龙的崇拜和夏天防病有关。|Búguò, yě yǒu xuézhě rènwéi, zhèxiē xísú zài Qū Yuán yǐqián jiù yǒu le, gēn gǔrén duì lóng de chóngbài hé xiàtiān fáng bìng yǒuguān.|Namun ada juga ahli yang berpendapat adat ini sudah ada sebelum Qu Yuan, terkait pemujaan naga dan pencegahan penyakit musim panas.
 二〇〇九年，端午节成了世界非物质文化遗产。不管来历是什么，这个节日都让人们记住了屈原和他的诗。|Èr línglíng jiǔ nián, Duānwǔ Jié chéng le shìjiè fēi wùzhì wénhuà yíchǎn. Bùguǎn láilì shì shénme, zhège jiérì dōu ràng rénmen jìzhù le Qū Yuán hé tā de shī.|Pada 2009 Festival Perahu Naga menjadi warisan budaya takbenda dunia. Apa pun asalnya, hari raya ini membuat orang mengingat Qu Yuan dan puisinya.`,
       qs: [
@@ -1141,6 +1141,6 @@ B|真的？奶奶一定去看！|Zhēn de? Nǎinai yídìng qù kàn!|Sungguh? N
       ] },
     note: `<p><b>正月</b> dibaca <b>zhēng</b>yuè (nada 1). <b>请帖</b> dibaca qǐng<b>tiě</b>. Pantangan lain: jangan memberi jam (送钟 mirip 送终, mengantar orang mati).</p>
 <p>Kosakata bantu: <b>粽子</b> (zòngzi) bakcang, <b>龙舟</b> (lóngzhōu) perahu naga, <b>占领</b> (zhànlǐng) menduduki, <b>崇拜</b> (chóngbài) memuja, <b>手艺</b> (shǒuyì) keterampilan tangan.</p>
-<p>Kata dari pelajaran berikutnya: <b>祖国</b> (zǔguó) tanah air, <b>书法</b> (shūfǎ) kaligrafi, <b>来历</b> (láilì) asal-usul, <b>大臣</b> (dàchén) menteri, <b>遗产</b> (yíchǎn) warisan.</p>`
+<p>Kata dari pelajaran berikutnya: <b>祖国</b> (zǔguó) tanah air, <b>书法</b> (shūfǎ) kaligrafi, <b>来历</b> (láilì) asal-usul, <b>大臣</b> (dàchén) menteri kerajaan, <b>遗产</b> (yíchǎn) warisan.</p>`
   }
 );

@@ -238,7 +238,7 @@ A|没问题！我今天就把机票的日期告诉你。|Méi wèntí! Wǒ jīnt
         ['放假期间去故宫要注意什么？', '提前买票', '傍晚再去', '带日历', '爬旁边的山', 'Teks: 放假期间要提前很多天买票.']
       ] },
     note: `<p>Sebulan dibagi menjadi <b>上旬</b> (tgl 1–10), <b>中旬</b> (11–20) dan <b>下旬</b> (21–akhir). Sebelum Masehi disebut <b>公元前</b>: 公元前二二一年 (221 SM), tahun Qin Shi Huang mempersatukan Tiongkok.</p>
-<p><b>年代</b> hanya untuk dekade atau era (九十年代), <b>年纪</b> untuk usia orang. Menanyakan usia orang tua dengan sopan: <b>您多大年纪了？</b> 皇帝 (huángdì) = kaisar.</p>`
+<p><b>年代</b> hanya untuk dekade atau era (九十年代), <b>年纪</b> untuk usia orang. Menanyakan usia orang tua dengan sopan: <b>您多大年纪了？</b> <b>皇帝</b> (huángdì) = kaisar.</p>`
   },
   {
     id: '5-14', title: 'Mengejar waktu', zh: '抓紧时间，别耽误了！',

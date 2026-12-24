@@ -99,7 +99,7 @@ A|等孩子满月，我一定去看看！|Děng háizi mǎnyuè, wǒ yídìng q�
 奶奶头发全白了，脸上总是带着慈祥的笑。|Nǎinai tóufa quán bái le, liǎn shang zǒngshì dài zhe cíxiáng de xiào.|Rambut nenek sudah putih semua, wajahnya selalu tersenyum lembut.
 她年轻时吃过很多苦，一辈子为儿女操劳，却从来不说累。|Tā niánqīng shí chī guo hěn duō kǔ, yíbèizi wèi érnǚ cāoláo, què cónglái bù shuō lèi.|Semasa muda beliau banyak menderita dan seumur hidup bekerja keras demi anak-anak, tetapi tidak pernah mengeluh lelah.
 客厅里非常热闹：伯母和嫂子在厨房做家常菜，男人们摆桌子，孩子们跑来跑去。|Kètīng li fēicháng rènao: bómǔ hé sǎozi zài chúfáng zuò jiāchángcài, nán rénmen bǎi zhuōzi, háizimen pǎo lái pǎo qù.|Ruang tamu ramai: bibi dan kakak ipar memasak masakan rumahan, para pria menata meja, anak-anak berlarian.
-奶奶坐在中间，左手搂着小雨，右手拉着刚满三岁的弟弟，问个不停：“工作累不累？吃得好不好？”|Nǎinai zuò zài zhōngjiān, zuǒshǒu lǒu zhe Xiǎo Yǔ, yòushǒu lā zhe gāng mǎn sān suì de dìdi, wèn ge bù tíng: "Gōngzuò lèi bu lèi? Chī de hǎo bu hǎo?"|Nenek duduk di tengah, tangan kiri merangkul Xiao Yu, tangan kanan menggandeng adiknya yang baru tiga tahun, dan terus bertanya: “Kerjanya capek tidak? Makannya cukup?”
+奶奶坐在中间，左手搂着小雨，右手拉着刚满三岁的弟弟，问个不停：“工作累不累？吃得好不好？”|Nǎinai zuò zài zhōngjiān, zuǒshǒu lǒu zhe Xiǎo Yǔ, yòushǒu lā zhe gāngmǎn sān suì de dìdi, wèn ge bù tíng: "Gōngzuò lèi bu lèi? Chī de hǎo bu hǎo?"|Nenek duduk di tengah, tangan kiri merangkul Xiao Yu, tangan kanan menggandeng adiknya yang baru tiga tahun, dan terus bertanya: “Kerjanya capek tidak? Makannya cukup?”
 以前，小雨觉得奶奶太唠叨。|Yǐqián, Xiǎo Yǔ juéde nǎinai tài láodao.|Dulu Xiao Yu menganggap nenek terlalu cerewet.
 后来她一个人去外地上大学，才明白那些唠叨里全是爱。|Hòulái tā yí ge rén qù wài dìshang dàxué, cái míngbai nàxiē láodao li quán shì ài.|Setelah kuliah sendirian di kota lain, barulah dia paham bahwa semua omelan itu adalah kasih sayang.
 吃饭以前，爸爸站起来说：“我们家没有什么钱，可是几代人一直和睦。这是祖先留给我们最好的礼物。”|Chī fàn yǐqián, bàba zhàn qǐlai shuō: "Wǒmen jiā méiyǒu shénme qián, kěshì jǐ dài rén yìzhí hémù. Zhè shì zǔxiān liúgěi wǒmen zuìhǎo de lǐwù."|Sebelum makan, ayah berdiri dan berkata: “Keluarga kita tidak punya banyak uang, tetapi beberapa generasi selalu rukun. Itulah hadiah terbaik dari leluhur.”
@@ -346,7 +346,7 @@ B|对，心胸别太狭隘，跟庸俗的人生气不值得。|Duì, xīnxiōng 
       ] },
     note: `<p>Dari cerita dalam 《韩非子》 ini lahir ungkapan <b>滥竽充数</b> (làn yú chōng shù): orang tak mampu yang ikut mengisi jumlah. <b>竽</b> (yú) adalah alat musik tiup kuno dari bambu. Para ahli berbeda pendapat tentang siapa persisnya dua raja yang dimaksud; versi umum menyebut Raja Xuan dan Raja Min dari Qi.</p>
 <p>Kata <b>吹牛</b> (“meniup sapi”) hanya bermakna membual. Untuk menasihati teman, pilih kata yang halus: 有点儿急 lebih sopan daripada 急躁, 比较节约 lebih sopan daripada 吝啬.</p>
-<p>Kata dari pelajaran berikutnya: <b>惩罚</b> (chéngfá) menghukum, <b>眼光</b> (yǎnguāng) pandangan mata.</p>`
+<p>Kata dari pelajaran berikutnya: <b>惩罚</b> (chéngfá) menghukum, <b>眼光</b> (yǎnguāng) pandangan mata, <b>当面</b> (dāngmiàn) di hadapan, langsung.</p>`
   },
   {
     id: '6-4', title: 'Sedih, takut, marah', zh: '门后的声音',
@@ -454,7 +454,7 @@ B|他向我道了歉。可是整个下午，办公室里气氛都很沉闷。|T�
 那天晚上，父母都出差了，只有我一个人在家。|Nà tiān wǎnshang, fùmǔ dōu chū chāi le, zhǐyǒu wǒ yí ge rén zài jiā.|Malam itu ayah dan ibu dinas ke luar kota, hanya aku sendirian di rumah.
 外面下着大雨，屋里静得让人害怕。|Wàimiàn xià zhe dàyǔ, wū li jìng de ràng rén hàipà.|Di luar hujan deras, di rumah sunyi menakutkan.
 十一点左右，我忽然听见厨房的门后有声音：“咚，咚，咚……”|Shíyī diǎn zuǒyòu, wǒ hūrán tīngjiàn chúfáng de mén hòu yǒu shēngyīn: "Dōng, dōng, dōng…"|Sekitar pukul sebelas tiba-tiba kudengar suara di balik pintu dapur: “Duk, duk, duk…”
-我憋住气，一动也不敢动，恐惧像一只手抓住了我。|Wǒ biē zhù qì, yí dòng yě bù gǎn dòng, kǒngjù xiàng yì zhī shǒu zhuāzhù le wǒ.|Kutahan napas, tidak berani bergerak; rasa takut mencengkeramku.
+我憋住气，一动也不敢动，恐惧像一只手抓住了我。|Wǒ biēzhù qì, yí dòng yě bù gǎn dòng, kǒngjù xiàng yì zhī shǒu zhuāzhù le wǒ.|Kutahan napas, tidak berani bergerak; rasa takut mencengkeramku.
 是小偷吗？我焦急地找手机，手抖得连号码都按不准。|Shì xiǎotōu ma? Wǒ jiāojí de zhǎo shǒujī, shǒu dǒu de lián hàomǎ dōu àn bù zhǔn.|Pencuri? Dengan cemas kucari ponsel, tanganku gemetar sampai salah menekan nomor.
 声音越来越大。我拿起一把雨伞，胆怯地向厨房走去。|Shēngyīn yuè lái yuè dà. Wǒ náqǐ yì bǎ yǔsǎn, dǎnqiè de xiàng chúfáng zǒu qù.|Suaranya makin keras. Kuambil payung dan dengan takut-takut berjalan ke dapur.
 我鼓起勇气，猛地推开门，大吼一声：“谁？”|Wǒ gǔqǐ yǒngqì, měng de tuīkāi mén, dà hǒu yì shēng: "Shéi?"|Kukumpulkan keberanian, kudorong pintu dan berteriak: “Siapa?”
@@ -470,7 +470,7 @@ B|他向我道了歉。可是整个下午，办公室里气氛都很沉闷。|T�
       ] },
     note: `<p>Hati-hati dengan bunyi <b>恶</b>: 厌恶 dan 可恶 dibaca <b>wù</b>, sedangkan 恶心 (mual, menjijikkan) dibaca <b>ě</b>xin dan 恶化 (memburuk) dibaca <b>è</b>huà.</p>
 <p>Kosakata bantu: <b>咚</b> (dōng) duk (tiruan bunyi), <b>抖</b> (dǒu) gemetar, <b>猛地</b> (měng de) tiba-tiba dengan keras. Cerita ini rekaan.</p>
-<p>Kata dari pelajaran berikutnya: <b>不堪</b> (bùkān) tak tertahankan, <b>滋味</b> (zīwèi) rasa, <b>口气</b> (kǒuqì) embusan napas; nada bicara.</p>`
+<p>Kata dari pelajaran berikutnya: <b>不堪</b> (bùkān) tak tertahankan, <b>滋味</b> (zīwèi) rasa, <b>口气</b> (kǒuqì) nada bicara.</p>`
   },
   {
     id: '6-5', title: 'Gembira dan semangat', zh: '塞翁失马',
@@ -589,7 +589,7 @@ A|祝她事事称心如意，学业圆满！|Zhù tā shìshì chèn xīn rú y�
       ] },
     note: `<p>Cerita ini dari kitab <b>《淮南子》</b> (abad ke-2 SM). Ungkapan lengkapnya: <b>塞翁失马，焉知非福</b> (sài wēng shī mǎ, yān zhī fēi fú), “siapa tahu itu justru berkah”. <b>塞</b> dibaca <b>sài</b> (perbatasan).</p>
 <p><b>朝气</b> dibaca <b>zhāo</b>qì (semangat pagi, jiwa muda), sedangkan 朝 “ke arah” dan “dinasti” dibaca cháo. <b>称心</b> dibaca <b>chèn</b>xīn.</p>
-<p>Kata dari pelajaran berikutnya: <b>十足</b> (shízú) penuh, <b>计较</b> (jìjiào) mempersoalkan, <b>打仗</b> (dǎzhàng) berperang.</p>`
+<p>Kata dari pelajaran berikutnya: <b>十足</b> (shízú) penuh, sangat, <b>计较</b> (jìjiào) perhitungan, mempermasalahkan, <b>打仗</b> (dǎzhàng) berperang.</p>`
   },
   {
     id: '6-6', title: 'Wajah dan tubuh', zh: '谁更好看？',
@@ -706,7 +706,7 @@ B|是啊，可爷爷剪指甲的样子，我还记得清清楚楚。|Shì a, kě
       ] },
     note: `<p>Cerita <b>邹忌讽齐王纳谏</b> (Zōu Jì fěng Qí wáng nà jiàn) berasal dari <b>《战国策》</b> dan dipelajari di buku pelajaran SMP Tiongkok.</p>
 <p>Kosakata bantu: <b>出众</b> (chūzhòng) menonjol, <b>美男子</b> (měinánzǐ) pria tampan. Sapaan tubuh dalam idiom: <b>脸皮厚</b> (berkulit muka tebal = tidak tahu malu), <b>心眼儿小</b> (picik).</p>
-<p>Kata dari pelajaran berikutnya: <b>大臣</b> (dàchén) menteri, <b>奖励</b> (jiǎnglì) hadiah, memberi hadiah.</p>`
+<p>Kata dari pelajaran berikutnya: <b>大臣</b> (dàchén) menteri kerajaan, <b>奖励</b> (jiǎnglì) memberi hadiah.</p>`
   },
   {
     id: '6-7', title: 'Gerakan tangan dan kaki', zh: '猴子捞月',

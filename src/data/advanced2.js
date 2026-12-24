@@ -1,6 +1,6 @@
 /* Tahap 6–7: level guides for HSK 6 (the lessons are in stage6*.js) and HSK 3.0 level 7–9. */
 stage({
-  id: 's6', no: 6, guide: true, lessons: S6, soon: 'Baru 20 dari 50 pelajaran Tahap 6 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Mahir', zh: '高级', lv: 'var(--lv6)',
+  id: 's6', no: 6, guide: true, lessons: S6, soon: 'Baru 45 dari 50 pelajaran Tahap 6 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Mahir', zh: '高级', lv: 'var(--lv6)',
   targets: ['HSK 6', 'HSK 3.0 · 5–6'],
   blurb: 'Dari ±2.500 ke 5.000+ kata. Gaya bahasa formal, 成语 (idiom empat karakter), membaca cepat teks panjang, dan meringkas artikel 1.000 karakter.',
   html: () => `
@@ -63,61 +63,29 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
   core: `
 长期|chángqī|jangka panjang|5
 所谓|suǒwèi|yang disebut|5
-颁布|bānbù|mengumumkan (peraturan)|6
-包袱|bāofu|beban (pikiran)|6
-保障|bǎozhàng|menjamin; jaminan|6
-爆发|bàofā|meletus, pecah|6
 本能|běnnéng|naluri|6
-弊端|bìduān|kelemahan, ekses|6
 摒弃|bìngqì|meninggalkan, membuang|6
-博大精深|bódà jīngshēn|luas dan mendalam|6
 不可思议|bù kě sīyì|tak terbayangkan|6
-层出不穷|céng chū bù qióng|muncul terus-menerus|6
 沉思|chénsī|merenung|6
-筹备|chóubèi|mempersiapkan|6
-储存|chǔcún|menyimpan|6
 传承|chuánchéng|mewariskan|6
 淡化|dànhuà|meredupkan|6
 颠覆|diānfù|menjungkirbalikkan|6
-发扬|fāyáng|mengembangkan (tradisi)|6
-复兴|fùxīng|kebangkitan|6
-干预|gānyù|campur tangan|6
 格局|géjú|pola, tatanan|6
-公正|gōngzhèng|adil|6
 巩固|gǒnggù|memperkuat|6
-贯彻|guànchè|melaksanakan sepenuhnya|6
-规范|guīfàn|standar, norma|6
-和谐|héxié|harmonis|6
 机制|jīzhì|mekanisme|6
-激励|jīlì|memotivasi|6
-借鉴|jièjiàn|mengambil pelajaran dari|6
 局限|júxiàn|keterbatasan|6
 可持续|kě chíxù|berkelanjutan|6
 理念|lǐniàn|filosofi, konsep|6
-落实|luòshí|melaksanakan|6
-弥补|míbǔ|menutupi (kekurangan)|6
 模式|móshì|model, pola|6
 凝聚|níngjù|menghimpun|6
-倾向|qīngxiàng|kecenderungan|6
 权益|quányì|hak dan kepentingan|6
-认可|rènkě|mengakui|6
 融合|rónghé|berpadu|6
 深远|shēnyuǎn|jangka panjang (pengaruh)|6
-实施|shíshī|menerapkan|6
 视野|shìyě|wawasan|6
 统筹|tǒngchóu|mengoordinasikan|6
 挽救|wǎnjiù|menyelamatkan|6
-相辅相成|xiāng fǔ xiāng chéng|saling melengkapi|6
-协调|xiétiáo|mengoordinasikan; serasi|6
 衍生|yǎnshēng|turunan|6
-意识|yìshi|kesadaran|6
-优化|yōuhuà|mengoptimalkan|6
-战略|zhànlüè|strategi|6
-制约|zhìyuē|membatasi|6
-主导|zhǔdǎo|memimpin, dominan|6
-着重|zhuózhòng|menitikberatkan|6
-总而言之|zǒng ér yán zhī|singkat kata|6
-遵循|zūnxún|mengikuti (prinsip)|6`
+优化|yōuhuà|mengoptimalkan|6`
 });
 
 stage({
@@ -163,22 +131,16 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
     { t: 'Penutup esai: 综上所述, 归根结底', zh: '综上所述', p: '', ex: `归根结底，教育的目的是培养人。|Guī gēn jié dǐ, jiàoyù de mùdì shì péiyǎng rén.|Pada akhirnya, tujuan pendidikan adalah membina manusia.` }
   ],
   core: `
-暧昧|àimèi|samar, ambigu|7
-颁发|bānfā|menganugerahkan|7
-弊病|bìbìng|penyakit (sosial), kelemahan|7
 秉持|bǐngchí|memegang teguh|7
-阐述|chǎnshù|menguraikan|7
 诚然|chéngrán|memang benar|7
 充斥|chōngchì|dipenuhi (hal negatif)|7
 筹措|chóucuò|menggalang (dana)|7
 雏形|chúxíng|bentuk awal|7
-磋商|cuōshāng|berunding|7
 殆尽|dàijìn|hampir habis|7
 诋毁|dǐhuǐ|memfitnah|7
 缔结|dìjié|menandatangani (perjanjian)|7
 颠沛流离|diānpèi liúlí|hidup terlunta-lunta|7
 斐然|fěirán|gemilang|7
-赋予|fùyǔ|memberikan (makna, hak)|7
 亘古|gèngǔ|sejak zaman dahulu|7
 固然|gùrán|memang|7
 归根结底|guī gēn jié dǐ|pada akhirnya|7
@@ -188,7 +150,6 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
 汲取|jíqǔ|menimba (pelajaran)|7
 践行|jiànxíng|mempraktikkan|7
 截然不同|jiérán bù tóng|sama sekali berbeda|7
-竭尽全力|jiéjìn quánlì|mengerahkan segenap tenaga|7
 精髓|jīngsuǐ|intisari|7
 举足轻重|jǔ zú qīng zhòng|sangat menentukan|7
 可圈可点|kě quān kě diǎn|patut dipuji|7
@@ -199,23 +160,17 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
 默契|mòqì|saling pengertian tanpa kata|7
 蓬勃|péngbó|bergairah, berkembang pesat|7
 迄今|qìjīn|hingga kini|7
-潜移默化|qián yí mò huà|pengaruh yang tak terasa|7
 倾注|qīngzhù|mencurahkan|7
 诠释|quánshì|menafsirkan|7
-尚且|shàngqiě|bahkan … saja|7
 甄别|zhēnbié|menyaring, memilah|7
 推崇|tuīchóng|menjunjung|7
-妥协|tuǒxié|berkompromi|7
 微妙|wēimiào|halus, pelik|7
 相得益彰|xiāng dé yì zhāng|saling menonjolkan|7
-宣扬|xuānyáng|menyebarluaskan|7
-延续|yánxù|berlanjut|7
 一概而论|yígài ér lùn|menyamaratakan|7
 因地制宜|yīn dì zhì yí|menyesuaikan dengan kondisi setempat|7
 与日俱增|yǔ rì jù zēng|bertambah dari hari ke hari|7
 蕴含|yùnhán|mengandung (makna)|7
 运筹帷幄|yùn chóu wéi wò|menyusun strategi dari balik layar|7
-斟酌|zhēnzhuó|menimbang dengan cermat|7
 旨在|zhǐzài|bertujuan|7
 综上所述|zōng shàng suǒ shù|berdasarkan semua di atas|7
 左右为难|zuǒ yòu wéi nán|serba salah|7`
