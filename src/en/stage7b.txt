@@ -1,0 +1,588 @@
+Penyakit dan luka	Illness and injury
+Menjelaskan gejala dan keadaan luka kepada dokter	Explain symptoms and injuries to a doctor
+Membedakan 患, 患有 dan 患病; 痛 dan 疼	Tell 患, 患有 and 患病 apart; 痛 and 疼
+Membaca kisah dokter Wu Lien-teh melawan wabah	Read how Dr Wu Lien-teh fought the plague
+<p>Wu Lien-teh (1879–1960), dokter kelahiran Penang, memimpin penanggulangan pes paru di Manchuria 1910–1911. Masker kasanya sering disebut salah satu pendahulu masker medis modern. Dokter Prancis dalam kisah ini adalah Gérald Mesny.</p>	<p>Wu Lien-teh (1879–1960), a doctor born in Penang, led the fight against the pneumonic plague in Manchuria in 1910–1911. His gauze mask is often called a forerunner of the modern medical mask. The French doctor in the story is Gérald Mesny.</p>
+<p>Kosakata bantu: <b>肺炎</b> (fèiyán) radang paru, <b>症状</b> (zhèngzhuàng) gejala, <b>手语</b> (shǒuyǔ) bahasa isyarat, <b>双胞胎</b> (shuāngbāotāi) kembar, <b>绝症</b> (juézhèng) penyakit tak tersembuhkan, <b>纱布</b> (shābù) kain kasa, <b>尸体</b> (shītǐ) jenazah, <b>火化</b> (huǒhuà) mengkremasi.</p>	<p>Helper words: <b>肺炎</b> (fèiyán) pneumonia, <b>症状</b> (zhèngzhuàng) symptom, <b>手语</b> (shǒuyǔ) sign language, <b>双胞胎</b> (shuāngbāotāi) twins, <b>绝症</b> (juézhèng) incurable disease, <b>纱布</b> (shābù) gauze, <b>尸体</b> (shītǐ) dead body, <b>火化</b> (huǒhuà) to cremate.</p>
+癌|ái	cancer
+艾滋病|àizībìng	AIDS
+包扎|bāozā	to bandage
+绷带|bēngdài	bandage
+病床|bìngchuáng	hospital bed
+病症|bìngzhèng	disease
+不适|búshì	unwell
+出血|chūxiě	to bleed
+传染病|chuánrǎnbìng	infectious disease
+喘|chuǎn	to pant
+喘息|chuǎnxī	to gasp, breathing space
+创伤|chuāngshāng	wound, trauma
+床位|chuángwèi	number of beds
+发热|fārè	to have a fever
+发作|fāzuò	to have an attack, to flare up
+防疫|fángyì	epidemic prevention
+缝合|fénghé	to stitch up
+复查|fùchá	to re-examine
+复发|fùfā	to relapse
+复原|fùyuán	to recover
+高血压|gāoxuèyā	high blood pressure
+骨折|gǔzhé	bone fracture
+患|huàn	to suffer from (an illness)
+患病|huànbìng	to fall ill
+患有|huànyǒu	to have (a disease)
+霍乱|huòluàn	cholera
+畸形|jīxíng	deformity
+急性|jíxìng	acute
+精神病|jīngshénbìng	mental illness
+流血|liúxuè	to bleed
+聋|lóng	deaf
+聋人|lóngrén	deaf person
+麻|má	numb, tingling
+尿|niào	urine
+脾|pí	spleen
+气管|qìguǎn	windpipe
+轻微|qīngwēi	slight
+确诊|quèzhěn	to be diagnosed
+人体|réntǐ	the human body
+伤残|shāngcán	injured and disabled
+伤痕|shānghén	scar
+伤势|shāngshì	condition of an injury
+上火|shànghuǒ	to have too much inner heat
+肾|shèn	kidney
+失明|shīmíng	to go blind
+时好时坏|shí hǎo shí huài	now better, now worse
+衰竭|shuāijié	to fail (of organs)
+衰弱|shuāiruò	weak, feeble
+损伤|sǔnshāng	damage, injury
+胎|tāi	foetus, pregnancy
+胎儿|tāir	foetus (baby)
+瘫|tān	to be paralysed
+痰|tán	phlegm
+糖尿病|tángniàobìng	diabetes
+体温|tǐwēn	body temperature
+痛|tòng	to hurt, painful
+头晕|tóuyūn	dizzy
+唾液|tuòyè	saliva
+晚期|wǎnqī	late stage, terminal
+瘟疫|wēnyì	plague
+无力|wúlì	powerless, weak
+先天|xiāntiān	congenital
+鲜血|xiānxuè	fresh blood
+腺|xiàn	gland
+休克|xiūkè	shock (medical)
+虚弱|xūruò	frail
+血栓|xuèshuān	blood clot
+哑|yǎ	mute, hoarse
+咽喉|yānhóu	throat
+炎症|yánzhèng	inflammation
+阳性|yángxìng	positive (test)
+抑郁症|yìyùzhèng	depression
+阴性|yīnxìng	negative (test)
+隐性|yǐnxìng	recessive, latent
+诱发|yòufā	to trigger
+晕倒|yūndǎo	to faint
+胀|zhàng	to swell, bloated
+症结|zhēngjié	crux of a problem
+致命|zhìmìng	fatal
+窒息|zhìxī	to suffocate
+重伤|zhòngshāng	serious injury
+Gejala: 不适, 发热, 头晕, 无力, 痛, 胀, 麻, 上火	Symptoms: 不适, 发热, 头晕, 无力, 痛, 胀, 麻, 上火
+<b>痛</b> lebih tertulis, <b>疼</b> lebih lisan. <b>上火</b> adalah istilah pengobatan Tiongkok: sariawan, tenggorokan sakit, mudah kesal.	<b>痛</b> is more formal, <b>疼</b> more colloquial. <b>上火</b> is a term of Chinese medicine: mouth ulcers, a sore throat, irritability.
+如果感到身体不适，请马上告诉护士。	If you feel unwell, please tell the nurse at once.
+他发热三天了，体温一直在三十九度左右。	He has had a fever for three days; his temperature stays at around thirty-nine degrees.
+蹲久了突然站起来，会头晕，腿也会麻。	If you stand up suddenly after squatting for a long time, you get dizzy and your legs go numb.
+吃得太多，肚子胀得难受。	I ate too much, and my stomach is uncomfortably bloated.
+她咽喉痛，声音都哑了，大概是上火了。	She has a sore throat and has lost her voice; it's probably too much inner heat.
+病人全身无力，非常虚弱。	The patient has no strength at all and is very frail.
+Napas dan dahak: 喘, 喘息, 气管, 痰, 窒息	Breath and phlegm: 喘, 喘息, 气管, 痰, 窒息
+他跑得直喘，话都说不出来。	He was panting so hard from running that he couldn't speak.
+忙了一个月，终于有了喘息的机会。	After a busy month there was finally a chance to catch my breath.
+气管有炎症，所以咳嗽、有痰。	The windpipe is inflamed; that's why there is a cough with phlegm.
+小零件卡住孩子的喉咙，会引起窒息，非常危险。	A small part stuck in a child's throat can cause suffocation; it's very dangerous.
+Luka: 骨折, 流血, 出血, 鲜血, 伤势, 伤痕, 重伤	Injuries: 骨折, 流血, 出血, 鲜血, 伤势, 伤痕, 重伤
+<b>流血</b> dalam bacaan resmi liúxuè; dalam percakapan sering liúxiě.	<b>流血</b> is formally read liúxuè; in conversation often liúxiě.
+他骑车摔倒，腿骨折了，伤口还在流血。	He fell off his bike and broke his leg, and the wound is still bleeding.
+医生给他包扎好伤口，手上缠着绷带。	The doctor dressed the wound; his hand is wrapped in a bandage.
+白色的雪地上有几滴鲜血。	There were a few drops of fresh blood on the white snow.
+这次事故有两人重伤，其中一人伤势严重，已经休克。	Two people were seriously injured in this accident; one of them is in a bad way and has gone into shock.
+伤口很深，要缝合十针。	The wound is deep and needs ten stitches.
+爷爷脸上的伤痕是当兵时留下的。	The scar on Grandpa's face dates from his days as a soldier.
+战争结束了，伤残军人心里的创伤却没有消失。	The war is over, but the inner wounds of the disabled soldiers have not disappeared.
+刷牙时总是出血，应该去看牙医。	If you always bleed when brushing your teeth, you should see a dentist.
+Menderita penyakit: 患, 患病, 患有, 确诊, 发作, 复发	Having an illness: 患, 患病, 患有, 确诊, 发作, 复发
+<b>患有</b> + nama penyakit; <b>患病</b> tanpa objek.	<b>患有</b> + name of the illness; <b>患病</b> takes no object.
+她患有高血压和糖尿病，饮食要特别注意。	She has high blood pressure and diabetes and must be very careful with her diet.
+他患癌五年了，一直很乐观。	He has had cancer for five years and has always been optimistic.
+医生确诊他得的是急性肺炎。	The doctor diagnosed him with acute pneumonia.
+这种病容易复发，出院以后要定期复查。	This disease easily comes back; after leaving hospital you need regular check-ups.
+心脏病突然发作，老人晕倒在地上。	The old man had a sudden heart attack and collapsed on the floor.
+父亲的病时好时坏，家人很担心。	Father's illness is up and down, and the family is worried.
+癌症早期可以治好，到了晚期就难了。	Cancer can be cured at an early stage; at a late stage it is difficult.
+Organ dan tubuh: 人体, 肾, 脾, 尿, 腺, 唾液, 血栓	The body and its organs: 人体, 肾, 脾, 尿, 腺, 唾液, 血栓
+肾是人体的重要器官，负责产生尿。	The kidneys are important organs of the human body; they produce urine.
+唾液是由唾液腺产生的，能帮助消化。	Saliva is produced by the salivary glands and helps digestion.
+久坐不动容易形成血栓，坐飞机时要站起来走走。	Sitting still for a long time can lead to blood clots; on a plane, get up and walk around.
+中医认为脾跟消化有关，脾虚的人容易累。	Chinese medicine links the spleen with digestion; people with a weak spleen tire easily.
+病人的器官开始衰竭，身体一天比一天衰弱。	The patient's organs began to fail, and his body grew weaker by the day.
+Bawaan dan disabilitas: 先天, 胎儿, 聋人, 失明, 瘫, 畸形	Congenital conditions and disability: 先天, 胎儿, 聋人, 失明, 瘫, 畸形
+孕期乱吃药，可能损伤胎儿，甚至造成畸形。	Taking medicine carelessly during pregnancy may harm the foetus or even cause deformities.
+这个孩子先天失明，听力却特别好。	This child has been blind from birth but has exceptional hearing.
+聋人用手语交流，和我们一样幽默。	Deaf people communicate in sign language and are just as humorous as we are.
+奶奶耳朵有点儿聋，跟她说话要大声。	Grandma is a little deaf; you have to speak loudly to her.
+那场事故以后他瘫在床上，靠妻子照顾。	Since that accident he has been paralysed and in bed, cared for by his wife.
+她怀的是双胞胎，这是第二胎。	She is expecting twins; it's her second pregnancy.
+Penyakit menular: 传染病, 瘟疫, 霍乱, 艾滋病, 阳性, 阴性, 防疫	Infectious diseases: 传染病, 瘟疫, 霍乱, 艾滋病, 阳性, 阴性, 防疫
+霍乱是一种传染病，跟喝不干净的水有关。	Cholera is an infectious disease linked to drinking dirty water.
+跟艾滋病人握手、吃饭，不会被传染。	You can't catch AIDS by shaking hands or eating with someone who has it.
+检查结果是阴性，大家松了一口气；要是阳性，就得隔离。	The test result was negative, and everyone breathed a sigh of relief; if it had been positive, he would have had to be isolated.
+有的病是隐性的，没有症状，别人不知道。	Some diseases are latent: there are no symptoms and others don't know.
+这种病毒一般只引起轻微的病症，但对老人可能是致命的。	This virus usually causes only a mild illness, but for the elderly it can be fatal.
+防疫人员挨家挨户地检查，提醒大家勤洗手。	The epidemic prevention staff went from door to door, checking and reminding everyone to wash their hands often.
+床位不够，走廊里也放上了病床。	There weren't enough beds, so hospital beds were put in the corridor too.
+Penyakit jiwa dan pangkal masalah: 抑郁症, 精神病, 诱发, 症结, 复原	Mental illness and the root of the matter: 抑郁症, 精神病, 诱发, 症结, 复原
+<b>症结</b> dibaca zhēngjié, lebih sering dipakai kiasan.	<b>症结</b> is read zhēngjié and is mostly used figuratively.
+压力太大可能诱发抑郁症。	Too much pressure can trigger depression.
+精神病也是病，病人需要理解，不需要嘲笑。	Mental illness is an illness too; patients need understanding, not mockery.
+经过半年的治疗，他的身体完全复原了。	After six months of treatment he had completely recovered.
+问题的症结不在钱，而在没有人负责。	The crux of the problem isn't money but that nobody takes responsibility.
+Di ruang dokter	At the doctor's
+大夫，我浑身不适，手按哪儿哪儿痛。	Doctor, I feel unwell all over; wherever I press with my hand it hurts.
+您按一下头。	Press your head.
+哎哟，痛！肚子也痛，腿也痛。是不是很严重？	Ouch, it hurts! My stomach hurts too, and my leg. Is it serious?
+别紧张，不是绝症。我看一下您的手。	Don't worry, it's nothing fatal. Let me have a look at your hand.
+手？手怎么了？	My hand? What about it?
+您的手指骨折了，所以按哪儿哪儿痛。	Your finger is broken; that's why it hurts wherever you press.
+Kenakan masker	Put on a mask
+一九一〇年冬天，中国东北发生了可怕的瘟疫。患病的人先发热、咳嗽，很快就吐出带血的痰，几天之内死去。	In the winter of 1910 a terrible plague broke out in northeast China. The sick first had a fever and a cough, soon brought up bloody phlegm and died within a few days.
+政府派三十一岁的医生伍连德去哈尔滨。他出生在今天马来西亚的槟城，是剑桥大学的医学博士。	The government sent the thirty-one-year-old doctor Wu Lien-teh to Harbin. He was born in Penang, in today's Malaysia, and was a doctor of medicine from Cambridge.
+当时人们认为这种病是老鼠传染的。伍连德检查以后却发现，它可以通过咳嗽和唾液，直接从人传给人。	At that time people believed the disease was passed on by rats. After examining it, however, Wu discovered that it could spread directly from person to person through coughing and saliva.
+于是，他用纱布做了简单的口罩，要求医生、护士和病人家属都戴上。	So he made a simple mask out of gauze and required doctors, nurses and patients' families to wear it.
+一位法国医生不相信他的话，不戴口罩就走进病房，结果几天后就病死了。	A French doctor did not believe him and walked into the ward without a mask; a few days later he was dead.
+伍连德把城市分成几个区，限制人们来往，隔离病人，还得到批准，把几千具尸体火化了。	Wu divided the city into zones, restricted movement, isolated the sick and, once permission had been obtained, had thousands of bodies cremated.
+第二年春天，瘟疫终于结束了。这场灾难夺去了大约六万人的生命，但如果没有他，后果会更可怕。	The following spring the plague finally came to an end. The disaster had cost about sixty thousand lives, but without him the consequences would have been even worse.
+Pengobatan dan kesehatan	Treatment and health
+Berbicara dengan dokter dan apoteker tentang obat	Talk to doctors and pharmacists about medicine
+Membedakan 见效, 奏效, 管用 dan 疗效	Tell 见效, 奏效, 管用 and 疗效 apart
+Membaca kisah Li Shizhen menulis 《本草纲目》	Read how Li Shizhen wrote 《本草纲目》
+<p>Li Shizhen (1518–1593) bekerja sekitar 27 tahun untuk <b>《本草纲目》</b>; menurut hitungan yang lazim ada 1.892 bahan obat. Edisi pertama terbit di Nanjing tahun 1596, dan sejak 2011 kitab ini masuk daftar Memory of the World UNESCO.</p>	<p>Li Shizhen (1518–1593) worked on <b>《本草纲目》</b> for about 27 years; by the usual count it describes 1,892 drugs. The first edition appeared in Nanjing in 1596, and since 2011 the book has been on UNESCO's Memory of the World Register.</p>
+<p>Kosakata bantu: <b>细菌</b> (xìjūn) bakteri, <b>肿瘤</b> (zhǒngliú) tumor, <b>流感</b> (liúgǎn) influenza, <b>化验</b> (huàyàn) tes laboratorium, <b>科举</b> (kējǔ) ujian negara kekaisaran, <b>筐</b> (kuāng) keranjang, <b>抓药</b> (zhuā yào) menebus ramuan. Pelajaran ini bukan nasihat medis.</p>	<p>Helper words: <b>细菌</b> (xìjūn) bacteria, <b>肿瘤</b> (zhǒngliú) tumour, <b>流感</b> (liúgǎn) influenza, <b>化验</b> (huàyàn) lab test, <b>科举</b> (kējǔ) imperial examination, <b>筐</b> (kuāng) basket, <b>抓药</b> (zhuā yào) to have a prescription made up. This lesson is not medical advice.</p>
+安眠药|ānmiányào	sleeping pill
+残|cán	disabled, remnant
+长效|chángxiào	long-acting
+痴呆|chīdāi	dementia
+处方|chǔfāng	prescription
+催眠|cuīmián	hypnosis
+粪便|fènbiàn	faeces
+敷|fū	to apply (ointment)
+服用|fúyòng	to take (medicine)
+副作用|fùzuòyòng	side effect
+根治|gēnzhì	to cure completely
+管用|guǎnyòng	effective, to do the trick
+酣睡|hānshuì	to sleep soundly
+后遗症|hòuyízhèng	after-effects of an illness
+护理|hùlǐ	nursing care
+幻觉|huànjué	hallucination
+会诊|huìzhěn	consultation of doctors
+激素|jīsù	hormone
+忌口|jìkǒu	to avoid certain foods
+剂|jì	dose, agent
+减压|jiǎnyā	to relieve pressure
+见效|jiànxiào	to take effect
+胶囊|jiāonáng	capsule
+戒烟|jièyān	to give up smoking
+救治|jiùzhì	to treat and save
+就医|jiùyī	to seek medical treatment
+就诊|jiùzhěn	to see a doctor
+看护|kānhù	to nurse, to look after
+抗生素|kàngshēngsù	antibiotic
+口罩|kǒuzhào	face mask
+老化|lǎohuà	to age
+疗法|liáofǎ	therapy
+疗效|liáoxiào	curative effect
+秘方|mìfāng	secret recipe
+偏方|piānfāng	folk remedy
+器械|qìxiè	apparatus
+切除|qiēchú	to remove by surgery
+求医|qiúyī	to seek medical help
+膳食|shànshí	diet, meals
+身心|shēnxīn	body and mind
+失效|shīxiào	to expire, to lose effect
+适度|shìdù	moderate
+适量|shìliàng	right amount
+手术室|shǒushùshì	operating theatre
+受益|shòuyì	to benefit
+输血|shūxuè	blood transfusion
+输液|shūyè	intravenous drip
+体质|tǐzhì	physical constitution
+献血|xiànxiě	to donate blood
+效力|xiàolì	effect, force
+泻|xiè	to have diarrhoea
+休养|xiūyǎng	to convalesce
+穴位|xuéwèi	acupuncture point
+养生|yǎngshēng	to look after one's health
+药材|yàocái	medicinal materials
+药方|yàofāng	medical formula
+医务|yīwù	medical (matters)
+移植|yízhí	to transplant
+抑制|yìzhì	to inhibit, to restrain
+疫苗|yìmiáo	vaccine
+有效期|yǒuxiàoqī	expiry period, period of validity
+愈合|yùhé	to heal (of a wound)
+孕妇|yùnfù	pregnant woman
+针灸|zhēnjiǔ	acupuncture and moxibustion
+诊所|zhěnsuǒ	clinic
+止咳|zhǐké	to relieve a cough
+止血|zhǐxuè	to stop bleeding
+治愈|zhìyù	to cure
+奏效|zòuxiào	to have the desired effect
+Berobat: 就医, 就诊, 求医, 诊所, 处方, 药方, 会诊	Seeing a doctor: 就医, 就诊, 求医, 诊所, 处方, 药方, 会诊
+<b>就医</b> dan <b>就诊</b> ragam tulis untuk <b>看病</b>.	<b>就医</b> and <b>就诊</b> are written language for <b>看病</b>.
+发烧三天不退，应该及时就医。	If a fever hasn't gone down after three days, you should see a doctor promptly.
+请带上身份证到二楼就诊。	Please take your identity card to level two to see the doctor.
+小病去诊所，大病去医院。	For minor illnesses go to a clinic, for serious ones to a hospital.
+这种药要凭医生的处方才能买。	This medicine can only be bought with a doctor's prescription.
+为了给儿子治病，他们到处求医，还请了三位专家会诊。	To get their son treated they went to doctors everywhere and even had three specialists consult together.
+老中医给她开了一张药方，抓了七剂药。	The old Chinese doctor wrote her a prescription and made up seven doses of medicine.
+Minum obat: 服用, 胶囊, 安眠药, 抗生素, 激素, 副作用	Taking medicine: 服用, 胶囊, 安眠药, 抗生素, 激素, 副作用
+胶囊一天服用两次，饭后吃。	Take the capsules twice a day, after meals.
+抗生素只对细菌有用，对普通感冒没有用。	Antibiotics only work against bacteria; they are no use against an ordinary cold.
+这种激素药有副作用，不能自己停药。	This hormone medicine has side effects; you mustn't stop taking it on your own.
+她靠安眠药才能入睡，医生建议试试催眠疗法。	She can only fall asleep with sleeping pills; the doctor suggested trying hypnosis.
+高烧的时候，他出现了幻觉。	When he had a high fever he began to have hallucinations.
+吃药前看一看有效期，药已经失效了就别吃。	Check the expiry date before taking medicine; if it has expired, don't take it.
+Khasiat: 见效, 奏效, 管用, 疗效, 效力, 长效	Effect: 见效, 奏效, 管用, 疗效, 效力, 长效
+<b>管用</b> bahasa lisan; <b>奏效</b> ragam tulis, juga untuk cara atau siasat.	<b>管用</b> is colloquial; <b>奏效</b> is formal and also used of methods or tactics.
+这种药见效快，但效力只有四个小时；那种是长效的。	This medicine works quickly but only lasts four hours; that one is long-acting.
+新药的疗效还需要进一步证明。	The effectiveness of the new drug still needs further proof.
+外婆的偏方治咳嗽挺管用的。	Grandma's home remedy works quite well for a cough.
+广告上说的“祖传秘方”，不要轻易相信。	Don't lightly believe the “secret family recipes” in advertisements.
+劝他戒烟的办法终于奏效了。	The way we got him to give up smoking finally worked.
+Operasi: 手术室, 器械, 切除, 移植, 输血, 献血, 止血	Surgery: 手术室, 器械, 切除, 移植, 输血, 献血, 止血
+护士在手术室里准备好了各种器械。	The nurse got all the instruments ready in the operating theatre.
+医生先给他止血，再输血、输液。	The doctor first stopped the bleeding and then gave him a blood transfusion and a drip.
+手术很顺利，肿瘤全部切除了，伤口两周就能愈合。	The operation went well; the tumour was completely removed, and the wound will heal in two weeks.
+弟弟把自己的一个肾移植给了哥哥。	The younger brother gave one of his kidneys to his elder brother in a transplant.
+他每年献血两次，身体一直很好。	He gives blood twice a year and has always been in good health.
+医务人员日夜救治伤员。	The medical staff treated the wounded day and night.
+Merawat dan pulih: 护理, 看护, 休养, 治愈, 根治, 后遗症, 残	Care and recovery: 护理, 看护, 休养, 治愈, 根治, 后遗症, 残
+<b>看护</b> dibaca kānhù.	<b>看护</b> is read kānhù.
+手术后的护理非常重要。	Care after the operation is very important.
+姐姐请了假，在医院看护母亲。	My elder sister took leave to look after our mother in hospital.
+医生让他回家休养一个月。	The doctor told him to go home and rest for a month.
+这种病可以治愈，不过要根治需要时间。	This disease can be cured, but a complete cure takes time.
+车祸没有让他残废，但留下了后遗症，常常头疼。	The car crash didn't leave him disabled, but it had after-effects: he often has headaches.
+老年痴呆是大脑老化引起的疾病，家人要有耐心。	Dementia is a disease linked to the ageing of the brain; the family needs patience.
+Pengobatan Tiongkok: 针灸, 穴位, 药材, 敷, 忌口, 止咳, 泻	Chinese medicine: 针灸, 穴位, 药材, 敷, 忌口, 止咳, 泻
+针灸就是用细针扎在穴位上。	Acupuncture means inserting fine needles at certain points.
+这种药材可以止咳，也可以敷在伤口上。	This medicinal herb relieves coughs and can also be applied to wounds.
+吃中药时要忌口，辣的、凉的都不能吃。	When taking Chinese medicine you must watch what you eat: nothing spicy or cold.
+他吃坏了肚子，一晚上泻了好几次。	He had eaten something bad and had diarrhoea several times in one night.
+医生让我把粪便送去化验。	The doctor told me to have a stool sample tested.
+Mencegah dan menjaga: 养生, 膳食, 适度, 适量, 减压, 疫苗, 口罩	Prevention and healthy living: 养生, 膳食, 适度, 适量, 减压, 疫苗, 口罩
+合理的膳食、适度的运动，就是最好的养生。	A sensible diet and moderate exercise are the best way to stay healthy.
+适量喝茶对身体有好处，喝多了就睡不着。	Drinking tea in moderation is good for you; drink too much and you can't sleep.
+听音乐可以减压，让人身心放松。	Listening to music relieves stress and relaxes body and mind.
+打疫苗能让千千万万的孩子受益。	Vaccination benefits millions of children.
+流感季节，人多的地方最好戴口罩。	In the flu season it's best to wear a mask in crowded places.
+每个人体质不同，孕妇吃药更要小心。	Everyone's constitution is different; pregnant women must be especially careful with medicine.
+药物抑制了疼痛，他终于酣睡了一晚。	The medicine suppressed the pain, and he finally slept soundly all night.
+Resep yang manjur	A remedy that works
+大夫，我晚上睡不着，安眠药也不管用。	Doctor, I can't sleep at night; even sleeping pills don't work.
+睡前您都做什么？	What do you do before going to bed?
+看看手机，喝杯咖啡，再想想工作。	I look at my phone, have a cup of coffee and think about work.
+我给您开个处方：手机放客厅，咖啡换成牛奶。	I'll give you a prescription: leave the phone in the living room and replace the coffee with milk.
+就这样？没有副作用吧？	Is that all? No side effects?
+有，您可能会听到太太跟您说话。	There is one: you may hear your wife talking to you.
+Tabib yang menjelajahi gunung-gunung	The doctor who walked the famous mountains
+明代的李时珍出生在一个医生家庭。他年轻时考了三次科举都没有成功，就决定跟父亲学医。	Li Shizhen of the Ming dynasty was born into a family of doctors. As a young man he failed the imperial examination three times and then decided to study medicine with his father.
+看病的时候他发现，古代的药书有不少错误：有的把两种药材当成一种，有的把有毒的药说成能“长生”的药。	While treating patients he found that the old books on medicine contained many mistakes: some took two different plants for one, others claimed that poisonous drugs could give “long life”.
+“药书错了，会害死人的！”他决定重新写一本。	“Mistakes in a book of medicine can kill people!” He decided to write a new one.
+为了弄清每一种药，他背着药筐，走遍名山，向农民、渔民和猎人请教，还亲自尝药。	To be sure of every drug he shouldered a basket and walked the famous mountains, asked farmers, fishermen and hunters, and even tasted the medicines himself.
+他花了将近三十年，改了三次，终于写成了《本草纲目》。书里记录了一千八百多种药，还有一千多幅图。	It took him almost thirty years and three revisions to complete 《本草纲目》. The book records more than one thousand eight hundred drugs and has over a thousand pictures.
+可惜，书在南京出版的时候，李时珍已经去世三年了。	Sadly, when the book was published in Nanjing, Li Shizhen had already been dead for three years.
+后来，这本书被翻译成多种语言，直到今天，研究药材的人还在读它。	Later the book was translated into many languages, and to this day those who study medicinal plants still read it.
+Makanan dan dapur	Food and cooking
+Menamai cara memasak dan bumbu	Name ways of cooking and seasonings
+Menggambarkan rasa dan tekstur makanan	Describe the taste and texture of food
+Membaca kisah Su Dongpo dan daging babi masaknya	Read about Su Dongpo and his famous pork
+<p>Su Dongpo (1037–1101), nama asli <b>苏轼</b> (Sū Shì), memang menulis <b>《猪肉颂》</b> di Huangzhou. Kisah daging untuk pekerja Danau Barat adalah legenda setempat, tetapi tanggul yang dibangunnya, <b>苏堤</b> (Sū Dī), masih ada sampai sekarang.</p>	<p>Su Dongpo (1037–1101), whose real name was <b>苏轼</b> (Sū Shì), really did write <b>《猪肉颂》</b> in Huangzhou. The story of the pork for the West Lake workmen is a local legend, but the causeway he built, <b>苏堤</b> (Sū Dī), is still there today.</p>
+<p>Kosakata bantu: <b>醋</b> (cù) cuka, <b>年糕</b> (niángāo) kue beras ketan, <b>酱油</b> (jiàngyóu) kecap asin, <b>馒头</b> (mántou) bakpao tanpa isi, <b>贬</b> (biǎn) menurunkan jabatan, <b>莫</b> (mò) jangan (sastra), <b>肥而不腻</b> (féi ér bú nì) berlemak tetapi tak enek, <b>软糯</b> (ruǎnnuò) lembut kenyal.</p>	<p>Helper words: <b>醋</b> (cù) vinegar, <b>年糕</b> (niángāo) New Year rice cake, <b>酱油</b> (jiàngyóu) soy sauce, <b>馒头</b> (mántou) steamed bun, <b>贬</b> (biǎn) to demote, <b>莫</b> (mò) do not (literary), <b>肥而不腻</b> (féi ér bú nì) fat but not greasy, <b>软糯</b> (ruǎnnuò) soft and tender.</p>
+拌|bàn	to mix, to toss
+剥|bāo	to peel, to shell
+煲|bāo	to stew, to boil (soup)
+保鲜|bǎoxiān	to keep fresh
+保质期|bǎozhìqī	shelf life
+冰棍儿|bīnggùnr	ice lolly
+菜市场|càishìchǎng	food market
+茶道|chádào	tea ceremony
+掺|chān	to mix in
+常温|chángwēn	room temperature
+橙汁|chéngzhī	orange juice
+稠|chóu	thick (of liquids)
+醇厚|chúnhòu	mellow, rich
+葱|cōng	spring onion
+淀粉|diànfěn	starch
+豆浆|dòujiāng	soya milk
+豆子|dòuzi	bean
+炖|dùn	to stew
+发酵|fājiào	to ferment
+蜂蜜|fēngmì	honey
+富含|fùhán	to be rich in
+瓜子|guāzǐ	melon seeds
+罐头|guàntou	tin, tinned food
+核桃|hétao	walnut
+红薯|hóngshǔ	sweet potato
+回味|huíwèi	to recall the flavour, aftertaste
+火锅|huǒguō	hotpot
+火候|huǒhou	heat control in cooking, mastery
+火辣辣|huǒlàlà	burning hot
+姜|jiāng	ginger
+焦|jiāo	burnt
+嚼|jiáo	to chew
+搅|jiǎo	to stir
+橘子|júzi	tangerine
+烤|kǎo	to roast, to bake
+口感|kǒugǎn	texture in the mouth
+口香糖|kǒuxiāngtáng	chewing gum
+冷冻|lěngdòng	to freeze
+莲子|liánzǐ	lotus seed
+料理|liàolǐ	cuisine
+卤味|lǔwèi	food braised in soy sauce
+萝卜|luóbo	radish
+麻辣|málà	spicy and numbing
+茅台|máotái	Moutai liquor
+美味|měiwèi	delicious, delicacy
+蜜|mì	honey, sweet
+面粉|miànfěn	flour
+蘑菇|mógu	mushroom
+南瓜|nánguā	pumpkin
+黏|nián	sticky
+酿造|niàngzào	to brew
+浓缩|nóngsuō	concentrated
+浓郁|nóngyù	rich, strong (scent)
+浓重|nóngzhòng	thick, heavy
+烹调|pēngtiáo	to cook
+沏|qī	to brew (tea)
+呛|qiàng	to irritate (the nose)
+热气|rèqì	steam, hot air
+热腾腾|rèténgténg	steaming hot
+润|rùn	moist, smooth
+砂糖|shātáng	granulated sugar
+筛|shāi	to sieve, sieve
+烧烤|shāokǎo	barbecue
+食用|shíyòng	edible, to eat
+柿子|shìzi	persimmon
+涮|shuàn	to dip-boil, to rinse
+酥|sū	crisp, flaky
+素|sù	vegetarian, plain
+蒜|suàn	garlic
+糖果|tángguǒ	sweets
+甜美|tiánměi	sweet, pleasant
+味精|wèijīng	monosodium glutamate
+稀|xī	watery, thin
+虾|xiā	shrimp
+鲜活|xiānhuó	fresh and alive
+鲜美|xiānměi	fresh and tasty
+香料|xiāngliào	spice
+香味|xiāngwèi	fragrance
+香油|xiāngyóu	sesame oil
+熏|xūn	to smoke (food)
+咽|yàn	to swallow
+易拉罐|yìlāguàn	can (with a ring pull)
+诱人|yòurén	tempting
+原汁原味|yuán zhī yuán wèi	original flavour
+炸|zhá	to deep-fry
+榨|zhà	to squeeze (juice), to press
+蘸|zhàn	to dip in (sauce)
+蒸|zhēng	to steam
+汁|zhī	juice
+芝麻|zhīma	sesame
+芝士|zhīshì	cheese
+主食|zhǔshí	staple food
+贮藏|zhùcáng	to store
+佐料|zuǒliào	seasoning
+Memasak dengan air dan uap: 蒸, 炖, 煲, 涮, 火锅	Cooking with water and steam: 蒸, 炖, 煲, 涮, 火锅
+妈妈蒸鱼，奶奶炖肉，厨房里热气腾腾。	Mum steams the fish and Grandma stews the meat; the kitchen is full of steam.
+广东人爱煲汤，一煲就是三个小时。	People in Guangdong love making soup; they simmer it for three hours at a time.
+冬天吃火锅，涮几片羊肉，真舒服。	Hotpot in winter, with a few slices of mutton dipped in the broth: wonderful.
+重庆火锅麻辣，吃得嘴里火辣辣的。	Chongqing hotpot is spicy and numbing; it sets your mouth on fire.
+Memasak dengan minyak dan api: 炸, 烤, 烧烤, 熏, 焦, 酥	Cooking with oil and fire: 炸, 烤, 烧烤, 熏, 焦, 酥
+<b>炸</b> dibaca zhá untuk menggoreng, zhà untuk meledak.	<b>炸</b> is read zhá for deep-frying and zhà for exploding.
+虾用油炸一下，又香又酥。	Deep-fry the shrimps briefly and they are fragrant and crisp.
+冬天街上卖烤红薯，热腾腾的，香味很诱人。	In winter baked sweet potatoes are sold in the street, steaming hot and with a tempting smell.
+周末我们去河边烧烤，结果肉烤焦了。	At the weekend we had a barbecue by the river, but the meat got burnt.
+这种鱼是用茶叶熏的，有特别的味道。	This fish is smoked over tea leaves and has a special flavour.
+烟太大了，呛得我直流眼泪。	There was so much smoke that it made my eyes stream.
+Menyiapkan bahan: 剥, 拌, 搅, 掺, 筛, 蘸, 榨	Preparing ingredients: 剥, 拌, 搅, 掺, 筛, 蘸, 榨
+<b>剥</b> dibaca bāo untuk mengupas dengan tangan.	<b>剥</b> is read bāo for peeling with the hands.
+请你帮我剥几头蒜，再切一点儿葱和姜。	Please peel a few heads of garlic for me and then chop some spring onions and ginger.
+面粉先筛一遍，掺一点儿水，慢慢搅。	First sieve the flour, then mix in a little water and stir slowly.
+黄瓜拌上香油和醋，夏天吃最合适。	Cucumber tossed with sesame oil and vinegar is just the thing for summer.
+饺子蘸点儿醋更香。	Dumplings taste even better dipped in a little vinegar.
+早上榨一杯橙汁，喝着很新鲜。	Squeeze a glass of orange juice in the morning; it's lovely and fresh.
+Bumbu: 葱, 姜, 蒜, 香料, 佐料, 味精, 砂糖	Seasonings: 葱, 姜, 蒜, 香料, 佐料, 味精, 砂糖
+佐料要最后放，味精少放一点儿。	Add the seasoning last, and go easy on the MSG.
+这道菜用了十几种香料，味道非常浓郁。	This dish uses more than ten spices and has a very rich flavour.
+做蛋糕要用细砂糖和淀粉。	To make this cake you need fine sugar and starch.
+汤太稀了，加点儿淀粉，就稠了。	The soup is too thin; add a little starch and it will thicken.
+卤味店的老板把肉放在浓重的汤汁里煮。	The owner of the braised food shop cooks the meat in a strong sauce.
+Tekstur dan rasa: 口感, 黏, 鲜美, 甜美, 醇厚, 美味, 原汁原味	Texture and taste: 口感, 黏, 鲜美, 甜美, 醇厚, 美味, 原汁原味
+年糕口感又软又黏，粘牙。	New Year cake is soft and sticky and clings to your teeth.
+鲜活的鱼清蒸，才能吃出原汁原味，鲜美极了。	Only a fresh live fish, steamed plainly, gives you the true flavour; it's delicious.
+新疆的瓜果很甜美，像蜜一样。	The melons and fruit of Xinjiang are as sweet as honey.
+茅台是贵州出产的名酒，味道醇厚。	Moutai is a famous liquor from Guizhou with a mellow taste.
+吃完以后，那种美味还让人回味。	Even after the meal, the delicious taste lingers in your memory.
+Bahan makanan: 蘑菇, 萝卜, 南瓜, 莲子, 核桃, 芝麻, 芝士	Foods: 蘑菇, 萝卜, 南瓜, 莲子, 核桃, 芝麻, 芝士
+菜市场里，萝卜、南瓜、蘑菇，什么都有。	At the food market there is everything: radishes, pumpkins, mushrooms.
+奶奶给我煮莲子粥，说可以润肺。	Grandma makes me lotus seed porridge; she says it's good for the lungs.
+核桃和芝麻富含油脂，一次别吃太多。	Walnuts and sesame are rich in oil; don't eat too much at once.
+柿子和橘子是秋天的水果，豆子可以做豆浆。	Persimmons and tangerines are autumn fruits; beans can be made into soya milk.
+南方人的主食是米饭，北方人爱吃面。	Rice is the staple food in the south; northerners love noodles.
+我吃素，这个汉堡能只放芝士吗？	I'm a vegetarian; could you make this burger with just cheese?
+Fermentasi dan penyimpanan: 发酵, 酿造, 保鲜, 贮藏, 冷冻, 保质期, 罐头	Fermenting and storing: 发酵, 酿造, 保鲜, 贮藏, 冷冻, 保质期, 罐头
+面要发酵两个小时，才能做馒头。	The dough must rise for two hours before you can make steamed buns.
+酱油和酒都是用粮食酿造的。	Soy sauce and liquor are both brewed from grain.
+罐头在常温下贮藏就行，保质期是两年。	Tinned food can be stored at room temperature; its shelf life is two years.
+没吃完的肉可以冷冻，用保鲜袋装好。	You can freeze leftover meat; pack it in a freezer bag.
+这是浓缩果汁，要加水才能喝；打开以后请尽快食用。	This is concentrated juice; add water before drinking, and use it soon after opening.
+Camilan dan minuman: 瓜子, 糖果, 口香糖, 冰棍儿, 易拉罐, 沏, 茶道	Snacks and drinks: 瓜子, 糖果, 口香糖, 冰棍儿, 易拉罐, 沏, 茶道
+客人来了，先沏一壶茶，再端上瓜子和糖果。	When guests come, first make a pot of tea, then bring out melon seeds and sweets.
+小时候，五毛钱一根的冰棍儿就是最大的幸福。	When I was little, an ice lolly for fifty fen was the greatest happiness.
+嚼完的口香糖要用纸包好，别咽下去。	Wrap chewed gum in paper; don't swallow it.
+喝完的易拉罐可以回收。	Empty drinks cans can be recycled.
+他学过茶道，也会做日本料理。	He has studied the tea ceremony and can also cook Japanese food.
+往牛奶里加一点儿蜂蜜，睡得更香。	Add a little honey to your milk and you'll sleep better.
+Koki pemula	A beginner in the kitchen
+你在烹调什么？厨房怎么这么大的烟？	What are you cooking? Why is there so much smoke in the kitchen?
+红烧肉。网上说，要注意火候。	Red-braised pork. They say online that you have to watch the heat.
+你注意了吗？	And did you?
+注意了，我一直看着它，看着它变黑了。	I did. I watched it all the time; I watched it turn black.
+没关系，焦的部分切掉，还能吃。	Never mind, cut off the burnt bits and we can still eat it.
+切掉以后，就只剩葱了。	If I cut them off, there's only the spring onion left.
+Bila apinya pas, lezat dengan sendirinya	Cooked long enough, it tastes good by itself
+苏东坡是宋代的大诗人，也是一位爱吃又会做菜的人。	Su Dongpo was a great poet of the Song dynasty and also a man who loved eating and could cook.
+他被贬到黄州以后，日子过得很苦。可是他发现，那里的猪肉又好又便宜，有钱人不肯吃，穷人不知道怎么煮。	After he was demoted and sent to Huangzhou, life was hard. But he found that the pork there was good and cheap: the rich would not eat it, and the poor did not know how to cook it.
+于是他自己动手，把锅洗干净，少放水，用小火慢慢炖，还写了一首有趣的《猪肉颂》。	So he set to work himself: he washed the pot, used little water, let the meat simmer slowly over a low fire and even wrote an amusing “Ode to Pork” 《猪肉颂》.
+诗里说：“待他自熟莫催他，火候足时他自美。”意思是：别着急，等它自己熟，火候够了，味道自然就好。	In it he says: “待他自熟莫催他，火候足时他自美。” That is: don't hurry, wait until it is done by itself; once it has cooked long enough, it will naturally taste good.
+后来，他到杭州做官，带着老百姓治理西湖。传说，人们为了感谢他，给他送来了很多猪肉。	Later he became an official in Hangzhou and led the people in restoring West Lake. The story goes that people sent him a lot of pork to thank him.
+苏东坡叫家人把肉切成方块，用酒和酱油慢慢煮，煮得又红又香，再一家一家地送给修湖的工人。	Su Dongpo had his family cut the meat into squares and cook it slowly in wine and soy sauce until it was red and fragrant, and then had it taken house by house to the workmen on the lake.
+这道菜肥而不腻，口感软糯，从此就叫“东坡肉”。	The dish is fat but not greasy, tender in the mouth, and has been called “Dongpo pork” ever since.
+做菜要有耐心，做人、做事，不也是这样吗？	Cooking takes patience. Isn't it just the same with life and work?
+Kehidupan sehari-hari	Everyday life
+Membicarakan kebiasaan, hiburan dan cara menjalani hidup	Talk about habits, pastimes and ways of living
+Membedakan 节俭 dan 节衣缩食; 就餐 dan 用餐	Tell 节俭 and 节衣缩食, 就餐 and 用餐 apart
+Membaca tentang kedai teh Chengdu	Read about the teahouses of Chengdu
+<p>Kedai teh di Taman Rakyat Chengdu, <b>鹤鸣茶社</b> (Hèmíng Cháshè), sudah berdiri sejak tahun 1920-an. <b>三缺一</b>: mahyong dimainkan empat orang, jadi “tiga kurang satu” adalah ajakan bermain.</p>	<p>The teahouse in Chengdu's People's Park, <b>鹤鸣茶社</b> (Hèmíng Cháshè), has been there since the 1920s. <b>三缺一</b>: mahjong is played by four, so “three, one missing” is an invitation to join in.</p>
+<p>Kosakata bantu: <b>除夕</b> (chúxī) malam tahun baru Imlek, <b>鞭炮</b> (biānpào) petasan, <b>窗台</b> (chuāngtái) ambang jendela, <b>盖碗</b> (gàiwǎn) cawan bertutup, <b>托</b> (tuō) tatakan, <b>斜</b> (xié) miring, <b>掏耳朵</b> (tāo ěrduo) membersihkan telinga.</p>	<p>Helper words: <b>除夕</b> (chúxī) Lunar New Year's Eve, <b>鞭炮</b> (biānpào) firecrackers, <b>窗台</b> (chuāngtái) windowsill, <b>盖碗</b> (gàiwǎn) lidded tea bowl, <b>托</b> (tuō) saucer, <b>斜</b> (xié) slanting, <b>掏耳朵</b> (tāo ěrduo) to clean the ears.</p>
+便饭|biànfàn	simple meal
+便利店|biànlìdiàn	convenience store
+餐桌|cānzhuō	dining table
+蹭|cèng	to rub, to scrounge
+茶馆儿|cháguǎnr	teahouse
+吃不上|chībushàng	to go without food
+吃喝玩乐|chī hē wán lè	to idle one's time away in pleasure
+打盹儿|dǎdǔnr	to doze off
+翻来覆去|fān lái fù qù	to toss and turn, again and again
+丰富多彩|fēng fù duō cǎi	rich and varied
+风筝|fēngzheng	kite
+过日子|guòrìzi	to live one's life, to get by
+伙食|huǒshí	meals (canteen)
+集邮|jíyóu	stamp collecting
+忌|jì	to avoid, to give up
+家政|jiāzhèng	housekeeping
+节俭|jiéjiǎn	thrifty
+节衣缩食|jié yī suō shí	to scrimp and save
+酒楼|jiǔlóu	restaurant (large)
+就餐|jiùcān	to dine
+溜达|liūda	to stroll
+遛|liù	to walk (a dog)
+麻将|májiàng	mahjong
+忙活|mánghuo	to be busy, to bustle about
+忙乱|mángluàn	busy and disorganised
+平淡|píngdàn	ordinary, dull
+扑克|pūkè	playing cards
+乞讨|qǐtǎo	to beg
+情调|qíngdiào	romantic mood
+取暖|qǔnuǎn	to keep warm
+忍饥挨饿|rěn jī ái è	to go hungry
+桑拿|sāngná	sauna
+晒太阳|shàitàiyáng	to sunbathe
+玩耍|wánshuǎ	to play
+位子|wèizi	seat
+无家可归|wú jiā kě guī	homeless
+无所事事|wú suǒ shì shì	to have nothing to do
+席|xí	seat, banquet
+香烟|xiāngyān	cigarette
+享|xiǎng	to enjoy
+消遣|xiāoqiǎn	pastime
+夜市|yèshì	night market
+夜总会|yèzǒnghuì	nightclub
+衣食住行|yī shí zhù xíng	food, clothing, housing and transport
+一锅粥|yìguōzhōu	a complete mess
+一无所有|yì wú suǒ yǒu	to own nothing
+应有尽有|yīng yǒu jìn yǒu	to have everything one could wish for
+用餐|yòngcān	to have a meal
+悠闲|yōuxián	leisurely
+主妇|zhǔfù	housewife
+捉迷藏|zhuōmícáng	hide-and-seek
+自理|zìlǐ	to look after oneself
+自助|zìzhù	self-service
+Makan bersama: 餐桌, 就餐, 用餐, 便饭, 酒楼, 位子, 席	Eating together: 餐桌, 就餐, 用餐, 便饭, 酒楼, 位子, 席
+<b>就餐</b> dan <b>用餐</b> ragam resmi untuk <b>吃饭</b>.	<b>就餐</b> and <b>用餐</b> are formal for <b>吃饭</b>.
+晚上来我家吃顿便饭吧，别客气。	Come and have a simple meal at our place tonight; don't stand on ceremony.
+这家酒楼生意很好，不预订就没有位子。	This restaurant does very good business; without a booking there are no seats.
+餐桌上有爷爷的位子，他不坐，谁也不能先吃。	Grandpa has his seat at the table; until he sits down, nobody may start.
+学校的伙食不错，学生可以自助用餐。	The school meals are not bad; the students help themselves.
+就餐时请不要大声说话。	Please don't talk loudly during meals.
+父亲在席上喝多了，话也多了。	Father had too much to drink at the banquet, and he became talkative too.
+Hidup hemat dan susah: 节俭, 节衣缩食, 一无所有, 忍饥挨饿, 乞讨, 无家可归	Frugal and hard lives: 节俭, 节衣缩食, 一无所有, 忍饥挨饿, 乞讨, 无家可归
+奶奶一生节俭，一张纸也要用两面。	Grandma has been thrifty all her life; even a sheet of paper she uses on both sides.
+父母节衣缩食，供三个孩子上大学。	The parents scrimped and saved to put three children through university.
+战争年代，很多人忍饥挨饿，靠乞讨生活。	In the war years many people went hungry and lived by begging.
+那时候一天只吃一顿，有时还吃不上。	In those days we ate once a day, and sometimes not even that.
+地震让几万人无家可归，他们围着火取暖。	The earthquake left tens of thousands homeless; they kept warm around fires.
+他刚来城市时一无所有，现在开了自己的公司。	When he first came to the city he had nothing; now he has his own company.
+Mengurus rumah: 过日子, 主妇, 家政, 忙活, 忙乱, 自理, 衣食住行	Running a home: 过日子, 主妇, 家政, 忙活, 忙乱, 自理, 衣食住行
+过日子离不开衣食住行，一样都要花钱。	You can't live without clothing, food, housing and transport, and all of it costs money.
+家庭主妇的工作从早忙到晚，应该得到尊重。	A housewife works from morning till night and deserves respect.
+除夕那天，全家人都在厨房里忙活。	On New Year's Eve the whole family was busy in the kitchen.
+搬家那几天一片忙乱，屋里乱得像一锅粥。	The days of the move were chaos; the house was a complete mess.
+老人生活不能自理，家人请了家政公司来帮忙。	The old man can't look after himself, so the family has hired help from a housekeeping company.
+生活虽然平淡，但是很踏实。	Life may be ordinary, but it feels secure.
+Bersantai: 悠闲, 溜达, 遛, 晒太阳, 打盹儿, 消遣	Relaxing: 悠闲, 溜达, 遛, 晒太阳, 打盹儿, 消遣
+吃完晚饭，老李牵着狗出去溜达。	After dinner Lao Li goes out for a stroll with his dog.
+他每天遛两次狗，比上班还准时。	He walks the dog twice a day, more punctually than he goes to work.
+猫躺在窗台上晒太阳，悠闲极了。	The cat lies on the windowsill basking in the sun, perfectly at ease.
+午后，爷爷坐在椅子上打盹儿。	In the afternoon Grandpa dozes in his chair.
+集邮是父亲多年的消遣。	Stamp collecting has been my father's pastime for many years.
+烦心事在他心里翻来覆去，整夜没睡好。	The worry went round and round in his mind, and he slept badly all night.
+Bermain: 风筝, 捉迷藏, 玩耍, 麻将, 扑克	Playing: 风筝, 捉迷藏, 玩耍, 麻将, 扑克
+孩子们在院子里玩耍，玩儿的是捉迷藏。	The children are playing hide-and-seek in the yard.
+三月风大，正好放风筝。	It's windy in March, just right for flying kites.
+过年时，大人打麻将、打扑克，小孩儿放鞭炮。	At New Year the grown-ups play mahjong and cards, and the children let off firecrackers.
+退休生活丰富多彩：唱歌、跳舞、学画画儿。	Retired life is rich and varied: singing, dancing, learning to paint.
+Keluar malam: 夜市, 便利店, 夜总会, 情调, 应有尽有	Going out at night: 夜市, 便利店, 夜总会, 情调, 应有尽有
+夜市上小吃应有尽有，热闹到半夜。	At the night market there are snacks of every kind, and it's lively until midnight.
+那家咖啡馆很有情调，适合约会。	That café is very atmospheric, just right for a date.
+便利店二十四小时营业，加班的人都感谢它。	The convenience store is open twenty-four hours; people who work late are grateful for it.
+他从不去夜总会，也不买香烟，钱都存起来。	He never goes to nightclubs or buys cigarettes; he saves all his money.
+北方人冬天爱去洗澡，蒸桑拿，再睡一觉。	In winter northerners like to go to the baths, have a sauna and then take a nap.
+Malas dan menikmati: 吃喝玩乐, 无所事事, 蹭, 忌, 享	Idling and enjoying: 吃喝玩乐, 无所事事, 蹭, 忌, 享
+他整天无所事事，只知道吃喝玩乐。	He idles about all day and thinks of nothing but having a good time.
+表哥又来蹭饭，还带走了两个苹果。	My cousin came to scrounge a meal again, and he even took two apples away with him.
+大夫说，吃药期间忌烟忌酒。	The doctor says to avoid tobacco and alcohol while taking the medicine.
+真正的朋友有福同享，有难同当。	True friends share both good fortune and hardship.
+Rencana pensiun	Retirement plans
+老李，你退休以后，每天都干什么？	Lao Li, what do you do every day now that you're retired?
+早上遛狗，中午打盹儿，晚上打麻将。	I walk the dog in the morning, have a nap at noon and play mahjong in the evening.
+真悠闲！我也想过这样的日子。	How leisurely! I'd like to live like that too.
+别羡慕了，都是我太太安排的。	Don't envy me; my wife arranges it all.
+她安排你打麻将？	She arranges for you to play mahjong?
+是啊，她三缺一。	Yes, they're one player short.
+Kedai teh Chengdu	The teahouses of Chengdu
+有人说，中国的茶馆儿看四川，四川的茶馆儿看成都。	People say: for China's teahouses go to Sichuan, and for Sichuan's teahouses go to Chengdu.
+在成都，茶馆儿到处都是：公园里、河边、小巷中，几把竹椅，几张小桌，就是一家茶馆儿。	In Chengdu there are teahouses everywhere: in parks, by the river, in little lanes. A few bamboo chairs and small tables are all it takes.
+茶用盖碗喝：上面是盖，中间是碗，下面是托。有人说，它们代表天、人、地。	The tea is drunk from a lidded bowl: the lid on top, the bowl in the middle and the saucer below. Some say they stand for heaven, man and earth.
+想加水，不用喊，把盖子斜放在碗边，师傅看见了就会过来。	If you want more water, there's no need to call out: rest the lid at an angle on the edge of the bowl, and the waiter will come when he sees it.
+茶馆儿里做什么的都有：打牌的，看报的，聊天儿的，还有请人掏耳朵的，舒服得直打盹儿。	People do all sorts of things in a teahouse: some play cards, some read the paper, some chat, and some have their ears cleaned and doze off with pleasure.
+一杯茶可以喝一个下午。外地人问：“你们都不用上班吗？”	One cup of tea can last a whole afternoon. Visitors ask: “Don't any of you have to work?”
+成都人笑着说：“当然要上班，可是生活不只有工作。会忙，也会玩，这才叫过日子。”	The people of Chengdu answer with a smile: “Of course we do, but there's more to life than work. Knowing how to be busy and how to have fun: that's what living means.”

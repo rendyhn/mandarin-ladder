@@ -217,7 +217,7 @@ A|你们的感情真挚，真让人羡慕。|Nǐmen de gǎnqíng zhēnzhì, zhē
 两家人谁也不肯让，吵了起来。张家人很生气，马上给张英写信，希望他出面解决。|Liǎng jiārén shéi yě bù kěn ràng, chǎo le qǐlai. Zhāng jiārén hěn shēng qì, mǎshàng gěi Zhāng Yīng xiě xìn, xīwàng tā chūmiàn jiějué.|Kedua keluarga tidak mau mengalah dan bertengkar. Keluarga Zhang marah dan segera menulis surat agar Zhang Ying turun tangan.
 张英读了信，从容地写了四句诗寄回去。|Zhāng Yīng dú le xìn, cóngróng de xiě le sì jù shī jì huíqu.|Zhang Ying membaca surat itu, lalu dengan tenang mengirim balasan berupa puisi empat baris.
 诗的意思是：写信来只是为了一道墙，让他三尺又有什么关系呢？长城今天还在，可是谁还见得到当年的秦始皇？|Shī de yìsi shì: xiě xìn lái zhǐshì wèile yí dào qiáng, ràng tā sān chǐ yòu yǒu shénme guānxi ne? Chángchéng jīntiān hái zài, kěshì shéi hái jiàn dédào dāngnián de Qín Shǐhuáng?|Isinya: surat ini hanya demi sebuah tembok, apa salahnya memberinya tiga kaki? Tembok Besar masih berdiri, tetapi siapa yang masih bisa melihat Qin Shihuang?
-家里人看了，觉得很惭愧，毅然把墙往后退了三尺。|Jiā li rén kàn le, juéde hěn cánkuì, yìrán bǎ qiáng wǎnghòu tuì le sān chǐ.|Keluarganya merasa malu dan dengan tegas memundurkan tembok tiga kaki.
+家里人看了，觉得很惭愧，毅然把墙往后退了三尺。|Jiā li rén kàn le, juéde hěn cánkuì, yìrán bǎ qiáng wǎng hòu tuì le sān chǐ.|Keluarganya merasa malu dan dengan tegas memundurkan tembok tiga kaki.
 吴家人没想到大官家里这么宽容，非常钦佩，也退了三尺。|Wú jiārén méi xiǎngdào dàguān jiā li zhème kuānróng, fēicháng qīnpèi, yě tuì le sān chǐ.|Keluarga Wu tidak menyangka keluarga pejabat selapang dada itu; mereka kagum dan ikut mundur tiga kaki.
 两家之间就有了一条六尺宽的小巷。|Liǎng jiā zhījiān jiù yǒu le yì tiáo liù chǐ kuān de xiǎoxiàng.|Maka terbentuklah gang selebar enam kaki.
 墙让出去了，留下来的是君子的品德。|Qiáng ràng chūqu le, liúxià lái de shì jūnzǐ de pǐndé.|Temboknya direlakan, yang tersisa adalah budi seorang terpuji.`,
@@ -419,9 +419,9 @@ B|对，心胸别太狭隘，跟庸俗的人生气不值得。|Duì, xīnxiōng 
 有人打电话恐吓他，要他交钱。|Yǒu rén dǎ diànhuà kǒnghè tā, yào tā jiāoqián.|Ada yang menelepon mengancamnya agar menyerahkan uang.
 那部恐怖电影让我恐惧得睡不着。|Nà bù kǒngbù diànyǐng ràng wǒ kǒngjù de shuì bu zháo.|Film horor itu membuat saya ketakutan sampai tidak bisa tidur.` },
       { t: 'Sedih dan lelah: 沮丧, 绝望, 疲惫, 无精打采', zh: '感到 + 沮丧 / 绝望 / 空虚', p: 'Perasaan ini sering memakai <b>感到</b> atau <b>觉得</b>. <b>无精打采</b> menggambarkan penampilan.',
-        ex: `比赛输了，队员们沮丧地离开了球场。|Bǐsài shū le, duìyuán men jǔsàng de líkāi le qiúchǎng.|Setelah kalah, para pemain meninggalkan lapangan dengan lesu.
+        ex: `比赛输了，队员们沮丧地离开了球场。|Bǐsài shū le, duìyuánmen jǔsàng de líkāi le qiúchǎng.|Setelah kalah, para pemain meninggalkan lapangan dengan lesu.
 再困难也不要绝望。|Zài kùnnan yě bú yào juéwàng.|Sesulit apa pun jangan putus asa.
-连续加班一个月，他疲惫不堪，差点儿崩溃。|Liánxù jiā bān yí ge yuè, tā píbèi bùkān, chàdiǎnr bēngkuì.|Lembur sebulan terus-menerus membuatnya sangat lelah, nyaris ambruk.
+连续加班一个月，他疲惫不堪，差点儿崩溃。|Liánxù jiā bān yí ge yuè, tā píbèibùkān, chàdiǎnr bēngkuì.|Lembur sebulan terus-menerus membuatnya sangat lelah, nyaris ambruk.
 你今天怎么无精打采的？是不是太疲倦了？|Nǐ jīntiān zěnme wú jīng dǎ cǎi de? Shì bu shì tài píjuàn le?|Kenapa hari ini kamu lesu? Terlalu letih ya?
 整天玩儿手机，他心里反而觉得空虚。|Zhěngtiān wánr shǒujī, tā xīnli fǎn'ér juéde kōngxū.|Seharian main ponsel, hatinya malah terasa hampa.
 失败的滋味虽然苦涩，却让人长大。|Shībài de zīwèi suīrán kǔsè, què ràng rén zhǎngdà.|Rasa gagal memang getir, tetapi mendewasakan.
@@ -440,7 +440,7 @@ B|对，心胸别太狭隘，跟庸俗的人生气不值得。|Duì, xīnxiōng 
     dialogs: [
       { title: 'Salah paham di kantor', lines: `
 A|你怎么坐在那儿发呆？脸色这么沉重。|Nǐ zěnme zuò zài nàr fādāi? Liǎnsè zhème chénzhòng.|Kenapa kamu bengong di situ? Wajahmu murung sekali.
-B|今天真倒霉！经理当着大家的面对我吼了十分钟。|Jīntiān zhēn dǎoméi! Jīnglǐ dāng zhe dàjiā de miànduì wǒ hǒu le shí fēnzhōng.|Sial benar hari ini! Manajer membentakku sepuluh menit di depan semua orang.
+B|今天真倒霉！经理当着大家的面对我吼了十分钟。|Jīntiān zhēn dǎoméi! Jīnglǐ dāngzhe dàjiā de miàn duì wǒ hǒu le shí fēnzhōng.|Sial benar hari ini! Manajer membentakku sepuluh menit di depan semua orang.
 A|为什么？我也纳闷儿，你平时那么认真。|Wèishénme? Wǒ yě nàmènr, nǐ píngshí nàme rènzhēn.|Kenapa? Aku heran, biasanya kamu rajin.
 B|文件不是我弄丢的，我是被冤枉的！|Wénjiàn bú shì wǒ nòng diū de, wǒ shì bèi yuānwang de!|Bukan aku yang menghilangkan berkasnya, aku dituduh tanpa salah!
 A|那当时你怎么不解释？|Nà dāngshí nǐ zěnme bù jiěshì?|Lalu kenapa waktu itu tidak kamu jelaskan?
@@ -470,7 +470,7 @@ B|他向我道了歉。可是整个下午，办公室里气氛都很沉闷。|T�
       ] },
     note: `<p>Hati-hati dengan bunyi <b>恶</b>: 厌恶 dan 可恶 dibaca <b>wù</b>, sedangkan 恶心 (mual, menjijikkan) dibaca <b>ě</b>xin dan 恶化 (memburuk) dibaca <b>è</b>huà.</p>
 <p>Kosakata bantu: <b>咚</b> (dōng) duk (tiruan bunyi), <b>抖</b> (dǒu) gemetar, <b>猛地</b> (měng de) tiba-tiba dengan keras. Cerita ini rekaan.</p>
-<p>Kata dari pelajaran berikutnya: <b>不堪</b> (bùkān) tak tertahankan, <b>滋味</b> (zīwèi) rasa, <b>口气</b> (kǒuqì) nada bicara.</p>`
+<p>Kata dari pelajaran berikutnya: <b>滋味</b> (zīwèi) rasa, <b>口气</b> (kǒuqì) nada bicara.</p>`
   },
   {
     id: '6-5', title: 'Gembira dan semangat', zh: '塞翁失马',
@@ -561,7 +561,7 @@ B|他向我道了歉。可是整个下午，办公室里气氛都很沉闷。|T�
 A|王奶奶，听说您孙女考上了北京大学？真争气！|Wáng nǎinai, tīngshuō nín sūnnǚ kǎoshàng le Běijīng dàxué? Zhēn zhēngqì!|Nek Wang, katanya cucu Nenek diterima di Universitas Peking? Membanggakan!
 B|是啊，苦尽甘来！我这心里别提多舒畅了。|Shì a, kǔ jìn gān lái! Wǒ zhè xīnli bié tí duō shūchàng le.|Iya, habis susah datang senang! Hati nenek lega bukan main.
 A|您真有福气！儿子儿媳感情融洽，家庭又这么美满。|Nín zhēn yǒu fúqi! Érzi érxí gǎnqíng róngqià, jiātíng yòu zhème měimǎn.|Nenek beruntung! Anak dan menantu akur, keluarganya bahagia.
-B|我这个人知足常乐，一家人快快活活的就好。|Wǒ zhège rén zhī zú cháng lè, yì jiārén kuàikuài huóhuo de jiù hǎo.|Nenek ini orangnya gampang bersyukur, asal sekeluarga riang sudah cukup.
+B|我这个人知足常乐，一家人快快活活的就好。|Wǒ zhège rén zhī zú cháng lè, yìjiārén kuàikuài huóhuo de jiù hǎo.|Nenek ini orangnya gampang bersyukur, asal sekeluarga riang sudah cukup.
 A|您照顾她这么多年，一定很辛苦吧？|Nín zhàogù tā zhème duō nián, yídìng hěn xīnkǔ ba?|Bertahun-tahun merawatnya pasti melelahkan?
 B|我心甘情愿。看着她长大，就是我最大的乐趣。|Wǒ xīn gān qíng yuàn. Kàn zhe tā zhǎngdà, jiù shì wǒ zuì dà de lèqù.|Nenek ikhlas. Melihatnya tumbuh itulah kesenangan terbesar.
 A|她现在一定很高兴吧？|Tā xiànzài yídìng hěn gāoxìng ba?|Dia pasti senang sekali sekarang?
@@ -579,7 +579,7 @@ A|祝她事事称心如意，学业圆满！|Zhù tā shìshì chèn xīn rú y�
 没想到，有一天他从马上摔下来，摔断了腿。|Méi xiǎngdào, yǒu yì tiān tā cóng mǎshàng shuāi xiàlai, shuāiduàn le tuǐ.|Tak disangka suatu hari dia jatuh dari kuda dan kakinya patah.
 大家又来安慰，老人还是那句话：“谁知道这不是一件好事呢？”|Dàjiā yòu lái ānwèi, lǎorén háishi nà jù huà: "Shéi zhīdào zhè bú shì yí jiàn hǎoshì ne?"|Orang-orang kembali menghibur, tetapi kakek itu tetap berkata: “Siapa tahu ini justru hal baik?”
 一年以后，战争开始了，村里的年轻人都去打仗，很多人再也没有回来。|Yì nián yǐhòu, zhànzhēng kāishǐ le, cūn li de niánqīng rén dōu qù dǎzhàng, hěn duō rén zài yě méiyǒu huílai.|Setahun kemudian perang pecah; pemuda desa pergi berperang dan banyak yang tidak kembali.
-他的儿子因为腿不好，留在了家里，一家人平平安安。|Tā de érzi yīnwèi tuǐ bù hǎo, liú zài le jiā li, yì jiārén píngpíng'ān'ān.|Putranya tetap di rumah karena kakinya, dan sekeluarga selamat.
+他的儿子因为腿不好，留在了家里，一家人平平安安。|Tā de érzi yīnwèi tuǐ bù hǎo, liú zài le jiā li, yìjiārén píngpíng'ān'ān.|Putranya tetap di rumah karena kakinya, dan sekeluarga selamat.
 人们感慨地说：好事和坏事，常常会互相变化，保持平静的心态最重要。|Rénmen gǎnkǎi de shuō: hǎoshì hé huàishì, chángcháng huì hùxiāng biànhuà, bǎochí píngjìng de xīntài zuì zhòngyào.|Orang berkata penuh haru: hal baik dan buruk sering saling berubah, yang terpenting menjaga sikap tenang.`,
       qs: [
         ['马丢了以后，老人怎么想？', '也许是好事', '非常绝望', '要马上去找', '是邻居偷的', 'Teks: 谁知道这不是一件好事呢？'],
@@ -652,7 +652,7 @@ A|祝她事事称心如意，学业圆满！|Zhù tā shìshì chèn xīn rú y�
 她的眼神很温柔，目光停在孩子身上。|Tā de yǎnshén hěn wēnróu, mùguāng tíng zài háizi shēnshang.|Sorot matanya lembut, pandangannya tertuju pada anaknya.` },
       { t: 'Cara melihat: 盯, 瞪, 眯, 眨, 凝视, 注视', zh: '盯着 · 瞪着 · 眯着眼 · 眨眼', p: '<b>盯</b> = menatap tanpa lepas, <b>瞪</b> = melotot (marah), <b>凝视</b> dan <b>注视</b> ragam tulis.',
         ex: `别老盯着手机，对颈椎不好。|Bié lǎo dīng zhe shǒujī, duì jǐngzhuī bù hǎo.|Jangan terus menatap ponsel, tidak baik untuk leher.
-妈妈瞪了他一眼，他马上不说了。|Māma dèng le tā yì yǎn, tā mǎshàng bù shuō le.|Ibu memelototinya dan dia langsung diam.
+妈妈瞪了他一眼，他马上不说了。|Māma dèng le tā yìyǎn, tā mǎshàng bù shuō le.|Ibu memelototinya dan dia langsung diam.
 他眯着眼睛，凝视着远方。|Tā mī zhe yǎnjing, níngshì zhe yuǎnfāng.|Dia menyipitkan mata, menatap ke kejauhan.
 在大家的注视下，她走上了舞台。|Zài dàjiā de zhùshì xià, tā zǒushàng le wǔtái.|Disaksikan semua orang, dia naik ke panggung.
 星星一眨一眨的，像孩子的眼睛。|Xīngxīng yì zhǎ yi zhǎ de, xiàng háizi de yǎnjing.|Bintang berkelap-kelip seperti mata anak-anak.` },
@@ -1017,7 +1017,7 @@ B|可以。不过最重要的还是别熬夜！|Kěyǐ. Búguò zuì zhòngyào 
 汤煮得太久，水都蒸发了。|Tāng zhǔ de tài jiǔ, shuǐ dōu zhēngfā le.|Supnya terlalu lama dimasak, airnya sampai menguap habis.
 把药磨成粉末，放进罐子里。|Bǎ yào móchéng fěnmò, fàngjìn guànzi li.|Tumbuk obatnya jadi bubuk, masukkan ke stoples.` },
       { t: 'Orang dan makan: 馋, 狼吞虎咽, 品尝, 款待', zh: '馋得流口水 · 用…款待客人', p: '<b>狼吞虎咽</b> = seperti serigala menelan dan harimau melahap.',
-        ex: `闻到烤肉的香味，他馋得直流口水。|Wéndào kǎoròu de xiāngwèi, tā chán de zhí liúkǒushuǐ.|Mencium bau daging panggang, dia sampai ngiler.
+        ex: `闻到烤肉的香味，他馋得直流口水。|Wéndào kǎoròu de xiāngwèi, tā chán de zhí liú kǒushuǐ.|Mencium bau daging panggang, dia sampai ngiler.
 慢点儿吃，别狼吞虎咽的。|Màn diǎnr chī, bié láng tūn hǔ yàn de.|Makan pelan-pelan, jangan rakus.
 他们用丰盛的晚餐款待客人。|Tāmen yòng fēngshèng de wǎncān kuǎndài kèrén.|Mereka menjamu tamu dengan makan malam yang melimpah.
 请品尝一下我们家乡的风味小吃。|Qǐng pǐncháng yíxià wǒmen jiāxiāng de fēngwèi xiǎochī.|Silakan cicipi jajanan khas daerah kami.
@@ -1037,7 +1037,7 @@ B|可以。不过最重要的还是别熬夜！|Kěyǐ. Búguò zuì zhòngyào 
     dialogs: [
       { title: 'Makan hotpot', lines: `
 A|今天我请客，咱们去涮火锅吧！|Jīntiān wǒ qǐngkè, zánmen qù shuàn huǒguō ba!|Hari ini aku yang traktir, ayo makan hotpot!
-B|太好了，我早就馋了。你吃荤的还是吃素食？|Tài hǎo le, wǒ zǎojiù chán le. Nǐ chī hūn de háishi chī sùshí?|Asyik, sudah lama aku ngidam. Kamu makan daging atau nabati?
+B|太好了，我早就馋了。你吃荤的还是吃素食？|Tài hǎo le, wǒ zǎojiù chán le. Nǐ chī hūn de háishi chī sù shí?|Asyik, sudah lama aku ngidam. Kamu makan daging atau nabati?
 A|荤的素的都行。这家店很正宗，调料可以自己调。|Hūn de sù de dōu xíng. Zhè jiā diàn hěn zhèngzōng, tiáoliào kěyǐ zìjǐ diào.|Dua-duanya boleh. Tempat ini autentik, bumbunya bisa diracik sendiri.
 B|调调料有什么窍门吗？|Tiáo tiáoliào yǒu shénme qiàomén ma?|Ada kiat meracik bumbunya?
 A|少放盐，多放点儿芝麻酱，几种味道一调和，滋味就出来了。|Shǎo fàng yán, duō fàng diǎnr zhīmajiàng, jǐ zhǒng wèidào yì tiáohé, zīwèi jiù chūlai le.|Garamnya sedikit, saus wijennya lebih banyak; begitu dipadukan, rasanya keluar.
@@ -1139,7 +1139,7 @@ A|打包带走，千万别浪费。|Dǎbāo dàizǒu, qiānwàn bié làngfèi.|
 墙是用砖和水泥做的，外面刷了一层油漆。|Qiáng shì yòng zhuān hé shuǐní zuò de, wàimiàn shuā le yì céng yóuqī.|Temboknya dari bata dan semen, luarnya dicat.
 门的把手松了，水龙头也漏水。|Mén de bǎshou sōng le, shuǐlóngtóu yě lòushuǐ.|Gagang pintunya longgar, kerannya pun bocor.` },
       { t: 'Cahaya: 照耀, 火焰, 蜡烛, 灯笼', zh: '在阳光的照耀下', p: '<b>照耀</b> ragam tulis, untuk matahari atau cahaya besar.',
-        ex: `停电了，他点了一根蜡烛，火焰轻轻地跳动。|Tíngdiàn le, tā diǎn le yì gēn làzhú, huǒyàn qīngqīng de tiào dòng.|Listrik padam, dia menyalakan lilin, nyalanya bergoyang lembut.
+        ex: `停电了，他点了一根蜡烛，火焰轻轻地跳动。|Tíngdiàn le, tā diǎn le yì gēn làzhú, huǒyàn qīngqīng de tiàodòng.|Listrik padam, dia menyalakan lilin, nyalanya bergoyang lembut.
 过年的时候，走廊里挂满了红灯笼。|Guònián de shíhou, zǒuláng li guàmǎn le hóngdēnglóng.|Saat Tahun Baru, koridor penuh lampion merah.
 在阳光的照耀下，古老的寺庙显得十分庄严。|Zài yángguāng de zhàoyào xià, gǔlǎo de sìmiào xiǎnde shífēn zhuāngyán.|Disinari matahari, kuil kuno itu tampak sangat agung.
 登山队带着帐篷和全套装备出发了。|Dēngshānduì dài zhe zhàngpeng hé quán tào zhuāngbèi chūfā le.|Tim pendaki berangkat membawa tenda dan perlengkapan lengkap.
@@ -1159,7 +1159,7 @@ B|欢迎你常来玩儿！|Huānyíng nǐ cháng lái wánr!|Sering-sering main 
     ],
     reading: { title: '福建土楼', id: 'Tulou Fujian', lines: `
 在福建的山里，有一种很特别的住宅，从天上看，像一个个巨大的圆圈。这就是土楼。|Zài Fújiàn de shān li, yǒu yì zhǒng hěn tèbié de zhùzhái, cóng tiānshàng kàn, xiàng yí gègè jùdà de yuánquān. Zhè jiù shì tǔlóu.|Di pegunungan Fujian ada rumah yang istimewa; dari udara tampak seperti lingkaran-lingkaran raksasa. Itulah tulou.
-土楼有圆的，也有方的，大多有三到五层。外面的墙是用土做的，又厚又坚固。|Tǔlóu yǒu yuán de, yě yǒu fāng de, dàduō yǒu sān dào wǔ céng. Wàimiàn de qiáng shì yòng tǔ zuò de, yòu hòu yòu jiāngù.|Ada yang bundar, ada yang persegi, kebanyakan tiga sampai lima lantai. Dinding luarnya dari tanah, tebal dan kokoh.
+土楼有圆的，也有方的，大多有三到五层。外面的墙是用土做的，又厚又坚固。|Tǔlóu yǒu yuán de, yě yǒufāng de, dàduō yǒu sān dào wǔ céng. Wàimiàn de qiáng shì yòng tǔ zuò de, yòu hòu yòu jiāngù.|Ada yang bundar, ada yang persegi, kebanyakan tiga sampai lima lantai. Dinding luarnya dari tanah, tebal dan kokoh.
 从前山里不安全，人们就全家族住在一起。一座大土楼，最多能住八百人，像一个小村子。|Cóngqián shān li bù ānquán, rénmen jiù quán jiāzú zhù zài yìqǐ. Yí zuò dà tǔlóu, zuì duō néng zhù bābǎi rén, xiàng yí ge xiǎocūnzi.|Dulu pegunungan tidak aman, maka satu marga tinggal bersama. Satu tulou besar bisa dihuni sampai delapan ratus orang, seperti desa kecil.
 关上大门，外面的人就进不来了。院子里有水井，楼里还放着粮食，住很久也不怕。|Guānshàng dàmén, wàimiàn de rén jiù jìn bù lái le. Yuànzi li yǒu shuǐjǐng, lóu li hái fàng zhe liángshi, zhù hěn jiǔ yě bú pà.|Begitu gerbang ditutup, orang luar tak bisa masuk. Di halaman ada sumur, di dalam tersimpan bahan pangan, bertahan lama pun tak masalah.
 每家的房间大小都差不多，不管穷还是富，大家住得一样。|Měi jiā de fángjiān dàxiǎo dōu chàbuduō, bùguǎn qióng háishi fù, dàjiā zhù de yíyàng.|Kamar tiap keluarga hampir sama besarnya; miskin atau kaya, semua tinggal setara.

@@ -78,7 +78,7 @@ S6.push(
         ex: `东道主先致辞，欢迎各界人士。|Dōngdàozhǔ xiān zhìcí, huānyíng gè jiè rénshì.|Tuan rumah berpidato lebih dulu menyambut tamu dari berbagai kalangan.
 诸位请随意，不要客气。|Zhūwèi qǐng suíyì, bú yào kèqi.|Silakan santai, Anda sekalian, jangan sungkan.
 我们向每位客户赠送了一份礼物。|Wǒmen xiàng měi wèi kèhù zèngsòng le yí fèn lǐwù.|Kami menghadiahkan bingkisan untuk setiap klien.
-战士们向国旗敬礼。|Zhànshì men xiàng guóqí jìnglǐ.|Para prajurit memberi hormat kepada bendera negara.` },
+战士们向国旗敬礼。|Zhànshìmen xiàng guóqí jìnglǐ.|Para prajurit memberi hormat kepada bendera negara.` },
       { t: 'Tidak ada salahnya: 不妨', zh: '不妨 + V', p: 'Saran halus: boleh dicoba.',
         ex: `有什么想法，不妨说出来。|Yǒu shénme xiǎngfǎ, bùfáng shuō chūlai.|Kalau ada gagasan, tak ada salahnya diutarakan.
 路滑，走路要留神。|Lù huá, zǒulù yào liúshén.|Jalannya licin, hati-hati kalau berjalan.
@@ -317,7 +317,7 @@ B|哦，对了，谁去买？|Ò, duì le, shéi qù mǎi?|Oh ya, siapa yang bel
 很多人抵制这种欺骗消费者的广告。|Hěn duō rén dǐzhì zhè zhǒng qīpiàn xiāofèizhě de guǎnggào.|Banyak orang memboikot iklan yang menipu konsumen.
 他跟小偷搏斗，被殴打受了伤，但是没有让步。|Tā gēn xiǎotōu bódòu, bèi ōudǎ shòu le shāng, dànshì méiyǒu ràngbù.|Dia bertarung dengan pencuri, dipukuli sampai terluka, tetapi tidak mengalah.
 哪里有逼迫，哪里就有反抗。|Nǎ lǐ yǒu bīpò, nǎ lǐ jiù yǒu fǎnkàng.|Di mana ada pemaksaan, di situ ada perlawanan.
-对付这种挑衅，最好的办法是不理他。|Duìfu zhè zhǒng tiǎoxìn, zuìhǎo de bànfǎ shì bù lǐ tā.|Cara terbaik menghadapi provokasi begini adalah tidak menggubrisnya.` },
+对付这种挑衅，最好的办法是不理他。|Duìfu zhè zhǒng tiǎoxìn, zuìhǎo de bànfǎ shì bùlǐ tā.|Cara terbaik menghadapi provokasi begini adalah tidak menggubrisnya.` },
       { t: 'Menyelesaikan: 和解, 调解, 妥协, 让步, 饶恕', zh: '经过调解，双方和解了', p: '<b>调</b>解 dibaca tiáo.',
         ex: `经过调解，两家的纠纷解决了，终于和解了。|Jīngguò tiáojiě, liǎng jiā de jiūfēn jiějué le, zhōngyú héjiě le.|Setelah ditengahi, sengketa kedua keluarga selesai dan akhirnya berdamai.
 在原则问题上，我们不能妥协。|Zài yuánzé wèntí shang, wǒmen bù néng tuǒxié.|Dalam soal prinsip kita tidak bisa berkompromi.
@@ -335,7 +335,7 @@ B|哦，对了，谁去买？|Ò, duì le, shéi qù mǎi?|Oh ya, siapa yang bel
     dialogs: [
       { title: 'Berbaikan', lines: `
 A|你跟小张还在闹别扭吗？|Nǐ gēn Xiǎo Zhāng hái zài nào bièniu ma?|Kamu masih bersitegang dengan Xiao Zhang?
-B|他到处说我的是非，我才不理他呢。|Tā dàochù shuō wǒ de shìfēi, wǒ cái bù lǐ tā ne.|Dia menggosipkan aku ke mana-mana, aku malas menggubrisnya.
+B|他到处说我的是非，我才不理他呢。|Tā dàochù shuō wǒ de shìfēi, wǒ cái bùlǐ tā ne.|Dia menggosipkan aku ke mana-mana, aku malas menggubrisnya.
 A|会不会是误解？小张不是那种人。|Huì bu huì shì wùjiě? Xiǎo Zhāng bú shì nà zhǒng rén.|Jangan-jangan salah paham? Xiao Zhang bukan orang seperti itu.
 B|那是谁在捣乱？|Nà shì shéi zài dǎoluàn?|Lalu siapa yang membuat onar?
 A|有人想挑拨你们。你们别为了这个起冲突。|Yǒu rén xiǎng tiǎobō nǐmen. Nǐmen bié wèile zhège qǐ chōngtū.|Ada yang mau mengadu domba kalian. Jangan bentrok gara-gara ini.
@@ -346,7 +346,7 @@ B|好，我这就去找他。|Hǎo, wǒ zhè jiù qù zhǎo tā.|Oke, aku cari d
     reading: { title: '将相和', id: 'Jenderal dan perdana menteri berdamai', lines: `
 战国时候，赵国有两个重要的大臣：一个是将军廉颇，一个是蔺相如。|Zhànguó shíhou, Zhàoguó yǒu liǎng ge zhòngyào de dàchén: yí ge shì jiāngjūn Lián Pō, yí ge shì Lìn Xiàngrú.|Pada Zaman Negara-Negara Berperang, Zhao punya dua pejabat penting: Jenderal Lian Po dan Lin Xiangru.
 蔺相如本来地位很低，但他又聪明又勇敢。有一次，秦王侮辱赵王，他站出来保护了国家的尊严。赵王很高兴，让他当了上卿，地位比廉颇还高。|Lìn Xiàngrú běnlái dìwèi hěn dī, dàn tā yòu cōngming yòu yǒnggǎn. Yǒu yí cì, Qínwáng wǔrǔ Zhàowáng, tā zhàn chūlai bǎohù le guójiā de zūnyán. Zhàowáng hěn gāoxìng, ràng tā dāng le shàng qīng, dìwèi bǐ Lián Pō hái gāo.|Kedudukan Lin mula-mula rendah, tetapi dia cerdas dan berani. Suatu kali Raja Qin menghina Raja Zhao, dan dia maju membela martabat negara. Raja Zhao senang dan mengangkatnya jadi menteri utama, lebih tinggi daripada Lian Po.
-廉颇很不服气：“我为国家打了那么多仗，他只会动嘴。我要是见到他，一定让他难堪！”|Lián Pō hěn bù fúqì: "Wǒ wèi guójiā dǎ le nàme duō zhàng, tā zhǐ huì dòngzuǐ. Wǒ yàoshi jiàndào tā, yídìng ràng tā nánkān!"|Lian Po tidak terima: “Aku sudah berkali-kali berperang demi negara, dia cuma pandai bicara. Kalau bertemu, akan kupermalukan!”
+廉颇很不服气：“我为国家打了那么多仗，他只会动嘴。我要是见到他，一定让他难堪！”|Lián Pō hěn bùfúqì: "Wǒ wèi guójiā dǎ le nàme duō zhàng, tā zhǐ huì dòngzuǐ. Wǒ yàoshi jiàndào tā, yídìng ràng tā nánkān!"|Lian Po tidak terima: “Aku sudah berkali-kali berperang demi negara, dia cuma pandai bicara. Kalau bertemu, akan kupermalukan!”
 蔺相如听说以后，处处躲着廉颇。有一天，他坐车出门，远远看见廉颇来了，马上让人把车拐进小巷。|Lìn Xiàngrú tīngshuō yǐhòu, chùchù duǒ zhe Lián Pō. Yǒu yì tiān, tā zuò chē chū mén, yuǎnyuǎn kànjiàn Lián Pō lái le, mǎshàng ràng rén bǎ chē guǎijìn xiǎoxiàng.|Mendengar itu, Lin selalu menghindari Lian Po. Suatu hari di keretanya dia melihat Lian Po dari jauh dan segera menyuruh keretanya berbelok ke gang.
 他的手下觉得很丢人，说：“您为什么这么怕他？”|Tā de shǒu xià juéde hěn diūrén, shuō: "Nín wèishénme zhème pà tā?"|Bawahannya merasa malu dan berkata: “Mengapa Tuan begitu takut padanya?”
 蔺相如说：“我连秦王都不怕，怎么会怕廉将军？秦国不敢来侵犯，就是因为有我们两个人。我们要是起了冲突，高兴的只有敌人。国家的事，比个人恩怨重要得多。”|Lìn Xiàngrú shuō: "Wǒ lián Qínwáng dōu bú pà, zěnme huì pà lián jiāngjūn? Qínguó bù gǎn lái qīnfàn, jiù shì yīnwèi yǒu wǒmen liǎng ge rén. Wǒmen yàoshi qǐ le chōngtū, gāoxìng de zhǐyǒu dírén. Guójiā de shì, bǐ gèrén ēnyuàn zhòngyào de duō."|Lin berkata: “Raja Qin saja aku tak takut, masa takut Jenderal Lian? Qin tidak berani menyerang justru karena ada kami berdua. Kalau kami bentrok, yang senang hanya musuh. Urusan negara jauh lebih penting daripada dendam pribadi.”
@@ -362,7 +362,7 @@ B|好，我这就去找他。|Hǎo, wǒ zhè jiù qù zhǎo tā.|Oke, aku cari d
 <p>Kisah ini dari <b>《史记》</b> karya Sima Qian. Dari sini lahir ungkapan <b>负荆请罪</b> (fù jīng qǐng zuì): memanggul ranting berduri memohon ampun.</p>
 <p><b>挑</b> dibaca <b>tiǎo</b> dalam 挑拨, 挑衅, 挑战, tetapi <b>tiāo</b> dalam 挑选. <b>将</b> dalam judul dibaca jiàng (jenderal), <b>相</b> dibaca xiàng (perdana menteri).</p>
 <p>Kosakata bantu: <b>上卿</b> (shàngqīng) menteri utama, <b>荆条</b> (jīngtiáo) ranting berduri, <b>法院</b> (fǎyuàn) pengadilan, <b>人权</b> (rénquán) hak asasi, <b>唉</b> (ài) aduh.</p>
-<p>Kata dari pelajaran berikutnya: <b>监狱</b> (jiānyù) penjara, <b>侵略</b> (qīnlüè) menginvasi, <b>大臣</b> (dàchén) menteri kerajaan, <b>将军</b> (jiāngjūn) jenderal, <b>服气</b> (fúqì) menerima, mengakui kalah.</p>`
+<p>Kata dari pelajaran berikutnya: <b>监狱</b> (jiānyù) penjara, <b>侵略</b> (qīnlüè) menginvasi, <b>大臣</b> (dàchén) menteri kerajaan, <b>将军</b> (jiāngjūn) jenderal.</p>`
   },
   {
     id: '6-24', title: 'Kepercayaan dan kerja sama', zh: '管鲍之交',
@@ -420,7 +420,7 @@ B|好，我这就去找他。|Hǎo, wǒ zhè jiù qù zhǎo tā.|Oke, aku cari d
 亏待|kuīdài|memperlakukan tidak adil|6`,
     grammar: [
       { t: 'Dengan segala cara: 想方设法, 千方百计, 竭尽全力', zh: '想方设法 + V · 千方百计地 + V', p: 'Ketiganya di depan kata kerja. <b>竭尽全力</b> menekankan tenaga.',
-        ex: `医生们想方设法抢救病人。|Yīshēng men xiǎng fāng shè fǎ qiǎngjiù bìngrén.|Para dokter mencari segala cara menyelamatkan pasien.
+        ex: `医生们想方设法抢救病人。|Yīshēngmen xiǎng fāng shè fǎ qiǎngjiù bìngrén.|Para dokter mencari segala cara menyelamatkan pasien.
 他千方百计地帮我找工作。|Tā qiān fāng bǎi jì de bāng wǒ zhǎo gōngzuò.|Dia dengan segala upaya membantuku mencari kerja.
 我们会竭尽全力完成任务。|Wǒmen huì jiéjìn quánlì wánchéng rènwu.|Kami akan mengerahkan seluruh tenaga menyelesaikan tugas.
 做一些力所能及的家务，对孩子有好处。|Zuò yìxiē lì suǒ néng jí de jiāwù, duì háizi yǒu hǎochù.|Mengerjakan pekerjaan rumah sesuai kemampuan baik bagi anak.` },
@@ -428,7 +428,7 @@ B|好，我这就去找他。|Hǎo, wǒ zhè jiù qù zhǎo tā.|Oke, aku cari d
         ex: `这次活动由一家银行赞助。|Zhè cì huódòng yóu yì jiā yínháng zànzhù.|Kegiatan ini disponsori sebuah bank.
 他无偿资助了五个贫困学生，不要任何报酬。|Tā wúcháng zīzhù le wǔ ge pínkùn xuésheng, bú yào rènhé bàochou.|Dia membiayai lima siswa miskin tanpa meminta imbalan apa pun.
 请您协助我们调查。|Qǐng nín xiézhù wǒmen diàochá.|Mohon bantu penyelidikan kami.
-练习册是课本的辅助材料，也是配套的。|Liànxí cè shì kèběn de fǔzhù cáiliào, yě shì pèitào de.|Buku latihan adalah bahan pendukung sekaligus pelengkap buku pelajaran.` },
+练习册是课本的辅助材料，也是配套的。|Liànxícè shì kèběn de fǔzhù cáiliào, yě shì pèitào de.|Buku latihan adalah bahan pendukung sekaligus pelengkap buku pelajaran.` },
       { t: 'Percaya: 信赖, 信念, 信誉, 信仰, 承诺', zh: '值得信赖 · 坚定的信念 · 信誉好', p: '',
         ex: `这家公司信誉很好，值得信赖。|Zhè jiā gōngsī xìnyù hěn hǎo, zhídé xìnlài.|Perusahaan ini bereputasi baik dan layak dipercaya.
 不管你有什么信仰，我们都尊重。|Bùguǎn nǐ yǒu shénme xìnyǎng, wǒmen dōu zūnzhòng.|Apa pun kepercayaanmu, kami hormati.
@@ -436,7 +436,7 @@ B|好，我这就去找他。|Hǎo, wǒ zhè jiù qù zhǎo tā.|Oke, aku cari d
 坚定的信念让他走过了最难的日子。|Jiāndìng de xìnniàn ràng tā zǒu guo le zuì nán de rìzi.|Keyakinan yang teguh membuatnya melewati masa tersulit.` },
       { t: 'Membalas budi: 报答, 回报, 奉献, 归还', zh: '报答父母 · 回报社会', p: '<b>回报</b> juga hasil investasi.',
         ex: `我要好好儿工作，报答父母。|Wǒ yào hǎohāor gōngzuò, bàodá fùmǔ.|Saya mau bekerja baik-baik untuk membalas budi orang tua.
-老师们默默奉献，不求回报。|Lǎoshī men mòmò fèngxiàn, bù qiú huíbào.|Para guru mengabdi diam-diam tanpa mengharap balasan.
+老师们默默奉献，不求回报。|Lǎoshīmen mòmò fèngxiàn, bù qiú huíbào.|Para guru mengabdi diam-diam tanpa mengharap balasan.
 借的书请按时归还。|Jiè de shū qǐng ànshí guīhuán.|Buku pinjaman harap dikembalikan tepat waktu.
 公司从来不亏待认真工作的人。|Gōngsī cónglái bù kuīdài rènzhēn gōngzuò de rén.|Perusahaan tak pernah memperlakukan pekerja rajin dengan tidak adil.` },
       { t: 'Tim: 成员, 骨干, 搭档, 助手', zh: '得力的助手 · 队里的骨干', p: '',
@@ -450,7 +450,7 @@ B|好，我这就去找他。|Hǎo, wǒ zhè jiù qù zhǎo tā.|Oke, aku cari d
 音乐伴随着他长大，拥有一把好琴是他的梦想。|Yīnyuè bànsuí zhe tā zhǎngdà, yōngyǒu yì bǎ hǎo qín shì tā de mèngxiǎng.|Musik menyertai pertumbuhannya; memiliki alat musik yang bagus adalah impiannya.
 父母把希望寄托在孩子身上。|Fùmǔ bǎ xīwàng jìtuō zài háizi shēnshang.|Orang tua menitipkan harapan pada anaknya.
 船慢慢向岸边靠拢。|Chuán mànmàn xiàng ànbiān kàolǒng.|Kapal perlahan merapat ke tepi.
-同志们，衷心感谢你们的深情厚谊！|Tóngzhì men, zhōngxīn gǎnxiè nǐmen de shēn qíng hòu yì!|Kawan-kawan, terima kasih setulus hati atas persahabatan kalian!` }
+同志们，衷心感谢你们的深情厚谊！|Tóngzhìmen, zhōngxīn gǎnxiè nǐmen de shēn qíng hòu yì!|Kawan-kawan, terima kasih setulus hati atas persahabatan kalian!` }
     ],
     dialogs: [
       { title: 'Titip belanja', lines: `
@@ -1000,7 +1000,7 @@ A|嘘，开始了！|Xū, kāishǐ le!|Ssst, mulai!` }
 这次的成绩比预期好。|Zhè cì de chéngjì bǐ yùqī hǎo.|Hasil kali ini lebih baik dari perkiraan.
 别指望靠赌博发财。|Bié zhǐwàng kào dǔbó fācái.|Jangan berharap kaya dari judi.` },
       { t: 'Kekuatan: 实力, 悬殊, 不相上下, 较量', zh: '实力悬殊 · 不相上下', p: '',
-        ex: `两队实力不相上下，胜负很难说。|Liǎng duì shílì bù xiāng shàng xià, shèngfù hěn nán shuō.|Kekuatan kedua tim seimbang, menang kalahnya sulit ditebak.
+        ex: `两队实力不相上下，胜负很难说。|Liǎng duì shílì bù xiāng shàng xià, shèngfù hěn nánshuō.|Kekuatan kedua tim seimbang, menang kalahnya sulit ditebak.
 这场较量，两边实力悬殊。|Zhè chǎng jiàoliàng, liǎngbiān shílì xuánshū.|Dalam adu kekuatan ini, kedua pihak sangat timpang.
 两个选手的差别只有零点一秒。|Liǎng ge xuǎnshǒu de chābié zhǐyǒu língdiǎn yì miǎo.|Selisih kedua atlet hanya 0,1 detik.` },
       { t: 'Menyerang dan bertahan: 进攻, 防守, 攻击, 战术, 弱点', zh: '进攻对方的弱点', p: '<b>攻击</b> juga dengan kata-kata: 人身攻击.',

@@ -182,7 +182,7 @@ A|周末来我家吃饭吧，我妈做的菜也不错！|Zhōumò lái wǒ jiā 
 这本书影响了一代以至几代人。|Zhè běnshū yǐngxiǎng le yí dài yǐzhì jǐ dài rén.|Buku ini memengaruhi satu bahkan beberapa generasi.` },
       { t: 'Tak sadar: 不由得, 不禁, 不免, 未免', zh: '不由得笑了 · 不禁哭了 · 不免紧张 · 未免太…了', p: '<b>未免</b> menyatakan keberatan halus.',
         ex: `想起往事，她不由得哭了。|Xiǎngqǐ wǎngshì, tā bùyóude kū le.|Teringat masa lalu, tanpa sadar dia menangis.
-看到这儿，我不禁笑出声来。|Kàndào zhèr, wǒ bùjīn xiào chūshēng lái.|Membaca sampai sini saya tak tahan untuk tertawa.
+看到这儿，我不禁笑出声来。|Kàndào zhèr, wǒ bùjīn xiàochū shēng lái.|Membaca sampai sini saya tak tahan untuk tertawa.
 第一次上台，不免有些紧张。|Dì-yī cì shàngtái, bùmiǎn yǒuxiē jǐnzhāng.|Pertama kali naik panggung, wajar agak gugup.
 你这样说，未免太过分了。|Nǐ zhèyàng shuō, wèimiǎn tài guòfèn le.|Bicara begitu, agak keterlaluan.` },
       { t: 'Penalaran: 况且, 尚且, 倘若, 无非, 终究', zh: 'A 尚且…，何况 B… · 倘若…，就…', p: '<b>况且</b> menambah alasan. <b>尚且…何况</b> = A saja…, apalagi B.',
@@ -310,7 +310,7 @@ A|况且价钱也便宜，快走！|Kuàngqiě jiàqián yě piányi, kuài zǒu
       { t: 'Benda: 坚硬, 锋利, 凹凸, 重叠, 平坦', zh: '坚硬的石头 · 锋利的刀 · 凹凸不平 · 平坦的大路', p: '',
         ex: `这把刀很锋利，小心手。|Zhè bǎ dāo hěn fēnglì, xiǎoxīn shǒu.|Pisau ini sangat tajam, hati-hati tanganmu.
 木头太坚硬，要用尖锐的工具。|Mùtou tài jiānyìng, yào yòng jiānruì de gōngjù.|Kayunya terlalu keras, harus pakai alat yang runcing.
-山路凹凸不平，走到山下才平坦起来。|Shānlù āotū bù píng, zǒudào shān xià cái píngtǎn qǐlai.|Jalan gunungnya tidak rata, sesampai di bawah barulah datar.
+山路凹凸不平，走到山下才平坦起来。|Shānlù āotū bùpíng, zǒudào shān xià cái píngtǎn qǐlai.|Jalan gunungnya tidak rata, sesampai di bawah barulah datar.
 远处的山重叠在一起，道路曲折。|Yuǎnchù de shān chóngdié zài yìqǐ, dàolù qūzhé.|Gunung-gunung di kejauhan bertumpuk, jalannya berliku.
 路边的大树又高又挺拔。|Lùbiān de dàshù yòu gāo yòu tǐngbá.|Pohon besar di tepi jalan tinggi dan tegak menjulang.` },
       { t: 'Sikap dan keputusan: 慎重, 郑重, 草率, 盲目', zh: '慎重考虑 · 郑重宣布 · 草率决定 · 盲目相信', p: '',
@@ -454,7 +454,7 @@ A|别客气，请我吃碗面就行。|Bié kèqi, qǐng wǒ chī wǎn miàn ji�
 妈妈牵着孩子过马路。|Māma qiān zhe háizi guò mǎlù.|Ibu menggandeng anak menyeberang jalan.
 两棵树间隔三米，不会遮挡阳光。|Liǎng kē shù jiàngé sān mǐ, bú huì zhēdǎng yángguāng.|Kedua pohon berjarak tiga meter, takkan menghalangi matahari.
 有急事请拨这个号码。|Yǒu jíshì qǐng bō zhège hàomǎ.|Kalau ada hal mendesak, putar nomor ini.
-这条地铁线要延伸到机场。|Zhè tiáo dìtiě xiàn yào yánshēn dào jīchǎng.|Jalur metro ini akan diperpanjang ke bandara.
+这条地铁线要延伸到机场。|Zhè tiáo dìtiěxiàn yào yánshēn dào jīchǎng.|Jalur metro ini akan diperpanjang ke bandara.
 大学的附属医院今年招收三十名护士。|Dàxué de fùshǔ yīyuàn jīnnián zhāoshōu sānshí míng hùshi.|Rumah sakit afiliasi universitas tahun ini menerima tiga puluh perawat.
 请按次序上车。|Qǐng àn cìxù shàngchē.|Silakan naik sesuai urutan.
 近几年涌现了很多年轻作家，有人赞美，也有人批判。|Jìn jǐ nián yǒngxiàn le hěn duō niánqīng zuòjiā, yǒu rén zànměi, yě yǒu rén pīpàn.|Beberapa tahun ini banyak penulis muda bermunculan; ada yang memuji, ada juga yang mengkritik.
@@ -599,7 +599,7 @@ A|有你这句话，我就更有信心了！|Yǒu nǐ zhè jù huà, wǒ jiù g�
 客人对主人说：“你应该把烟囱改成弯的，再把木柴搬远一点儿，不然可能会着火。”|Kèrén duì zhǔrén shuō: "Nǐ yīnggāi bǎ yāncōng gǎichéng wān de, zài bǎ mùchái bān yuǎn yìdiǎnr, bùrán kěnéng huì zháohuǒ."|Dia berkata kepada tuan rumah: “Cerobongnya sebaiknya dibuat bengkok dan kayunya dipindahkan agak jauh, kalau tidak bisa kebakaran.”
 主人听了，没有说话，也没有在意。|Zhǔrén tīng le, méiyǒu shuō huà, yě méiyǒu zàiyì.|Tuan rumah diam saja dan tidak memedulikannya.
 过了不久，家里真的着火了。邻居们都跑来救火，有的人头发烧焦了，有的人受了伤，火终于灭了。|Guò le bùjiǔ, jiā li zhēn de zháo huǒ le. Línjūmen dōu pǎo lái jiù huǒ, yǒude rén tóufa shāojiāo le, yǒude rén shòu le shāng, huǒ zhōngyú miè le.|Tak lama kemudian rumah itu benar-benar kebakaran. Para tetangga berlarian memadamkan api; ada yang rambutnya hangus, ada yang terluka, akhirnya api padam.
-主人非常感激，杀牛买酒，请邻居们吃饭。受伤的人坐在最好的位子上，别的人按功劳坐，可是没有人提到那位客人。|Zhǔrén fēicháng gǎnjī, shā niú mǎi jiǔ, qǐng línjūmen chī fàn. Shòu shāng de rén zuò zài zuìhǎo de wèi zi shang, biéde rén àn gōngláo zuò, kěshì méiyǒu rén tídào nà wèi kèrén.|Tuan rumah sangat berterima kasih, menyembelih sapi, membeli arak dan menjamu para tetangga. Yang terluka duduk di tempat terbaik, yang lain sesuai jasanya, tetapi tak seorang pun menyebut tamu itu.
+主人非常感激，杀牛买酒，请邻居们吃饭。受伤的人坐在最好的位子上，别的人按功劳坐，可是没有人提到那位客人。|Zhǔrén fēicháng gǎnjī, shā niú mǎi jiǔ, qǐng línjūmen chī fàn. Shòu shāng de rén zuò zài zuìhǎo de wèizi shang, biéde rén àn gōngláo zuò, kěshì méiyǒu rén tídào nà wèi kèrén.|Tuan rumah sangat berterima kasih, menyembelih sapi, membeli arak dan menjamu para tetangga. Yang terluka duduk di tempat terbaik, yang lain sesuai jasanya, tetapi tak seorang pun menyebut tamu itu.
 这时，一位邻居说：“要是当初听了那位客人的话，今天就不用杀牛买酒，也根本不会着火。现在您感谢救火的人，却忘记了提醒您的人，这合适吗？”|Zhè shí, yí wèi línjū shuō: "Yàoshi dāngchū tīng le nà wèi kèrén dehuà, jīntiān jiù búyòng shā niú mǎi jiǔ, yě gēnběn bú huì zháo huǒ. Xiànzài nín gǎnxiè jiù huǒ de rén, què wàngjì le tíxǐng nín de rén, zhè héshì ma?"|Lalu seorang tetangga berkata: “Kalau dulu Anda mendengarkan tamu itu, hari ini tak perlu menyembelih sapi dan takkan ada kebakaran. Sekarang Anda berterima kasih kepada pemadam, tetapi lupa pada orang yang mengingatkan. Pantaskah?”
 主人这才明白过来，马上去请那位客人。|Zhǔrén zhè cái míngbai guòlai, mǎshàng qù qǐng nà wèi kèrén.|Barulah tuan rumah sadar dan segera mengundang tamu itu.
 解决问题的人，人人都看得见；提前防止问题的人，却常常被忽略。|Jiějué wèntí de rén, rénrén dōu kàn de jiàn; tíqián fángzhǐ wèntí de rén, què chángcháng bèi hūlüè.|Orang yang menyelesaikan masalah dilihat semua orang; orang yang mencegahnya sejak awal justru sering terabaikan.`,
@@ -672,7 +672,7 @@ A|有你这句话，我就更有信心了！|Yǒu nǐ zhè jù huà, wǒ jiù g�
         ex: `不要强迫孩子做他不喜欢的事。|Bú yào qiǎngpò háizi zuò tā bù xǐhuan de shì.|Jangan memaksa anak melakukan hal yang tak disukainya.
 农民受到地主的压迫，但是没有屈服。|Nóngmín shòudào dìzhǔ de yāpò, dànshì méiyǒu qūfú.|Petani ditindas tuan tanah, tetapi tidak tunduk.
 领导不应该压制不同的意见。|Lǐngdǎo bù yīnggāi yāzhì bù tóng de yìjiàn.|Pemimpin tidak seharusnya menekan pendapat yang berbeda.
-旧思想束缚了很多女性。|Jiù sīxiǎng shùfù le hěn duō nǚxìng.|Pemikiran lama membelenggu banyak perempuan.
+旧思想束缚了很多女性。|Jiùsīxiǎng shùfù le hěn duō nǚxìng.|Pemikiran lama membelenggu banyak perempuan.
 大孩子不能欺负小孩子。|Dà háizi bù néng qīfu xiǎoháizi.|Anak besar tak boleh merundung anak kecil.` },
       { t: 'Menolong: 支援, 救济, 挽救', zh: '支援灾区 · 救济穷人 · 挽救生命', p: '',
         ex: `全国人民支援灾区，送去了大量物资。|Quán guó Rénmín zhīyuán zāiqū, sòng qù le dàliàng wùzī.|Seluruh rakyat membantu daerah bencana dan mengirim banyak barang.
@@ -700,12 +700,12 @@ A|有你这句话，我就更有信心了！|Yǒu nǐ zhè jù huà, wǒ jiù g�
 这场大火造成十人死亡，受伤的不止一百人。|Zhè chǎng dàhuǒ zàochéng shí rén sǐwáng, shòu shāng de bùzhǐ yìbǎi rén.|Kebakaran itu menewaskan sepuluh orang, yang terluka lebih dari seratus.
 这部电影揭露了社会丑恶的一面。|Zhè bù diànyǐng jiēlù le shèhuì chǒu'è de yí miàn.|Film ini membongkar sisi buruk masyarakat.
 请不要大声说话，扰乱别人休息。|Qǐng bú yào dàshēng shuō huà, rǎoluàn biérén xiūxi.|Jangan bicara keras-keras mengganggu istirahat orang.
-过年的时候，村里宰了一头猪，增添了不少热闹。|Guònián de shíhou, cūn li zǎi le yì tóu zhū, zēngtiān le bù shǎo rènao.|Saat Tahun Baru desa menyembelih seekor babi, menambah kemeriahan.
+过年的时候，村里宰了一头猪，增添了不少热闹。|Guònián de shíhou, cūn li zǎi le yìtóu zhū, zēngtiān le bù shǎo rènao.|Saat Tahun Baru desa menyembelih seekor babi, menambah kemeriahan.
 树上有一个鸟窝，窝里有三只小鸟。|Shùshàng yǒu yí ge niǎowō, wō li yǒu sān zhī xiǎoniǎo.|Di pohon ada sarang dengan tiga anak burung.
 玫瑰有刺，小心别割破手。|Méigui yǒu cì, xiǎoxīn bié gēpò shǒu.|Mawar berduri, hati-hati jangan sampai tanganmu teriris.
 他爷爷是个秃头，每天早上练剑。|Tā yéye shì ge tūtóu, měi tiān zǎoshang liàn jiàn.|Kakeknya botak, setiap pagi berlatih pedang.
 一磅差不多是四百五十克。|Yí bàng chàbuduō shì sìbǎi wǔshí kè.|Satu pon kira-kira empat ratus lima puluh gram.
-“上有天堂，下有苏杭”，说的是苏州和杭州很美。|"Shàng yǒu tiāntáng, xià yǒu SūHáng", shuō de shì Sūzhōu hé hángzhōu hěn měi.|“Di atas ada surga, di bawah ada Su-Hang”: Suzhou dan Hangzhou sangat indah.` }
+“上有天堂，下有苏杭”，说的是苏州和杭州很美。|"Shàng yǒu tiāntáng, xià yǒu SūHáng", shuō de shì Sūzhōu hé Hángzhōu hěn měi.|“Di atas ada surga, di bawah ada Su-Hang”: Suzhou dan Hangzhou sangat indah.` }
     ],
     dialogs: [
       { title: 'Menjadi sukarelawan', lines: `
@@ -1061,7 +1061,7 @@ A|近来湖畔建了个公园，咱们去走走吧！|Jìnlái húpàn jiàn le 
       { t: 'Lainnya', zh: '愣住 · 迎面走来 · 不屑 · 主义', p: '',
         ex: `听到这个消息，他愣住了。|Tīngdào zhège xiāoxi, tā lèngzhù le.|Mendengar kabar itu dia tertegun.
 迎面走来一个人，不料是我的小学同学。|Yíngmiàn zǒu lái yí ge rén, búliào shì wǒ de xiǎoxué tóngxué.|Seseorang datang dari arah depan, tak disangka teman SD saya.
-他输了，心里还是不服气。|Tā shū le, xīnli háishi bù fúqì.|Dia kalah, tetapi dalam hati tetap tidak terima.
+他输了，心里还是不服气。|Tā shū le, xīnli háishi bùfúqì.|Dia kalah, tetapi dalam hati tetap tidak terima.
 老师给我们示范怎么写毛笔字。|Lǎoshī gěi wǒmen shìfàn zěnme xiě máobǐzì.|Guru memberi contoh cara menulis kaligrafi.
 今天的天气很反常，十二月了还这么热。|Jīntiān de tiānqì hěn fǎncháng, shí'èr yuè le hái zhème rè.|Cuaca hari ini tidak biasa, sudah Desember masih sepanas ini.
 他恳切地请我帮忙，我很乐意。|Tā kěnqiè de qǐng wǒ bāng máng, wǒ hěn lèyì.|Dia meminta bantuanku dengan tulus, aku senang hati membantu.
@@ -1166,7 +1166,7 @@ B|周日没问题，我请客！|Zhōurì méi wèntí, wǒ qǐngkè!|Minggu bis
 我去找他，恰巧他也来找我。|Wǒ qù zhǎo tā, qiàqiǎo tā yě lái zhǎo wǒ.|Aku pergi mencarinya, kebetulan sekali dia juga datang mencariku.` },
       { t: 'Waktu: 岁月, 时光, 往事, 当初, 昼夜', zh: '美好的时光 · 漫长的岁月 · 不分昼夜', p: '',
         ex: `当初你连“你好”都不会说，现在能看小说了！|Dāngchū nǐ lián "nǐ hǎo" dōu bú huì shuō, xiànzài néng kàn xiǎoshuō le!|Dulu “halo” pun kamu tak bisa, sekarang sudah bisa membaca novel!
-医生们不分昼夜地工作。|Yīshēng men bù fēn zhòuyè de gōngzuò.|Para dokter bekerja siang malam.
+医生们不分昼夜地工作。|Yīshēngmen bù fēn zhòuyè de gōngzuò.|Para dokter bekerja siang malam.
 老照片让她想起往事的片断。|Lǎo zhàopiàn ràng tā xiǎngqǐ wǎngshì de piànduàn.|Foto lama mengingatkannya pada penggalan masa lalu.
 岁月不等人，要珍惜时光。|Suìyuè bù děng rén, yào zhēnxī shíguāng.|Waktu tidak menunggu, hargailah.` },
       { t: 'Isyarat dan gerak: 示意, 手势, 停顿, 视线, 迈', zh: '用手势示意 · 停顿一下 · 迈开步伐', p: '',

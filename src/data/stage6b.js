@@ -76,7 +76,7 @@ S6.push(
         ex: `警察穿着制服，看起来端正庄重。|Jǐngchá chuān zhe zhìfú, kàn qǐlai duānzhèng zhuāngzhòng.|Polisi berseragam, tampak rapi dan berwibawa.
 这家纺织厂生产各种天然纤维。|Zhè jiā fǎngzhīchǎng shēngchǎn gè zhǒng tiānrán xiānwéi.|Pabrik tekstil ini memproduksi berbagai serat alami.
 奶奶给我编织了一条粉色的围巾。|Nǎinai gěi wǒ biānzhī le yì tiáo fěnsè de wéijīn.|Nenek merajutkan saya syal merah muda.
-舞台上的灯光耀眼，演员们的衣裳华丽极了。|Wǔtái shang de dēngguāng yàoyǎn, yǎnyuán men de yīshang huálì jí le.|Lampu panggung menyilaukan, kostum para pemain gemerlap.
+舞台上的灯光耀眼，演员们的衣裳华丽极了。|Wǔtái shang de dēngguāng yàoyǎn, yǎnyuánmen de yīshang huálì jí le.|Lampu panggung menyilaukan, kostum para pemain gemerlap.
 小时候的他斯斯文文的，现在完全变了模样。|Xiǎoshíhou de tā sīsīwén Wén de, xiànzài wánquán biàn le múyàng.|Waktu kecil dia kalem, sekarang sudah berubah sama sekali.
 盒子被压扁了，里面的蛋糕也坏了。|Hézi bèi yābiǎn le, lǐmiàn de dàngāo yě huài le.|Kotaknya tergencet gepeng, kuenya pun rusak.
 能代表学校参加比赛，他觉得脸上很有光彩。|Néng dàibiǎo xuéxiào cānjiā bǐsài, tā juéde liǎn shang hěn yǒu guāngcǎi.|Dia bangga bisa mewakili sekolah dalam lomba.` }
@@ -97,7 +97,7 @@ B|别急，我会！你先去化妆，十分钟就好。|Bié jí, wǒ huì! Nǐ
 旗袍跟清代满族人的长袍有一定的关系，但是样子已经很不一样了。|Qípáo gēn Qīngdài Mǎnzú rén de chángpáo yǒu yídìng de guānxi, dànshì yàngzi yǐjīng hěn bù yíyàng le.|Qipao ada kaitannya dengan jubah panjang orang Manchu pada zaman Qing, tetapi bentuknya sudah jauh berbeda.
 从前的长袍又宽又大，从外面看不出身材。|Cóngqián de chángpáo yòu kuān yòu dà, cóng wàimiàn kàn bu chū shēncái.|Jubah dulu lebar dan besar, bentuk tubuh tidak terlihat dari luar.
 二十世纪二十年代，上海的女学生和女演员开始穿一种新的旗袍。|Èrshí shìjì èrshí niándài, Shànghǎi de nǚ xuésheng hé nǚyǎnyuán kāishǐ chuān yì zhǒng xīn de qípáo.|Pada 1920-an, para siswi dan aktris Shanghai mulai mengenakan qipao jenis baru.
-裁缝们学习了西方的办法，把衣服做得越来越合身。|Cáifeng men xuéxí le xīfāng de bànfǎ, bǎ yīfu zuò de yuè lái yuè héshēn.|Para penjahit belajar teknik Barat dan membuatnya makin pas di badan.
+裁缝们学习了西方的办法，把衣服做得越来越合身。|Cáifengmen xuéxí le xīfāng de bànfǎ, bǎ yīfu zuò de yuè lái yuè héshēn.|Para penjahit belajar teknik Barat dan membuatnya makin pas di badan.
 到了三十年代，旗袍的款式几乎年年都在变：一会儿长，一会儿短；领子一会儿高，一会儿低。|Dào le sānshí niándài, qípáo de kuǎnshì jīhū niánnián dōu zài biàn: yíhuìr cháng, yíhuìr duǎn; lǐngzi yíhuìr gāo, yíhuìr dī.|Pada 1930-an modelnya hampir berubah tiap tahun: kadang panjang, kadang pendek; kerahnya kadang tinggi, kadang rendah.
 做一件好旗袍很不容易。裁缝要量很多尺寸，连一个小小的纽扣儿也要用手慢慢地做。|Zuò yí jiàn hǎo qípáo hěn bù róngyì. Cáifeng yào liàng hěn duō chǐcùn, lián yí ge xiǎoxiǎo de niǔkòur yě yào yòng shǒu mànmàn de zuò.|Membuat qipao yang bagus tidak mudah. Penjahit mengukur banyak bagian, bahkan kancing kecil pun dibuat perlahan dengan tangan.
 今天，人们平时很少穿旗袍，但是在婚礼、晚会和重要的场合，它仍然展现着一种特别的美。|Jīntiān, rénmen píngshí hěn shǎo chuān qípáo, dànshì zài hūnlǐ, wǎnhuì hé zhòngyào de chǎnghé, tā réngrán zhǎnxiàn zhe yì zhǒng tèbié de měi.|Kini qipao jarang dipakai sehari-hari, tetapi di pernikahan, pesta dan acara penting ia tetap memancarkan keindahan yang khas.
@@ -172,7 +172,7 @@ B|别急，我会！你先去化妆，十分钟就好。|Bié jí, wǒ huì! Nǐ
 来参观的游客络绎不绝。|Lái cānguān de yóukè luò yì bù jué.|Wisatawan yang berkunjung datang silih berganti.
 这座桥梁连接着两座城市。|Zhè zuò qiáoliáng lián jiēzhe liǎng zuò chéngshì.|Jembatan ini menghubungkan dua kota.
 都说杭州的风景像人间天堂。|Dōu shuō Hángzhōu de fēngjǐng xiàng rénjiān tiāntáng.|Kata orang pemandangan Hangzhou bagaikan surga dunia.
-灯会的场面真热闹！|Dēng huì de chǎngmiàn zhēn rènao!|Suasana festival lampion ramai sekali!` },
+灯会的场面真热闹！|Dēnghuì de chǎngmiàn zhēn rènao!|Suasana festival lampion ramai sekali!` },
       { t: 'Berangkat dan tiba: 动身, 启程, 抵达', zh: '动身 (lisan) · 启程 / 抵达 (tulisan)', p: '<b>抵达</b> langsung diikuti tempat. <b>途径</b> (cara, jalan) sering kiasan: 通过各种途径.',
         ex: `明天一早就动身，下午抵达省会。|Míngtiān yì zǎojiù dòngshēn, xiàwǔ dǐdá shěnghuì.|Besok pagi-pagi berangkat, sorenya tiba di ibu kota provinsi.
 代表团今天启程回国。|Dàibiǎotuán jīntiān qǐchéng huíguó.|Delegasi hari ini bertolak pulang.
@@ -189,9 +189,9 @@ B|别急，我会！你先去化妆，十分钟就好。|Bié jí, wǒ huì! Nǐ
 地铁也叫轨道交通。|Dìtiě yě jiào guǐdào jiāotōng.|Kereta bawah tanah disebut juga angkutan rel.` },
       { t: 'Laut dan sungai: 港口, 轮船, 停泊, 航行', zh: '停泊在港口', p: '<b>舟</b>, <b>桨</b> banyak muncul dalam puisi dan idiom.',
         ex: `港口里停泊着很多轮船。|Gǎngkǒu li tíngbó zhe hěn duō lúnchuán.|Banyak kapal berlabuh di pelabuhan.
-小舟在风浪中颠簸，他用力划着桨。|Xiǎozhōu zài fēnglàng zhōng diānbǒ, tā yòng lì huá zhe jiǎng.|Perahu kecil terguncang ombak, dia mendayung sekuat tenaga.
+小舟在风浪中颠簸，他用力划着桨。|Xiǎozhōu zài fēnglàng zhōng diānbǒ, tā yònglì huá zhe jiǎng.|Perahu kecil terguncang ombak, dia mendayung sekuat tenaga.
 船舶进入港湾，慢慢靠近码头。|Chuánbó jìnrù gǎngwān, mànmàn kàojìn mǎtóu.|Kapal memasuki teluk dan perlahan merapat ke dermaga.
-指南针是航行的好帮手。|Zhǐnánzhēn shì hángxíng de hǎo bāng shǒu.|Kompas adalah penolong yang baik dalam pelayaran.
+指南针是航行的好帮手。|Zhǐnánzhēn shì hángxíng de hǎo bāngshou.|Kompas adalah penolong yang baik dalam pelayaran.
 老鹰在天空中盘旋。|Lǎoyīng zài tiānkōng zhōng pánxuán.|Elang berputar-putar di langit.
 飞机舱里很安静。|Fēijī cāng li hěn ānjìng.|Kabin pesawat sunyi.
 新的团队需要一段时间磨合。|Xīn de tuánduì xūyào yí duàn shíjiān móhé.|Tim baru butuh waktu untuk saling menyesuaikan.
@@ -321,7 +321,7 @@ A|当然有！不过我最喜欢的还是当地的风土人情。|Dāngrán yǒu
 B|你说得我也想去了。|Nǐ shuō de wǒ yě xiǎng qù le.|Mendengar ceritamu aku jadi ingin ke sana.` }
     ],
     reading: { title: '徐霞客', id: 'Xu Xiake', lines: `
-徐霞客是四百年前的人，也是中国最有名的旅行家。|Xú Xiákè shì sìbǎi nián qián de rén, yě shì Zhōngguó zuì yǒumíng de lǚxíng jiā.|Xu Xiake hidup empat ratus tahun lalu dan merupakan pengelana paling terkenal di Tiongkok.
+徐霞客是四百年前的人，也是中国最有名的旅行家。|Xú Xiákè shì sìbǎi nián qián de rén, yě shì Zhōngguó zuì yǒumíng de lǚxíngjiā.|Xu Xiake hidup empat ratus tahun lalu dan merupakan pengelana paling terkenal di Tiongkok.
 他从小就爱读地理书，梦想走遍全国。可是父亲去世以后，他舍不得离开母亲。|Tā cóngxiǎo jiù ài dú dìlǐ shū, mèngxiǎng zǒubiàn quán guó. Kěshì fùqīn qùshì yǐhòu, tā shěbude líkāi mǔqīn.|Sejak kecil dia gemar membaca buku geografi dan bermimpi menjelajahi seluruh negeri. Namun setelah ayahnya wafat, dia tak tega meninggalkan ibunya.
 母亲对他说：“好男儿应该到外面去看看，怎么能为了我留在家里呢？”|Mǔqīn duì tā shuō: "Hǎo nán'ér yīnggāi dào wàimiàn qù kànkan, zěnme néng wèile wǒ liú zài jiā li ne?"|Ibunya berkata: “Laki-laki sejati seharusnya melihat dunia luar, masa tinggal di rumah demi ibu?”
 二十二岁那年，他告别母亲，开始了旅行。这一走，就是三十多年。|Èrshí'èr suì nà nián, tā gàobié mǔqīn, kāishǐ le lǚxíng. Zhè yì zǒu, jiù shì sānshí duō nián.|Pada usia dua puluh dua dia berpamitan dan mulai mengembara. Sekali berangkat, tiga puluh tahun lebih.
@@ -397,7 +397,7 @@ B|你说得我也想去了。|Nǐ shuō de wǒ yě xiǎng qù le.|Mendengar ceri
     grammar: [
       { t: 'Mengalami bencana: 遭受, 遭殃, 袭击', zh: '遭受 + N · 受到台风的袭击', p: '<b>遭受</b> + bencana/kerugian. <b>遭殃</b> tanpa objek.',
         ex: `这个地区遭受了严重的干旱。|Zhège dìqū zāoshòu le yánzhòng de gānhàn.|Daerah ini mengalami kekeringan parah.
-洪水淹没了田野，农民们都遭殃了。|Hóngshuǐ yānmò le tiányě, nóngmín men dōu zāoyāng le.|Banjir menenggelamkan ladang, para petani kena musibah.
+洪水淹没了田野，农民们都遭殃了。|Hóngshuǐ yānmò le tiányě, nóngmínmen dōu zāoyāng le.|Banjir menenggelamkan ladang, para petani kena musibah.
 沿海城市受到了台风的猛烈袭击。|Yánhǎi chéngshì shòudào le táifēng de měngliè xíjī.|Kota-kota pesisir dihantam topan dengan dahsyat.` },
       { t: 'Mencegah: 防止, 防御, 预先, 警惕', zh: '防止 + hal buruk · 预先 + V · 提高警惕', p: '<b>防止</b> untuk kejadian buruk, <b>防御</b> untuk serangan. <b>补救</b> dan <b>挽回</b> dilakukan sesudahnya.',
         ex: `为了防止火灾，要及时清理隐患。|Wèile fángzhǐ huǒzāi, yào jíshí qīnglǐ yǐnhuàn.|Untuk mencegah kebakaran, bahaya tersembunyi harus segera dibereskan.
@@ -441,7 +441,7 @@ A|辛苦了，要继续注意天气变化。|Xīnkǔ le, yào jìxù zhùyì ti�
 龙的下面蹲着八只蟾蜍，张着大嘴。哪个方向发生地震，那边的龙就会张开嘴，球就掉到蟾蜍的嘴里。|Lóng de xiàmiàn dūn zhe bā zhī chánchú, zhāng zhe dà zuǐ. Nǎge fāngxiàng fāshēng dìzhèn, nàbiān de lóng jiù huì zhāngkāi zuǐ, qiú jiù diào dào chánchú de zuǐ li.|Di bawahnya delapan katak menganga. Di arah mana gempa terjadi, naga di sisi itu membuka mulut dan bolanya jatuh ke mulut katak.
 有一天，西边的龙突然张开了嘴，可是洛阳城里谁也没有感觉到地震，有人就说地动仪不准。|Yǒu yì tiān, xībian de lóng tūrán zhāngkāi le zuǐ, kěshì Luòyáng chéng li shéi yě méiyǒu gǎnjué dào dìzhèn, yǒu rén jiù shuō dìdòngyí bù zhǔn.|Suatu hari naga sebelah barat tiba-tiba membuka mulut, padahal di Luoyang tak seorang pun merasakan gempa; ada yang bilang alatnya tidak tepat.
 几天以后，有人骑马赶来报告：陇西发生了地震！大家这才相信了张衡。|Jǐ tiān yǐhòu, yǒu rén qímǎ gǎnlái bàogào: Lǒngxī fāshēng le dìzhèn! Dàjiā zhè cái xiāngxìn le Zhāng Héng.|Beberapa hari kemudian seorang penunggang kuda datang melapor: di Longxi terjadi gempa! Barulah semua percaya pada Zhang Heng.
-可惜，真正的地动仪没有留下来。它里面是什么样子，科学家们到今天还在讨论。|Kěxī, zhēnzhèng de dìdòngyí méiyǒu liúxià lái. Tā lǐmiàn shì shénme yàngzi, kēxuéjiā men dào jīntiān hái zài tǎolùn.|Sayangnya, alat aslinya tidak tersisa. Seperti apa bagian dalamnya masih diperdebatkan ilmuwan sampai kini.`,
+可惜，真正的地动仪没有留下来。它里面是什么样子，科学家们到今天还在讨论。|Kěxī, zhēnzhèng de dìdòngyí méiyǒu liúxià lái. Tā lǐmiàn shì shénme yàngzi, kēxuéjiāmen dào jīntiān hái zài tǎolùn.|Sayangnya, alat aslinya tidak tersisa. Seperti apa bagian dalamnya masih diperdebatkan ilmuwan sampai kini.`,
       qs: [
         ['张衡为什么要做地动仪？', '想早一点儿知道哪里有地震', '想得到奖金', '国王让他做', '觉得龙很好看', 'Teks: 要是能马上知道哪里发生了地震，就可以早一点儿去救人.'],
         ['地动仪外面有几条龙？', '八条', '四条', '六条', '十条', 'Teks: 外面有八条龙，对着八个方向.'],
@@ -621,7 +621,7 @@ A|那我们要好好儿保护它们。|Nà wǒmen yào hǎohāor bǎohù tāmen.
         ex: `保护区内严禁砍伐树木。|Bǎohùqū nèi yánjìn kǎnfá shùmù.|Dilarang keras menebang pohon di kawasan lindung.
 要从源头上杜绝浪费。|Yào cóng yuántóu shang dùjué làngfèi.|Pemborosan harus diberantas dari sumbernya.
 那些污染严重的小工厂被取缔了。|Nàxiē wūrǎn yánzhòng de xiǎo gōngchǎng bèi qǔdì le.|Pabrik kecil yang mencemari berat ditutup.
-种树可以遏制沙漠的扩大。|Zhǒng shù kěyǐ èzhì shāmò de kuòdà.|Menanam pohon bisa membendung meluasnya gurun.
+种树可以遏制沙漠的扩大。|Zhòngshù kěyǐ èzhì shāmò de kuòdà.|Menanam pohon bisa membendung meluasnya gurun.
 这条不合理的规定已经废除了。|Zhè tiáo bù hélǐ de guīdìng yǐjīng fèichú le.|Aturan yang tidak masuk akal itu sudah dihapus.` },
       { t: 'Menyeru dan menyambut: 号召, 倡导, 倡议, 响应', zh: '号召大家 + V · 响应号召', p: '<b>倡导</b> = menganjurkan sikap. <b>倡议</b> = mengajukan usulan bersama. <b>响应</b> = menyambut.',
         ex: `学校倡导节约用水，学生们积极响应。|Xuéxiào chàngdǎo jiéyuē yòng shuǐ, xuéshengmen jījí xiǎngyìng.|Sekolah menganjurkan hemat air, para siswa menyambut antusias.
@@ -641,7 +641,7 @@ A|那我们要好好儿保护它们。|Nà wǒmen yào hǎohāor bǎohù tāmen.
         ex: `地球上的淡水不是无穷无尽的。|Dìqiú shang de dànshuǐ bú shì wú qióng wú jìn de.|Air tawar di bumi bukan tiada habisnya.
 混浊的水要先沉淀，再过滤。|Hùnzhuó de shuǐ yào xiān chéndiàn, zài guòlǜ.|Air keruh harus diendapkan dulu, lalu disaring.
 太阳能是干净的能量，不排放二氧化碳。|Tàiyáng néng shì gānjìng de néngliàng, bù páifàng èr yǎng huà tàn.|Energi surya bersih dan tidak mengeluarkan karbon dioksida.
-工程师们在沙漠里勘探石油，耗费了三年时间。|Gōngchéngshī men zài shāmò li kāntàn shíyóu, hàofèi le sān nián shíjiān.|Para insinyur mengeksplorasi minyak di gurun selama tiga tahun.
+工程师们在沙漠里勘探石油，耗费了三年时间。|Gōngchéngshīmen zài shāmò li kāntàn shíyóu, hàofèi le sān nián shíjiān.|Para insinyur mengeksplorasi minyak di gurun selama tiga tahun.
 空调消耗的电太多了。|Kōngtiáo xiāohào de diàn tài duō le.|AC menghabiskan terlalu banyak listrik.
 海水会腐蚀金属。|Hǎishuǐ huì fǔshí jīnshǔ.|Air laut mengikis logam.
 手机的辐射很小，不会干扰人的健康。|Shǒujī de fúshè hěn xiǎo, bú huì gānrǎo rén de jiànkāng.|Radiasi ponsel kecil, tidak mengganggu kesehatan.
@@ -662,10 +662,10 @@ B|我女儿长大了！|Wǒ nǚ'ér zhǎngdà le!|Anak Ibu sudah besar!` }
     reading: { title: '荒原变成了森林', id: 'Padang tandus menjadi hutan', lines: `
 塞罕坝在河北省北部。几百年前，那里有茂密的森林。后来树木被大量砍伐，再加上大火，这里慢慢变成了荒原。|Sàihǎnbà zài héběishěng běibù. Jǐbǎi nián qián, nàlǐ yǒu màomì de sēnlín. Hòulái shùmù bèi dàliàng kǎnfá, zài jiāshàng dàhuǒ, zhèlǐ mànmàn biànchéng le huāngyuán.|Saihanba terletak di utara Provinsi Hebei. Ratusan tahun lalu di sana ada hutan lebat. Kemudian pohonnya ditebang besar-besaran, ditambah kebakaran, sehingga perlahan menjadi padang tandus.
 到了二十世纪五十年代，这里只有风沙，北京也受到影响。|Dào le èrshí shìjì wǔshí niándài, zhèlǐ zhǐyǒu fēngshā, Běijīng yě shòudào yǐngxiǎng.|Pada 1950-an di sana hanya ada angin dan pasir, Beijing pun ikut terdampak.
-一九六二年，三百六十九个人来到塞罕坝种树。他们的平均年龄不到二十四岁。|Yī jiǔ liù èr nián, sānbǎi liùshíjiǔ gèrén láidào Sàihǎnbà zhǒng shù. Tāmen de píngjūn niánlíng bú dào èrshísì suì.|Pada 1962, tiga ratus enam puluh sembilan orang datang ke Saihanba menanam pohon. Usia rata-rata mereka belum dua puluh empat tahun.
-那里冬天非常冷，人们住在简陋的房子里，早上醒来，被子上常常有一层雪。|Nàlǐ dōngtiān fēicháng lěng, rénmen zhù zài jiǎnlòu de fángzi li, zǎoshang xǐnglái, bèizi shang chángcháng yǒu yì céng xuě.|Musim dinginnya sangat dingin; mereka tinggal di gubuk sederhana dan sering bangun dengan salju di atas selimut.
+一九六二年，三百六十九个人来到塞罕坝种树。他们的平均年龄不到二十四岁。|Yī jiǔ liù èr nián, sānbǎi liùshíjiǔ gèrén láidào Sàihǎnbà zhòngshù. Tāmen de píngjūn niánlíng bú dào èrshísì suì.|Pada 1962, tiga ratus enam puluh sembilan orang datang ke Saihanba menanam pohon. Usia rata-rata mereka belum dua puluh empat tahun.
+那里冬天非常冷，人们住在简陋的房子里，早上醒来，被子上常常有一层雪。|Nàlǐ dōngtiān fēicháng lěng, rénmen zhù zài jiǎnlòu de fángzi li, zǎoshang xǐnglai, bèizi shang chángcháng yǒu yì céng xuě.|Musim dinginnya sangat dingin; mereka tinggal di gubuk sederhana dan sering bangun dengan salju di atas selimut.
 更难过的是，头两年种的树，活下来的不到十分之一。有人想放弃了。|Gèng nánguò de shì, tóu liǎng nián zhǒng de shù, huó xiàlai de bú dào shífēn zhīyī. Yǒu rén xiǎng fàngqì le.|Yang lebih menyedihkan, pohon yang ditanam dua tahun pertama hidup kurang dari sepersepuluh. Ada yang ingin menyerah.
-但是他们没有走，而是认真地研究失败的原因，自己培育树苗。一九六四年春天种下的树，绝大部分都活了！|Dànshì tāmen méiyǒu zǒu, ér shì rènzhēn de yánjiū shībài de yuányīn, zìjǐ péiyù shùmiáo. Yī jiǔ liù sì nián chūntiān zhǒng xià de shù, juédà bùfen dōu huó le!|Namun mereka tidak pergi, malah meneliti penyebab kegagalan dan membibitkan sendiri. Pohon yang ditanam musim semi 1964 sebagian besar hidup!
+但是他们没有走，而是认真地研究失败的原因，自己培育树苗。一九六四年春天种下的树，绝大部分都活了！|Dànshì tāmen méiyǒu zǒu, ér shì rènzhēn de yánjiū shībài de yuányīn, zìjǐ péiyù shùmiáo. Yī jiǔ liù sì nián chūntiān zhòng xià de shù, juédà bùfen dōu huó le!|Namun mereka tidak pergi, malah meneliti penyebab kegagalan dan membibitkan sendiri. Pohon yang ditanam musim semi 1964 sebagian besar hidup!
 经过三代人的努力，今天的塞罕坝有一百多万亩森林，守护着北京和天津的生态。|Jīngguò sān dài rén de nǔlì, jīntiān de Sàihǎnbà yǒu yìbǎi duō wàn mǔ sēnlín, shǒuhù zhe Běijīng hé Tiānjīn de shēngtài.|Berkat kerja keras tiga generasi, kini Saihanba memiliki hutan lebih dari satu juta mu yang menjaga ekologi Beijing dan Tianjin.
 二〇一七年，联合国把“地球卫士奖”发给了塞罕坝的建设者。|Èr líng yī qī nián, Liánhéguó bǎ "dìqiú wèishì Jiǎng" fā gěi le Sàihǎnbà de jiànshèzhě.|Pada 2017, PBB memberikan penghargaan “Champions of the Earth” kepada para pembangun Saihanba.`,
       qs: [
@@ -872,7 +872,7 @@ B|对，这就是结晶。|Duì, zhè jiù shì jiéjīng.|Betul, itulah kristal
 赤道附近全年都很热，北极全年都很冷。|Chìdào fùjìn quán nián dōu hěn rè, běijí quán nián dōu hěn lěng.|Sekitar khatulistiwa panas sepanjang tahun, Kutub Utara dingin sepanjang tahun.
 雷达能测出飞机的方位。|Léidá néng cèchū fēijī de fāngwèi.|Radar bisa menentukan posisi pesawat.
 地球上每个地方都有自己的经纬度。|Dìqiú shang měi ge dìfang dōu yǒu zìjǐ de jīngwěidù.|Setiap tempat di bumi punya bujur dan lintangnya sendiri.
-科学家们到北极考察，有的还要潜水。|Kēxuéjiā men dào běijí kǎochá, yǒude hái yào qiánshuǐ.|Para ilmuwan berekspedisi ke Kutub Utara, sebagian harus menyelam.
+科学家们到北极考察，有的还要潜水。|Kēxuéjiāmen dào běijí kǎochá, yǒude hái yào qiánshuǐ.|Para ilmuwan berekspedisi ke Kutub Utara, sebagian harus menyelam.
 几百颗卫星在太空中运行。|Jǐbǎi kē wèixīng zài tàikōng zhōng yùnxíng.|Ratusan satelit bergerak di antariksa.
 光有空想没有用，要行动才有成效。|Guāng yǒu kōngxiǎng méiyǒu yòng, yào xíngdòng cái yǒu chéngxiào.|Berangan-angan saja tak berguna, harus bertindak baru ada hasilnya.
 这幅图案的构思很巧妙。|Zhè fú tú'àn de gòusī hěn qiǎomiào.|Gagasan motif ini cerdik.
@@ -882,7 +882,7 @@ B|对，这就是结晶。|Duì, zhè jiù shì jiéjīng.|Betul, itulah kristal
     dialogs: [
       { title: 'Di museum antariksa', lines: `
 A|妈妈，宇宙有多大？|Māma, yǔzhòu yǒu duō dà?|Bu, alam semesta seberapa besar?
-B|这个问题太深奥了，科学家们还在探索呢。|Zhège wèntí tài shēn'ào le, kēxuéjiā men hái zài tànsuǒ ne.|Pertanyaannya terlalu dalam, para ilmuwan masih menyelidikinya.
+B|这个问题太深奥了，科学家们还在探索呢。|Zhège wèntí tài shēn'ào le, kēxuéjiāmen hái zài tànsuǒ ne.|Pertanyaannya terlalu dalam, para ilmuwan masih menyelidikinya.
 A|这个火箭模型可以遥控吗？|Zhège huǒjiàn móxíng kěyǐ yáokòng ma?|Model roket ini bisa dikendalikan dari jauh?
 B|可以，你按这个，它就“发射”了。|Kěyǐ, nǐ àn zhège, tā jiù "fāshè" le.|Bisa, tekan ini, lalu dia “meluncur”.
 A|太棒了！长大以后，我要当航天员！|Tài bàng le! Zhǎngdà yǐhòu, wǒ yào dāng hángtiānyuán!|Keren! Kalau besar aku mau jadi astronaut!
@@ -896,9 +896,9 @@ B|好，听完再回家。|Hǎo, tīngwán zài huíjiā.|Oke, selesai itu baru 
 月球总是用同一面对着地球，它的另一面，我们在地球上永远看不到。|Yuèqiú zǒngshì yòng tóngyī miàn duì zhe dìqiú, tā de lìng yí miàn, wǒmen zài dìqiú shang yǒngyuǎn kàn bu dào.|Bulan selalu menghadapkan sisi yang sama ke bumi; sisi lainnya tak pernah terlihat dari bumi.
 二〇二四年五月三日，嫦娥六号从海南发射。它的任务是：去月球背面取土，再带回来。|Èr líng èr sì nián wǔyuè sān rì, Cháng'é liù hào cóng Hǎinán fāshè. Tā de rènwu shì: qù yuèqiú bèimiàn qǔtǔ, zài dài huílai.|Pada 3 Mei 2024 Chang'e 6 diluncurkan dari Hainan. Tugasnya: mengambil tanah di sisi jauh bulan lalu membawanya pulang.
 这件事非常难，因为在月球背面，地球上的信号直接到不了，要靠一颗卫星来传。|Zhè jiàn shì fēicháng nán, yīnwèi zài yuèqiú bèimiàn, dìqiú shang de xìnhào zhíjiē dào bu le, yào kào yì kē wèixīng lái chuán.|Ini sangat sulit karena sinyal dari bumi tidak bisa langsung sampai ke sisi jauh bulan; harus dibantu satu satelit.
-六月初，它成功落在月球背面，用了两天左右的时间，取到了土和小石头。|Liù yuè chū, tā chénggōng là zài yuèqiú bèimiàn, yòng le liǎng tiān zuǒyòu de shíjiān, qǔdào le tǔ hé xiǎo shítou.|Awal Juni ia berhasil mendarat di sisi jauh bulan dan dalam sekitar dua hari mengambil tanah dan batu kecil.
-六月二十五日，返回器落在内蒙古的草原上，带回了一千九百三十五点三克样品。整个任务用了五十三天。|Liù yuè èrshíwǔ rì, fǎnhuí qì là zài Nèi Měnggǔ de cǎoyuán shang, dàihuí le yìqiān jiǔbǎi sānshíwǔ diǎn sān kè yàngpǐn. Zhěnggè rènwu yòng le wǔshísān tiān.|Pada 25 Juni kapsulnya mendarat di padang rumput Mongolia Dalam membawa 1.935,3 gram sampel. Seluruh misi berlangsung lima puluh tiga hari.
-这是人类第一次从月球背面取回样品。科学家们说，探索宇宙的路还很长，这只是新的开始。|Zhè shì rénlèi dì-yī cì cóng yuèqiú bèimiàn qǔhuí yàngpǐn. Kēxuéjiā men shuō, tànsuǒ yǔzhòu de lù hái hěn cháng, zhè zhǐshì xīn de kāishǐ.|Inilah pertama kalinya manusia membawa pulang sampel dari sisi jauh bulan. Kata para ilmuwan, jalan menjelajahi alam semesta masih panjang; ini baru awal.`,
+六月初，它成功落在月球背面，用了两天左右的时间，取到了土和小石头。|Liù yuè chū, tā chénggōng luò zài yuèqiú bèimiàn, yòng le liǎng tiān zuǒyòu de shíjiān, qǔdào le tǔ hé xiǎo shítou.|Awal Juni ia berhasil mendarat di sisi jauh bulan dan dalam sekitar dua hari mengambil tanah dan batu kecil.
+六月二十五日，返回器落在内蒙古的草原上，带回了一千九百三十五点三克样品。整个任务用了五十三天。|Liù yuè èrshíwǔ rì, fǎnhuí qì luò zài Nèi Měnggǔ de cǎoyuán shang, dàihuí le yìqiān jiǔbǎi sānshíwǔ diǎn sān kè yàngpǐn. Zhěnggè rènwu yòng le wǔshísān tiān.|Pada 25 Juni kapsulnya mendarat di padang rumput Mongolia Dalam membawa 1.935,3 gram sampel. Seluruh misi berlangsung lima puluh tiga hari.
+这是人类第一次从月球背面取回样品。科学家们说，探索宇宙的路还很长，这只是新的开始。|Zhè shì rénlèi dì-yī cì cóng yuèqiú bèimiàn qǔhuí yàngpǐn. Kēxuéjiāmen shuō, tànsuǒ yǔzhòu de lù hái hěn cháng, zhè zhǐshì xīn de kāishǐ.|Inilah pertama kalinya manusia membawa pulang sampel dari sisi jauh bulan. Kata para ilmuwan, jalan menjelajahi alam semesta masih panjang; ini baru awal.`,
       qs: [
         ['“嫦娥”本来是谁？', '传说中飞到月亮上的女子', '一位科学家', '一位航天员', '一个城市', 'Teks: 一位叫嫦娥的女子吃了神药，飞到了月亮上.'],
         ['嫦娥六号的任务是什么？', '去月球背面取土', '给月球拍照片', '送人去月球', '修理卫星', 'Teks: 去月球背面取土，再带回来.'],
@@ -991,7 +991,7 @@ B|好，听完再回家。|Hǎo, tīngwán zài huíjiā.|Oke, selesai itu baru 
 有些细菌能分解垃圾。|Yǒuxiē xìjūn néng fēnjiě lājī.|Beberapa bakteri bisa menguraikan sampah.
 经济学可以分为宏观和微观两部分。|Jīngjìxué kěyǐ fēnwéi hóngguān hé wēiguān liǎng bùfen.|Ilmu ekonomi bisa dibagi menjadi makro dan mikro.
 这三个数的总和是一百。|Zhè sān ge shǔ de zǒnghé shì yìbǎi.|Jumlah ketiga bilangan itu seratus.
-若干年后，他把旧书统统送给了图书馆。|Ruògān nián hòu, tā bǎ jiù shū tǒngtǒng sònggěi le túshūguǎn.|Beberapa tahun kemudian dia memberikan semua buku lamanya ke perpustakaan.
+若干年后，他把旧书统统送给了图书馆。|Ruògān nián hòu, tā bǎ jiùshū tǒngtǒng sònggěi le túshūguǎn.|Beberapa tahun kemudian dia memberikan semua buku lamanya ke perpustakaan.
 由于操作失误，结果出现了偏差。|Yóuyú cāozuò shīwù, jiéguǒ chūxiàn le piānchā.|Karena salah operasi, hasilnya menyimpang.
 俗话说：“四海之内皆兄弟。”|Súhuà shuō: "Sì hǎi zhī nèi jiē xiōngdì."|Kata pepatah: “Di empat penjuru dunia semua bersaudara.”` }
     ],

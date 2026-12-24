@@ -79,7 +79,7 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 });
 
 stage({
-  id: 's7', no: 7, guide: true, name: 'Profesional', zh: '高等', lv: 'var(--lv7)',
+  id: 's7', no: 7, guide: true, lessons: S7, soon: 'Baru 14 dari 55 pelajaran Tahap 7 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Profesional', zh: '高等', lv: 'var(--lv7)',
   targets: ['HSK 3.0 · 7–9'],
   blurb: 'Level baru HSK 3.0: ±11.000 kata, 3.000+ hanzi. Satu ujian, skor menentukan level 7, 8 atau 9. Termasuk berbicara dan menerjemahkan.',
   html: () => `
@@ -109,7 +109,7 @@ ${EX(`在当今社会，人工智能越来越受到人们的关注。|Zài dāng
 <li><b>Bahasa klasik ringan (文言):</b> kenali kata fungsi 之、其、而、以、于、者、也, karena sering muncul dalam 成语 dan teks formal.</li>
 <li><b>Latihan terjemahan:</b> ambil berita berbahasa Indonesia tentang Tiongkok, terjemahkan, lalu bandingkan dengan versi Mandarin.</li>
 <li><b>Bicara terstruktur:</b> rekam pendapat 3 menit tentang isu sosial; pakai pola esai di atas secara lisan.</li></ul>
-${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs ini memberi peta jalan, tata bahasa penting dan kosakata contoh. Untuk daftar resmi lengkap, gunakan <i>Standar Kemahiran Bahasa Mandarin untuk Pendidikan Internasional</i> (GF0025-2021) dan buku latihan resmi 2025.</p>')}
+${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Pelajaran Tahap 7 mengikuti daftar kata standar 2021, sedangkan silabus terbaru menggeser sebagian kata ke level lain. Untuk daftar resmi lengkap, gunakan <i>Standar Kemahiran Bahasa Mandarin untuk Pendidikan Internasional</i> (GF0025-2021) dan buku latihan resmi 2025.</p>')}
 `,
   grammarGuide: [
     { t: 'Kata fungsi klasik: 之', zh: '之', p: '之 = 的 dalam gaya tulis/klasik, atau kata ganti “nya”.', ex: `这是成功之道。|Zhè shì chénggōng zhī dào.|Inilah jalan menuju keberhasilan.
@@ -145,7 +145,6 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
 滥用|lànyòng|menyalahgunakan|7
 屡见不鲜|lǚ jiàn bù xiān|sudah sering terjadi|7
 秉性|bǐngxìng|watak|7
-默契|mòqì|saling pengertian tanpa kata|7
 蓬勃|péngbó|bergairah, berkembang pesat|7
 迄今|qìjīn|hingga kini|7
 倾注|qīngzhù|mencurahkan|7

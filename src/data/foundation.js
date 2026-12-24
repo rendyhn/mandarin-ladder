@@ -44,7 +44,7 @@ ${EX(`妈|mā|ibu (nada 1: datar tinggi)
 <li><b>Tahap 4</b> (HSK 4): pelajaran dengan bacaan pendek, ditambah panduan level.</li>
 <li><b>Tahap 5</b> (HSK 5): 50 pelajaran dengan 1.300 kata baru dan bacaan lebih panjang. Selesai Tahap 5, kosakata kamu setara HSK 5 (2.500 kata).</li>
 <li><b>Tahap 6</b> (HSK 6): 50 pelajaran dengan 2.500 kata baru; bacaannya banyak cerita klasik yang sering dirujuk dalam ujian. Selesai Tahap 6, kosakata kamu setara HSK 6 (5.000 kata).</li>
-<li><b>Tahap 7</b>: panduan level profesional HSK 7–9.</li>
+<li><b>Tahap 7</b> (HSK 7–9): pelajaran menurut tema dengan bacaan tentang tokoh, sejarah dan sastra (14 dari 55 pelajaran sudah tersedia), ditambah panduan level.</li>
 <li><b>Ujian</b>: penjelasan format dan simulasi YCT 1–4, YCT Speaking, HSK 1–6 dan HSK 3.0.</li>
 </ol>
 ${BOX('tip', 'Saran', '<p>Jangan lompati Tahap 0, walaupun terasa lambat. Pengucapan dan nada yang benar sejak awal jauh lebih mudah daripada memperbaiki kebiasaan yang salah nanti.</p>')}

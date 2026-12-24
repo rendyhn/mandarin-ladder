@@ -2,7 +2,7 @@
    One page per language (index.html, en/index.html); only the languages this browser uses are stored.
    Same-origin files: network first, cache as fallback (so a new build shows at once when online).
    hanzi-writer and fonts from their CDNs: cache first, refreshed in the background. */
-const PREFIX = 'mandarinladder-', CACHE = PREFIX + 'b182bf583c', RUNTIME = PREFIX + 'runtime';
+const PREFIX = 'mandarinladder-', CACHE = PREFIX + '840b701fed', RUNTIME = PREFIX + 'runtime';
 const FILES = ["manifest.webmanifest", "en/manifest.webmanifest", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png"], WARM = ["https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&display=swap"];   // WARM: CDN files (hanzi-writer, font styles) fetched ahead so they work offline after the first visit
 const PAGES = ['index.html', 'en/index.html'], pageOf = url => PAGES[+/\/en\/(index\.html)?$/.test(new URL(url).pathname)];
 /* the pages to fetch ahead: those open now, and those an older version had stored */

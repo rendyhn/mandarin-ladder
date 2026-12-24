@@ -64,7 +64,7 @@ S6.push(
 下班后听听音乐，调剂一下生活。|Xià bān hòu tīngting yīnyuè, tiáojì yíxià shēnghuó.|Sepulang kerja dengarkan musik, untuk menyelingi hidup.
 新的制度调动了大家的积极性。|Xīn de zhìdù diàodòng le dàjiā de jījíxìng.|Sistem baru membangkitkan semangat semua orang.` },
       { t: 'Untung dan rugi: 盈利, 亏损, 倒闭, 分红', zh: '年底分红 · 连年亏损', p: '',
-        ex: `公司去年盈利，股东们都得到了分红。|Gōngsī qùnián yínglì, gǔdōng men dōu dédào le fēnhóng.|Tahun lalu perusahaan untung, para pemegang saham mendapat dividen.
+        ex: `公司去年盈利，股东们都得到了分红。|Gōngsī qùnián yínglì, gǔdōngmen dōu dédào le fēnhóng.|Tahun lalu perusahaan untung, para pemegang saham mendapat dividen.
 那家工厂长期亏损，最后倒闭了。|Nà jiā gōngchǎng chángqī kuīsǔn, zuìhòu dǎobì le.|Pabrik itu lama merugi dan akhirnya bangkrut.
 做决策以前，要权衡利害。|Zuò juécè yǐqián, yào quánhéng lìhài.|Sebelum mengambil keputusan, timbanglah untung ruginya.
 成功往往要付出代价。|Chénggōng wǎngwǎng yào fùchū dàijià.|Keberhasilan sering menuntut pengorbanan.` },
@@ -213,13 +213,13 @@ B|您放心，我从来不推销质量差的东西。|Nín fàng xīn, wǒ cóng
 为了卖个好价钱，他决定把珍珠好好儿包装一下。|Wèile mài ge hǎo jiàqian, tā juédìng bǎ zhēnzhū hǎohāor bāozhuāng yíxià.|Supaya laku mahal, dia memutuskan mengemasnya baik-baik.
 他用上等的木头做了一个盒子，用香料把它熏得香香的，外面还雕刻了花，装上了漂亮的石头。|Tā yòng shang děng de mùtou zuò le yí ge hézi, yòng xiāngliào bǎ tā xūn de xiāngxiāng de, wàimiàn hái diāokè le huā, zhuāngshàng le piàoliang de shítou.|Dia membuat kotak dari kayu terbaik, mengharumkannya dengan rempah, mengukir bunga di luarnya dan menghiasinya dengan batu indah.
 到了市场，很多人围过来看。一个郑国人拿着盒子看了又看，爱不释手，最后出高价买了下来。|Dào le shìchǎng, hěn duō rén wéi guòlai kàn. Yí ge Zhèngguó rén ná zhe hézi kàn le yòu kàn, ài bú shì shǒu, zuìhòu chū gāojià mǎi le xiàlai.|Di pasar banyak orang mengerumuninya. Seorang dari Zheng memandangi kotak itu berulang-ulang, sangat menyukainya, dan akhirnya membelinya dengan harga tinggi.
-可是，他没走几步又回来了，对商人说：“先生，您把一颗珍珠忘在盒子里了，我特地来还给您。”|Kěshì, tā méizǒu jǐ bù yòu huílai le, duì shāngrén shuō: "Xiānsheng, nín bǎ yì kē zhēnzhū wàng zài hézi li le, wǒ tèdì lái hái gěi nín."|Namun baru beberapa langkah dia kembali dan berkata: “Tuan, ada mutiara tertinggal di dalam kotak, saya sengaja datang mengembalikannya.”
-说完，他把珍珠交给商人，拿着空盒子高高兴兴地走了。商人拿着珍珠，哭笑不得。|Shuō wán, tā bǎ zhēnzhū jiāogěi shāngrén, ná zhe kōng hézi gāo gāoxìng xìng de zǒu le. Shāngrén ná zhe zhēnzhū, kū xiào bù dé.|Lalu dia menyerahkan mutiara itu dan pergi gembira membawa kotak kosong. Si pedagang memegang mutiaranya, tak tahu harus menangis atau tertawa.
-后来，人们用“买椟还珠”来形容只看外表、不懂得什么是真正重要的人。|Hòulái, rénmen yòng "mǎi dú hái Zhū" lái xíngróng zhǐ kàn wàibiǎo, bù dǒngde shénme shì zhēnzhèng zhòngyào de rén.|Kemudian “membeli kotak, mengembalikan mutiara” dipakai untuk orang yang hanya melihat luarnya dan tak tahu mana yang sungguh penting.`,
+可是，他没走几步又回来了，对商人说：“先生，您把一颗珍珠忘在盒子里了，我特地来还给您。”|Kěshì, tā méizǒu jǐ bù yòu huílai le, duì shāngrén shuō: "Xiānsheng, nín bǎ yì kē zhēnzhū wàng zài hézi li le, wǒ tèdì lái huán gěi nín."|Namun baru beberapa langkah dia kembali dan berkata: “Tuan, ada mutiara tertinggal di dalam kotak, saya sengaja datang mengembalikannya.”
+说完，他把珍珠交给商人，拿着空盒子高高兴兴地走了。商人拿着珍珠，哭笑不得。|Shuō wán, tā bǎ zhēnzhū jiāogěi shāngrén, ná zhe kōng hézi gāo gāoxìng xìng de zǒu le. Shāngrén ná zhe zhēnzhū, kūxiàobùdé.|Lalu dia menyerahkan mutiara itu dan pergi gembira membawa kotak kosong. Si pedagang memegang mutiaranya, tak tahu harus menangis atau tertawa.
+后来，人们用“买椟还珠”来形容只看外表、不懂得什么是真正重要的人。|Hòulái, rénmen yòng "mǎi dú huán Zhū" lái xíngróng zhǐ kàn wàibiǎo, bù dǒngde shénme shì zhēnzhèng zhòngyào de rén.|Kemudian “membeli kotak, mengembalikan mutiara” dipakai untuk orang yang hanya melihat luarnya dan tak tahu mana yang sungguh penting.`,
       qs: [
         ['商人为什么做了一个漂亮的盒子？', '想卖个好价钱', '想送给朋友', '珍珠太大了', '盒子可以储存食物', 'Teks: 为了卖个好价钱，他决定把珍珠好好儿包装一下.'],
         ['郑国人真正喜欢什么？', '盒子', '珍珠', '香料', '石头', 'Teks: 一个郑国人拿着盒子看了又看，爱不释手.'],
-        ['郑国人为什么又回来了？', '把珍珠还给商人', '想再买一个', '觉得太贵', '盒子坏了', 'Teks: 您把一颗珍珠忘在盒子里了，我特地来还给您.'],
+        ['郑国人为什么又回来了？', '把珍珠还给商人', '想再买一个', '觉得太贵', '盒子坏了', 'Teks: 您把一颗珍珠忘在盒子里了，我特地来还{huán}给您.'],
         ['“买椟还珠”形容什么样的人？', '只看外表、不懂得什么重要', '很有礼貌', '很会做生意', '喜欢收藏', 'Teks: 只看外表、不懂得什么是真正重要的人.']
       ] },
     note: `<p>Cerita ini dari kitab <b>《韩非子》</b>. <b>椟</b> (dú) = kotak kayu, <b>珠</b> (zhū) = mutiara.</p>
@@ -564,7 +564,7 @@ B|以后看时事新闻，要找可靠的媒体。|Yǐhòu kàn shíshì xīnwé
 魏王说：“不相信。街上怎么会有老虎呢？”|Wèiwáng shuō: "Bù xiāngxìn. Jiē shang zěnme huì yǒu lǎohǔ ne?"|Raja menjawab: “Tidak. Mana mungkin ada harimau di jalan?”
 “如果有两个人都这么说呢？”“那我就有点儿怀疑了。”|"Rúguǒ yǒu liǎng ge rén dōu zhème shuō ne?" "Nà wǒ jiù yǒudiǎnr huáiyí le."|“Kalau dua orang berkata begitu?” “Aku mulai ragu.”
 “如果有三个人都说看见了老虎呢？”魏王点点头：“那我就相信了。”|"Rúguǒ yǒu sān ge rén dōu shuō kànjiàn le lǎohǔ ne?" Wèiwáng diǎndiǎn tóu: "Nà wǒ jiù xiāngxìn le."|“Kalau tiga orang bilang melihat harimau?” Raja mengangguk: “Kalau begitu aku percaya.”
-庞葱说：“街上不会有老虎，这是很清楚的。可是三个人都这么说，就好像真的有老虎了。邯郸离这里比街上远得多，将来说我坏话的人，恐怕也不止三个。请您一定要弄清楚真相。”|Páng Cōng shuō: "Jiē shang bú huì yǒu lǎohǔ, zhè shì hěn qīngchu de. Kěshì sān ge rén dōu zhème shuō, jiù hǎoxiàng zhēn de yǒu lǎohǔ le. Hándān lí zhèlǐ bǐ jiē shang yuǎn de duō, jiānglái shuō wǒ huàihuà de rén, kǒngpà yě bùzhǐ sān ge. Qǐng nín yídìng yào nòng qīngchu zhēnxiàng."|Pang Cong berkata: “Di jalan tak mungkin ada harimau, itu jelas. Tetapi kalau tiga orang mengatakannya, seolah sungguh ada. Handan jauh lebih jauh daripada jalan itu, dan yang akan menjelekkan saya mungkin lebih dari tiga. Mohon Baginda mencari kebenarannya.”
+庞葱说：“街上不会有老虎，这是很清楚的。可是三个人都这么说，就好像真的有老虎了。邯郸离这里比街上远得多，将来说我坏话的人，恐怕也不止三个。请您一定要弄清楚真相。”|Páng Cōng shuō: "Jiē shang bú huì yǒu lǎohǔ, zhè shì hěn qīngchu de. Kěshì sān ge rén dōu zhème shuō, jiù hǎoxiàng zhēn de yǒu lǎohǔ le. Hándān lí zhèlǐ bǐ jiē shang yuǎn de duō, jiānglái shuō wǒ huàihuà de rén, kǒngpà yě bùzhǐ sān ge. Qǐng nín yídìng yào nòng qīng chǔ zhēnxiàng."|Pang Cong berkata: “Di jalan tak mungkin ada harimau, itu jelas. Tetapi kalau tiga orang mengatakannya, seolah sungguh ada. Handan jauh lebih jauh daripada jalan itu, dan yang akan menjelekkan saya mungkin lebih dari tiga. Mohon Baginda mencari kebenarannya.”
 魏王说：“我知道了，你放心去吧。”|Wèiwáng shuō: "Wǒ zhīdào le, nǐ fàng xīn qù ba."|Raja berkata: “Aku mengerti, pergilah dengan tenang.”
 可是，庞葱刚走，就有人来说他的坏话。时间长了，魏王真的相信了。庞葱回国以后，再也没能见到魏王。|Kěshì, Páng Cōng gāng zǒu, jiù yǒu rén lái shuō tā de huàihuà. Shíjiān cháng le, Wèiwáng zhēn de xiāngxìn le. Páng Cōng huíguó yǐhòu, zài yě méi néng jiàndào Wèiwáng.|Namun begitu Pang Cong pergi, orang-orang mulai menjelekkannya. Lama-lama raja benar-benar percaya. Sepulangnya, Pang Cong tak pernah lagi bisa bertemu raja.`,
       qs: [
@@ -753,7 +753,7 @@ B|我大学学的是考古！|Wǒ dàxué xué de shì kǎogǔ!|Aku kuliah arkeo
 联盟|liánméng|aliansi|6|🤝`,
     grammar: [
       { t: 'Batas: 边境, 边界, 边疆, 边缘', zh: '两国边界 · 边境城市 · 保卫边疆 · 悬崖边缘', p: '<b>边缘</b> juga kiasan: 死亡的边缘.',
-        ex: `战士们在边境巡逻。|Zhànshì men zài biānjìng xúnluó.|Para prajurit berpatroli di perbatasan.
+        ex: `战士们在边境巡逻。|Zhànshìmen zài biānjìng xúnluó.|Para prajurit berpatroli di perbatasan.
 这条河是两国的边界。|Zhè tiáo hé shì liǎng guó de biānjiè.|Sungai ini garis batas dua negara.
 他在边疆工作了二十年。|Tā zài biānjiāng gōngzuò le èrshí nián.|Dia bekerja di wilayah perbatasan selama dua puluh tahun.
 医生把他从死亡的边缘拉了回来。|Yīshēng bǎ tā cóng sǐwáng de biānyuán lā le huílai.|Dokter menariknya kembali dari ambang maut.` },
@@ -763,7 +763,7 @@ B|我大学学的是考古！|Wǒ dàxué xué de shì kǎogǔ!|Aku kuliah arkeo
 这场战役俘虏了三千人。|Zhè chǎng zhànyì fúlǔ le sānqiān rén.|Dalam pertempuran ini tiga ribu orang ditawan.
 他们在山谷里埋伏，没有暴露自己的位置。|Tāmen zài shāngǔ li máifú, méiyǒu bàolù zìjǐ de wèizhi.|Mereka bersembunyi di lembah tanpa membongkar posisinya.` },
       { t: 'Berjasa: 英勇, 壮烈, 牺牲, 捍卫', zh: '英勇战斗 · 壮烈牺牲', p: '<b>牺牲</b> juga umum: 牺牲休息时间.',
-        ex: `战士们英勇战斗，很多人壮烈牺牲了。|Zhànshì men yīngyǒng zhàndòu, hěn duō rén zhuàngliè xīshēng le.|Para prajurit bertempur gagah berani, banyak yang gugur secara heroik.
+        ex: `战士们英勇战斗，很多人壮烈牺牲了。|Zhànshìmen yīngyǒng zhàndòu, hěn duō rén zhuàngliè xīshēng le.|Para prajurit bertempur gagah berani, banyak yang gugur secara heroik.
 他们用生命捍卫了祖国的阵地。|Tāmen yòng shēngmìng hànwèi le zǔguó de zhèndì.|Mereka mempertahankan posisi tanah air dengan nyawa.
 为了照顾孩子，她牺牲了自己的休息时间。|Wèile zhàogù háizi, tā xīshēng le zìjǐ de xiūxi shíjiān.|Demi merawat anak dia mengorbankan waktu istirahatnya.` },
       { t: 'Negara dan perdamaian: 元首, 争端, 联盟, 敌视, 国防', zh: '解决争端 · 结成联盟', p: '',
@@ -1032,7 +1032,7 @@ B|行，那我签了。|Xíng, nà wǒ qiān le.|Oke, saya tanda tangan.` }
     reading: { title: '皇帝的马受惊了', id: 'Kuda kaisar terkejut', lines: `
 汉文帝的时候，有一位官员叫张释之，专门负责全国的案件。|Hàn Wéndì de shíhou, yǒu yí wèi guānyuán jiào Zhāng Shìzhī, zhuānmén fùzé quán guó de ànjiàn.|Pada masa Kaisar Wen dari Han ada pejabat bernama Zhang Shizhi yang khusus menangani perkara seluruh negeri.
 有一天，皇帝坐着马车经过一座桥，突然有一个人从桥下跑出来。马受了惊，差点儿把皇帝摔下来。|Yǒu yì tiān, huángdì zuò zhe mǎchē jīngguò yí zuò qiáo, tūrán yǒu yí ge rén cóng qiáo xià pǎo chūlai. Mǎ shòu le jīng, chàdiǎnr bǎ huángdì shuāi xiàlai.|Suatu hari kaisar melewati jembatan dengan kereta kuda, tiba-tiba seseorang berlari keluar dari bawah jembatan. Kudanya terkejut dan nyaris menjatuhkan kaisar.
-那个人马上被抓住，交给张释之审判。他说：“我听说皇帝要来，就躲到桥下。等了很久，以为已经过去了，就出来了，没想到正好碰上。”|Nàge rén mǎshàng bèi zhuāzhù, jiāogěi Zhāng Shìzhī shěnpàn. Tā shuō: "Wǒ tīngshuō huángdì yào lái, jiù duǒdào qiáo xià. Děng le hěn jiǔ, yǐwéi yǐjīng guòqù le, jiù chūlai le, méi xiǎngdào zhènghǎo pèngshàng."|Orang itu segera ditangkap dan diserahkan kepada Zhang untuk diadili. Katanya: “Saya dengar kaisar akan lewat, jadi bersembunyi di bawah jembatan. Lama menunggu, saya kira sudah lewat, ternyata malah berpapasan.”
+那个人马上被抓住，交给张释之审判。他说：“我听说皇帝要来，就躲到桥下。等了很久，以为已经过去了，就出来了，没想到正好碰上。”|Nàge rén mǎshàng bèi zhuāzhù, jiāogěi Zhāng Shìzhī shěnpàn. Tā shuō: "Wǒ tīngshuō huángdì yào lái, jiù duǒdào qiáo xià. Děng le hěn jiǔ, yǐwéi yǐjīng guòqù le, jiù chūlai le, méi xiǎngdào zhènghǎo pèngshang."|Orang itu segera ditangkap dan diserahkan kepada Zhang untuk diadili. Katanya: “Saya dengar kaisar akan lewat, jadi bersembunyi di bawah jembatan. Lama menunggu, saya kira sudah lewat, ternyata malah berpapasan.”
 张释之查清楚以后，依据法律，判他交一笔罚款。|Zhāng Shìzhī chá qīngchu yǐhòu, yījù fǎlǜ, pàn tā jiāo yì bǐ fákuǎn.|Setelah memeriksa, Zhang berdasarkan hukum menjatuhkan denda.
 皇帝很生气：“他吓了我的马！幸亏这匹马温和，不然我早就受伤了。你竟然只让他交钱？”|Huángdì hěn shēng qì: "Tā xià le wǒ de mǎ! Xìngkuī zhè pǐ mǎ wēnhé, bùrán wǒ zǎojiù shòu shāng le. Nǐ jìngrán zhǐ ràng tā jiāoqián?"|Kaisar marah: “Dia mengagetkan kudaku! Untung kudanya jinak, kalau tidak aku sudah terluka. Kamu cuma menyuruhnya bayar?”
 张释之平静地说：“法律是皇帝和天下人共同遵守的。法律这样规定，我就这样判。如果因为您生气就加重，老百姓以后还怎么相信法律呢？”|Zhāng Shìzhī píngjìng de shuō: "Fǎlǜ shì huángdì hé tiān xià rén gòngtóng zūnshǒu de. Fǎlǜ zhèyàng guīdìng, wǒ jiù zhèyàng pàn. Rúguǒ yīnwèi nín shēng qì jiù jiāzhòng, lǎobǎixìng yǐhòu hái zěnme xiāngxìn fǎlǜ ne?"|Zhang menjawab tenang: “Hukum dipatuhi bersama oleh kaisar dan rakyat. Begitu bunyi hukum, begitu putusan saya. Kalau diperberat hanya karena Baginda marah, bagaimana rakyat bisa percaya pada hukum?”
