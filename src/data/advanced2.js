@@ -1,6 +1,6 @@
 /* Tahap 6–7: level guides for HSK 6 (the lessons are in stage6*.js) and HSK 3.0 level 7–9. */
 stage({
-  id: 's6', no: 6, guide: true, lessons: S6, soon: 'Baru 45 dari 50 pelajaran Tahap 6 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Mahir', zh: '高级', lv: 'var(--lv6)',
+  id: 's6', no: 6, guide: true, lessons: S6, name: 'Mahir', zh: '高级', lv: 'var(--lv6)',
   targets: ['HSK 6', 'HSK 3.0 · 5–6'],
   blurb: 'Dari ±2.500 ke 5.000+ kata. Gaya bahasa formal, 成语 (idiom empat karakter), membaca cepat teks panjang, dan meringkas artikel 1.000 karakter.',
   html: () => `
@@ -63,27 +63,17 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
   core: `
 长期|chángqī|jangka panjang|5
 所谓|suǒwèi|yang disebut|5
-本能|běnnéng|naluri|6
 摒弃|bìngqì|meninggalkan, membuang|6
-不可思议|bù kě sīyì|tak terbayangkan|6
-沉思|chénsī|merenung|6
 传承|chuánchéng|mewariskan|6
 淡化|dànhuà|meredupkan|6
 颠覆|diānfù|menjungkirbalikkan|6
-格局|géjú|pola, tatanan|6
-巩固|gǒnggù|memperkuat|6
 机制|jīzhì|mekanisme|6
-局限|júxiàn|keterbatasan|6
 可持续|kě chíxù|berkelanjutan|6
 理念|lǐniàn|filosofi, konsep|6
-模式|móshì|model, pola|6
-凝聚|níngjù|menghimpun|6
 权益|quányì|hak dan kepentingan|6
 融合|rónghé|berpadu|6
 深远|shēnyuǎn|jangka panjang (pengaruh)|6
-视野|shìyě|wawasan|6
 统筹|tǒngchóu|mengoordinasikan|6
-挽救|wǎnjiù|menyelamatkan|6
 衍生|yǎnshēng|turunan|6
 优化|yōuhuà|mengoptimalkan|6`
 });
@@ -142,7 +132,6 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
 颠沛流离|diānpèi liúlí|hidup terlunta-lunta|7
 斐然|fěirán|gemilang|7
 亘古|gèngǔ|sejak zaman dahulu|7
-固然|gùrán|memang|7
 归根结底|guī gēn jié dǐ|pada akhirnya|7
 涵盖|hángài|mencakup|7
 毫不犹豫|háo bù yóuyù|tanpa ragu|7
@@ -151,7 +140,6 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
 践行|jiànxíng|mempraktikkan|7
 截然不同|jiérán bù tóng|sama sekali berbeda|7
 精髓|jīngsuǐ|intisari|7
-举足轻重|jǔ zú qīng zhòng|sangat menentukan|7
 可圈可点|kě quān kě diǎn|patut dipuji|7
 匮乏|kuìfá|kekurangan|7
 滥用|lànyòng|menyalahgunakan|7
@@ -168,7 +156,6 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
 相得益彰|xiāng dé yì zhāng|saling menonjolkan|7
 一概而论|yígài ér lùn|menyamaratakan|7
 因地制宜|yīn dì zhì yí|menyesuaikan dengan kondisi setempat|7
-与日俱增|yǔ rì jù zēng|bertambah dari hari ke hari|7
 蕴含|yùnhán|mengandung (makna)|7
 运筹帷幄|yùn chóu wéi wò|menyusun strategi dari balik layar|7
 旨在|zhǐzài|bertujuan|7

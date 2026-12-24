@@ -576,7 +576,7 @@ B|以后看时事新闻，要找可靠的媒体。|Yǐhòu kàn shíshì xīnwé
     note: `<p>Kisah ini dari <b>《战国策》</b>. Cocok untuk zaman grup percakapan: kabar yang diulang banyak orang belum tentu benar.</p>
 <p><b>曝光</b> dibaca <b>bào</b>guāng. <b>散布</b> dan <b>散发</b> dibaca <b>sàn</b> (menyebar), sedangkan 散文 dibaca <b>sǎn</b>wén.</p>
 <p>Kosakata bantu: <b>太子</b> (tàizǐ) putra mahkota, <b>转发</b> (zhuǎnfā) meneruskan pesan, <b>上当</b> (shàng dàng) tertipu, <b>群</b> (qún) grup, <b>媒体</b> (méitǐ) media, <b>通车</b> (tōng chē) dibuka untuk lalu lintas.</p>
-<p>Kata dari pelajaran berikutnya: <b>官方</b> (guānfāng) resmi, <b>大臣</b> (dàchén) menteri kerajaan, <b>不止</b> (bùzhǐ) lebih dari.</p>`
+<p>Kata dari pelajaran berikutnya: <b>官方</b> (guānfāng) resmi, <b>大臣</b> (dàchén) menteri kerajaan, <b>不止</b> (bùzhǐ) tidak hanya, tak henti.</p>`
   },
   {
     id: '6-36', title: 'Sejarah dan peninggalan', zh: '三星堆的秘密',

@@ -245,7 +245,7 @@ A|有道理！我也要调整一下学习方法。|Yǒu dàolǐ! Wǒ yě yào ti
         ['老人倒油的时候，什么让人吃惊？', '钱上没有油', '瓶子破了', '油很便宜', '他倒得很快', 'Teks: 钱上居然一点儿油也没有.'],
         ['老人认为自己为什么能做到？', '重复的次数多', '瓶子很大', '运气好', '有好老师', 'Teks: 只是重复的次数多，手熟了.']
       ] },
-    note: `<p>Cerita 《卖油翁》 ditulis <b>Ouyang Xiu</b> (欧阳修) dalam 《归田录》 dan dipelajari di buku pelajaran SMP Tiongkok. Peribahasa yang cocok: <b>熟能生巧</b> (shú néng shēng qiǎo), “terbiasa melahirkan kemahiran”.</p>
+    note: `<p>Cerita 《卖油翁》 ditulis <b>Ouyang Xiu</b> (欧阳修) dalam 《归田录》 dan dipelajari di buku pelajaran SMP Tiongkok. Peribahasa yang cocok: <b>熟能生巧</b> (shú néng shēng qiǎo), “terbiasa melahirkan kemahiran”. <b>枚</b> (méi) = kata bilangan untuk koin dan medali.</p>
 <p>Kosakata bantu: <b>射箭</b> (shè jiàn) memanah, <b>中</b> (zhòng, nada 4) mengenai sasaran, <b>瓶子</b> (píngzi) botol (aslinya labu 葫芦). <b>记录</b> = catatan, <b>纪录</b> = rekor; keduanya jìlù.</p>`
   },
   {

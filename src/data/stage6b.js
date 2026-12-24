@@ -907,7 +907,7 @@ B|好，听完再回家。|Hǎo, tīngwán zài huíjiā.|Oke, selesai itu baru 
       ] },
     note: `<p>Data misi dari Xinhua dan Badan Antariksa Nasional Tiongkok (2024). Sisi bulan yang tak terlihat disebut <b>月球背面</b> (sisi jauh), bukan “sisi gelap”: ia juga disinari matahari.</p>
 <p>Kosakata bantu: <b>月球</b> (yuèqiú) bulan (astronomi), <b>探测器</b> (tàncèqì) wahana penjelajah, <b>信号</b> (xìnhào) sinyal, <b>返回器</b> (fǎnhuíqì) kapsul pulang, <b>航天员</b> (hángtiānyuán) astronaut, <b>讲座</b> (jiǎngzuò) kuliah umum.</p>
-<p>Kata dari pelajaran berikutnya: <b>事业</b> (shìyè) karier, usaha besar, <b>模型</b> (móxíng) model.</p>`
+<p>Kata dari pelajaran berikutnya: <b>事业</b> (shìyè) karier, usaha besar, <b>模型</b> (móxíng) model, maket.</p>`
   },
   {
     id: '6-19', title: 'Biologi dan riset', zh: '袁隆平的梦',
@@ -1132,7 +1132,7 @@ B|真的？奶奶一定去看！|Zhēn de? Nǎinai yídìng qù kàn!|Sungguh? N
 传说老百姓马上划着船去救他，可是没有找到。人们怕鱼吃他的身体，就把米饭扔进江里。|Chuánshuō lǎobǎixìng mǎshàng huá zhe chuán qù jiù tā, kěshì méiyǒu zhǎodào. Rénmen pà yú chī tā de shēntǐ, jiù bǎ mǐfàn rēngjìn Jiāng li.|Konon rakyat segera mendayung perahu untuk menolongnya, tetapi tidak menemukannya. Karena takut ikan memakan tubuhnya, mereka melemparkan nasi ke sungai.
 据说，这就是赛龙舟和吃粽子的来历。|Jùshuō, zhè jiù shì sài lóngzhōu hé chī zòngzi de láilì.|Konon inilah asal mula lomba perahu naga dan makan bakcang.
 不过，也有学者认为，这些习俗在屈原以前就有了，跟古人对龙的崇拜和夏天防病有关。|Búguò, yě yǒu xuézhě rènwéi, zhèxiē xísú zài Qū Yuán yǐqián jiù yǒu le, gēn gǔrén duì lóng de chóngbài hé xiàtiān fáng bìng yǒuguān.|Namun ada juga ahli yang berpendapat adat ini sudah ada sebelum Qu Yuan, terkait pemujaan naga dan pencegahan penyakit musim panas.
-二〇〇九年，端午节成了世界非物质文化遗产。不管来历是什么，这个节日都让人们记住了屈原和他的诗。|Èr línglíng jiǔ nián, Duānwǔ Jié chéng le shìjiè fēi wùzhì wénhuà yíchǎn. Bùguǎn láilì shì shénme, zhège jiérì dōu ràng rénmen jìzhù le Qū Yuán hé tā de shī.|Pada 2009 Festival Perahu Naga menjadi warisan budaya takbenda dunia. Apa pun asalnya, hari raya ini membuat orang mengingat Qu Yuan dan puisinya.`,
+二〇〇九年，端午节成了世界非物质文化遗产。不管来历是什么，这个节日都让人们记住了屈原和他的诗。|Èr líng líng jiǔ nián, Duānwǔ Jié chéng le shìjiè fēi wùzhì wénhuà yíchǎn. Bùguǎn láilì shì shénme, zhège jiérì dōu ràng rénmen jìzhù le Qū Yuán hé tā de shī.|Pada 2009 Festival Perahu Naga menjadi warisan budaya takbenda dunia. Apa pun asalnya, hari raya ini membuat orang mengingat Qu Yuan dan puisinya.`,
       qs: [
         ['端午节是哪一天？', '农历五月初五', '农历正月十五', '五月十九日', '农历八月十五', 'Teks: 农历五月初五是端午节.'],
         ['关于端午节，最有名的说法是什么？', '纪念屈原', '庆祝丰收', '欢迎春天', '国王的生日', 'Teks: 最有名的是纪念诗人屈原.'],

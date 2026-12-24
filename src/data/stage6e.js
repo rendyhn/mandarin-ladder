@@ -456,7 +456,7 @@ A|别客气，请我吃碗面就行。|Bié kèqi, qǐng wǒ chī wǎn miàn ji�
 有急事请拨这个号码。|Yǒu jíshì qǐng bō zhège hàomǎ.|Kalau ada hal mendesak, putar nomor ini.
 这条地铁线要延伸到机场。|Zhè tiáo dìtiě xiàn yào yánshēn dào jīchǎng.|Jalur metro ini akan diperpanjang ke bandara.
 大学的附属医院今年招收三十名护士。|Dàxué de fùshǔ yīyuàn jīnnián zhāoshōu sānshí míng hùshi.|Rumah sakit afiliasi universitas tahun ini menerima tiga puluh perawat.
-请按次序上车。|Qǐng àn cìxù shàng chē.|Silakan naik sesuai urutan.
+请按次序上车。|Qǐng àn cìxù shàngchē.|Silakan naik sesuai urutan.
 近几年涌现了很多年轻作家，有人赞美，也有人批判。|Jìn jǐ nián yǒngxiàn le hěn duō niánqīng zuòjiā, yǒu rén zànměi, yě yǒu rén pīpàn.|Beberapa tahun ini banyak penulis muda bermunculan; ada yang memuji, ada juga yang mengkritik.
 他遭遇了很多失败，但是从不泄气。|Tā zāoyù le hěn duō shībài, dànshì cóng bú xièqì.|Dia banyak mengalami kegagalan, tetapi tak pernah patah semangat.
 孩子上大学以后，家里的负担重了。|Háizi shang dàxué yǐhòu, jiā li de fùdān zhòng le.|Setelah anaknya kuliah, beban keluarga bertambah.
@@ -490,7 +490,7 @@ A|明白了，谢谢您！|Míngbai le, xièxie nín!|Paham, terima kasih!` }
       ] },
     note: `<p>Cerita ini rekaan. Di Tiongkok banyak dokumen perusahaan disahkan dengan cap resmi, selain atau pengganti tanda tangan.</p>
 <p><b>间隔</b> dan <b>间接</b> memakai nada 4 (<b>jiàn</b>), sedangkan 时间, 中间 nada 1. Kosakata bantu: <b>章</b> (zhāng) stempel, <b>抽屉</b> (chōuti) laci, <b>白跑</b> (bái pǎo) pergi sia-sia, <b>通话</b> (tōnghuà) percakapan telepon.</p>
-<p>Kata dari pelajaran berikutnya: <b>枚</b> (méi) kata bilangan (koin, medali, stempel), <b>算数</b> (suànshù) sah, berlaku.</p>`
+<p>Kata dari pelajaran berikutnya: <b>枚</b> (méi) kata bilangan, <b>算数</b> (suànshù) berlaku, dipegang.</p>`
   },
   {
     id: '6-45', title: 'Sebab, akibat, dan penilaian', zh: '弯烟囱的客人',
@@ -612,5 +612,614 @@ A|有你这句话，我就更有信心了！|Yǒu nǐ zhè jù huà, wǒ jiù g�
     note: `<p>Kisah ini dari <b>《汉书》</b> dan menjadi idiom <b>曲突徙薪</b> (qū tū xǐ xīn): membengkokkan cerobong dan memindahkan kayu bakar, artinya mencegah sebelum terjadi.</p>
 <p>Kosakata bantu: <b>烟囱</b> (yāncōng) cerobong asap, <b>木柴</b> (mùchái) kayu bakar, <b>堆</b> (duī) bertumpuk, <b>着火</b> (zháo huǒ) kebakaran, <b>烧焦</b> (shāojiāo) hangus, <b>功劳</b> (gōngláo) jasa, <b>辞职</b> (cí zhí) berhenti kerja, <b>晚点</b> (wǎn diǎn) terlambat (kendaraan).</p>
 <p>Kata dari pelajaran berikutnya: <b>当初</b> (dāngchū) dulu, pada mulanya.</p>`
+  },
+  {
+    id: '6-46', title: 'Kesulitan hidup dan uluran tangan', zh: '大眼睛姑娘',
+    goals: ['Menceritakan penderitaan dan bantuan dengan kata yang tepat', 'Membedakan 强迫, 压迫, 压制 dan 束缚', 'Membedakan 支援, 救济 dan 挽救'],
+    words: `
+恶心|ěxin|mual; menjijikkan|6|🤢
+呻吟|shēnyín|mengerang|6
+拐杖|guǎizhàng|tongkat|6|🦯
+徘徊|páihuái|mondar-mandir|6
+将就|jiāngjiù|menerima seadanya|6
+节制|jiézhì|membatasi diri|6
+物资|wùzī|barang bantuan, logistik|6|📦
+雪上加霜|xuě shàng jiā shuāng|sudah jatuh tertimpa tangga|6
+支援|zhīyuán|membantu, mendukung|6
+救济|jiùjì|memberi santunan|6
+挽救|wǎnjiù|menyelamatkan|6
+生存|shēngcún|bertahan hidup|6
+欺负|qīfu|menindas, merundung|6
+强迫|qiǎngpò|memaksa|6
+压迫|yāpò|menindas|6
+奔波|bēnbō|sibuk ke sana kemari|6
+挥霍|huīhuò|berfoya-foya|6|💸
+贫困|pínkùn|miskin|6
+扰乱|rǎoluàn|mengganggu|6
+动荡|dòngdàng|bergejolak|6
+暴力|bàolì|kekerasan|6
+残酷|cánkù|kejam|6
+爱戴|àidài|cinta dan hormat (rakyat)|6
+安详|ānxiáng|tenang damai|6
+乞丐|qǐgài|pengemis|6
+饥饿|jī'è|kelaparan|6
+流浪|liúlàng|menggelandang|6
+抛弃|pāoqì|membuang, menelantarkan|6
+虐待|nüèdài|menganiaya|6
+践踏|jiàntà|menginjak-injak|6
+迫害|pòhài|menganiaya (politik)|6
+丑恶|chǒu'è|buruk, keji|6
+怠慢|dàimàn|kurang melayani|6
+麻痹|mábì|lumpuh, mati rasa; lengah|6
+死亡|sǐwáng|kematian|6
+无动于衷|wú dòng yú zhōng|acuh tak acuh|6
+屈服|qūfú|tunduk, menyerah|6
+束缚|shùfù|membelenggu|6
+压制|yāzhì|menekan|6
+糟蹋|zāotà|menyia-nyiakan|6
+宰|zǎi|menyembelih|6
+秃|tū|botak, gundul|6
+窝|wō|sarang|6|🪹
+磅|bàng|pon; timbangan|6
+刺|cì|duri; menusuk|6|🌵
+割|gē|memotong (dengan pisau)|6
+剑|jiàn|pedang|6|🗡️
+增添|zēngtiān|menambah|6
+不止|bùzhǐ|tidak hanya, tak henti|6
+天堂|tiāntáng|surga|6`,
+    grammar: [
+      { t: 'Menekan: 强迫, 压迫, 压制, 束缚, 欺负', zh: '强迫 + orang + kerja · 压迫人民 · 压制意见 · 束缚思想', p: '<b>强迫</b> dibaca <b>qiǎng</b>pò.',
+        ex: `不要强迫孩子做他不喜欢的事。|Bú yào qiǎngpò háizi zuò tā bù xǐhuan de shì.|Jangan memaksa anak melakukan hal yang tak disukainya.
+农民受到地主的压迫，但是没有屈服。|Nóngmín shòudào dìzhǔ de yāpò, dànshì méiyǒu qūfú.|Petani ditindas tuan tanah, tetapi tidak tunduk.
+领导不应该压制不同的意见。|Lǐngdǎo bù yīnggāi yāzhì bù tóng de yìjiàn.|Pemimpin tidak seharusnya menekan pendapat yang berbeda.
+旧思想束缚了很多女性。|Jiù sīxiǎng shùfù le hěn duō nǚxìng.|Pemikiran lama membelenggu banyak perempuan.
+大孩子不能欺负小孩子。|Dà háizi bù néng qīfu xiǎoháizi.|Anak besar tak boleh merundung anak kecil.` },
+      { t: 'Menolong: 支援, 救济, 挽救', zh: '支援灾区 · 救济穷人 · 挽救生命', p: '',
+        ex: `全国人民支援灾区，送去了大量物资。|Quán guó Rénmín zhīyuán zāiqū, sòng qù le dàliàng wùzī.|Seluruh rakyat membantu daerah bencana dan mengirim banyak barang.
+政府每个月救济贫困家庭。|Zhèngfǔ měi ge yuè jiùjì pínkùn jiātíng.|Pemerintah memberi santunan bulanan kepada keluarga miskin.
+医生挽救了他的生命。|Yīshēng wǎnjiù le tā de shēngmìng.|Dokter menyelamatkan nyawanya.` },
+      { t: 'Penderitaan: 饥饿, 流浪, 贫困, 虐待, 迫害', zh: '忍受饥饿 · 四处流浪 · 受到虐待', p: '',
+        ex: `战争年代，社会动荡，很多人四处流浪，忍受饥饿。|Zhànzhēng niándài, shèhuì dòngdàng, hěn duō rén sì chù liúlàng, rěnshòu jī'è.|Pada masa perang masyarakat bergejolak, banyak orang menggelandang menahan lapar.
+有个乞丐在门口徘徊，老板给了他一碗热汤。|Yǒu ge qǐgài zài ménkǒu páihuái, lǎobǎn gěi le tā yì wǎn rètāng.|Seorang pengemis mondar-mandir di pintu, pemilik kedai memberinya semangkuk sup panas.
+虐待动物是残酷的行为。|Nüèdài dòngwù shì cánkù de xíngwéi.|Menganiaya hewan adalah perbuatan kejam.
+那位作家曾经受到迫害，但是从不使用暴力。|Nà wèi zuòjiā céngjīng shòudào pòhài, dànshì cóng bù shǐyòng bàolì.|Penulis itu pernah dianiaya, tetapi tak pernah memakai kekerasan.
+失业以后又生了病，真是雪上加霜。|Shīyè yǐhòu yòu shēng le bìng, zhēn shì xuě shàng jiā shuāng.|Setelah kehilangan pekerjaan malah jatuh sakit, sungguh sudah jatuh tertimpa tangga.` },
+      { t: 'Menyia-nyiakan: 挥霍, 糟蹋, 抛弃, 践踏', zh: '挥霍金钱 · 糟蹋粮食 · 抛弃家庭 · 践踏草地', p: '',
+        ex: `他把父母的钱都挥霍光了，花钱一点儿节制也没有。|Tā bǎ fùmǔ de qián dōu huīhuò guāng le, huā qián yìdiǎnr jiézhì yě méiyǒu.|Dia menghabiskan uang orang tuanya, belanja tanpa batas sedikit pun.
+别糟蹋粮食，也不要践踏草地。|Bié zāotà liángshi, yě bú yào jiàntà cǎodì.|Jangan menyia-nyiakan makanan, jangan pula menginjak rumput.
+朋友有困难的时候，不能抛弃他。|Péngyou yǒu kùnnan de shíhou, bù néng pāoqì tā.|Saat teman kesulitan, jangan tinggalkan dia.` },
+      { t: 'Sikap: 无动于衷, 怠慢, 爱戴, 将就', zh: '对…无动于衷 · 受到爱戴 · 怠慢客人', p: '',
+        ex: `看到老人摔倒，谁能无动于衷？|Kàndào lǎorén shuāidǎo, shéi néng wú dòng yú zhōng?|Melihat lansia jatuh, siapa yang bisa acuh saja?
+这位医生受到全村人的爱戴。|Zhè wèi yīshēng shòudào quán cūn rén de àidài.|Dokter ini dicintai dan dihormati seluruh desa.
+菜不多，你将就吃一点儿，怠慢了！|Cài bù duō, nǐ jiāngjiù chī yìdiǎnr, dàimàn le!|Lauknya sedikit, makanlah seadanya, maaf kurang jamuannya!` },
+      { t: 'Lainnya', zh: '奔波 · 麻痹 · 安详 · 不止', p: '',
+        ex: `为了生存，爸爸每天在外面奔波。|Wèile shēngcún, bàba měi tiān zài wàimiàn bēnbō.|Demi bertahan hidup, ayah setiap hari sibuk ke sana kemari.
+奶奶安详地睡着了，拐杖放在床边。|Nǎinai ānxiáng de shuì zháo le, guǎizhàng fàng zài chuángbiān.|Nenek tertidur dengan tenang, tongkatnya di samping ranjang.
+他的左腿麻痹了，夜里疼得呻吟。|Tā de zuǒtuǐ mábì le, yè li téng de shēnyín.|Kaki kirinya lumpuh, malam-malam dia mengerang kesakitan.
+闻到这个味道，我恶心极了。|Wéndào zhège wèidào, wǒ ěxin jí le.|Mencium bau ini saya mual sekali.
+这场大火造成十人死亡，受伤的不止一百人。|Zhè chǎng dàhuǒ zàochéng shí rén sǐwáng, shòu shāng de bùzhǐ yìbǎi rén.|Kebakaran itu menewaskan sepuluh orang, yang terluka lebih dari seratus.
+这部电影揭露了社会丑恶的一面。|Zhè bù diànyǐng jiēlù le shèhuì chǒu'è de yí miàn.|Film ini membongkar sisi buruk masyarakat.
+请不要大声说话，扰乱别人休息。|Qǐng bú yào dàshēng shuō huà, rǎoluàn biérén xiūxi.|Jangan bicara keras-keras mengganggu istirahat orang.
+过年的时候，村里宰了一头猪，增添了不少热闹。|Guònián de shíhou, cūn li zǎi le yì tóu zhū, zēngtiān le bù shǎo rènao.|Saat Tahun Baru desa menyembelih seekor babi, menambah kemeriahan.
+树上有一个鸟窝，窝里有三只小鸟。|Shùshàng yǒu yí ge niǎowō, wō li yǒu sān zhī xiǎoniǎo.|Di pohon ada sarang dengan tiga anak burung.
+玫瑰有刺，小心别割破手。|Méigui yǒu cì, xiǎoxīn bié gēpò shǒu.|Mawar berduri, hati-hati jangan sampai tanganmu teriris.
+他爷爷是个秃头，每天早上练剑。|Tā yéye shì ge tūtóu, měi tiān zǎoshang liàn jiàn.|Kakeknya botak, setiap pagi berlatih pedang.
+一磅差不多是四百五十克。|Yí bàng chàbuduō shì sìbǎi wǔshí kè.|Satu pon kira-kira empat ratus lima puluh gram.
+“上有天堂，下有苏杭”，说的是苏州和杭州很美。|"Shàng yǒu tiāntáng, xià yǒu SūHáng", shuō de shì Sūzhōu hé hángzhōu hěn měi.|“Di atas ada surga, di bawah ada Su-Hang”: Suzhou dan Hangzhou sangat indah.` }
+    ],
+    dialogs: [
+      { title: 'Menjadi sukarelawan', lines: `
+A|周末你怎么没来打球？|Zhōumò nǐ zěnme méi lái dǎ qiú?|Akhir pekan kenapa kamu tidak datang main bola?
+B|我去做志愿者了，给山区的孩子送书和衣服。|Wǒ qù zuò zhìyuànzhě le, gěi shānqū de háizi sòng shū hé yīfu.|Aku jadi sukarelawan, mengantar buku dan baju untuk anak-anak pegunungan.
+A|真了不起！累不累？|Zhēn liǎobuqǐ! Lèi bu lèi?|Hebat! Capek tidak?
+B|路很远，吃的住的都将就，可是孩子们一笑，什么都值得了。|Lù hěn yuǎn, chī de zhù de dōu jiāngjiù, kěshì háizimen yí xiào, shénme dōu zhídé le.|Jauh, makan dan tidur seadanya, tapi begitu anak-anak tersenyum, semuanya terbayar.
+A|他们最需要什么？|Tāmen zuì xūyào shénme?|Apa yang paling mereka butuhkan?
+B|不止是物资，更需要有人陪他们说话。|Bùzhǐ shì wùzī, gèng xūyào yǒu rén péi tāmen shuō huà.|Bukan hanya barang, tetapi juga orang yang mau menemani mereka bicara.
+A|下次叫上我吧！|Xiàcì jiào shàng wǒ ba!|Lain kali ajak aku!` }
+    ],
+    reading: { title: '大眼睛姑娘', id: 'Gadis bermata besar', lines: `
+一九九一年春天，摄影师解海龙来到安徽的一所山村小学。|Yī jiǔ jiǔ yī nián chūntiān, shèyǐngshī Xiè Hǎilóng láidào Ānhuī de yì suǒ shāncūn xiǎoxué.|Musim semi 1991 fotografer Xie Hailong datang ke sebuah SD di desa pegunungan Anhui.
+教室里很暗，桌子又旧又破。一个八岁的女孩儿手里握着铅笔，忽然抬起头来。她的大眼睛里，有一种让人忘不了的神情。|Jiàoshì li hěn àn, zhuōzi yòu jiù yòu pò. Yí ge bā suì de nǚháir shǒu li wò zhe qiānbǐ, hūrán táiqǐ tóu lái. Tā de dà yǎnjing li, yǒu yì zhǒng ràng rén wàngbuliǎo de shénqíng.|Ruang kelasnya gelap, mejanya tua dan rusak. Seorang anak perempuan delapan tahun menggenggam pensil dan tiba-tiba mengangkat kepala. Di mata besarnya ada tatapan yang tak terlupakan.
+解海龙马上按下了快门。照片上好像写着三个字：“我要上学。”|Xiè Hǎilóng mǎshàng àn xià le kuàimén. Zhàopiàn shang hǎoxiàng xiě zhe sān ge zì: "Wǒ yào shàngxué."|Xie segera menekan tombol kameranya. Di foto itu seolah tertulis: “Aku mau sekolah.”
+这个女孩儿叫苏明娟。照片发表以后，成了“希望工程”的标志。这个工程专门帮助贫困家庭的孩子上学。|Zhège nǚháir jiào Sū Míngjuān. Zhàopiàn fābiǎo yǐhòu, chéng le "Xīwàng Gōngchéng" de biāozhì. Zhège gōngchéng zhuānmén bāngzhù pínkùn jiātíng de háizi shàngxué.|Anak itu bernama Su Mingjuan. Setelah terbit, fotonya menjadi lambang “Proyek Harapan”, program yang membantu anak keluarga miskin bersekolah.
+看到照片的人都不能无动于衷，很多人从自己的工资里拿出钱来，寄给不认识的孩子。|Kàndào zhàopiàn de rén dōu bù néng wú dòng yú zhōng, hěn duō rén cóng zìjǐ de gōngzī li náchū qián lái, jì gěi bú rènshi de háizi.|Orang yang melihat foto itu tak bisa berdiam diri; banyak yang menyisihkan gaji dan mengirimkannya kepada anak yang tak mereka kenal.
+后来，全国建起了一万多所希望小学，几百万学生得到了帮助。|Hòulái, quán guó jiànqǐ le yíwàn duō suǒ xīwàng xiǎoxué, jǐbǎi wàn xuésheng dédào le bāngzhù.|Kemudian di seluruh negeri berdiri lebih dari sepuluh ribu SD Harapan dan jutaan siswa terbantu.
+二〇〇二年，苏明娟考上了安徽大学。有人还想继续支援她，她却说：“请把钱给更需要的孩子吧。”|Èr líng líng èr nián, Sū Míngjuān kǎoshàng le Ānhuī Dàxué. Yǒu rén hái xiǎng jìxù zhīyuán tā, tā quèshuō: "Qǐng bǎ qián gěi gèng xūyào de háizi ba."|Pada 2002 Su Mingjuan diterima di Universitas Anhui. Ada yang ingin terus membantunya, tetapi dia berkata: “Berikan uangnya kepada anak yang lebih membutuhkan.”
+毕业以后，她也开始帮助别人上学。一张照片改变了一个女孩儿，也改变了很多人的命运。|Bì yè yǐhòu, tā yě kāishǐ bāngzhù biérén shàngxué. Yì zhāng zhàopiàn gǎibiàn le yí ge nǚháir, yě gǎibiàn le hěn duō rén de mìngyùn.|Setelah lulus, dia pun mulai membantu orang lain bersekolah. Satu foto mengubah seorang anak, juga nasib banyak orang.`,
+      qs: [
+        ['拍照片的时候，女孩儿在哪儿？', '教室里', '家里', '大学里', '火车站', 'Teks: 来到安徽的一所山村小学…教室里很暗.'],
+        ['“希望工程”是做什么的？', '帮助贫困家庭的孩子上学', '帮助老人看病', '给农民修路', '教人照相', 'Teks: 这个工程专门帮助贫困家庭的孩子上学.'],
+        ['很多人看了照片以后做了什么？', '寄钱帮助孩子', '去安徽旅游', '买了照相机', '没有感觉', 'Teks: 从自己的工资里拿出钱来，寄给不认识的孩子.'],
+        ['上大学以后，苏明娟怎么说？', '请把钱给更需要的孩子', '钱还不够', '不想上学了', '想当摄影师', 'Teks: 请把钱给更需要的孩子吧.']
+      ] },
+    note: `<p>Proyek Harapan dimulai pada akhir 1980-an. Menurut laporan media Tiongkok, sampai sekitar 2014 dibangun lebih dari 18.000 SD Harapan dan sekitar 4,95 juta siswa terbantu.</p>
+<p><b>恶心</b> dibaca <b>ě</b>xin, 恶劣 dibaca <b>è</b>liè. <b>将就</b> = seadanya. Marga <b>解</b> dibaca <b>Xiè</b>. Kosakata bantu: <b>摄影师</b> (shèyǐngshī) fotografer, <b>快门</b> (kuàimén) tombol rana, <b>神情</b> (shénqíng) raut wajah, <b>志愿者</b> (zhìyuànzhě) sukarelawan, <b>失业</b> (shī yè) kehilangan pekerjaan.</p>`
+  },
+  {
+    id: '6-47', title: 'Bentuk, benda, dan kerajinan', zh: '桃核上的小船',
+    goals: ['Melukiskan bentuk, bahan dan gerakan tangan', 'Menghitung dengan 串, 束, 卷, 摊, 艘, 枚, 丸', 'Membaca teks tentang seni ukir'],
+    words: `
+点缀|diǎnzhuì|menghiasi|6
+弹性|tánxìng|elastis; kelenturan|6
+丸|wán|butir (pil, bola kecil)|6
+玉|yù|giok|6|💚
+绣|xiù|menyulam|6|🪡
+磁带|cídài|kaset|6|📼
+斑|bān|bercak|6
+模型|móxíng|model, maket|6
+便条|biàntiáo|memo, catatan kecil|6|📝
+备忘录|bèiwànglù|memorandum, catatan|6
+齐全|qíquán|lengkap|6
+侧面|cèmiàn|sisi samping|6
+收缩|shōusuō|menyusut|6
+隐约|yǐnyuē|samar-samar|6
+备份|bèifèn|cadangan; mencadangkan|6|💾
+橙|chéng|jeruk oranye|6|🍊
+串|chuàn|rangkai, tusuk|6|🍡
+丁|dīng|“D”; kubus kecil|6
+丙|bǐng|“C”, yang ketiga|6
+横|héng|melintang, mendatar|6
+竖|shù|tegak lurus|6
+束|shù|ikat (bunga); mengikat|6|💐
+卷|juǎn|menggulung; gulungan|6
+溅|jiàn|memercik|6
+铺|pū|menghamparkan|6
+泼|pō|menyiramkan|6
+漂浮|piāofú|mengapung|6
+翘|qiào|menyembul ke atas|6
+染|rǎn|mewarnai; ketularan|6
+耍|shuǎ|bermain, memainkan|6
+耸|sǒng|menjulang; mengangkat (bahu)|6
+掀起|xiānqǐ|menyingkap; membangkitkan|6
+镶嵌|xiāngqiàn|menatah, tertanam|6
+削|xiāo|mengupas, meraut|6
+扣|kòu|mengancingkan; memotong (uang)|6
+膜|mó|selaput|6
+渣|zhā|ampas, remah|6
+摊|tān|lapak; genangan (kata bilangan)|6
+艘|sōu|kata bilangan kapal|6|🚢
+容器|róngqì|wadah|6
+容纳|róngnà|menampung|6
+滋润|zīrùn|lembap; melembapkan|6
+攒|zǎn|menabung, mengumpulkan|6
+响亮|xiǎngliàng|nyaring|6|🔔
+玩意儿|wányìr|barang, mainan|6
+造型|zàoxíng|bentuk, rancangan|6
+吊|diào|menggantung|6
+俯视|fǔshì|memandang dari atas|6
+玩弄|wánnòng|mempermainkan|6
+枚|méi|kata bilangan (koin, medali)|6|🏅`,
+    grammar: [
+      { t: 'Kata bilangan: 串, 束, 卷, 摊, 艘, 枚, 丸', zh: '一串葡萄 · 一束花 · 一卷纸 · 一摊水 · 一艘船 · 一枚金牌 · 一丸药', p: '',
+        ex: `他买了一束花和一串葡萄。|Tā mǎi le yí shù huā hé yí chuàn pútao.|Dia membeli seikat bunga dan setangkai anggur.
+港口停着三艘大船。|Gǎngkǒu tíng zhe sān sōu dàchuán.|Di pelabuhan berlabuh tiga kapal besar.
+中国队得了一枚金牌。|Zhōngguó duì dé le yì méi jīnpái.|Tim Tiongkok meraih satu medali emas.
+地上有一摊水，一卷纸掉在里面。|Dìshang yǒu yì tān shuǐ, yí juǎn zhǐ diào zài lǐmiàn.|Di lantai ada genangan air, segulung kertas jatuh di dalamnya.
+这种中药，每次吃一丸。|Zhè zhǒng zhōngyào, měi cì chī yì wán.|Obat Tiongkok ini diminum satu butir setiap kali.` },
+      { t: 'Gerakan tangan: 削, 扣, 泼, 铺, 掀起, 吊, 染', zh: '削苹果 · 扣扣子 · 泼水 · 铺床 · 染头发', p: '<b>削</b> dibaca <b>xiāo</b> untuk mengupas, <b>xuē</b> dalam 削弱.',
+        ex: `他一边削橙子，一边看电视。|Tā yìbiān xiāo chéngzi, yìbiān kàn diànshì.|Dia mengupas jeruk sambil menonton TV.
+天冷，把扣子扣好。|Tiān lěng, bǎ kòuzi kòuhǎo.|Dingin, kancingkan bajumu baik-baik.
+小狗跑过，水溅了我一身。|Xiǎogǒu pǎo guo, shuǐ jiàn le wǒ yì shēn.|Anak anjing berlari lewat, airnya memercikiku.
+过泼水节的时候，大家互相泼水。|Guò Pōshuǐjié de shíhou, dàjiā hùxiāng pō shuǐ.|Saat Festival Air semua orang saling menyiramkan air.
+桌子上铺着绣花的桌布。|Zhuōzi shang pū zhe xiùhuā de zhuōbù.|Di meja terhampar taplak bersulam.
+她把头发染成了红色。|Tā bǎ tóufa rǎnchéng le hóngsè.|Dia mengecat rambutnya merah.
+风掀起了窗帘，吊着的灯摇来摇去。|Fēng xiānqǐ le chuānglián, diào zhe de dēng yáo lái yáo qù.|Angin menyingkap tirai, lampu gantung bergoyang-goyang.` },
+      { t: 'Bentuk: 横, 竖, 翘, 耸, 造型, 侧面', zh: '横着写 · 竖着放 · 鼻子翘翘的 · 高耸', p: '',
+        ex: `古代的书是竖着写的，现在横着写。|Gǔdài de shū shì shù zhe xiě de, xiànzài héng zhe xiě.|Buku kuno ditulis tegak, sekarang ditulis mendatar.
+从侧面看，这座楼的造型像一艘船。|Cóng cèmiàn kàn, zhè zuò lóu de zàoxíng xiàng yì sōu chuán.|Dilihat dari samping, bentuk gedung ini seperti kapal.
+高楼耸立，从上面可以俯视全城。|Gāolóu sǒnglì, cóng shàngmiàn kěyǐ fǔshì quán chéng.|Gedung tinggi menjulang, dari atas bisa memandang seluruh kota.
+那只小狗的尾巴总是翘着。|Nà zhī xiǎogǒu de wěiba zǒngshì qiào zhe.|Ekor anak anjing itu selalu menyembul ke atas.` },
+      { t: 'Benda kecil: 模型, 备忘录, 便条, 磁带, 备份, 玩意儿', zh: '留个便条 · 做备份 · 小玩意儿', p: '',
+        ex: `重要的文件要做备份。|Zhòngyào de wénjiàn yào zuò bèifèn.|Dokumen penting harus dibuat cadangannya.
+他攒钱买了一个飞机模型。|Tā zǎn qián mǎi le yí ge fēijī móxíng.|Dia menabung untuk membeli model pesawat.
+桌子上有一张便条，旁边是一本备忘录。|Zhuōzi shang yǒu yì zhāng biàntiáo, pángbiān shì yì běn bèiwànglù.|Di meja ada memo, di sampingnya buku catatan.
+爷爷的抽屉里都是老玩意儿：磁带、玉、旧硬币。|Yéye de chōuti li dōu shì lǎo wányìr: cídài, yù, jiù yìngbì.|Laci kakek penuh barang lama: kaset, giok, koin tua.` },
+      { t: 'Bahan dan sifat: 弹性, 收缩, 齐全, 滋润, 隐约', zh: '弹性很好 · 遇冷收缩 · 种类齐全', p: '',
+        ex: `这种布有弹性，遇冷也不会收缩。|Zhè zhǒng bù yǒu tánxìng, yùlěng yě bú huì shōusuō.|Kain ini elastis, kena dingin pun tidak menyusut.
+那家店东西齐全，声音响亮的老板最会做生意。|Nà jiā diàn dōngxi qíquán, shēngyīn xiǎngliàng de lǎobǎn zuì huì zuò shēngyi.|Toko itu barangnya lengkap, pemiliknya yang bersuara nyaring pandai berdagang.
+雨水滋润着大地，花朵点缀着草地。|Yǔshuǐ zīrùn zhe dàdì, huāduǒ diǎnzhuì zhe cǎodì.|Air hujan melembapkan bumi, bunga menghiasi padang rumput.
+远处隐约可以看见一座塔。|Yuǎnchù yǐnyuē kěyǐ kànjiàn yí zuò tǎ.|Di kejauhan samar-samar terlihat sebuah menara.
+戒指上镶嵌着一块玉。|Jièzhi shang xiāngqiàn zhe yí kuài yù.|Pada cincin itu tertanam sebutir giok.
+冰漂浮在水面上。|Bīng piāofú zài shuǐmiàn shang.|Es mengapung di permukaan air.
+这个容器能容纳五十升水。|Zhège róngqì néng róngnà wǔshí shēng shuǐ.|Wadah ini bisa menampung lima puluh liter air.
+豆浆上面有一层膜，下面有一点儿渣。|Dòujiāng shàngmiàn yǒu yì céng mó, xiàmiàn yǒu yìdiǎnr zhā.|Di atas susu kedelai ada selapis selaput, di bawahnya sedikit ampas.
+皮肤上有一块斑，医生说没关系。|Pífū shang yǒu yí kuài bān, yīshēng shuō méi guānxi.|Di kulit ada bercak, kata dokter tidak apa-apa.
+甲、乙、丙、丁四个人在公园里耍剑。|Jiǎ, yǐ, bǐng, dīng sì ge rén zài gōngyuán li shuǎ jiàn.|A, B, C dan D bermain pedang di taman.
+别玩弄别人的感情。|Bié wánnòng biérén de gǎnqíng.|Jangan mempermainkan perasaan orang.` }
+    ],
+    dialogs: [
+      { title: 'Di pasar kerajinan', lines: `
+A|这个小玩意儿真可爱！是什么做的？|Zhège xiǎo wányìr zhēn kě'ài! Shì shénme zuò de?|Barang kecil ini lucu sekali! Dari apa?
+B|是木头的，全手工，造型都不一样。|Shì mùtou de, quán shǒugōng, zàoxíng dōu bù yíyàng.|Dari kayu, semua buatan tangan, bentuknya beda-beda.
+A|这条裙子上的花是绣的吗？|Zhè tiáo qúnzi shang de huā shì xiù de ma?|Bunga di rok ini disulam?
+B|对，绣一条要三个月。|Duì, xiù yì tiáo yào sān ge yuè.|Ya, satu helai butuh tiga bulan.
+A|怪不得这么贵！我得回去攒钱了。|Guàibude zhème guì! Wǒ děi huíqu zǎn qián le.|Pantas mahal! Aku harus pulang menabung dulu.
+B|哈哈，那先买一串小铃铛吧，声音特别响亮，才二十块。|Hāhā, nà xiān mǎi yí chuàn xiǎo língdang ba, shēngyīn tèbié xiǎngliàng, cái èrshí kuài.|Haha, beli dulu serangkai lonceng kecil, bunyinya nyaring sekali, cuma dua puluh yuan.
+A|好，再给我拿一张名片，以后我再来。|Hǎo, zài gěi wǒ ná yì zhāng míngpiàn, yǐhòu wǒ zài lái.|Baik, minta kartu namanya juga, lain kali aku datang lagi.` }
+    ],
+    reading: { title: '桃核上的小船', id: 'Perahu kecil di biji persik', lines: `
+你见过桃核吗？就是桃子里面那块又小又硬的东西。明朝有一个人，用它雕刻了一艘船。|Nǐ jiàn guo táohé ma? Jiù shì táozi lǐmiàn nà kuài yòu xiǎo yòu yìng de dōngxi. Míngcháo yǒu yí ge rén, yòng tā diāokè le yì sōu chuán.|Pernah melihat biji persik? Benda kecil dan keras di dalam buah persik. Pada zaman Ming ada orang yang mengukir sebuah perahu darinya.
+这个人叫王叔远。船长不到三厘米，高只有两粒米那么高。|Zhège rén jiào Wáng Shūyuǎn. Chuáncháng bú dào sān límǐ, gāo zhǐyǒu liǎng lì mǐ nàme gāo.|Namanya Wang Shuyuan. Panjang perahunya tak sampai tiga sentimeter, tingginya hanya setinggi dua butir biji-bijian.
+别看它小，船上什么都有：中间是船舱，两边一共有八扇小窗户。最神奇的是，窗户可以打开，也可以关上！|Bié kàn tā xiǎo, chuán shang shénme dōu yǒu: zhōngjiān shì chuáncāng, liǎngbiān yígòng yǒu bā shàn xiǎo chuānghu. Zuì shénqí de shì, chuānghu kěyǐ dǎkāi, yě kěyǐ guānshàng!|Jangan lihat kecilnya, di perahu itu semuanya ada: di tengah kabin, di kedua sisi delapan jendela kecil. Yang paling ajaib, jendelanya bisa dibuka dan ditutup!
+船头坐着三个人，中间的是大诗人苏东坡。他和一位朋友正在看一幅画，另一位朋友抬着头，好像在看天。|Chuántóu zuò zhe sān ge rén, zhōngjiān de shì dà shīrén Sū Dōngpō. Tā hé yí wèi péngyou zhèngzài kàn yì fú huà, lìng yí wèi péngyou tái zhe tóu, hǎoxiàng zài kàn tiān.|Di haluan duduk tiga orang; yang di tengah penyair besar Su Dongpo. Dia dan seorang teman sedang melihat lukisan, teman yang lain mendongak seolah memandang langit.
+船尾有两个划船的人，一个好像在大声叫，另一个在烧水，非常安静。|Chuánwěi yǒu liǎng ge huáchuán de rén, yí ge hǎoxiàng zài dàshēng jiào, lìng yí ge zài shāo shuǐ, fēicháng ānjìng.|Di buritan ada dua pendayung: satu seperti berseru, satunya merebus air dengan tenang.
+船的底部还刻着作者的名字，字小得像蚊子的脚，但是一笔一画都很清楚。|Chuán de dǐbù hái kè zhe zuòzhě de míngzi, zì xiǎo de xiàng wénzi de jiǎo, dànshì yì bǐ yí huà dōu hěn qīngchu.|Di dasar perahu terukir nama pembuatnya, hurufnya sekecil kaki nyamuk, tetapi setiap goresannya jelas.
+一共五个人、八扇窗，还有三十多个字，都在一块小小的桃核上。|Yígòng wǔ ge rén, bā shàn chuāng, hái yǒu sānshí duō ge zì, dōu zài yí kuài xiǎoxiǎo de táohé shang.|Seluruhnya lima orang, delapan jendela, dan tiga puluh lebih huruf, semuanya di sebutir biji persik.
+有位作家看了以后，写了一篇文章，最后说：“技术真是太神奇了！”|Yǒu wèi zuòjiā kàn le yǐhòu, xiě le yì piān wénzhāng, zuìhòu shuō: "Jìshù zhēn shì tài shénqí le!"|Seorang penulis yang melihatnya menulis esai yang ditutup dengan: “Sungguh ajaib keterampilannya!”`,
+      qs: [
+        ['王叔远用什么雕刻了船？', '桃核', '玉', '木头', '石头', 'Teks: 就是桃子里面那块又小又硬的东西…用它雕刻了一艘船.'],
+        ['船上的窗户有什么特别？', '可以打开和关上', '是玻璃的', '一共有三扇', '画着花', 'Teks: 窗户可以打开，也可以关上！'],
+        ['坐在船头中间的是谁？', '苏东坡', '王叔远', '一位作家', '划船的人', 'Teks: 中间的是大诗人苏东坡.'],
+        ['船上一共有几个人？', '五个', '三个', '两个', '八个', 'Teks: 一共五个人、八扇窗.']
+      ] },
+    note: `<p>Dari esai <b>《核舟记》</b> karya Wei Xueyi (Dinasti Ming). Panjangnya “八分有奇”, kira-kira 2,7 cm; huruf di lunasnya dan cap berjumlah tiga puluhan.</p>
+<p><b>甲乙丙丁</b> dipakai seperti A, B, C, D. Kosakata bantu: <b>桃核</b> (táohé) biji persik, <b>船尾</b> (chuánwěi) buritan, <b>底部</b> (dǐbù) dasar, <b>厘米</b> (límǐ) sentimeter, <b>铃铛</b> (língdang) lonceng kecil, <b>硬币</b> (yìngbì) koin, <b>戒指</b> (jièzhi) cincin.</p>`
+  },
+  {
+    id: '6-48', title: 'Perubahan dan perkembangan', zh: '一张床和一间房',
+    goals: ['Menceritakan perubahan kota dan zaman', 'Membedakan 局部, 全局, 局限, 布局 dan 格局', 'Memakai 鉴于, 大致, 起码 dan 与日俱增'],
+    words: `
+溪|xī|sungai kecil, anak sungai|6|🏞️
+堆积|duījī|menumpuk|6
+布局|bùjú|tata letak|6
+薄弱|bóruò|lemah (bagian)|6
+潮流|cháoliú|arus zaman, tren|6
+岩石|yánshí|batuan|6|🪨
+凝聚|níngjù|menghimpun, memadatkan|6
+冻结|dòngjié|membeku; membekukan|6
+演变|yǎnbiàn|berevolusi, berubah|6
+功效|gōngxiào|khasiat|6
+特定|tèdìng|tertentu|6
+先进|xiānjìn|canggih, maju|6
+与日俱增|yǔ rì jù zēng|bertambah dari hari ke hari|6
+往常|wǎngcháng|biasanya (dulu)|6
+起码|qǐmǎ|paling tidak|6
+后勤|hòuqín|logistik, urusan belakang|6
+须知|xūzhī|hal yang wajib diketahui|6
+布告|bùgào|pengumuman|6|📋
+局部|júbù|sebagian, lokal|6
+全局|quánjú|keseluruhan|6
+局限|júxiàn|terbatas pada; keterbatasan|6
+完毕|wánbì|selesai|6
+配备|pèibèi|melengkapi|6
+更新|gēngxīn|memperbarui|6|🔄
+模式|móshì|pola, model|6
+格局|géjú|tatanan, susunan|6
+停滞|tíngzhì|mandek|6
+急剧|jíjù|tajam, drastis|6
+扭转|niǔzhuǎn|membalikkan (keadaan)|6
+大致|dàzhì|kira-kira, garis besar|6
+举足轻重|jǔ zú qīng zhòng|sangat menentukan|6
+适宜|shìyí|cocok, sesuai|6
+鉴于|jiànyú|mengingat (bahwa)|6
+固有|gùyǒu|melekat, bawaan|6
+敞开|chǎngkāi|membuka lebar|6
+大肆|dàsì|besar-besaran (negatif)|6
+得天独厚|dé tiān dú hòu|diberkahi alam|6
+等候|děnghòu|menunggu|6
+地势|dìshì|kontur tanah|6
+地质|dìzhì|geologi|6
+发行|fāxíng|menerbitkan, merilis|6
+巩固|gǒnggù|memperkuat; kokoh|6
+呼啸|hūxiào|menderu|6
+激发|jīfā|membangkitkan|6
+健全|jiànquán|sehat, lengkap (sistem)|6
+近来|jìnlái|belakangan ini|6
+原始|yuánshǐ|primitif, asli|6
+孕育|yùnyù|mengandung, melahirkan|6
+生机|shēngjī|daya hidup|6
+畔|pàn|tepi (sungai, danau)|6`,
+    grammar: [
+      { t: '局: 局部, 全局, 局限, 布局, 格局', zh: '局部地区 · 影响全局 · 局限于 · 城市布局', p: '',
+        ex: `明天局部地区有雨。|Míngtiān júbù dìqū yǒu yǔ.|Besok sebagian daerah hujan.
+这一步棋影响全局，举足轻重。|Zhè yí bù qí yǐngxiǎng quánjú, jǔ zú qīng zhòng.|Langkah catur ini memengaruhi keseluruhan, sangat menentukan.
+学习不要局限于课本。|Xuéxí bú yào júxiàn yú kèběn.|Belajar jangan terbatas pada buku pelajaran.
+新机场改变了城市的布局，也改变了交通的格局。|Xīn jīchǎng gǎibiàn le chéngshì de bùjú, yě gǎibiàn le jiāotōng de géjú.|Bandara baru mengubah tata kota dan tatanan transportasi.` },
+      { t: 'Perubahan: 演变, 更新, 扭转, 急剧, 停滞, 与日俱增', zh: '急剧下降 · 停滞不前 · 扭转局面', p: '',
+        ex: `汉字是从图画演变来的。|Hànzì shì cóng túhuà yǎnbiàn lái de.|Hanzi berkembang dari gambar.
+手机软件已经更新完毕。|Shǒujī ruǎnjiàn yǐjīng gēngxīn wánbì.|Aplikasi ponsel sudah selesai diperbarui.
+最后十分钟，他们扭转了局面。|Zuìhòu shí fēnzhōng, tāmen niǔzhuǎn le júmiàn.|Pada sepuluh menit terakhir mereka membalikkan keadaan.
+人口急剧增加，压力与日俱增。|Rénkǒu jíjù zēngjiā, yālì yǔ rì jù zēng.|Penduduk bertambah drastis, tekanannya makin hari makin besar.
+经济停滞的时候，更要激发年轻人的创造力。|Jīngjì tíngzhì de shíhou, gèng yào jīfā niánqīng rén de chuàngzàolì.|Saat ekonomi mandek, daya cipta anak muda makin perlu dibangkitkan.` },
+      { t: 'Perkiraan dan alasan: 大致, 起码, 鉴于, 往常, 近来', zh: '大致相同 · 起码要… · 鉴于 + alasan', p: '',
+        ex: `鉴于天气不好，比赛改到明天。|Jiànyú tiānqì bù hǎo, bǐsài gǎidào míngtiān.|Mengingat cuaca buruk, pertandingan dipindah ke besok.
+从这儿到机场，起码要一个小时。|Cóng zhèr dào jīchǎng, qǐmǎ yào yí ge xiǎoshí.|Dari sini ke bandara paling tidak satu jam.
+两个人的看法大致相同。|Liǎng ge rén de kànfǎ dàzhì xiāngtóng.|Pendapat keduanya kira-kira sama.
+近来他很忙，不像往常那样天天运动。|Jìnlái tā hěn máng, bú xiàng wǎngcháng nà yàng tiāntiān yùndòng.|Belakangan dia sibuk, tidak berolahraga tiap hari seperti biasanya.` },
+      { t: 'Alam: 地势, 地质, 岩石, 溪, 畔, 生机', zh: '地势平坦 · 湖畔 · 充满生机', p: '',
+        ex: `这里地势高，岩石多，不适宜种水稻。|Zhèlǐ dìshì gāo, yánshí duō, bú shìyí zhǒng shuǐdào.|Di sini tanahnya tinggi dan berbatu, tak cocok untuk padi.
+春天的湖畔充满了生机。|Chūntiān de húpàn chōngmǎn le shēngjī.|Tepi danau di musim semi penuh daya hidup.
+小溪冻结了，北风呼啸着吹过。|Xiǎoxī dòngjié le, běifēng hūxiào zhe chuī guo.|Anak sungai membeku, angin utara menderu lewat.
+地质学家在山里发现了原始人的工具。|Dìzhìxué jiā zài shān li fāxiàn le yuánshǐ rén de gōngjù.|Ahli geologi menemukan alat manusia purba di gunung.
+这里气候得天独厚，孕育了独特的文化。|Zhèlǐ qìhòu dé tiān dú hòu, yùnyù le dútè de wénhuà.|Iklim di sini istimewa dan melahirkan budaya yang khas.` },
+      { t: 'Organisasi: 配备, 后勤, 健全, 巩固, 薄弱', zh: '健全制度 · 巩固基础 · 薄弱环节', p: '<b>薄弱</b> dibaca <b>bó</b>ruò.',
+        ex: `医院配备了先进的设备，后勤工作也做得很好。|Yīyuàn pèibèi le xiānjìn de shèbèi, hòuqín gōngzuò yě zuò de hěn hǎo.|Rumah sakit dilengkapi peralatan canggih, urusan logistiknya juga baik.
+公司的制度还不健全，这是最薄弱的地方。|Gōngsī de zhìdù hái bú jiànquán, zhè shì zuì bóruò de dìfang.|Sistem perusahaan belum lengkap, inilah titik terlemahnya.
+复习是为了巩固学过的知识。|Fùxí shì wèile gǒnggù xué guò de zhīshi.|Mengulang bertujuan memperkuat pengetahuan yang sudah dipelajari.
+共同的目标把大家凝聚在一起。|Gòngtóng de mùbiāo bǎ dàjiā níngjù zài yìqǐ.|Tujuan bersama menyatukan semua orang.` },
+      { t: 'Lainnya', zh: '敞开大门 · 大肆宣传 · 发行邮票', p: '',
+        ex: `门口贴着布告：“参观须知。”|Ménkǒu tiē zhe bùgào: "Cānguān xūzhī."|Di pintu tertempel pengumuman: “Hal yang wajib diketahui pengunjung.”
+请在这里等候，大门九点敞开。|Qǐng zài zhèlǐ děnghòu, dàmén jiǔ diǎn chǎngkāi.|Silakan menunggu di sini, gerbang dibuka pukul sembilan.
+邮局发行了一套新邮票。|Yóujú fāxíng le yí tào xīn yóupiào.|Kantor pos menerbitkan satu set prangko baru.
+商家大肆宣传这种药的功效，其实没有用。|Shāngjiā dàsì xuānchuán zhè zhǒng yào de gōngxiào, qíshí méiyǒu yòng.|Pedagang gencar mengiklankan khasiat obat ini, padahal tak berguna.
+仓库里堆积着很多旧货。|Cāngkù li duījī zhe hěn duō jiùhuò.|Di gudang menumpuk banyak barang lama.
+这是她固有的习惯。|Zhè shì tā gùyǒu de xíguàn.|Itu kebiasaan bawaannya.
+这种模式只适合特定的地区。|Zhè zhǒng móshì zhǐ shìhé tèdìng de dìqū.|Model ini hanya cocok untuk daerah tertentu.
+网上学习已经成了一种潮流。|Wǎngshàng xuéxí yǐjīng chéng le yì zhǒng cháoliú.|Belajar daring sudah menjadi tren.` }
+    ],
+    dialogs: [
+      { title: 'Kota lama, kota baru', lines: `
+A|爷爷，您小时候这儿是什么样子？|Yéye, nín xiǎoshíhou zhèr shì shénme yàngzi?|Kek, waktu kakek kecil di sini seperti apa?
+B|这儿都是田，还有一条小溪，我天天在里面抓鱼。|Zhèr dōu shì tián, hái yǒu yì tiáo xiǎoxī, wǒ tiāntiān zài lǐmiàn zhuā yú.|Di sini sawah semua, ada anak sungai, tiap hari kakek menangkap ikan di sana.
+A|现在都是高楼了，您习惯吗？|Xiànzài dōu shì gāolóu le, nín xíguàn ma?|Sekarang gedung tinggi semua, kakek terbiasa?
+B|刚开始不习惯，出门常常迷路。|Gāng kāishǐ bù xíguàn, chū mén chángcháng mílù.|Mulanya tidak, keluar rumah sering tersesat.
+A|那您喜欢以前，还是喜欢现在？|Nà nín xǐhuan yǐqián, háishi xǐhuan xiànzài?|Kalau begitu, kakek suka dulu atau sekarang?
+B|都喜欢！以前空气好，现在看病方便，起码不用走两个小时。|Dōu xǐhuan! Yǐqián kōngqì hǎo, xiànzài kàn bìng fāngbiàn, qǐmǎ búyòng zǒu liǎng ge xiǎoshí.|Suka dua-duanya! Dulu udaranya bagus, sekarang berobat mudah, paling tidak tak perlu jalan dua jam.
+A|近来湖畔建了个公园，咱们去走走吧！|Jìnlái húpàn jiàn le ge gōngyuán, zánmen qù zǒuzou ba!|Belakangan ini di tepi danau dibangun taman, ayo jalan-jalan!` }
+    ],
+    reading: { title: '一张床和一间房', id: 'Sebuah ranjang dan sebuah rumah', lines: `
+一条黄浦江把上海分成了两半：西边叫浦西，东边叫浦东。|Yì tiáo Huángpǔ Jiāng bǎ Shànghǎi fēnchéng le liǎng bàn: xībian jiào Pǔxī, dōngbian jiào Pǔdōng.|Sungai Huangpu membelah Shanghai menjadi dua: sisi barat Puxi, sisi timur Pudong.
+从前，浦西又热闹又方便，浦东却大多是农田和旧房子。过江要坐船，遇到大雾，船就停了，人们只好一直等候。|Cóngqián, Pǔxī yòu rènao yòu fāngbiàn, Pǔdōng què dàduō shì nóngtián hé jiù fángzi. Guò Jiāng yào zuò chuán, yùdào dàwù, chuán jiù tíng le, rénmen zhǐhǎo yìzhí děnghòu.|Dulu Puxi ramai dan serba mudah, sedangkan Pudong kebanyakan sawah dan rumah tua. Menyeberang harus naik kapal; kalau berkabut tebal kapalnya berhenti dan orang terpaksa menunggu terus.
+所以上海人常说：“宁要浦西一张床，不要浦东一间房。”|Suǒyǐ Shànghǎi rén cháng shuō: "Níng yào Pǔxī yì zhāng chuáng, bú yào Pǔdōng yì jiān fáng."|Karena itu orang Shanghai sering berkata: “Lebih baik satu ranjang di Puxi daripada satu rumah di Pudong.”
+一九九〇年四月，国家宣布开发浦东。从那以后，工人们修建了大桥、隧道、港口和机场。|Yī jiǔ jiǔ líng nián sì yuè, guójiā xuānbù kāifā Pǔdōng. Cóng nà yǐhòu, gōngrénmen xiūjiàn le dàqiáo, suìdào, gǎngkǒu hé jīchǎng.|April 1990 negara mengumumkan pengembangan Pudong. Sejak itu para pekerja membangun jembatan, terowongan, pelabuhan dan bandara.
+江畔的陆家嘴，高楼一座接着一座：先有像珍珠一样的电视塔，后来有了六百三十二米高的上海中心。|Jiāngpàn de Lùjiāzuǐ, gāolóu yí zuò jiēzhe yí zuò: xiān yǒu xiàng zhēnzhū yíyàng de diànshìtǎ, hòulái yǒu le liùbǎi sānshí'èr mǐ gāo de Shànghǎi Zhōngxīn.|Di Lujiazui di tepi sungai, gedung tinggi berdiri susul-menyusul: mula-mula menara televisi yang seperti mutiara, kemudian Shanghai Tower setinggi 632 meter.
+一位老人站在浦西，看着对面的灯光说：“我年轻的时候，那里晚上一片黑，连路都看不见。”|Yí wèi lǎorén zhàn zài Pǔxī, kàn zhe duìmiàn de dēngguāng shuō: "Wǒ niánqīng de shíhou, nàlǐ wǎnshang yí piàn hēi, lián lù dōu kànbujiàn."|Seorang lansia berdiri di Puxi memandang cahaya di seberang: “Waktu saya muda, malam-malam di sana gelap gulita, jalan pun tak kelihatan.”
+他的孙子就在对面的高楼里上班。现在，已经没有人说“不要浦东一间房”了，因为浦东的房子，太贵了！|Tā de sūnzi jiù zài duìmiàn de gāolóu li shàng bān. Xiànzài, yǐjīng méiyǒu rén shuō "bú yào Pǔdōng yì jiān fáng" le, yīnwèi Pǔdōng de fángzi, tài guì le!|Cucunya bekerja di gedung tinggi di seberang itu. Sekarang tak ada lagi yang berkata “tak mau rumah di Pudong”, sebab rumah di Pudong mahal sekali!`,
+      qs: [
+        ['从前浦东是什么样子？', '大多是农田和旧房子', '到处是高楼', '没有人住', '比浦西热闹', 'Teks: 浦东却大多是农田和旧房子.'],
+        ['从前过江遇到大雾会怎么样？', '船停了，只好等', '可以走大桥', '可以坐地铁', '船开得更快', 'Teks: 遇到大雾，船就停了，人们只好一直等候.'],
+        ['上海中心有多高？', '六百三十二米', '四百米', '一百五十米', '一千米', 'Teks: 后来有了六百三十二米高的上海中心.'],
+        ['为什么现在没有人说“不要浦东一间房”了？', '浦东的房子很贵，大家都想要', '浦东没有房子了', '浦西没有床了', '老人都搬走了', 'Teks: 因为浦东的房子，太贵了！']
+      ] },
+    note: `<p>Pengembangan Pudong diumumkan 18 April 1990. Menara TV “Mutiara Timur” (东方明珠) dan Shanghai Tower (上海中心大厦) berada di Lujiazui.</p>
+<p><b>宁</b> dalam ungkapan ini dibaca <b>nìng</b> (lebih baik). Kosakata bantu: <b>雾</b> (wù) kabut, <b>农田</b> (nóngtián) sawah ladang, <b>水稻</b> (shuǐdào) padi, <b>课本</b> (kèběn) buku pelajaran, <b>商家</b> (shāngjiā) pedagang, <b>迷路</b> (mí lù) tersesat.</p>`
+  },
+  {
+    id: '6-49', title: 'Sikap dan pertimbangan', zh: '曾子杀猪',
+    goals: ['Menyatakan sikap, niat dan alasan', 'Membedakan 试图, 企图 dan 意向', 'Memakai 固然, 即便, 索性, 不得已 dan 明明'],
+    words: `
+顽固|wángù|keras kepala, kolot|6
+情理|qínglǐ|kepatutan, akal sehat|6
+服气|fúqì|menerima, mengakui kalah|6
+勉强|miǎnqiǎng|memaksakan diri; nyaris|6
+主义|zhǔyì|-isme, paham|6
+意向|yìxiàng|niat, minat|6
+见解|jiànjiě|pandangan, pendapat|6
+恳切|kěnqiè|tulus dan sungguh-sungguh|6
+坦白|tǎnbái|jujur terbuka; mengaku|6
+示范|shìfàn|memberi contoh|6
+索性|suǒxìng|sekalian saja|6
+暂且|zànqiě|untuk sementara|6
+过失|guòshī|kesalahan, kelalaian|6
+本人|běnrén|diri sendiri, saya pribadi|6
+大意|dàyi|ceroboh|6
+急切|jíqiè|mendesak, tak sabar|6
+反思|fǎnsī|merenungkan kembali|6
+反之|fǎnzhī|sebaliknya|6
+明明|míngmíng|jelas-jelas|6
+即便|jíbiàn|sekalipun|6
+反常|fǎncháng|tidak seperti biasa|6
+试图|shìtú|berusaha, mencoba|6
+企图|qǐtú|berniat (buruk); upaya|6
+不料|búliào|tak disangka|6
+不惜|bùxī|tidak segan-segan|6
+不得已|bùdéyǐ|terpaksa|6
+恰当|qiàdàng|tepat, pas|6
+特意|tèyì|khusus, sengaja (demi seseorang)|6
+固然|gùrán|memang benar (…tetapi)|6
+不顾|búgù|tanpa memedulikan|6
+成心|chéngxīn|sengaja (buruk)|6
+乐意|lèyì|senang hati, bersedia|6
+愣|lèng|tertegun; bengong|6|😳
+伤脑筋|shāngnǎojīn|memusingkan|6
+挑剔|tiāoti|pemilih, cerewet|6
+外行|wàiháng|orang awam, bukan ahlinya|6
+为难|wéinán|serba salah; mempersulit|6
+闲话|xiánhuà|gosip, obrolan|6
+心眼儿|xīnyǎnr|hati; akal|6
+难得|nándé|jarang ada, langka|6
+抹杀|mǒshā|menghapus, meniadakan|6
+唾弃|tuòqì|mencela dan menolak|6
+斩钉截铁|zhǎn dīng jié tiě|tegas tanpa ragu|6
+野心|yěxīn|ambisi (berlebihan)|6
+踏实|tāshi|mantap, tekun|6
+迎面|yíngmiàn|dari arah depan|6
+向来|xiànglái|sejak dulu selalu|6
+屑|xiè|serpihan; (不屑) meremehkan|6
+繁忙|fánmáng|sangat sibuk|6`,
+    grammar: [
+      { t: 'Niat: 试图, 企图, 意向, 野心', zh: '试图解释 · 企图逃跑 · 合作意向', p: '<b>试图</b> netral. <b>企图</b> biasanya untuk niat buruk.',
+        ex: `他试图说服爸爸，可是没有成功。|Tā shìtú shuōfú bàba, kěshì méiyǒu chénggōng.|Dia berusaha meyakinkan ayahnya, tetapi gagal.
+小偷企图逃跑，被抓住了。|Xiǎotōu qǐtú táopǎo, bèi zhuāzhù le.|Pencuri berupaya kabur dan tertangkap.
+两家公司都有合作的意向。|Liǎng jiā gōngsī dōu yǒu hézuò de yìxiàng.|Kedua perusahaan berminat bekerja sama.
+他野心太大，不惜伤害朋友。|Tā yěxīn tài dà, bùxī shānghài péngyou.|Ambisinya terlalu besar, dia tak segan menyakiti teman.` },
+      { t: 'Mengakui tetapi membantah: 固然, 即便, 明明, 反之', zh: '固然…，但是… · 即便…，也… · 明明…，却…', p: '',
+        ex: `钱固然重要，但是健康更重要。|Qián gùrán zhòngyào, dànshì jiànkāng gèng zhòngyào.|Uang memang penting, tetapi kesehatan lebih penting.
+即便下雨，我们也要去。|Jíbiàn xià yǔ, wǒmen yě yào qù.|Sekalipun hujan, kami tetap pergi.
+你明明知道，为什么不说？|Nǐ míngmíng zhīdào, wèishénme bù shuō?|Kamu jelas-jelas tahu, mengapa tidak bilang?
+多练习就会进步；反之，就会退步。|Duō liànxí jiù huì jìnbù; fǎnzhī, jiù huì tuìbù.|Banyak berlatih akan maju; sebaliknya, akan mundur.` },
+      { t: 'Keputusan: 索性, 暂且, 不得已, 不顾', zh: '索性不去了 · 暂且这样 · 迫不得已 · 不顾危险', p: '',
+        ex: `雨越下越大，我们索性不走了。|Yǔ yuè xià yuè dà, wǒmen suǒxìng bù zǒu le.|Hujan makin deras, kami sekalian tidak jadi pergi.
+这个问题暂且不谈。|Zhège wèntí zànqiě bù tán.|Masalah ini untuk sementara tidak dibahas.
+他不得已，才卖了房子。|Tā bùdéyǐ, cái mài le fángzi.|Dia menjual rumahnya karena terpaksa.
+消防员不顾危险，冲进了大火。|Xiāofángyuán búgù wēixiǎn, chōngjìn le dàhuǒ.|Petugas pemadam menerobos kobaran api tanpa memedulikan bahaya.` },
+      { t: 'Sengaja: 特意, 成心', zh: '特意 (niat baik) ↔ 成心 (niat buruk)', p: '',
+        ex: `这是我特意为你做的。|Zhè shì wǒ tèyì wèi nǐ zuò de.|Ini khusus kubuat untukmu.
+对不起，我不是成心的。|Duìbuqǐ, wǒ bú shì chéngxīn de.|Maaf, saya tidak sengaja.` },
+      { t: 'Sikap: 顽固, 踏实, 挑剔, 坦白, 大意', zh: '工作踏实 · 态度恳切 · 对…很挑剔', p: '<b>大意</b> dibaca dà<b>yi</b> untuk “ceroboh”, dà<b>yì</b> untuk “isi pokok”.',
+        ex: `他工作踏实，向来不说别人的闲话。|Tā gōngzuò tāshi, xiànglái bù shuō biérén de xiánhuà.|Kerjanya tekun, sejak dulu tak pernah bergosip tentang orang.
+顾客很挑剔，真让人伤脑筋。|Gùkè hěn tiāoti, zhēn ràng rén shāngnǎojīn.|Pelanggannya pemilih sekali, sungguh memusingkan.
+坦白地说，我是外行，没有什么见解。|Tǎnbái de shuō, wǒ shì wàiháng, méiyǒu shénme jiànjiě.|Terus terang, saya awam, tak punya pandangan apa-apa.
+他太大意了，把护照忘在了车上。|Tā tài dàyi le, bǎ hùzhào wàng zài le chē shang.|Dia terlalu ceroboh, paspornya tertinggal di mobil.
+爷爷有点儿顽固，但是心眼儿很好。|Yéye yǒudiǎnr wángù, dànshì xīnyǎnr hěn hǎo.|Kakek agak kolot, tetapi hatinya baik.` },
+      { t: 'Menilai: 恰当, 情理, 难得, 抹杀, 唾弃', zh: '用词恰当 · 合情合理 · 难得的机会', p: '',
+        ex: `这个词用在这儿不恰当。|Zhège cí yòng zài zhèr bú qiàdàng.|Kata ini tidak tepat dipakai di sini.
+他的要求合乎情理。|Tā de yāoqiú héhū qínglǐ.|Permintaannya masuk akal.
+这么难得的机会，别错过。|Zhème nándé de jīhuì, bié cuò guo.|Kesempatan selangka ini jangan dilewatkan.
+有了过失要反思，但是不能抹杀他的成绩。|Yǒu le guòshī yào fǎnsī, dànshì bù néng mǒshā tā de chéngjì.|Kalau salah harus merenung, tetapi prestasinya tidak bisa dihapus.
+骗老人钱的人，会被大家唾弃。|Piàn lǎorén qián de rén, huì bèi dàjiā tuòqì.|Orang yang menipu uang lansia akan dicela semua orang.` },
+      { t: 'Lainnya', zh: '愣住 · 迎面走来 · 不屑 · 主义', p: '',
+        ex: `听到这个消息，他愣住了。|Tīngdào zhège xiāoxi, tā lèngzhù le.|Mendengar kabar itu dia tertegun.
+迎面走来一个人，不料是我的小学同学。|Yíngmiàn zǒu lái yí ge rén, búliào shì wǒ de xiǎoxué tóngxué.|Seseorang datang dari arah depan, tak disangka teman SD saya.
+他输了，心里还是不服气。|Tā shū le, xīnli háishi bù fúqì.|Dia kalah, tetapi dalam hati tetap tidak terima.
+老师给我们示范怎么写毛笔字。|Lǎoshī gěi wǒmen shìfàn zěnme xiě máobǐzì.|Guru memberi contoh cara menulis kaligrafi.
+今天的天气很反常，十二月了还这么热。|Jīntiān de tiānqì hěn fǎncháng, shí'èr yuè le hái zhème rè.|Cuaca hari ini tidak biasa, sudah Desember masih sepanas ini.
+他恳切地请我帮忙，我很乐意。|Tā kěnqiè de qǐng wǒ bāng máng, wǒ hěn lèyì.|Dia meminta bantuanku dengan tulus, aku senang hati membantu.
+地上都是纸屑，请打扫一下。|Dìshang dōu shì zhǐxiè, qǐng dǎsǎo yíxià.|Di lantai banyak serpihan kertas, tolong disapu.
+请本人带护照来办理。|Qǐng běnrén dài hùzhào lái bànlǐ.|Harap yang bersangkutan datang sendiri membawa paspor.
+他是一个理想主义者。|Tā shì yí ge lǐxiǎng zhǔyìzhě.|Dia seorang idealis.
+经理斩钉截铁地说：“不行！”|Jīnglǐ zhǎn dīng jié tiě de shuō: "Bù xíng!"|Manajer berkata tegas: “Tidak bisa!”
+大家急切地等着考试结果。|Dàjiā jíqiè de děng zhe kǎoshì jiéguǒ.|Semua menunggu hasil ujian dengan tak sabar.
+年底是最繁忙的时候。|Niándǐ shì zuì fánmáng de shíhou.|Akhir tahun adalah saat tersibuk.` }
+    ],
+    dialogs: [
+      { title: 'Janji makan malam', lines: `
+A|周六晚上一起吃饭吧？|Zhōuliù wǎnshang yìqǐ chī fàn ba?|Sabtu malam makan bersama yuk?
+B|嗯……有点儿为难，我答应陪女儿看电影了。|Ǹg… yǒudiǎnr wéinán, wǒ dāying péi nǚ'ér kàn diànyǐng le.|Hmm… agak serba salah, aku sudah janji menemani anakku menonton.
+A|电影哪天都能看嘛！|Diànyǐng nǎ tiān dōu néng kàn ma!|Filmnya kan bisa ditonton kapan saja!
+B|不行，答应孩子的事，不能勉强改。上次我说话不算数，她哭了一晚上。|Bù xíng, dāying háizi de shì, bù néng miǎnqiǎng gǎi. Shàngcì wǒ shuō huà bú suànshù, tā kū le yì wǎnshang.|Tidak bisa, janji pada anak tak boleh dipaksakan berubah. Waktu itu aku ingkar, dia menangis semalaman.
+A|哈哈，你真是个好爸爸。那索性改到周日吧！|Hāhā, nǐ zhēn shì ge hǎo bàba. Nà suǒxìng gǎidào zhōurì ba!|Haha, kamu memang ayah yang baik. Kalau begitu sekalian pindah ke Minggu saja!
+B|周日没问题，我请客！|Zhōurì méi wèntí, wǒ qǐngkè!|Minggu bisa, aku yang traktir!` }
+    ],
+    reading: { title: '曾子杀猪', id: 'Zengzi menyembelih babi', lines: `
+曾子是孔子的学生。有一天，他的妻子要去市场，孩子哭着要一起去。|Zēngzǐ shì Kǒngzǐ de xuésheng. Yǒu yì tiān, tā de qīzi yào qù shìchǎng, háizi kū zhe yào yìqǐ qù.|Zengzi adalah murid Konfusius. Suatu hari istrinya mau ke pasar, anaknya menangis minta ikut.
+妻子没有办法，就随便说了一句：“你在家好好儿等着，妈妈回来就杀猪给你吃肉！”孩子听了，高兴地回家了。|Qīzi méiyǒu bànfǎ, jiù suíbiàn shuō le yí jù: "Nǐ zài jiā hǎohāor děng zhe, māma huílai jiù shā zhū gěi nǐ chī ròu!" Háizi tīng le, gāoxìng de huíjiā le.|Karena kewalahan, sang istri berkata sekenanya: “Tunggu baik-baik di rumah, pulang nanti ibu sembelih babi supaya kamu makan daging!” Anak itu pulang dengan gembira.
+妻子从市场回来，不料看见曾子拿着刀，正准备杀猪。她急忙拦住他：“我只是跟孩子开玩笑，你怎么当真了？”|Qīzi cóng shìchǎng huílai, búliào kànjiàn Zēngzǐ ná zhe dāo, zhèng zhǔnbèi shā zhū. Tā jímáng lánzhù tā: "Wǒ zhǐshì gēn háizi kāi wánxiào, nǐ zěnme dàng zhēn le?"|Sepulang dari pasar, tak disangka dia melihat Zengzi memegang pisau, siap menyembelih babi. Dia buru-buru mencegah: “Aku cuma bercanda dengan anak, kok kamu anggap sungguhan?”
+曾子斩钉截铁地说：“跟孩子不能开这种玩笑！孩子还小，什么都是向父母学的。今天你骗他，就是教他骗人。母亲骗了孩子，孩子以后就不相信母亲了，这样怎么能教育好他呢？”|Zēngzǐ zhǎn dīng jié tiě de shuō: "Gēn háizi bù néng kāi zhè zhǒng wánxiào! Háizi hái xiǎo, shénme dōu shì xiàng fùmǔ xué de. Jīntiān nǐ piàn tā, jiù shì jiāo tā piàn rén. Mǔqīn piàn le háizi, háizi yǐhòu jiù bù xiāngxìn mǔqīn le, zhèyàng zěnme néng jiàoyù hǎo tā ne?"|Zengzi berkata tegas: “Dengan anak tak boleh bercanda begini! Anak masih kecil, semua dipelajarinya dari orang tua. Hari ini kamu menipunya, berarti mengajarinya menipu. Kalau ibu menipu anak, kelak anak tak percaya lagi pada ibunya. Mana bisa mendidiknya dengan baik?”
+妻子愣住了，想了想，觉得他说得有道理。|Qīzi lèngzhù le, xiǎng le xiǎng, juéde tā shuō de yǒu dàolǐ.|Istrinya tertegun, berpikir sejenak, dan merasa dia benar.
+那天晚上，孩子真的吃到了猪肉。更重要的是，他知道了：爸爸妈妈说的话，是算数的。|Nà tiān wǎnshang, háizi zhēn de chīdào le zhūròu. Gèng zhòngyào de shì, tā zhīdào le: bàba māma shuō dehuà, shì suànshù de.|Malam itu anak mereka sungguh makan daging babi. Yang lebih penting, dia tahu: kata-kata ayah ibunya bisa dipegang.`,
+      qs: [
+        ['孩子为什么哭？', '想跟妈妈去市场', '想吃猪肉', '身体不舒服', '爸爸骂他了', 'Teks: 他的妻子要去市场，孩子哭着要一起去.'],
+        ['妻子答应了孩子什么？', '回来杀猪给他吃肉', '买新衣服', '带他去市场', '教他写字', 'Teks: 妈妈回来就杀猪给你吃肉！'],
+        ['妻子为什么拦住曾子？', '她只是开玩笑', '猪太小了', '她不喜欢吃肉', '孩子睡着了', 'Teks: 我只是跟孩子开玩笑，你怎么当真了？'],
+        ['曾子认为父母应该怎么做？', '说到做到，不骗孩子', '常常跟孩子开玩笑', '每天给孩子吃肉', '不带孩子去市场', 'Teks: 今天你骗他，就是教他骗人.']
+      ] },
+    note: `<p>Kisah ini dari <b>《韩非子》</b>, bab 外储说左上.</p>
+<p><b>勉强</b> dibaca miǎn<b>qiǎng</b>. <b>当真</b> dalam 你怎么当真了 dibaca <b>dàng</b>zhēn (menganggap sungguhan). <b>外行</b> dibaca wài<b>háng</b>. Kosakata bantu: <b>纸屑</b> (zhǐxiè) serpihan kertas, <b>消防员</b> (xiāofángyuán) petugas pemadam, <b>急忙</b> (jímáng) buru-buru, <b>猪肉</b> (zhūròu) daging babi.</p>
+<p>Kata dari pelajaran berikutnya: <b>算数</b> (suànshù) berlaku, dipegang.</p>`
+  },
+  {
+    id: '6-50', title: 'Menuju mahir', zh: '不停地雕刻',
+    goals: ['Membicarakan belajar, bakat dan ketekunan', 'Memakai 譬如, 凡是, 及早 dan 恰巧', 'Membaca teks klasik sederhana tentang belajar'],
+    words: `
+示意|shìyì|memberi isyarat|6
+摸索|mōsuo|meraba-raba, mencari cara|6
+吃苦|chīkǔ|tahan susah|6
+举世瞩目|jǔ shì zhǔ mù|menjadi perhatian dunia|6
+见多识广|jiàn duō shí guǎng|luas pengalaman dan pengetahuannya|6
+不可思议|bù kě sī yì|tak masuk akal, menakjubkan|6
+本能|běnnéng|naluri|6
+天生|tiānshēng|bawaan lahir|6
+敏锐|mǐnruì|tajam (indra, pikiran)|6
+启蒙|qǐméng|memberi dasar pengetahuan, mencerahkan|6
+设想|shèxiǎng|membayangkan; gagasan|6
+灵感|línggǎn|inspirasi|6|💡
+往事|wǎngshì|kenangan masa lalu|6
+片断|piànduàn|penggalan|6
+比喻|bǐyù|perumpamaan|6
+譬如|pìrú|misalnya|6
+沉思|chénsī|merenung dalam|6
+通俗|tōngsú|mudah dipahami umum|6
+众所周知|zhòng suǒ zhōu zhī|sebagaimana diketahui umum|6
+要点|yàodiǎn|poin penting|6|📌
+及早|jízǎo|sedini mungkin|6
+恰巧|qiàqiǎo|kebetulan sekali|6
+岁月|suìyuè|tahun-tahun, masa|6
+时光|shíguāng|waktu|6|⏳
+步伐|bùfá|langkah|6
+渺小|miǎoxiǎo|sangat kecil|6
+当初|dāngchū|dulu, pada mulanya|6
+停顿|tíngdùn|berhenti sejenak|6
+凡是|fánshì|semua yang|6
+称号|chēnghào|gelar, sebutan|6
+崇拜|chóngbài|memuja, mengidolakan|6
+崇敬|chóngjìng|menghormati|6
+纯洁|chúnjié|murni, suci|6
+技巧|jìqiǎo|teknik, kiat|6
+命名|mìngmíng|memberi nama|6
+使命|shǐmìng|misi, tugas mulia|6
+视线|shìxiàn|garis pandang|6
+视野|shìyě|cakrawala pandang|6
+手势|shǒushì|gerakan tangan|6|🤙
+树立|shùlì|menegakkan, membangun (contoh)|6
+算数|suànshù|berlaku, dipegang; menghitung|6
+依靠|yīkào|mengandalkan|6
+终点|zhōngdiǎn|garis akhir|6|🏁
+昼夜|zhòuyè|siang malam|6
+用户|yònghù|pengguna|6
+迈|mài|melangkah|6
+失事|shīshì|mengalami kecelakaan (pesawat, kapal)|6
+破例|pòlì|membuat pengecualian|6
+鞭策|biāncè|memacu|6
+心得|xīndé|pelajaran yang dipetik|6`,
+    grammar: [
+      { t: 'Bakat dan usaha: 天生, 本能, 敏锐, 技巧, 吃苦', zh: '天生的 · 敏锐的观察力 · 肯吃苦', p: '',
+        ex: `没有人天生就会说外语，都要慢慢摸索。|Méiyǒu rén tiānshēng jiù huì shuō wàiyǔ, dōu yào mànmàn mōsuo.|Tak ada orang yang sejak lahir bisa bahasa asing, semua harus mencari cara perlahan-lahan.
+喝奶是孩子的本能。|Hē nǎi shì háizi de běnnéng.|Minum susu adalah naluri anak.
+他观察敏锐，又肯吃苦，掌握技巧很快。|Tā guānchá mǐnruì, yòu kěn chīkǔ, zhǎngwò jìqiǎo hěn kuài.|Pengamatannya tajam dan dia tahan susah, jadi cepat menguasai teknik.
+灵感来自生活。|Línggǎn láizì shēnghuó.|Inspirasi datang dari kehidupan.` },
+      { t: 'Menghubungkan: 譬如, 凡是, 及早, 恰巧, 众所周知', zh: '譬如说 · 凡是…都… · 及早准备', p: '<b>凡是</b> selalu diikuti <b>都</b>.',
+        ex: `凡是学过的词，都要常常复习。|Fánshì xué guò de cí, dōu yào chángcháng fùxí.|Semua kata yang sudah dipelajari harus sering diulang.
+学语言的方法很多，譬如听歌、看电影、写日记。|Xué yǔyán de fāngfǎ hěn duō, pìrú tīng gē, kàn diànyǐng, xiě rìjì.|Cara belajar bahasa banyak, misalnya mendengar lagu, menonton film, menulis buku harian.
+众所周知，学习没有终点。|Zhòng suǒ zhōu zhī, xuéxí méiyǒu zhōngdiǎn.|Seperti diketahui umum, belajar tak ada garis akhirnya.
+考试要及早准备。|Kǎoshì yào jízǎo zhǔnbèi.|Ujian harus disiapkan sedini mungkin.
+我去找他，恰巧他也来找我。|Wǒ qù zhǎo tā, qiàqiǎo tā yě lái zhǎo wǒ.|Aku pergi mencarinya, kebetulan sekali dia juga datang mencariku.` },
+      { t: 'Waktu: 岁月, 时光, 往事, 当初, 昼夜', zh: '美好的时光 · 漫长的岁月 · 不分昼夜', p: '',
+        ex: `当初你连“你好”都不会说，现在能看小说了！|Dāngchū nǐ lián "nǐ hǎo" dōu bú huì shuō, xiànzài néng kàn xiǎoshuō le!|Dulu “halo” pun kamu tak bisa, sekarang sudah bisa membaca novel!
+医生们不分昼夜地工作。|Yīshēng men bù fēn zhòuyè de gōngzuò.|Para dokter bekerja siang malam.
+老照片让她想起往事的片断。|Lǎo zhàopiàn ràng tā xiǎngqǐ wǎngshì de piànduàn.|Foto lama mengingatkannya pada penggalan masa lalu.
+岁月不等人，要珍惜时光。|Suìyuè bù děng rén, yào zhēnxī shíguāng.|Waktu tidak menunggu, hargailah.` },
+      { t: 'Isyarat dan gerak: 示意, 手势, 停顿, 视线, 迈', zh: '用手势示意 · 停顿一下 · 迈开步伐', p: '',
+        ex: `他用手势示意我坐下。|Tā yòng shǒushì shìyì wǒ zuòxià.|Dia memberi isyarat tangan agar aku duduk.
+她停顿了一下，陷入了沉思。|Tā tíngdùn le yíxià, xiànrù le chénsī.|Dia berhenti sejenak dan tenggelam dalam renungan.
+孩子勇敢地迈出了第一步。|Háizi yǒnggǎn de màichū le dì-yī bù.|Anak itu dengan berani melangkahkan langkah pertama.
+大树挡住了我的视线。|Dàshù dǎngzhù le wǒ de shìxiàn.|Pohon besar menghalangi pandanganku.
+运动员加快了步伐。|Yùndòngyuán jiākuài le bùfá.|Atlet mempercepat langkahnya.` },
+      { t: 'Hormat dan misi: 崇拜, 崇敬, 使命, 称号, 树立, 鞭策', zh: '崇拜明星 · 树立榜样 · 获得称号', p: '',
+        ex: `年轻人崇拜明星，我更崇敬老师。|Niánqīng rén chóngbài míngxīng, wǒ gèng chóngjìng lǎoshī.|Anak muda mengidolakan bintang, aku lebih menghormati guru.
+她获得了“优秀教师”的称号，为大家树立了榜样。|Tā huòdé le "yōuxiù jiàoshī" de chēnghào, wèi dàjiā shùlì le bǎngyàng.|Dia mendapat gelar “guru teladan” dan menjadi contoh bagi semua.
+教育孩子是老师的使命。|Jiàoyù háizi shì lǎoshī de shǐmìng.|Mendidik anak adalah misi guru.
+老师的话一直鞭策着我。|Lǎoshī dehuà yìzhí biāncè zhe wǒ.|Kata-kata guru selalu memacuku.` },
+      { t: 'Lainnya', zh: '破例 · 命名 · 失事 · 渺小', p: '',
+        ex: `图书馆破例让我多借了两本书。|Túshūguǎn pòlì ràng wǒ duō jiè le liǎng běnshū.|Perpustakaan membuat pengecualian, aku boleh meminjam dua buku lebih.
+这座大楼用他的名字命名。|Zhè zuò dàlóu yòng tā de míngzi mìngmíng.|Gedung ini dinamai dengan namanya.
+那架飞机去年在海上失事了。|Nà jià fēijī qùnián zài hǎi shang shīshì le.|Pesawat itu tahun lalu mengalami kecelakaan di laut.
+在大海面前，人显得很渺小。|Zài dàhǎi miànqián, rén xiǎnde hěn miǎoxiǎo.|Di hadapan laut, manusia tampak sangat kecil.
+这个网站的用户已经超过一亿。|Zhège wǎngzhàn de yònghù yǐjīng chāoguò yíyì.|Pengguna situs ini sudah melebihi seratus juta.
+爷爷见多识广，用通俗的比喻讲科学。|Yéye jiàn duō shí guǎng, yòng tōngsú de bǐyù jiǎng kēxué.|Kakek luas pengalamannya, menjelaskan sains dengan perumpamaan yang mudah.
+我的第一位启蒙老师是妈妈。|Wǒ de dì-yī wèi qǐméng lǎoshī shì māma.|Guru pertamaku adalah ibu.
+不要总是依靠别人，自己说的话要算数。|Bú yào zǒngshì yīkào biérén, zìjǐ shuō dehuà yào suànshù.|Jangan selalu mengandalkan orang lain, kata-kata sendiri harus dipegang.
+中国的变化举世瞩目，让人觉得不可思议。|Zhōngguó de biànhuà jǔ shì zhǔ mù, ràng rén juéde bù kě sīyì.|Perubahan Tiongkok menjadi perhatian dunia, terasa menakjubkan.
+旅行能开阔视野。|Lǚxíng néng kāikuò shìyě.|Bepergian memperluas cakrawala.
+孩子纯洁的眼睛像天上的星星。|Háizi chúnjié de yǎnjing xiàng tiānshàng de xīngxīng.|Mata anak yang murni seperti bintang di langit.
+你能设想没有手机的生活吗？|Nǐ néng shèxiǎng méiyǒu shǒujī de shēnghuó ma?|Bisakah kamu membayangkan hidup tanpa ponsel?
+请写下这篇文章的要点和你的心得。|Qǐng xiěxià zhè piān wénzhāng de yàodiǎn hé nǐ de xīndé.|Tuliskan poin penting tulisan ini dan pelajaran yang kamu petik.` }
+    ],
+    dialogs: [
+      { title: 'Pelajaran terakhir', lines: `
+A|这是我们的最后一课了，真快！|Zhè shì wǒmen de zuìhòu yí kè le, zhēn kuài!|Ini pelajaran terakhir kita, cepat sekali!
+B|是啊，两千五百个词，当初觉得不可能。|Shì a, liǎngqiān wǔbǎi ge cí, dāngchū juéde bù kěnéng.|Ya, dua ribu lima ratus kata, dulu rasanya mustahil.
+A|你有什么心得？|Nǐ yǒu shénme xīndé?|Apa pelajaran yang kamu petik?
+B|每天学一点儿，不停下来，比天生聪明更重要。|Měi tiān xué yìdiǎnr, bù tíng xiàlai, bǐ tiānshēng cōngming gèng zhòngyào.|Belajar sedikit setiap hari dan tidak berhenti, lebih penting daripada cerdas sejak lahir.
+A|说得好！那接下来呢？|Shuō de hǎo! Nà jiē xiàlai ne?|Bagus! Lalu selanjutnya?
+B|休息一天，然后继续！学习哪有终点？|Xiūxi yì tiān, ránhòu jìxù! Xuéxí nǎ yǒu zhōngdiǎn?|Istirahat sehari, lalu lanjut! Mana ada garis akhir dalam belajar?
+A|那明天见！|Nà míngtiān jiàn!|Kalau begitu sampai besok!` }
+    ],
+    reading: { title: '不停地雕刻', id: 'Mengukir tanpa henti', lines: `
+两千两百多年前，荀子写了一篇关于学习的文章，叫《劝学》。他特别会用比喻，把道理讲得通俗易懂。|Liǎngqiān liǎngbǎi duō nián qián, Xúnzǐ xiě le yì piān guānyú xuéxí de wénzhāng, jiào Quàn xué. Tā tèbié huì yòng bǐyù, bǎ dàolǐ jiǎng de tōngsú yìdǒng.|Lebih dari dua ribu dua ratus tahun lalu Xunzi menulis esai tentang belajar berjudul “Anjuran Belajar”. Dia pandai memakai perumpamaan sehingga gagasannya mudah dipahami.
+他说，不一步一步地走，就到不了千里以外的地方；没有一条条小河，就没有大海。|Tā shuō, bù yí bù yi bù de zǒu, jiù dào bu le qiān li yǐwài de dìfang; méiyǒu yì tiáotiáo xiǎohé, jiù méiyǒu dàhǎi.|Katanya, tanpa melangkah selangkah demi selangkah tak akan sampai ke tempat seribu li jauhnya; tanpa sungai-sungai kecil tak akan ada laut.
+再好的马，跳一次也跳不了十步；普通的马走十天，也能走得很远，因为它没有停下来。|Zài hǎo de mǎ, tiào yí cì yě tiào bu le shí bù; pǔtōng de mǎ zǒu shí tiān, yě néng zǒu de hěn yuǎn, yīnwèi tā méiyǒu tíng xiàlai.|Kuda terbaik pun sekali lompat tak sampai sepuluh langkah; kuda biasa yang berjalan sepuluh hari bisa pergi jauh, karena ia tidak berhenti.
+雕刻的时候，刻几下就放弃，连烂木头也刻不断；要是一直不停，金属和石头也能刻出美丽的花。|Diāokè de shíhou, kè jǐ xià jiù fàngqì, lián làn mùtou yě kè búduàn; yàoshi yìzhí bù tíng, jīnshǔ hé shítou yě néng kèchū měilì de huā.|Saat mengukir, kalau berhenti setelah beberapa goresan, kayu lapuk pun tak putus; kalau terus tanpa henti, logam dan batu pun bisa diukir menjadi bunga yang indah.
+地里的蚯蚓没有锋利的爪子，也没有坚硬的骨头，但是它能吃到土、喝到水，因为它专心。|Dìli de qiūyǐn méiyǒu fēnglì de zhuǎzi, yě méiyǒu jiānyìng de gǔtou, dànshì tā néng chīdào tǔ, hēdào shuǐ, yīnwèi tā zhuānxīn.|Cacing di tanah tak punya cakar tajam maupun tulang keras, tetapi ia bisa makan tanah dan minum air, karena ia memusatkan diri.
+学汉语也一样。今天记五个词，明天读一篇小文章，看起来进步很小。可是，过了一年再回头看，你会吓一跳：原来我已经走了这么远！|Xué Hànyǔ yě yíyàng. Jīntiān jì wǔ ge cí, míngtiān dú yì piān xiǎo wénzhāng, kàn qǐlai jìnbù hěn xiǎo. Kěshì, guò le yì nián zài huí tóu kàn, nǐ huì xià yí tiào: yuánlái wǒ yǐjīng zǒu le zhème yuǎn!|Belajar bahasa Mandarin juga begitu. Hari ini mengingat lima kata, besok membaca satu tulisan pendek, kemajuannya tampak kecil. Tetapi setahun kemudian, saat menoleh ke belakang, kamu akan terkejut: ternyata aku sudah berjalan sejauh ini!
+别着急，也别停。下一步，就在你的脚下。|Bié zháojí, yě bié tíng. Xià yí bù, jiù zài nǐ de jiǎo xià.|Jangan tergesa, jangan pula berhenti. Langkah berikutnya ada di kakimu.`,
+      qs: [
+        ['《劝学》是关于什么的？', '学习', '养马', '雕刻', '旅行', 'Teks: 荀子写了一篇关于学习的文章.'],
+        ['普通的马为什么能走得很远？', '没有停下来', '跳得很高', '吃得很多', '有人帮助', 'Teks: 因为它没有停下来.'],
+        ['蚯蚓为什么能吃到土、喝到水？', '因为专心', '因为爪子锋利', '因为骨头坚硬', '因为跑得快', 'Teks: 但是它能吃到土、喝到水，因为它专心.'],
+        ['这篇文章想告诉我们什么？', '每天坚持，就能走得很远', '要买一匹好马', '学习要快', '雕刻比学习重要', 'Teks: 别着急，也别停.']
+      ] },
+    note: `<p>Dari <b>《荀子·劝学》</b>. Aslinya berbunyi: 锲而不舍，金石可镂 (qiè ér bù shě, jīn shí kě lòu). Idiom <b>锲而不舍</b> berarti tekun tanpa henti.</p>
+<p>Selamat, seluruh kosakata HSK 6 (2.500 kata) sudah selesai! Kosakata bantu: <b>金属</b> (jīnshǔ) logam, <b>蚯蚓</b> (qiūyǐn) cacing tanah, <b>爪子</b> (zhuǎzi) cakar, <b>专心</b> (zhuānxīn) memusatkan perhatian.</p>`
   }
 );

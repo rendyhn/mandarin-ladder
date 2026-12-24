@@ -1164,7 +1164,7 @@ B|欢迎你常来玩儿！|Huānyíng nǐ cháng lái wánr!|Sering-sering main 
 关上大门，外面的人就进不来了。院子里有水井，楼里还放着粮食，住很久也不怕。|Guānshàng dàmén, wàimiàn de rén jiù jìn bù lái le. Yuànzi li yǒu shuǐjǐng, lóu li hái fàng zhe liángshi, zhù hěn jiǔ yě bú pà.|Begitu gerbang ditutup, orang luar tak bisa masuk. Di halaman ada sumur, di dalam tersimpan bahan pangan, bertahan lama pun tak masalah.
 每家的房间大小都差不多，不管穷还是富，大家住得一样。|Měi jiā de fángjiān dàxiǎo dōu chàbuduō, bùguǎn qióng háishi fù, dàjiā zhù de yíyàng.|Kamar tiap keluarga hampir sama besarnya; miskin atau kaya, semua tinggal setara.
 厚厚的土墙还有一个好处：冬天暖和，夏天凉快。|Hòuhòu de tǔqiáng hái yǒu yí ge hǎochù: dōngtiān nuǎnhuo, xiàtiān liángkuai.|Dinding tanah yang tebal punya satu keunggulan lagi: hangat di musim dingin, sejuk di musim panas.
-二〇〇八年，四十六座福建土楼成了世界文化遗产。|Èr línglíng bā nián, sìshíliù zuò Fújiàn tǔlóu chéng le shìjiè wénhuà yíchǎn.|Pada 2008, empat puluh enam bangunan tulou Fujian menjadi Warisan Dunia.
+二〇〇八年，四十六座福建土楼成了世界文化遗产。|Èr líng líng bā nián, sìshíliù zuò Fújiàn tǔlóu chéng le shìjiè wénhuà yíchǎn.|Pada 2008, empat puluh enam bangunan tulou Fujian menjadi Warisan Dunia.
 今天，有的土楼里还住着老人。过节的时候，走廊里挂着红灯笼，孩子们在院子里跑来跑去，热闹得像一个大家庭。|Jīntiān, yǒude tǔlóu li hái zhù zhe lǎorén. Guòjié de shíhou, zǒuláng li guà zhe hóngdēnglóng, háizimen zài yuànzi li pǎo lái pǎo qù, rènao de xiàng yí ge dàjiātíng.|Kini beberapa tulou masih dihuni para lansia. Saat hari raya, lampion merah tergantung di koridor dan anak-anak berlarian di halaman, ramai seperti satu keluarga besar.`,
       qs: [
         ['土楼外面的墙是用什么做的？', '土', '水泥', '木头', '棉花', 'Teks: 外面的墙是用土做的，又厚又坚固.'],

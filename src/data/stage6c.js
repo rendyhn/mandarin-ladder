@@ -362,7 +362,7 @@ B|好，我这就去找他。|Hǎo, wǒ zhè jiù qù zhǎo tā.|Oke, aku cari d
 <p>Kisah ini dari <b>《史记》</b> karya Sima Qian. Dari sini lahir ungkapan <b>负荆请罪</b> (fù jīng qǐng zuì): memanggul ranting berduri memohon ampun.</p>
 <p><b>挑</b> dibaca <b>tiǎo</b> dalam 挑拨, 挑衅, 挑战, tetapi <b>tiāo</b> dalam 挑选. <b>将</b> dalam judul dibaca jiàng (jenderal), <b>相</b> dibaca xiàng (perdana menteri).</p>
 <p>Kosakata bantu: <b>上卿</b> (shàngqīng) menteri utama, <b>荆条</b> (jīngtiáo) ranting berduri, <b>法院</b> (fǎyuàn) pengadilan, <b>人权</b> (rénquán) hak asasi, <b>唉</b> (ài) aduh.</p>
-<p>Kata dari pelajaran berikutnya: <b>监狱</b> (jiānyù) penjara, <b>侵略</b> (qīnlüè) menginvasi, <b>大臣</b> (dàchén) menteri kerajaan, <b>将军</b> (jiāngjūn) jenderal, <b>服气</b> (fúqì) menerima dengan lapang, mengaku kalah.</p>`
+<p>Kata dari pelajaran berikutnya: <b>监狱</b> (jiānyù) penjara, <b>侵略</b> (qīnlüè) menginvasi, <b>大臣</b> (dàchén) menteri kerajaan, <b>将军</b> (jiāngjūn) jenderal, <b>服气</b> (fúqì) menerima, mengakui kalah.</p>`
   },
   {
     id: '6-24', title: 'Kepercayaan dan kerja sama', zh: '管鲍之交',
@@ -667,7 +667,7 @@ B|一家两位老师，太好了！|Yì jiā liǎng wèi lǎoshī, tài hǎo le!
 接连下了三天雨。|Jiēlián xià le sān tiān yǔ.|Hujan turun tiga hari berturut-turut.` },
       { t: 'Berusaha: 力争, 力求, 致力, 拼命', zh: '力争 + hasil · 力求 + V · 致力于 + N', p: '',
         ex: `我们力争今年完成。|Wǒmen lìzhēng jīnnián wánchéng.|Kami berusaha sekuatnya selesai tahun ini.
-他一生致力于教育事业。|Tā yì shēng zhìlì yú jiàoyù shìyè.|Seumur hidup dia mendedikasikan diri pada pendidikan.
+他一生致力于教育事业。|Tā yì shēng zhìlìyú jiàoyù shìyè.|Seumur hidup dia mendedikasikan diri pada pendidikan.
 写文章要力求简单清楚。|Xiě wénzhāng yào lìqiú jiǎndān qīngchu.|Menulis harus diupayakan sederhana dan jelas.
 他拼命工作，终于得到了晋升。|Tā pīnmìng gōngzuò, zhōngyú dédào le jìnshēng.|Dia bekerja mati-matian dan akhirnya naik pangkat.` },
       { t: 'Hasil dan kesempatan: 优异, 杰出, 卓越, 机遇, 时机', zh: '成绩优异 · 杰出的贡献 · 抓住机遇', p: '',
@@ -1010,7 +1010,7 @@ A|嘘，开始了！|Xū, kāishǐ le!|Ssst, mulai!` }
 队伍要服从教练的指令。|Duìwu yào fúcóng jiàoliàn de zhǐlìng.|Tim harus patuh pada perintah pelatih.` },
       { t: 'Lainnya', zh: '发扬精神 · 弥补不足 · 老人优先', p: '',
         ex: `我们要发扬团队精神，弥补自己的不足。|Wǒmen yào fāyáng tuánduì jīngshén, míbǔ zìjǐ de bùzú.|Kita harus memupuk semangat tim dan menutupi kekurangan.
-老人和孕妇优先上车。|Lǎorén hé yùnfù yōuxiān shàng chē.|Lansia dan ibu hamil didahulukan naik.
+老人和孕妇优先上车。|Lǎorén hé yùnfù yōuxiān shàngchē.|Lansia dan ibu hamil didahulukan naik.
 他额外练习两个小时，想突破自己的极限。|Tā éwài liànxí liǎng ge xiǎoshí, xiǎng tūpò zìjǐ de jíxiàn.|Dia berlatih dua jam tambahan, ingin menembus batas dirinya.
 士兵们在旗帜下操练，非常威风。|Shìbīngmen zài qízhì xià cāoliàn, fēicháng wēifēng.|Para prajurit berlatih di bawah bendera, gagah sekali.
 国旗在风中飘扬。|Guóqí zài fēng zhōng piāoyáng.|Bendera negara berkibar ditiup angin.
