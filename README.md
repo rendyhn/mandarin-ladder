@@ -3,8 +3,8 @@
 Belajar bahasa Mandarin **dari nol sampai mahir**, langkah demi langkah, dalam bahasa Indonesia atau Inggris.
 Satu halaman web statis (bisa dipasang sebagai aplikasi / PWA, dan tetap jalan offline setelah dibuka sekali).
 
-- Bahasa Indonesia: <https://rendyhn.github.io/mandarinladder/>
-- **English edition:** <https://rendyhn.github.io/mandarinladder/en/> – the complete course (lessons, guides, exams, mock tests, speaking practice) explained in English, with the sound lessons rewritten for English speakers. Switch languages with the EN/ID button in the top bar; progress and flashcards are shared.
+- Bahasa Indonesia: <https://rendyhn.github.io/mandarin-ladder/>
+- **English edition:** <https://rendyhn.github.io/mandarin-ladder/en/> – the complete course (lessons, guides, exams, mock tests, speaking practice) explained in English, with the sound lessons rewritten for English speakers. Switch languages with the EN/ID button in the top bar; progress and flashcards are shared.
 
 ## Isi
 

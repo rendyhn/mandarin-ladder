@@ -169,7 +169,7 @@ if '--check' in sys.argv:
     sys.exit(0 if ok else 1)
 
 # ---------------------------------------------------------------- pages: index.html (Indonesian), en/index.html (English)
-URL = 'https://rendyhn.github.io/mandarinladder/'
+URL = 'https://rendyhn.github.io/mandarin-ladder/'
 LANGS = f'<link rel="alternate" hreflang="id" href="{URL}">\n<link rel="alternate" hreflang="en" href="{URL}en/">\n<link rel="alternate" hreflang="x-default" href="{URL}en/">'
 # the reader chose English before: go there, to the same lesson
 FORWARD = """<script>try { if (localStorage.getItem('mandarinladder:lang') === '"en"') location.replace('en/' + location.hash); } catch (e) { /* storage unavailable */ }</script>"""
