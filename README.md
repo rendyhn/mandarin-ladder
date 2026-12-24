@@ -12,7 +12,7 @@ Satu halaman web statis (bisa dipasang sebagai aplikasi / PWA, dan tetap jalan o
 | 2 · Pemula lanjut | 12 pelajaran: rutinitas, arah, perjalanan, restoran, warna & pakaian, olahraga, 正在, 给, 比, 过/着, 因为/虽然 | YCT 3, HSK 2, HSK 3.0 · 1, YCT Speaking Dasar |
 | 3 · Dasar mandiri | 15 pelajaran: penampilan, rumah & 把, kota & arah, belanja, kesehatan, sekolah, kantor, musim, perjalanan & 是…的, perasaan, bercerita, acara, kata penghubung, 被 & 地 | YCT 4, HSK 3, HSK 3.0 · 2, YCT Speaking Menengah |
 | 4 · Menengah | 24 pelajaran (591 kata, lengkap): sifat orang, persahabatan, keluarga, melamar kerja, kantor, belanja, restoran, kesehatan, lalu lintas, perjalanan, rumah sewa, internet, belajar bahasa, kuliah, kenangan, alam, lingkungan, olahraga, seni, perasaan, masyarakat, pendapat, cita-cita, hari raya; setiap pelajaran punya bacaan pendek dengan pertanyaan. Ditambah panduan level | HSK 4, HSK 3.0 · 3–4 |
-| 5 · Menengah atas | 30 dari 50 pelajaran (780 dari 1.300 kata): kepribadian, keluarga, pernikahan, mode, rumah, dapur, menjamu tamu, rumah sakit, tubuh, gerakan, perasaan, pergaulan, waktu, kampus, menulis, pekerjaan, rapat, bisnis, uang, pabrik, komputer, media, sastra, sejarah, hari raya, cuaca, hewan, bencana, lalu lintas; bacaan lebih panjang dengan 4 pertanyaan. Ditambah panduan level | HSK 5, HSK 3.0 · 4–5 |
+| 5 · Menengah atas | 50 pelajaran (1.300 kata, lengkap): kepribadian, keluarga, pernikahan, mode, rumah, dapur, menjamu tamu, rumah sakit, tubuh, gerakan, perasaan, pergaulan, waktu, kampus, menulis, pekerjaan, rapat, bisnis, uang, pabrik, komputer, media, sastra, sejarah, hari raya, cuaca, hewan, bencana, lalu lintas, olahraga, cita-cita, pemerintahan, hukum, sains, ukuran, perbandingan, debat, ekonomi, psikologi, relawan, desain, kebiasaan, masa muda, berita; bacaan lebih panjang dengan 4 pertanyaan. Ditambah panduan level | HSK 5, HSK 3.0 · 4–5 |
 | 6–7 · Panduan level | Strategi, rencana belajar, tata bahasa kunci dengan contoh, kosakata inti pilihan, latihan | HSK 6 dan HSK 3.0 · 7–9 |
 
 Setiap pelajaran berisi: tujuan, kosakata (hanzi, pinyin berwarna nada, arti, level YCT/HSK), tata bahasa dengan contoh, dialog, catatan budaya, dan latihan otomatis (arti, dengar, pinyin, gambar, menyusun kalimat, isian).
@@ -41,7 +41,7 @@ Sumber ada di `src/` (`core.js`, `widgets.js`, `app.js`, `style.css`) dan `src/d
 ## Catatan
 
 - Level YCT setiap kata diturunkan dari kesetaraan YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3) dengan penyesuaian untuk kata anak-anak; daftar resmi YCT bisa sedikit berbeda.
-- Kosakata HSK 1–4 (2.0) lengkap di pelajaran Tahap 1–4; pelajaran Tahap 5 ditambah bertahap (rencana kata: `tools/hsk5-plan.txt`); kosakata Tahap 6–7 adalah pilihan kata inti, bukan daftar resmi lengkap.
+- Kosakata HSK 1–5 (2.0) lengkap di pelajaran Tahap 1–5 (rencana kata Tahap 5: `tools/hsk5-plan.txt`); kosakata Tahap 6–7 adalah pilihan kata inti, bukan daftar resmi lengkap.
 - Format HSK 3.0 dirangkum dari silabus 2025 dan sumber publik (lihat halaman tiap ujian). Selalu cek situs resmi [chinesetest.cn](https://www.chinesetest.cn/) sebelum mendaftar.
 - Konten disusun dengan bantuan AI dan belum ditinjau penuh oleh guru; laporkan kesalahan lewat issue.
 

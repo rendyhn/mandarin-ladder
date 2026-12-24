@@ -488,7 +488,7 @@ A|要是买不到，我们就只好坐火车了。|Yàoshi mǎibudào, wǒmen ji
 她是一个勇敢的孩子。|Tā shì yí ge yǒnggǎn de háizi.|Dia anak yang pemberani.` },
       { t: 'Cocok: 适合 vs 合适; beradaptasi: 适应', zh: '适合 · 合适 · 适应', p: '<b>适合</b> kata kerja, punya objek: 适合<b>你</b>. <b>合适</b> kata sifat, tanpa objek: 很合适. <b>适应</b> = menyesuaikan diri dengan lingkungan.',
         ex: `这份工作很适合你。|Zhè fèn gōngzuò hěn shìhé nǐ.|Pekerjaan ini cocok untukmu.
-这双鞋大小正合适。|Zhè shuāng xié dàxiǎo zhèng héshì.|Ukuran sepatu ini pas.
+这双鞋大小很合适。|Zhè shuāng xié dàxiǎo hěn héshì.|Ukuran sepatu ini pas.
 他已经适应了这儿的气候。|Tā yǐjīng shìyìng le zhèr de qìhòu.|Dia sudah beradaptasi dengan iklim di sini.` },
       { t: 'Cukup: 够; boleh: 行; tanpa: 无', zh: '够 · 行 · 无', p: '<b>够</b> setelah kata kerja atau sebelum sifat: 吃够了, 够大了. <b>行</b> = oke, boleh; negatifnya 不行. <b>无</b> = 没有 dalam bahasa tulisan dan papan pengumuman.',
         ex: `时间不够，我们明天继续吧。|Shíjiān bú gòu, wǒmen míngtiān jìxù ba.|Waktunya tidak cukup, kita lanjutkan besok.

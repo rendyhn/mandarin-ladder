@@ -42,7 +42,7 @@ ${EX(`妈|mā|ibu (nada 1: datar tinggi)
 <li><b>Tahap 0 · Fondasi</b> (sekarang): bunyi, nada, hanzi, angka, cara belajar.</li>
 <li><b>Tahap 1–3</b>: pelajaran bertahap dengan kosakata, tata bahasa, dialog dan latihan. Selesai Tahap 3, kosakata kamu setara HSK 3 / YCT 4 (600 kata).</li>
 <li><b>Tahap 4</b> (HSK 4): pelajaran dengan bacaan pendek, ditambah panduan level.</li>
-<li><b>Tahap 5</b> (HSK 5): pelajaran dengan bacaan lebih panjang (ditambah bertahap) dan panduan level.</li>
+<li><b>Tahap 5</b> (HSK 5): 50 pelajaran dengan 1.300 kata baru dan bacaan lebih panjang. Selesai Tahap 5, kosakata kamu setara HSK 5 (2.500 kata).</li>
 <li><b>Tahap 6–7</b>: panduan level mahir: HSK 6 dan HSK 7–9.</li>
 <li><b>Ujian</b>: penjelasan format dan simulasi YCT 1–4, YCT Speaking, HSK 1–6 dan HSK 3.0.</li>
 </ol>

@@ -61,6 +61,8 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 没有人不喜欢他。|Méiyǒu rén bù xǐhuan tā.|Tidak ada orang yang tidak menyukainya.` }
   ],
   core: `
+长期|chángqī|jangka panjang|5
+所谓|suǒwèi|yang disebut|5
 颁布|bānbù|mengumumkan (peraturan)|6
 包袱|bāofu|beban (pikiran)|6
 保障|bǎozhàng|menjamin; jaminan|6
@@ -81,8 +83,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 颠覆|diānfù|menjungkirbalikkan|6
 端正|duānzhèng|lurus, benar (sikap)|6
 发扬|fāyáng|mengembangkan (tradisi)|6
-繁荣|fánróng|makmur|6
-奋斗|fèndòu|berjuang|6
 风气|fēngqì|kebiasaan masyarakat|6
 复兴|fùxīng|kebangkitan|6
 干预|gānyù|campur tangan|6
@@ -92,10 +92,8 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 巩固|gǒnggù|memperkuat|6
 贯彻|guànchè|melaksanakan sepenuhnya|6
 规范|guīfàn|standar, norma|6
-核心|héxīn|inti|6
 和谐|héxié|harmonis|6
 宏观|hóngguān|makro|6
-缓解|huǎnjiě|meredakan|6
 机制|jīzhì|mekanisme|6
 激励|jīlì|memotivasi|6
 继承|jìchéng|mewarisi|6
@@ -106,7 +104,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 可持续|kě chíxù|berkelanjutan|6
 扩散|kuòsàn|menyebar|6
 理念|lǐniàn|filosofi, konsep|6
-领域|lǐngyù|bidang|6
 落实|luòshí|melaksanakan|6
 弥补|míbǔ|menutupi (kekurangan)|6
 模式|móshì|model, pola|6
@@ -119,7 +116,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 深远|shēnyuǎn|jangka panjang (pengaruh)|6
 实施|shíshī|menerapkan|6
 视野|shìyě|wawasan|6
-提倡|tíchàng|menganjurkan|6
 统筹|tǒngchóu|mengoordinasikan|6
 挽救|wǎnjiù|menyelamatkan|6
 维护|wéihù|memelihara, membela|6
@@ -135,7 +131,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 主导|zhǔdǎo|memimpin, dominan|6
 着重|zhuózhòng|menitikberatkan|6
 自主|zìzhǔ|mandiri|6
-综合|zōnghé|menyeluruh|6
 总而言之|zǒng ér yán zhī|singkat kata|6
 遵循|zūnxún|mengikuti (prinsip)|6`
 });

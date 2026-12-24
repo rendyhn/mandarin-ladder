@@ -542,7 +542,7 @@ A|你为什么想来我们单位？|Nǐ wèi shénme xiǎng lái wǒmen dānwèi
 B|我听说这儿重视人才，员工的待遇也很好。|Wǒ tīngshuō zhèr zhòngshì réncái, yuángōng de dàiyù yě hěn hǎo.|Saya dengar di sini tenaga berbakat dihargai, gaji dan fasilitas karyawannya juga bagus.
 A|你有什么优势？|Nǐ yǒu shénme yōushì?|Apa keunggulanmu?
 B|我能熟练地使用电脑，也会说英语和印尼语。|Wǒ néng shúliàn de shǐyòng diànnǎo, yě huì shuō Yīngyǔ hé Yìnníyǔ.|Saya mahir memakai komputer, juga bisa bahasa Inggris dan Indonesia.
-A|很好。总裁正需要一位能干的秘书，你愿意试试吗？|Hěn hǎo. Zǒngcái zhèng xūyào yí wèi nénggàn de mìshū, nǐ yuànyì shìshi ma?|Bagus. Presdir sedang butuh sekretaris yang cakap, mau mencoba?
+A|很好。总裁正好需要一位能干的秘书，你愿意试试吗？|Hěn hǎo. Zǒngcái zhènghǎo xūyào yí wèi nénggàn de mìshū, nǐ yuànyì shìshi ma?|Bagus. Kebetulan Presdir butuh sekretaris yang cakap, mau mencoba?
 B|当然愿意！说不定这份工作更适合我。|Dāngrán yuànyì! Shuōbudìng zhè fèn gōngzuò gèng shìhé wǒ.|Tentu mau! Siapa tahu pekerjaan ini lebih cocok untuk saya.` }
     ],
     reading: { title: '掉在地上的书', id: 'Buku yang jatuh', lines: `

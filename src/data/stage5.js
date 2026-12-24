@@ -220,7 +220,7 @@ A|说得真好！请把我的祝福带给他们！|Shuō de zhēn hǎo! Qǐng b�
 年轻的时候，李爷爷家里很穷，但是李奶奶不在乎，还是嫁给了他。|Niánqīng de shíhou, Lǐ yéye jiā li hěn qióng, dànshì Lǐ nǎinai bú zàihu, háishi jiàgěi le tā.|Waktu muda keluarga Kakek Li sangat miskin, tetapi Nenek Li tidak peduli dan tetap menikah dengannya.
 婚礼非常简单，没有戒指，也没有照片，只有几个朋友的祝福。|Hūnlǐ fēicháng jiǎndān, méiyǒu jièzhi, yě méiyǒu zhàopiàn, zhǐyǒu jǐ ge péngyou de zhùfú.|Pernikahannya sangat sederhana, tanpa cincin dan tanpa foto, hanya ada doa restu beberapa teman.
 李奶奶怀孕的时候，李爷爷每天下班以后都给她做饭、洗衣服。|Lǐ nǎinai huái yùn de shíhou, Lǐ yéye měi tiān xià bān yǐhòu dōu gěi tā zuò fàn, xǐ yīfu.|Ketika Nenek Li hamil, setiap pulang kerja Kakek Li memasak dan mencuci baju untuknya.
-五十年里，他们也吵过架，可是从来没说过“离婚”两个字。|Wǔshí nián li, tāmen yě chǎo guo jià, kěshì cónglái méi shuō guo "lí hūn" liǎng ge zì.|Selama lima puluh tahun mereka pernah juga bertengkar, tetapi tidak pernah mengucapkan kata “cerai”.
+五十年里，他们有时候也吵架，可是从来没说过“离婚”两个字。|Wǔshí nián li, tāmen yǒu shíhou yě chǎo jià, kěshì cónglái méi shuō guo "lí hūn" liǎng ge zì.|Selama lima puluh tahun mereka kadang juga bertengkar, tetapi tidak pernah mengucapkan kata “cerai”.
 今年结婚五十年的时候，李爷爷居然拿出了一个小盒子，里面是一个漂亮的戒指。|Jīnnián jié hūn wǔshí nián de shíhou, Lǐ yéye jūrán náchū le yí ge xiǎo hézi, lǐmiàn shì yí ge piàoliang de jièzhi.|Tahun ini, pada ulang tahun pernikahan ke-50, tak disangka Kakek Li mengeluarkan kotak kecil berisi cincin yang cantik.
 李奶奶感动得哭了。孩子们让爷爷吻奶奶一下，他却害羞地给了她一个拥抱。|Lǐ nǎinai gǎndòng de kū le. Háizimen ràng yéye wěn nǎinai yíxià, tā què hàixiū de gěi le tā yí ge yōngbào.|Nenek Li menangis terharu. Anak-anak menyuruh kakek mencium nenek, tetapi dengan malu-malu dia memberinya pelukan.
 有人问他们婚姻幸福的关键是什么，李爷爷说：“一辈子很长，要始终珍惜彼此。”|Yǒu rén wèn tāmen hūnyīn xìngfú de guānjiàn shì shénme, Lǐ yéye shuō: "Yíbèizi hěn cháng, yào shǐzhōng zhēnxī bǐcǐ."|Ada yang bertanya apa kunci pernikahan bahagia; Kakek Li menjawab: “Seumur hidup itu panjang, harus selalu saling menghargai.”`,
@@ -365,7 +365,7 @@ B|谢谢！我自己装修的，花了两个月呢。|Xièxie! Wǒ zìjǐ zhuān
 A|这个卧室真亮！阳台也很宽，可以放几把椅子。|Zhège wòshì zhēn liàng! Yángtái yě hěn kuān, kěyǐ fàng jǐ bǎ yǐzi.|Kamar tidurnya terang! Balkonnya juga lebar, bisa ditaruh beberapa kursi.
 B|对，不过冬天有点儿冷，我得换厚一点儿的窗帘。|Duì, búguò dōngtiān yǒudiǎnr lěng, wǒ děi huàn hòu yìdiǎnr de chuānglián.|Iya, tetapi musim dingin agak dingin, saya harus ganti gorden yang lebih tebal.
 A|墙上有点儿空，要不挂几张照片？|Qiáng shang yǒudiǎnr kōng, yàobù guà jǐ zhāng zhàopiàn?|Dindingnya agak kosong, bagaimana kalau digantungi beberapa foto?
-B|好主意！我正想装饰一下呢。|Hǎo zhǔyi! Wǒ zhèng xiǎng zhuāngshì yíxià ne.|Ide bagus! Saya memang sedang ingin menghiasnya.
+B|好主意！我正在想怎么装饰呢。|Hǎo zhǔyi! Wǒ zhèngzài xiǎng zěnme zhuāngshì ne.|Ide bagus! Saya memang sedang memikirkan cara menghiasnya.
 A|隔壁住的是谁？|Gébì zhù de shì shéi?|Siapa yang tinggal di sebelah?
 B|一位老奶奶，特别热情，常常给我送吃的。|Yí wèi lǎo nǎinai, tèbié rèqíng, chángcháng gěi wǒ sòng chī de.|Seorang nenek, ramah sekali, sering mengantar makanan untuk saya.` }
     ],

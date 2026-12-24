@@ -497,7 +497,7 @@ A|谢谢您的鼓励！毕业以后，我还想读博士呢！|Xièxie nín de g
 我估计他礼拜天能回来。|Wǒ gūjì tā lǐbàitiān néng huílai.|Saya perkirakan dia bisa pulang hari Minggu.` },
       { t: 'Lalu: 于是 vs 接着', zh: '于是 · 接着', p: '<b>于是</b> = maka (kejadian kedua adalah akibat yang pertama). <b>接着</b> = berikutnya, atau “melanjutkan” sebelum kata kerja.',
         ex: `雨停了，于是我们出发了。|Yǔ tíng le, yúshì wǒmen chūfā le.|Hujan berhenti, maka kami berangkat.
-他先唱了一首歌，接着又跳了舞。|Tā xiān chàng le yì shǒu gē, jiēzhe yòu tiào le wǔ.|Dia menyanyikan sebuah lagu dulu, setelah itu menari.
+他先唱了一会儿歌，接着又跳了舞。|Tā xiān chàng le yíhuìr gē, jiēzhe yòu tiào le wǔ.|Dia bernyanyi sebentar, setelah itu menari.
 休息十分钟，我们接着讨论。|Xiūxi shí fēnzhōng, wǒmen jiēzhe tǎolùn.|Istirahat sepuluh menit, lalu kita lanjut berdiskusi.` },
       { t: 'Kebiasaan: 平时, 往往, 偶尔; tetap: 仍然', zh: '平时 · 往往 · 偶尔 · 仍然', p: '<b>往往</b> = cenderung begitu dalam keadaan tertentu; tidak dipakai untuk rencana masa depan. <b>仍然</b> = tetap, tidak berubah (lebih resmi daripada 还).',
         ex: `我平时喝茶，偶尔喝咖啡。|Wǒ píngshí hē chá, ǒu'ěr hē kāfēi.|Sehari-hari saya minum teh, sesekali kopi.
