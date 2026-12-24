@@ -1,6 +1,6 @@
 /* Tahap 6–7: level guides for HSK 6 (the lessons are in stage6*.js) and HSK 3.0 level 7–9. */
 stage({
-  id: 's6', no: 6, guide: true, lessons: S6, soon: 'Baru 12 dari 50 pelajaran Tahap 6 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Mahir', zh: '高级', lv: 'var(--lv6)',
+  id: 's6', no: 6, guide: true, lessons: S6, soon: 'Baru 20 dari 50 pelajaran Tahap 6 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Mahir', zh: '高级', lv: 'var(--lv6)',
   targets: ['HSK 6', 'HSK 3.0 · 5–6'],
   blurb: 'Dari ±2.500 ke 5.000+ kata. Gaya bahasa formal, 成语 (idiom empat karakter), membaca cepat teks panjang, dan meringkas artikel 1.000 karakter.',
   html: () => `
@@ -73,7 +73,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 博大精深|bódà jīngshēn|luas dan mendalam|6
 不可思议|bù kě sīyì|tak terbayangkan|6
 层出不穷|céng chū bù qióng|muncul terus-menerus|6
-倡导|chàngdǎo|menganjurkan|6
 沉思|chénsī|merenung|6
 筹备|chóubèi|mempersiapkan|6
 储存|chǔcún|menyimpan|6
@@ -81,7 +80,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 淡化|dànhuà|meredupkan|6
 颠覆|diānfù|menjungkirbalikkan|6
 发扬|fāyáng|mengembangkan (tradisi)|6
-风气|fēngqì|kebiasaan masyarakat|6
 复兴|fùxīng|kebangkitan|6
 干预|gānyù|campur tangan|6
 格局|géjú|pola, tatanan|6
@@ -90,22 +88,16 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 贯彻|guànchè|melaksanakan sepenuhnya|6
 规范|guīfàn|standar, norma|6
 和谐|héxié|harmonis|6
-宏观|hóngguān|makro|6
 机制|jīzhì|mekanisme|6
 激励|jīlì|memotivasi|6
-继承|jìchéng|mewarisi|6
-鉴定|jiàndìng|menilai, sertifikasi|6
 借鉴|jièjiàn|mengambil pelajaran dari|6
 局限|júxiàn|keterbatasan|6
-开拓|kāituò|merintis|6
 可持续|kě chíxù|berkelanjutan|6
-扩散|kuòsàn|menyebar|6
 理念|lǐniàn|filosofi, konsep|6
 落实|luòshí|melaksanakan|6
 弥补|míbǔ|menutupi (kekurangan)|6
 模式|móshì|model, pola|6
 凝聚|níngjù|menghimpun|6
-潜力|qiánlì|potensi|6
 倾向|qīngxiàng|kecenderungan|6
 权益|quányì|hak dan kepentingan|6
 认可|rènkě|mengakui|6
@@ -115,8 +107,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 视野|shìyě|wawasan|6
 统筹|tǒngchóu|mengoordinasikan|6
 挽救|wǎnjiù|menyelamatkan|6
-维护|wéihù|memelihara, membela|6
-务必|wùbì|harus, mohon pastikan|6
 相辅相成|xiāng fǔ xiāng chéng|saling melengkapi|6
 协调|xiétiáo|mengoordinasikan; serasi|6
 衍生|yǎnshēng|turunan|6
@@ -126,7 +116,6 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 制约|zhìyuē|membatasi|6
 主导|zhǔdǎo|memimpin, dominan|6
 着重|zhuózhòng|menitikberatkan|6
-自主|zìzhǔ|mandiri|6
 总而言之|zǒng ér yán zhī|singkat kata|6
 遵循|zūnxún|mengikuti (prinsip)|6`
 });
@@ -195,7 +184,6 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
 归根结底|guī gēn jié dǐ|pada akhirnya|7
 涵盖|hángài|mencakup|7
 毫不犹豫|háo bù yóuyù|tanpa ragu|7
-宏伟|hóngwěi|megah|7
 讳言|huìyán|enggan menyebut|7
 汲取|jíqǔ|menimba (pelajaran)|7
 践行|jiànxíng|mempraktikkan|7
@@ -207,7 +195,6 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
 匮乏|kuìfá|kekurangan|7
 滥用|lànyòng|menyalahgunakan|7
 屡见不鲜|lǚ jiàn bù xiān|sudah sering terjadi|7
-蔓延|mànyán|menjalar|7
 秉性|bǐngxìng|watak|7
 默契|mòqì|saling pengertian tanpa kata|7
 蓬勃|péngbó|bergairah, berkembang pesat|7
@@ -217,7 +204,6 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Situs in
 诠释|quánshì|menafsirkan|7
 尚且|shàngqiě|bahkan … saja|7
 甄别|zhēnbié|menyaring, memilah|7
-探讨|tàntǎo|membahas, menelaah|7
 推崇|tuīchóng|menjunjung|7
 妥协|tuǒxié|berkompromi|7
 微妙|wēimiào|halus, pelik|7

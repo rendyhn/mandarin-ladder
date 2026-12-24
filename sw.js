@@ -1,7 +1,7 @@
 /* Service worker template: build.py fills in the version and the file list and writes ../sw.js.
    Same-origin files: network first, cache as fallback (so a new build shows at once when online).
    hanzi-writer and fonts from their CDNs: cache first, refreshed in the background. */
-const PREFIX = 'mandarinladder-', CACHE = PREFIX + '6c45b4912f', RUNTIME = PREFIX + 'runtime';
+const PREFIX = 'mandarinladder-', CACHE = PREFIX + '3f0b921a2b', RUNTIME = PREFIX + 'runtime';
 const FILES = ["./", "index.html", "manifest.webmanifest", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png"], WARM = ["https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;700&display=swap"];   // WARM: CDN files (hanzi-writer, font styles) fetched ahead so they work offline after the first visit
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))

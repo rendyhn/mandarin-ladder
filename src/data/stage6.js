@@ -101,7 +101,7 @@ A|等孩子满月，我一定去看看！|Děng háizi mǎnyuè, wǒ yídìng q�
 客厅里非常热闹：伯母和嫂子在厨房做家常菜，男人们摆桌子，孩子们跑来跑去。|Kètīng li fēicháng rènao: bómǔ hé sǎozi zài chúfáng zuò jiāchángcài, nán rénmen bǎi zhuōzi, háizimen pǎo lái pǎo qù.|Ruang tamu ramai: bibi dan kakak ipar memasak masakan rumahan, para pria menata meja, anak-anak berlarian.
 奶奶坐在中间，左手搂着小雨，右手拉着刚满三岁的弟弟，问个不停：“工作累不累？吃得好不好？”|Nǎinai zuò zài zhōngjiān, zuǒshǒu lǒu zhe Xiǎo Yǔ, yòushǒu lā zhe gāng mǎn sān suì de dìdi, wèn ge bù tíng: "Gōngzuò lèi bu lèi? Chī de hǎo bu hǎo?"|Nenek duduk di tengah, tangan kiri merangkul Xiao Yu, tangan kanan menggandeng adiknya yang baru tiga tahun, dan terus bertanya: “Kerjanya capek tidak? Makannya cukup?”
 以前，小雨觉得奶奶太唠叨。|Yǐqián, Xiǎo Yǔ juéde nǎinai tài láodao.|Dulu Xiao Yu menganggap nenek terlalu cerewet.
-后来她一个人去外地上大学，才明白那些唠叨里全是爱。|Hòulái tā yí ge rén qù wàidì shang dàxué, cái míngbai nàxiē láodao li quán shì ài.|Setelah kuliah sendirian di kota lain, barulah dia paham bahwa semua omelan itu adalah kasih sayang.
+后来她一个人去外地上大学，才明白那些唠叨里全是爱。|Hòulái tā yí ge rén qù wài dìshang dàxué, cái míngbai nàxiē láodao li quán shì ài.|Setelah kuliah sendirian di kota lain, barulah dia paham bahwa semua omelan itu adalah kasih sayang.
 吃饭以前，爸爸站起来说：“我们家没有什么钱，可是几代人一直和睦。这是祖先留给我们最好的礼物。”|Chī fàn yǐqián, bàba zhàn qǐlai shuō: "Wǒmen jiā méiyǒu shénme qián, kěshì jǐ dài rén yìzhí hémù. Zhè shì zǔxiān liúgěi wǒmen zuìhǎo de lǐwù."|Sebelum makan, ayah berdiri dan berkata: “Keluarga kita tidak punya banyak uang, tetapi beberapa generasi selalu rukun. Itulah hadiah terbaik dari leluhur.”
 奶奶笑了：“你们常回来，我就满足了。”|Nǎinai xiào le: "Nǐmen cháng huílai, wǒ jiù mǎnzú le."|Nenek tersenyum: “Asal kalian sering pulang, Nenek sudah puas.”
 那天晚上，小雨在日记里写道：“天伦之乐，大概就是这个样子吧。”|Nà tiān wǎnshang, Xiǎo Yǔ zài rìjì li xiě dào: "Tiān lún zhī lè, dàgài jiù shì zhège yàngzi ba."|Malam itu Xiao Yu menulis di buku hariannya: “Kebahagiaan keluarga barangkali seperti inilah.”`,
@@ -694,7 +694,7 @@ B|是啊，可爷爷剪指甲的样子，我还记得清清楚楚。|Shì a, kě
 徐公是齐国有名的美男子，邹忌不太相信，又去问家里别的人和来访的客人，他们的回答都一样。|Xú gōng shì Qíguó yǒumíng de měinánzǐ, Zōu Jì bú tài xiāngxìn, yòu qù wèn jiā li biéde rén hé lái fǎng de kèrén, tāmen de huídá dōu yíyàng.|Tuan Xu terkenal sebagai pria tampan di Qi. Zou Ji kurang percaya, lalu bertanya kepada orang lain di rumah dan tamunya; jawaban mereka sama.
 第二天，徐公来了。邹忌仔细地盯着他看，觉得自己不如他；再照照镜子，更觉得差远了。|Dì-èr tiān, Xú gōng lái le. Zōu Jì zǐxì de dīng zhe tā kàn, juéde zìjǐ bùrú tā; zài zhàozhào jìngzi, gèng juéde chà yuǎn le.|Besoknya Tuan Xu datang. Zou Ji menatapnya baik-baik dan merasa kalah; bercermin lagi, terasa makin jauh bedanya.
 晚上躺在床上，他想明白了：“妻子说我好看，是因为爱我；家里人说我好看，是因为怕我；客人说我好看，是因为有事求我。”|Wǎnshang tǎng zài chuáng shang, tā xiǎng míngbai le: "Qīzi shuō wǒ hǎokàn, shì yīnwèi ài wǒ; jiā li rén shuō wǒ hǎokàn, shì yīnwèi pà wǒ; kèrén shuō wǒ hǎokàn, shì yīnwèi yǒu shì qiú wǒ."|Malamnya di tempat tidur dia paham: “Istriku bilang aku tampan karena cinta; orang rumah karena takut; tamu karena ada maunya.”
-于是，他去见齐威王，把这件事讲了一遍，然后说：“您身边的人，没有不爱您、不怕您、不求您的。看来，您听到的真话更少！”|Yúshì, tā qù jiàn Qí Wēiwáng, bǎ zhè jiàn shì jiǎng le yí biàn, ránhòu shuō: "Nín shēnbiān de rén, méiyǒu bú ài nín, bú pà nín, bù qiú nín de. Kànlái, nín tīngdào de zhēn huà gèng shǎo!"|Maka dia menghadap Raja Wei dan menceritakannya, lalu berkata: “Orang di sekitar Anda semuanya mencintai, takut, atau punya permintaan. Tampaknya Anda lebih jarang lagi mendengar kebenaran!”
+于是，他去见齐威王，把这件事讲了一遍，然后说：“您身边的人，没有不爱您、不怕您、不求您的。看来，您听到的真话更少！”|Yúshì, tā qù jiàn Qí Wēiwáng, bǎ zhè jiàn shì jiǎng le yí biàn, ránhòu shuō: "Nín shēnbiān de rén, méiyǒu bú ài nín, bú pà nín, bù qiú nín de. Kànlái, nín tīngdào de zhēnhuà gèng shǎo!"|Maka dia menghadap Raja Wei dan menceritakannya, lalu berkata: “Orang di sekitar Anda semuanya mencintai, takut, atau punya permintaan. Tampaknya Anda lebih jarang lagi mendengar kebenaran!”
 国王认真地听着，说：“你说得好！”|Guówáng rènzhēn de tīng zhe, shuō: "Nǐ shuō de hǎo!"|Raja mendengarkan dengan serius dan berkata: “Tepat sekali!”
 他马上让人告诉全国：谁能指出国王的错误，就能得到奖励。|Tā mǎshàng ràng rén gàosu quán guó: shéi néng zhǐ chū guówáng de cuòwù, jiù néng dédào jiǎnglì.|Dia segera mengumumkan ke seluruh negeri: siapa yang bisa menunjukkan kesalahan raja akan diberi hadiah.
 开始的时候，来提意见的人很多；一年以后，想提也没什么可说的了。齐国因此越来越强大。|Kāishǐ de shíhou, lái tí yìjiàn de rén hěn duō; yì nián yǐhòu, xiǎng tí yě méi shénme kě shuō de le. Qíguó yīncǐ yuè lái yuè qiángdà.|Awalnya banyak yang datang menyampaikan kritik; setahun kemudian, ingin mengkritik pun tak ada lagi bahannya. Qi pun makin kuat.`,
@@ -947,7 +947,7 @@ B|可以。不过最重要的还是别熬夜！|Kěyǐ. Búguò zuì zhòngyào 
       ] },
     note: `<p>Kisah Hua Tuo dicatat dalam 《三国志》 dan 《后汉书》; tahun lahir dan wafatnya tidak pasti (sering ditulis kira-kira 145–208). Resep <b>麻沸散</b> (máfèisàn) hanya bisa ditebak oleh para ahli.</p>
 <p>Kosakata bantu: <b>门轴</b> (ménzhóu) engsel, <b>猿</b> (yuán) kera, <b>五禽戏</b> (wǔqínxì) permainan lima hewan, <b>激素</b> (jīsù) hormon. Informasi di sini untuk belajar bahasa, bukan nasihat medis.</p>
-<p>Kata dari pelajaran berikutnya: <b>事故</b> (shìgù) kecelakaan, <b>试验</b> (shìyàn) uji coba, <b>粥</b> (zhōu) bubur, <b>记载</b> (jìzǎi) mencatat.</p>`
+<p>Kata dari pelajaran berikutnya: <b>事故</b> (shìgù) kecelakaan, <b>试验</b> (shìyàn) menguji, <b>粥</b> (zhōu) bubur, <b>记载</b> (jìzǎi) mencatat.</p>`
   },
   {
     id: '6-9', title: 'Makanan dan masakan', zh: '过桥米线的传说',
@@ -1174,6 +1174,6 @@ B|欢迎你常来玩儿！|Huānyíng nǐ cháng lái wánr!|Sering-sering main 
       ] },
     note: `<p>Tulou Fujian dibangun antara abad ke-15 dan ke-20 menurut UNESCO. <b>折</b> dibaca zhé (melipat, mematahkan, diskon), sedangkan 折腾 dibaca zhēteng. <b>熨</b> dibaca yùn.</p>
 <p>Kosakata bantu: <b>家族</b> (jiāzú) marga, <b>漏</b> (lòu) bocor, <b>钉子</b> (dīngzi) paku, <b>圆圈</b> (yuánquān) lingkaran, <b>发电机</b> (fādiànjī) generator.</p>
-<p>Kata dari pelajaran berikutnya: <b>寺庙</b> (sìmiào) kuil, <b>遗产</b> (yíchǎn) warisan.</p>`
+<p>Kata dari pelajaran berikutnya: <b>寺庙</b> (sìmiào) kuil, vihara, <b>遗产</b> (yíchǎn) warisan.</p>`
   }
 ];
