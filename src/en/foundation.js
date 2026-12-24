@@ -1,4 +1,4 @@
-/* Foundations in English, written from src/data/foundation.js version 4e2cacab69c9. The sound lessons compare Mandarin with English. */
+/* Foundations in English, written from src/data/foundation.js version 54b4bdb7562a. The sound lessons compare Mandarin with English. */
 stage({
   id: 's0', no: 0, name: 'Foundations', zh: '基础', lv: 'var(--lv0)',
   targets: ['For everyone', 'Needed before YCT/HSK'],
@@ -45,7 +45,7 @@ ${EX(`妈|mā|mother (tone 1: high and level)
 <li><b>Stage 4</b> (HSK 4): lessons with short readings, plus a level guide.</li>
 <li><b>Stage 5</b> (HSK 5): 50 lessons with 1,300 new words and longer readings. After Stage 5 your vocabulary matches HSK 5 (2,500 words).</li>
 <li><b>Stage 6</b> (HSK 6): 50 lessons with 2,500 new words; many of the readings are classic stories that the exam often refers to. After Stage 6 your vocabulary matches HSK 6 (5,000 words).</li>
-<li><b>Stage 7</b> (HSK 7–9): lessons by theme with readings about people, history and literature (14 of 55 lessons are available), plus a level guide.</li>
+<li><b>Stage 7</b> (HSK 7–9): lessons by theme with readings about people, history and literature (24 of 55 lessons are available), plus a level guide.</li>
 <li><b>Exams</b>: formats explained and mock tests for YCT 1–4, YCT Speaking, HSK 1–6 and HSK 3.0.</li>
 </ol>
 ${BOX('tip', 'Advice', '<p>Do not skip Stage 0, even if it feels slow. Getting sounds and tones right from the start is much easier than repairing bad habits later.</p>')}

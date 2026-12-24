@@ -788,7 +788,7 @@ B|等等，我还没投降呢！|Děngděng, wǒ hái méi tóuxiáng ne!|Tunggu
 A|下棋跟打仗一样，要果断。你想得太久了。|Xià qí gēn dǎzhàng yíyàng, yào guǒduàn. Nǐ xiǎng de tài jiǔ le.|Main catur seperti berperang, harus tegas. Kamu berpikir terlalu lama.
 B|再来一盘！这次你的阵容我看明白了。|Zài lái yì pán! Zhè cì nǐ de zhènróng wǒ kàn míngbai le.|Sekali lagi! Kali ini aku paham susunanmu.
 A|来就来，还是争夺冠军？|Lái jiù lái, háishi zhēngduó guànjūn?|Ayo, memperebutkan juara lagi?
-B|对，谁输谁洗碗！|Duì, shéi shū shéi xǐ wǎn!|Ya, yang kalah cuci piring!` }
+B|对，谁输谁洗碗！|Duì, shéi shū shéi xǐwǎn!|Ya, yang kalah cuci piring!` }
     ],
     reading: { title: '空城计', id: 'Siasat kota kosong', lines: `
 这个故事是小说《三国演义》里最有名的故事之一。|Zhège gùshi shì xiǎoshuō Sān Guó Yǎnyì li zuì yǒumíng de gùshi zhīyī.|Ini salah satu kisah paling terkenal dalam novel “Kisah Tiga Negara”.

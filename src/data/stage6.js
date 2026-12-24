@@ -330,7 +330,7 @@ B|对，心胸别太狭隘，跟庸俗的人生气不值得。|Duì, xīnxiōng 
 战国时候，齐国的国王齐宣王很喜欢听音乐，尤其喜欢听人吹竽。|Zhànguó shíhou, Qíguó de guówáng Qí Xuānwáng hěn xǐhuan tīng yīnyuè, yóuqí xǐhuan tīng rén chuī yú.|Pada Zaman Negara-Negara Berperang, Raja Xuan dari Qi gemar musik, terutama tiupan yu.
 他每次都要三百个人一起吹，这样才热闹。|Tā měi cì dōu yào sānbǎi gèrén yìqǐ chuī, zhèyàng cái rènao.|Setiap kali dia meminta tiga ratus orang meniup bersama supaya meriah.
 有一位南郭先生，又懒惰又爱吹牛，根本不会吹竽。|Yǒu yí wèi Nánguō xiānsheng, yòu lǎnduò yòu ài chuīniú, gēnběn bú huì chuī yú.|Ada seorang Tuan Nanguo yang malas dan suka membual, sama sekali tidak bisa meniup yu.
-他听说以后，就跑到国王那里说：“我吹得好极了，谁听了都会感动。”|Tā tīngshuō yǐhòu, jiù pǎodào guówáng nàlǐ shuō: "Wǒ chuī de hǎo jí le, shéi tīng le dōu huì gǎndòng."|Mendengar itu dia menghadap raja: “Tiupan saya luar biasa, siapa pun yang mendengar akan terharu.”
+他听说以后，就跑到国王那里说：“我吹得好极了，谁听了都会感动。”|Tā tīngshuō yǐhòu, jiù pǎodào guówáng nàlǐ shuō: "Wǒ chuī de hǎo jí le, shéi tīng le dūhuì gǎndòng."|Mendengar itu dia menghadap raja: “Tiupan saya luar biasa, siapa pun yang mendengar akan terharu.”
 国王很高兴，没有考他，就让他参加了乐队。|Guówáng hěn gāoxìng, méiyǒu kǎo tā, jiù ràng tā cānjiā le yuèduì.|Raja senang dan memasukkannya ke orkes tanpa mengujinya.
 从此，南郭先生冒充音乐家，混在三百个人中间。|Cóngcǐ, Nánguō xiānsheng màochōng yīnyuèjiā, hùn zài sānbǎi gèrén zhōngjiān.|Sejak itu Tuan Nanguo menyamar sebagai pemusik di antara tiga ratus orang.
 别人摇头，他也摇头；别人闭眼，他也闭眼，其实一点儿声音也没吹出来。|Biérén yáo tóu, tā yě yáo tóu; biérén bì yǎn, tā yě bì yǎn, qíshí yìdiǎnr shēngyīn yě méi chuī chūlai.|Orang lain menggoyangkan kepala, dia ikut; orang lain memejamkan mata, dia ikut; padahal tidak ada suara yang keluar.
@@ -558,7 +558,7 @@ B|他向我道了歉。可是整个下午，办公室里气氛都很沉闷。|T�
     ],
     dialogs: [
       { title: 'Cucu yang membanggakan', lines: `
-A|王奶奶，听说您孙女考上了北京大学？真争气！|Wáng nǎinai, tīngshuō nín sūnnǚ kǎoshàng le Běijīng dàxué? Zhēn zhēngqì!|Nek Wang, katanya cucu Nenek diterima di Universitas Peking? Membanggakan!
+A|王奶奶，听说您孙女考上了北京大学？真争气！|Wáng nǎinai, tīngshuō nín sūnnǚ kǎoshàng le Běijīng Dàxué? Zhēn zhēngqì!|Nek Wang, katanya cucu Nenek diterima di Universitas Peking? Membanggakan!
 B|是啊，苦尽甘来！我这心里别提多舒畅了。|Shì a, kǔ jìn gān lái! Wǒ zhè xīnli bié tí duō shūchàng le.|Iya, habis susah datang senang! Hati nenek lega bukan main.
 A|您真有福气！儿子儿媳感情融洽，家庭又这么美满。|Nín zhēn yǒu fúqi! Érzi érxí gǎnqíng róngqià, jiātíng yòu zhème měimǎn.|Nenek beruntung! Anak dan menantu akur, keluarganya bahagia.
 B|我这个人知足常乐，一家人快快活活的就好。|Wǒ zhège rén zhī zú cháng lè, yìjiārén kuàikuài huóhuo de jiù hǎo.|Nenek ini orangnya gampang bersyukur, asal sekeluarga riang sudah cukup.
@@ -912,7 +912,7 @@ A|晚上冷，大家睡觉的时候挨近一点儿。|Wǎnshang lěng, dàjiā s
 饮食不规律容易得慢性胃病。|Yǐnshí bù guīlǜ róngyì de mànxìng wèibìng.|Makan tidak teratur mudah menyebabkan sakit lambung kronis.
 奶奶练气功，奶奶说能减慢衰老。|Nǎinai liàn qìgōng, nǎinai shuō néng jiǎnmàn shuāilǎo.|Nenek berlatih qigong; katanya bisa memperlambat penuaan.
 好医生会倾听患者的话，不会有半点儿疏忽。|Hǎo yīshēng huì qīngtīng huànzhě dehuà, bú huì yǒu bàn diǎnr shūhu.|Dokter yang baik mendengarkan pasien dan tidak lalai sedikit pun.
-人老了，视力和记忆都会衰退，这是正常的生理现象。|Rén lǎo le, shìlì hé jìyì dōu huì shuāituì, zhè shì zhèngcháng de shēnglǐ xiànxiàng.|Saat menua, penglihatan dan ingatan menurun; itu gejala fisik yang wajar.
+人老了，视力和记忆都会衰退，这是正常的生理现象。|Rén lǎo le, shìlì hé jìyì dūhuì shuāituì, zhè shì zhèngcháng de shēnglǐ xiànxiàng.|Saat menua, penglihatan dan ingatan menurun; itu gejala fisik yang wajar.
 压力大的时候，身体会分泌更多的激素。|Yālì dà de shíhou, shēntǐ huì fēnmì gèng duō de jīsù.|Saat tertekan, tubuh mengeluarkan lebih banyak hormon.` }
     ],
     dialogs: [
@@ -1032,7 +1032,7 @@ B|可以。不过最重要的还是别熬夜！|Kěyǐ. Búguò zuì zhòngyào 
 每一粒米都是农民辛苦种出来的。|Měi yí lìmǐ dōu shì nóngmín xīnkǔ zhǒng chūlai de.|Setiap butir beras adalah hasil jerih payah petani.
 这种酒的酒精含量不高。|Zhè zhǒng jiǔ de jiǔjīng hánliàng bù gāo.|Kadar alkohol minuman ini tidak tinggi.
 这儿人口稠密，到处是物美价廉的小饭馆。|Zhèr rénkǒu chóumì, dàochù shì wù měi jià lián de xiǎo fànguǎn.|Daerah ini padat penduduk, di mana-mana ada rumah makan kecil yang enak dan murah.
-傍晚，村子里家家户户的炉灶都点着了，炊烟慢慢升起来。|Bàngwǎn, cūnzi li jiājiā hùhù de lúzào dōu diǎn zháo le, chuīyān mànmàn shēng qǐlai.|Senja hari tungku setiap rumah di desa menyala dan asap dapur naik perlahan.` }
+傍晚，村子里家家户户的炉灶都点着了，炊烟慢慢升起来。|Bàngwǎn, cūnzi li jiā jiā hù hù de lúzào dōu diǎn zháo le, chuīyān mànmàn shēng qǐlai.|Senja hari tungku setiap rumah di desa menyala dan asap dapur naik perlahan.` }
     ],
     dialogs: [
       { title: 'Makan hotpot', lines: `

@@ -182,7 +182,7 @@ A|周末来我家吃饭吧，我妈做的菜也不错！|Zhōumò lái wǒ jiā 
 这本书影响了一代以至几代人。|Zhè běnshū yǐngxiǎng le yí dài yǐzhì jǐ dài rén.|Buku ini memengaruhi satu bahkan beberapa generasi.` },
       { t: 'Tak sadar: 不由得, 不禁, 不免, 未免', zh: '不由得笑了 · 不禁哭了 · 不免紧张 · 未免太…了', p: '<b>未免</b> menyatakan keberatan halus.',
         ex: `想起往事，她不由得哭了。|Xiǎngqǐ wǎngshì, tā bùyóude kū le.|Teringat masa lalu, tanpa sadar dia menangis.
-看到这儿，我不禁笑出声来。|Kàndào zhèr, wǒ bùjīn xiàochū shēng lái.|Membaca sampai sini saya tak tahan untuk tertawa.
+看到这儿，我不禁笑出声来。|Kàndào zhèr, wǒ bùjīn xiào chūshēng lái.|Membaca sampai sini saya tak tahan untuk tertawa.
 第一次上台，不免有些紧张。|Dì-yī cì shàngtái, bùmiǎn yǒuxiē jǐnzhāng.|Pertama kali naik panggung, wajar agak gugup.
 你这样说，未免太过分了。|Nǐ zhèyàng shuō, wèimiǎn tài guòfèn le.|Bicara begitu, agak keterlaluan.` },
       { t: 'Penalaran: 况且, 尚且, 倘若, 无非, 终究', zh: 'A 尚且…，何况 B… · 倘若…，就…', p: '<b>况且</b> menambah alasan. <b>尚且…何况</b> = A saja…, apalagi B.',
@@ -353,7 +353,7 @@ A|别客气，请我吃碗面就行。|Bié kèqi, qǐng wǒ chī wǎn miàn ji�
 武陵有一个渔民，有一天划着小船沿着小河走，忘了走了多远。忽然，他看见一片桃花林，两边没有别的树，花瓣落了一地，美丽异常。|Wǔlíng yǒu yí ge yúmín, yǒu yì tiān huá zhe xiǎochuán yán zhe xiǎohé zǒu, wàng le zǒu le duō yuǎn. Hūrán, tā kànjiàn yí piàn táohuā lín, liǎngbiān méiyǒu biéde shù, huābàn là le yí de, měilì yìcháng.|Di Wuling ada seorang nelayan. Suatu hari dia mendayung menyusuri sungai kecil sampai lupa sejauh mana. Tiba-tiba dia melihat hutan bunga persik; di kedua tepinya tak ada pohon lain, kelopak berguguran di tanah, luar biasa indah.
 树林的尽头是一座山，山上有个小洞。他下了船，从洞口走进去。开始的时候很狭窄，只能走一个人；又走了几十步，前面忽然开阔起来。|Shùlín de jìntóu shì yí zuò shān, shān shang yǒu ge xiǎo dòng. Tā xià le chuán, cóng dòngkǒu zǒu jìnqu. Kāishǐ de shíhou hěn xiázhǎi, zhǐ néng zǒu yí ge rén; yòu zǒu le jǐshí bù, qiánmiàn hūrán kāikuò qǐlai.|Di ujung hutan ada gunung dengan lubang kecil. Dia turun dari perahu dan masuk. Mula-mula sempit, hanya cukup seorang; beberapa puluh langkah kemudian, di depannya tiba-tiba terbuka luas.
 土地平坦，房子整齐，田里有人种地，老人和孩子都很快乐。|Tǔdì píngtǎn, fángzi zhěngqí, tián li yǒu rén zhòng dì, lǎorén hé háizi dōu hěn kuàilè.|Tanahnya datar, rumah-rumahnya rapi, orang bertani di ladang, orang tua dan anak-anak gembira.
-村里人看见他，非常惊讶，马上请他到家里喝酒吃饭。他们说：“我们的祖先为了躲避战争，带着家人来到这里，再也没有出去过。现在外面是什么朝代？”|Cūn li rén kànjiàn tā, fēicháng jīngyà, mǎshàng qǐng tā dào jiā li hē jiǔ chī fàn. Tāmen shuō: "Wǒmen de zǔxiān wèile duǒ bì zhànzhēng, dài zhe jiārén láidào zhèlǐ, zài yě méiyǒu chūqu guo. Xiànzài wàimiàn shì shénme cháodài?"|Penduduk desa terkejut melihatnya dan segera mengundangnya makan minum. Kata mereka: “Leluhur kami membawa keluarga ke sini untuk menghindari perang dan tak pernah keluar lagi. Sekarang di luar dinasti apa?”
+村里人看见他，非常惊讶，马上请他到家里喝酒吃饭。他们说：“我们的祖先为了躲避战争，带着家人来到这里，再也没有出去过。现在外面是什么朝代？”|Cūn li rén kànjiàn tā, fēicháng jīngyà, mǎshàng qǐng tā dào jiā li hē jiǔ chī fàn. Tāmen shuō: "Wǒmen de zǔxiān wèile duǒbì zhànzhēng, dài zhe jiārén láidào zhèlǐ, zài yě méiyǒu chūqu guo. Xiànzài wàimiàn shì shénme cháodài?"|Penduduk desa terkejut melihatnya dan segera mengundangnya makan minum. Kata mereka: “Leluhur kami membawa keluarga ke sini untuk menghindari perang dan tak pernah keluar lagi. Sekarang di luar dinasti apa?”
 渔民住了几天才离开。村里人说：“这里的事，不值得对外面的人说。”|Yúmín zhù le jǐ tiāncái líkāi. Cūn li rén shuō: "Zhèlǐ de shì, bù zhídé duì wàimiàn de rén shuō."|Nelayan itu tinggal beberapa hari lalu pergi. Penduduk berkata: “Tentang tempat ini, tak perlu diceritakan kepada orang luar.”
 可是他一路上做了记号，回去就告诉了别人。奇怪的是，后来谁也找不到那条路了。|Kěshì tā yí lùshang zuò le jìhao, huíqu jiù gàosu le biérén. Qíguài de shì, hòulái shéi yě zhǎobudào nà tiáo lù le.|Namun sepanjang jalan dia membuat tanda dan sepulangnya bercerita kepada orang lain. Anehnya, kemudian tak seorang pun bisa menemukan jalan itu.
 直到今天，中国人还把美好、安静的地方叫作“世外桃源”。|Zhí dào jīntiān, Zhōngguó rén hái bǎ měihǎo, ānjìng de dìfang jiào zuò "shì wài táoyuán".|Sampai sekarang orang Tiongkok menyebut tempat yang indah dan tenang “negeri persik di luar dunia”.`,
@@ -590,7 +590,7 @@ A|我想辞职开一家小店，你给我参谋参谋。|Wǒ xiǎng cízhí kāi
 B|本钱够吗？|Běnqián gòu ma?|Modalnya cukup?
 A|够开半年的。大不了再回来上班。|Gòu kāi bàn nián de. Dàbùliǎo zài huílai shàng bān.|Cukup untuk setengah tahun. Paling-paling kembali kerja lagi.
 B|你家人支持吗？|Nǐ jiārén zhīchí ma?|Keluargamu mendukung?
-A|我爱人没有顾虑，就是我妈颇不放心。|Wǒ ài ren méiyǒu gùlǜ, jiù shì wǒ mā pō bú fàng xīn.|Pasanganku tidak khawatir, hanya ibuku yang agak cemas.
+A|我爱人没有顾虑，就是我妈颇不放心。|Wǒ àiren méiyǒu gùlǜ, jiù shì wǒ mā pō bú fàng xīn.|Pasanganku tidak khawatir, hanya ibuku yang agak cemas.
 B|那就姑且试试吧，不尝试怎么知道行不行？|Nà jiù gūqiě shìshi ba, bù chángshì zěnme zhīdào xíng bu xíng?|Kalau begitu coba saja dulu, tanpa mencoba mana tahu bisa atau tidak?
 A|有你这句话，我就更有信心了！|Yǒu nǐ zhè jù huà, wǒ jiù gèng yǒu xìnxīn le!|Mendengar kata-katamu aku makin percaya diri!` }
     ],
@@ -800,7 +800,7 @@ A|下次叫上我吧！|Xiàcì jiào shàng wǒ ba!|Lain kali ajak aku!` }
         ex: `他一边削橙子，一边看电视。|Tā yìbiān xiāo chéngzi, yìbiān kàn diànshì.|Dia mengupas jeruk sambil menonton TV.
 天冷，把扣子扣好。|Tiān lěng, bǎ kòuzi kòuhǎo.|Dingin, kancingkan bajumu baik-baik.
 小狗跑过，水溅了我一身。|Xiǎogǒu pǎo guo, shuǐ jiàn le wǒ yì shēn.|Anak anjing berlari lewat, airnya memercikiku.
-过泼水节的时候，大家互相泼水。|Guò Pōshuǐjié de shíhou, dàjiā hùxiāng pō shuǐ.|Saat Festival Air semua orang saling menyiramkan air.
+过泼水节的时候，大家互相泼水。|Guò Pōshuǐjié de shíhou, dàjiā hùxiāng pōshuǐ.|Saat Festival Air semua orang saling menyiramkan air.
 桌子上铺着绣花的桌布。|Zhuōzi shang pū zhe xiùhuā de zhuōbù.|Di meja terhampar taplak bersulam.
 她把头发染成了红色。|Tā bǎ tóufa rǎnchéng le hóngsè.|Dia mengecat rambutnya merah.
 风掀起了窗帘，吊着的灯摇来摇去。|Fēng xiānqǐ le chuānglián, diào zhe de dēng yáo lái yáo qù.|Angin menyingkap tirai, lampu gantung bergoyang-goyang.` },

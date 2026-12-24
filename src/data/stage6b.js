@@ -196,7 +196,7 @@ B|别急，我会！你先去化妆，十分钟就好。|Bié jí, wǒ huì! Nǐ
 飞机舱里很安静。|Fēijī cāng li hěn ānjìng.|Kabin pesawat sunyi.
 新的团队需要一段时间磨合。|Xīn de tuánduì xūyào yí duàn shíjiān móhé.|Tim baru butuh waktu untuk saling menyesuaikan.
 他的成绩超越了所有对手。|Tā de chéngjì chāoyuè le suǒyǒu duìshǒu.|Hasilnya melampaui semua lawan.
-公共场所不能抽烟。|Gōnggòng chǎngsuǒ bù néng chōu yān.|Dilarang merokok di tempat umum.` }
+公共场所不能抽烟。|Gōng gòng chǎng suǒ bù néng chōu yān.|Dilarang merokok di tempat umum.` }
     ],
     dialogs: [
       { title: 'Mobil mogok', lines: `
@@ -301,7 +301,7 @@ B|也行，明天再来取车。|Yě xíng, míngtiān zài lái qǔ chē.|Boleh
 蔚蓝的大海上波涛汹涌。|Wèilán de dàhǎi shang bōtāo xiōngyǒng.|Di laut yang biru, gelombang besar bergolak.
 小船随着波浪轻轻摇摆。|Xiǎochuán suízhe bōlàng qīngqīng yáobǎi.|Perahu kecil bergoyang lembut mengikuti ombak.` },
       { t: 'Nama dan kenyataan: 名副其实', zh: '名副其实的 + N', p: 'Dipakai untuk memuji. Lawannya 名不副实.',
-        ex: `成都平原土地肥，是名副其实的好地方。|Chéngdū píngyuán tǔdì féi, shì míng fù qí shí de hǎo dìfang.|Dataran Chengdu tanahnya subur, sungguh tempat yang baik.
+        ex: `成都平原土地肥，是名副其实的好地方。|Chéngdū Píngyuán tǔdì féi, shì míng fù qí shí de hǎo dìfang.|Dataran Chengdu tanahnya subur, sungguh tempat yang baik.
 四川盆地周围都是高山，南边多丘陵。|Sìchuān péndì zhōuwéi dōu shì gāoshān, nánbiān duō qiūlíng.|Cekungan Sichuan dikelilingi gunung tinggi, bagian selatannya banyak bukit.
 这片沼泽很危险，没有向导不能进去。|Zhè piàn zhǎozé hěn wēixiǎn, méiyǒu xiàngdǎo bù néng jìnqu.|Rawa ini berbahaya, tanpa pemandu tidak boleh masuk.
 沿海的小镇有一座古老的城堡，像童话里一样迷人。|Yánhǎi de xiǎozhèn yǒu yí zuò gǔlǎo de chéngbǎo, xiàng tónghuà li yíyàng mírén.|Kota kecil di pesisir itu punya kastel tua yang memikat seperti dalam dongeng.
@@ -405,7 +405,7 @@ B|你说得我也想去了。|Nǐ shuō de wǒ yě xiǎng qù le.|Mendengar ceri
 人们建了大坝，用来防御洪水。|Rénmen jiàn le dàbà, yònglái fángyù hóngshuǐ.|Orang membangun bendungan untuk menangkal banjir.
 现在补救还来得及，可以挽回一些损失。|Xiànzài bǔjiù hái láidejí, kěyǐ wǎnhuí yìxiē sǔnshī.|Sekarang masih sempat diperbaiki, sebagian kerugian bisa diselamatkan.` },
       { t: 'Akan dan di ambang: 即将, 濒临, 降临', zh: '即将 + V · 濒临 + 灭绝 / 毁灭', p: '<b>即将</b> = 就要 (tulisan). <b>濒临</b> untuk keadaan gawat.',
-        ex: `一场风暴即将到来。|Yì cháng fēngbào jíjiāng dào lái.|Sebuah badai segera tiba.
+        ex: `一场风暴即将到来。|Yì chǎng fēngbào jíjiāng dào lái.|Sebuah badai segera tiba.
 这种动物濒临灭绝。|Zhè zhǒng dòngwù bīnlín mièjué.|Hewan ini di ambang kepunahan.
 夜幕降临，浓雾笼罩着城市。|Yèmù jiànglín, nóngwù lǒngzhào zhe chéngshì.|Malam tiba, kabut tebal menyelimuti kota.` },
       { t: 'Cuaca: 炎热, 严寒, 摄氏度, 幅度', zh: '零下二十摄氏度 · 变化幅度大', p: '<b>零下</b> = di bawah nol.',
@@ -413,7 +413,7 @@ B|你说得我也想去了。|Nǐ shuō de wǒ yě xiǎng qù le.|Mendengar ceri
 明天气温下降幅度很大，最低零下十摄氏度。|Míngtiān qìwēn xià jiàng fúdù hěn dà, zuì dī líng xià shí shèshìdù.|Besok suhu turun tajam, terendah minus sepuluh derajat Celsius.
 山越高，气压越低。|Shān yuè gāo, qìyā yuè dī.|Makin tinggi gunung, makin rendah tekanan udaranya.
 大雪覆盖了村庄，到了春天才慢慢融化。|Dàxuě fùgài le cūnzhuāng, dào le chūntiān cái mànmàn rónghuà.|Salju tebal menutupi desa dan baru mencair saat musim semi.
-昨天下了一场冰雹，很多庄稼被摧残了。|Zuótiān xià le yì cháng bīngbáo, hěn duō zhuāngjia bèi cuīcán le.|Kemarin turun hujan es, banyak tanaman rusak parah.` },
+昨天下了一场冰雹，很多庄稼被摧残了。|Zuótiān xià le yì chǎng bīngbáo, hěn duō zhuāngjia bèi cuīcán le.|Kemarin turun hujan es, banyak tanaman rusak parah.` },
       { t: 'Kebakaran dan ledakan: 消防, 爆炸, 熄灭, 弥漫', zh: '消防员 · 大火被扑灭', p: '<b>消防员</b> = petugas pemadam.',
         ex: `工厂突然爆炸，空气中弥漫着黑烟。|Gōngchǎng tūrán bàozhà, kōngqì zhōng mímàn zhe hēiyān.|Pabrik tiba-tiba meledak, asap hitam memenuhi udara.
 经过一夜的努力，大火终于熄灭了。|Jīngguò yí yè de nǔlì, dàhuǒ zhōngyú xīmiè le.|Setelah berjuang semalaman, api akhirnya padam.
@@ -539,7 +539,7 @@ B|是啊，飞禽走兽什么都有。你看那只鸽子，跟真的一样。|Sh
 A|这些贝壳真漂亮，是从哪儿来的？|Zhèxiē bèiké zhēn piàoliang, shì cóng nǎr lái de?|Kerang-kerang ini cantik sekali, dari mana?
 B|是从南海收集来的，有几百个品种呢。|Shì cóng Nán Hǎi shōují lái de, yǒu jǐbǎi ge pǐnzhǒng ne.|Dikumpulkan dari Laut Cina Selatan, ada ratusan jenis.
 A|老师，为什么有的动物没有了？|Lǎoshī, wèishénme yǒude dòngwù méiyǒu le?|Pak/Bu, kenapa ada hewan yang punah?
-B|有的是因为环境变了，有的是因为人类打猎太多。|Yǒude shì yīnwèi huánjìng biàn le, yǒude shì yīnwèi rénlèi dǎliè tài duō.|Ada yang karena lingkungan berubah, ada yang karena manusia terlalu banyak berburu.
+B|有的是因为环境变了，有的是因为人类打猎太多。|Yǒude shì yīnwèi huánjìngbiàn le, yǒude shì yīnwèi rénlèi dǎliè tài duō.|Ada yang karena lingkungan berubah, ada yang karena manusia terlalu banyak berburu.
 A|那我们要好好儿保护它们。|Nà wǒmen yào hǎohāor bǎohù tāmen.|Kalau begitu kita harus menjaga mereka baik-baik.` }
     ],
     reading: { title: '拔苗助长', id: 'Menarik bibit agar cepat tumbuh', lines: `

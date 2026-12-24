@@ -577,7 +577,7 @@ A|真的？他姐姐下个月论文答辩，也想当老师。|Zhēn de? Tā ji�
 B|一家两位老师，太好了！|Yì jiā liǎng wèi lǎoshī, tài hǎo le!|Satu keluarga dua guru, hebat!` }
     ],
     reading: { title: '孟母三迁', id: 'Ibu Mengzi tiga kali pindah', lines: `
-孟子是中国古代伟大的思想家。他很小的时候父亲就去世了，是母亲一个人把他养大的。|Mèngzǐ shì Zhōngguó gǔdài wěidà de sīxiǎng jiā. Tā hěn xiǎo de shíhou fùqīn jiù qùshì le, shì mǔqīn yí ge rén bǎ tā yǎng dà de.|Mengzi adalah pemikir besar Tiongkok kuno. Ayahnya wafat saat dia kecil, ibunya seorang diri membesarkannya.
+孟子是中国古代伟大的思想家。他很小的时候父亲就去世了，是母亲一个人把他养大的。|Mèngzǐ shì Zhōngguó gǔdài wěidà de sīxiǎng jiā. Tā hěn xiǎo de shíhou fùqīn jiù qùshì le, shì mǔqīn yí ge rén bǎ tā yǎngdà de.|Mengzi adalah pemikir besar Tiongkok kuno. Ayahnya wafat saat dia kecil, ibunya seorang diri membesarkannya.
 开始的时候，他们住在墓地附近。孟子和小朋友们天天学大人跪拜、哭泣。母亲看了，摇摇头说：“这个地方不适合我的孩子。”|Kāishǐ de shíhou, tāmen zhù zài mùdì fùjìn. Mèngzǐ hé xiǎo péngyoumen tiāntiān xué dàren guìbài, kūqì. Mǔqīn kàn le, yáoyao tóu shuō: "Zhège dìfang bú shìhé wǒ de háizi."|Awalnya mereka tinggal dekat pemakaman. Mengzi dan teman-temannya tiap hari meniru orang dewasa bersujud dan menangis. Ibunya menggeleng: “Tempat ini tidak cocok untuk anakku.”
 他们搬到了市场旁边。没过几天，孟子又学会了做买卖，一会儿大声叫卖，一会儿讨价还价。|Tāmen bāndào le shìchǎng pángbiān. Méi guo jǐ tiān, Mèngzǐ yòu xuéhuì le zuò mǎi mài, yíhuìr dàshēng jiào mài, yíhuìr tǎojiàhuánjià.|Mereka pindah ke sebelah pasar. Tak berapa hari, Mengzi pandai meniru pedagang: sebentar menjajakan, sebentar tawar-menawar.
 母亲说：“这个地方也不适合我的孩子。”于是他们又搬家了。|Mǔqīn shuō: "Zhège dìfang yě bú shìhé wǒ de háizi." Yúshì tāmen yòu bān jiā le.|Kata ibunya: “Tempat ini juga tidak cocok untuk anakku.” Maka mereka pindah lagi.
@@ -1135,7 +1135,7 @@ A|明天是足球赛，咱们早点儿去占座位！|Míngtiān shì zúqiúsà
     ],
     dialogs: [
       { title: 'Hari pertama kerja', lines: `
-A|欢迎你！我是老张，在这儿干了二十年了。|Huānyíng nǐ! Wǒ shì lǎozhāng, zài zhèr gàn le èrshí nián le.|Selamat datang! Saya Lao Zhang, sudah dua puluh tahun di sini.
+A|欢迎你！我是老张，在这儿干了二十年了。|Huānyíng nǐ! Wǒ shì Lǎo Zhāng, zài zhèr gàn le èrshí nián le.|Selamat datang! Saya Lao Zhang, sudah dua puluh tahun di sini.
 B|您是资深员工，以后请多指教！|Nín shì zīshēn yuángōng, yǐhòu qǐng duō zhǐjiào!|Bapak/Ibu karyawan senior, mohon bimbingannya!
 A|别客气。你的职位是助理，主要的职务我来给你交代一下。|Bié kèqi. Nǐ de zhíwèi shì zhùlǐ, zhǔyào de zhíwù wǒ lái gěi nǐ jiāodài yíxià.|Jangan sungkan. Posisimu asisten, tugas utamanya saya jelaskan.
 B|好的，我记一下。|Hǎo de, wǒ jì yíxià.|Baik, saya catat.

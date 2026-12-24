@@ -74,12 +74,11 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
 融合|rónghé|berpadu|6
 深远|shēnyuǎn|jangka panjang (pengaruh)|6
 统筹|tǒngchóu|mengoordinasikan|6
-衍生|yǎnshēng|turunan|6
-优化|yōuhuà|mengoptimalkan|6`
+衍生|yǎnshēng|turunan|6`
 });
 
 stage({
-  id: 's7', no: 7, guide: true, lessons: S7, soon: 'Baru 14 dari 55 pelajaran Tahap 7 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Profesional', zh: '高等', lv: 'var(--lv7)',
+  id: 's7', no: 7, guide: true, lessons: S7, soon: 'Baru 24 dari 55 pelajaran Tahap 7 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Profesional', zh: '高等', lv: 'var(--lv7)',
   targets: ['HSK 3.0 · 7–9'],
   blurb: 'Level baru HSK 3.0: ±11.000 kata, 3.000+ hanzi. Satu ujian, skor menentukan level 7, 8 atau 9. Termasuk berbicara dan menerjemahkan.',
   html: () => `
