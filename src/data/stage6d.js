@@ -206,7 +206,7 @@ B|您真会精打细算！四块五，不能再低了。|Nín zhēn huì jīng d
 A|好，成交！有现成的吗？|Hǎo, chéngjiāo! Yǒu xiànchéng de ma?|Oke, deal! Barangnya ready?
 B|仓库里有，今天就能送。|Cāngkù li yǒu, jīntiān jiù néng sòng.|Ada di gudang, hari ini bisa dikirim.
 A|第一次交易，希望合作愉快。|Dì yī cì jiāoyì, xīwàng hézuò yúkuài.|Transaksi pertama, semoga kerja samanya menyenangkan.
-B|您放心，我从来不推销质量差的东西。|Nín fàng xīn, wǒ cónglái bù tuīxiāo zhìliàng chà de dōngxi.|Tenang, saya tidak pernah menawarkan barang jelek.` }
+B|您放心，我从来不推销质量差的东西。|Nín fàng xīn, wǒ cóngláibù tuīxiāo zhìliàng chà de dōngxi.|Tenang, saya tidak pernah menawarkan barang jelek.` }
     ],
     reading: { title: '买椟还珠', id: 'Membeli kotaknya, mengembalikan mutiaranya', lines: `
 从前，有一个楚国的商人，他有一颗很珍贵的珍珠，想到郑国去卖。|Cóngqián, yǒu yí ge Chǔguó de shāngrén, tā yǒu yì kē hěn zhēnguì de zhēnzhū, xiǎngdào Zhèngguó qù mài.|Dahulu ada pedagang dari negeri Chu yang punya mutiara sangat berharga dan ingin menjualnya di negeri Zheng.
@@ -656,7 +656,7 @@ B|以后看时事新闻，要找可靠的媒体。|Yǐhòu kàn shíshì xīnwé
 这个国家历史上多次受到侵略。|Zhège guójiā lìshǐ shang duō cì shòudào qīnlüè.|Negara ini berkali-kali diserbu dalam sejarahnya.
 长城是中国最有名的文化遗产。|Chángchéng shì Zhōngguó zuì yǒumíng de wénhuà yíchǎn.|Tembok Besar adalah warisan budaya paling terkenal di Tiongkok.
 墙上残留着昔日的颜色，能看出人物的轮廓。|Qiáng shang cánliú zhe xīrì de yánsè, néng kànchū rénwù de lúnkuò.|Di dinding tersisa warna masa lampau, garis bentuk tokohnya masih tampak.
-京剧起源于清代，一直延续到今天。|Jīngjù qǐyuán yú Qīngdài, yìzhí yánxù dào jīntiān.|Opera Beijing berasal dari zaman Qing dan berlanjut sampai sekarang.
+京剧起源于清代，一直延续到今天。|Jīngjù qǐ yuányú Qīngdài, yìzhí yánxù dào jīntiān.|Opera Beijing berasal dari zaman Qing dan berlanjut sampai sekarang.
 专家用电脑还原了古城的样子。|Zhuānjiā yòng diànnǎo huányuán le gǔchéng de yàngzi.|Ahli mengembalikan rupa kota kuno itu dengan komputer.` },
       { t: 'Masyarakat lama: 封建, 贵族, 奴隶, 儒家', zh: '封建社会 · 儒家思想', p: '',
         ex: `在封建社会，贵族很富有，奴隶没有自由。|Zài fēngjiàn shèhuì, guìzú hěn fùyǒu, núlì méiyǒu zìyóu.|Dalam masyarakat feodal, bangsawan kaya raya dan budak tak punya kebebasan.
@@ -759,7 +759,7 @@ B|我大学学的是考古！|Wǒ dàxué xué de shì kǎogǔ!|Aku kuliah arkeo
 医生把他从死亡的边缘拉了回来。|Yīshēng bǎ tā cóng sǐwáng de biānyuán lā le huílai.|Dokter menariknya kembali dari ambang maut.` },
       { t: 'Perang: 进攻, 包围, 撤退, 投降, 俘虏', zh: '包围敌人 · 向后撤退 · 向…投降', p: '',
         ex: `敌人被包围以后，只好投降。|Dírén bèi bāowéi yǐhòu, zhǐhǎo tóuxiáng.|Setelah dikepung, musuh terpaksa menyerah.
-军队趁着黑夜撤退，有人留下来掩护。|Jūnduì chèn zhe hēiyè chètuì, yǒu rén liúxià lái yǎnhù.|Tentara mundur di malam gelap, sebagian tinggal untuk melindungi.
+军队趁着黑夜撤退，有人留下来掩护。|Jūnduì chènzhe hēiyè chètuì, yǒu rén liúxià lái yǎnhù.|Tentara mundur di malam gelap, sebagian tinggal untuk melindungi.
 这场战役俘虏了三千人。|Zhè chǎng zhànyì fúlǔ le sānqiān rén.|Dalam pertempuran ini tiga ribu orang ditawan.
 他们在山谷里埋伏，没有暴露自己的位置。|Tāmen zài shāngǔ li máifú, méiyǒu bàolù zìjǐ de wèizhi.|Mereka bersembunyi di lembah tanpa membongkar posisinya.` },
       { t: 'Berjasa: 英勇, 壮烈, 牺牲, 捍卫', zh: '英勇战斗 · 壮烈牺牲', p: '<b>牺牲</b> juga umum: 牺牲休息时间.',
@@ -773,7 +773,7 @@ B|我大学学的是考古！|Wǒ dàxué xué de shì kǎogǔ!|Aku kuliah arkeo
 国防需要先进的武器、舰艇和导弹。|Guófáng xūyào xiānjìn de wǔqì, jiàntǐng hé dǎodàn.|Pertahanan negara memerlukan senjata, kapal perang dan peluru kendali yang canggih.
 火药是中国古代的发明。|Huǒyào shì Zhōngguó gǔdài de fāmíng.|Mesiu adalah penemuan Tiongkok kuno.
 司令动员大家参加军事演习。|Sīlìng dòngyuán dàjiā cānjiā jūnshì yǎnxí.|Panglima mengerahkan semua ikut latihan militer.
-每逢节日，警察都要加强戒备。|Měi féng jiérì, jǐngchá dōu yào jiāqiáng jièbèi.|Setiap hari raya polisi meningkatkan kesiagaan.
+每逢节日，警察都要加强戒备。|Měiféng jiérì, jǐngchá dōu yào jiāqiáng jièbèi.|Setiap hari raya polisi meningkatkan kesiagaan.
 侦探发现，那个商人是间谍。|Zhēntàn fāxiàn, nàge shāngrén shì jiàndié.|Detektif menemukan bahwa pedagang itu mata-mata.
 他说到做到，在公司里很有威信。|Tā shuōdào zuò dào, zài gōngsī li hěn yǒu wēixìn.|Dia menepati ucapannya, sangat berwibawa di kantor.
 河水上涨，道路被封闭了，港口也被封锁了。|Héshuǐ shàng zhǎng, dàolù bèi fēngbì le, gǎngkǒu yě bèi fēngsuǒ le.|Air sungai naik, jalan ditutup, pelabuhan pun diblokade.
@@ -796,7 +796,7 @@ B|对，谁输谁洗碗！|Duì, shéi shū shéi xǐwǎn!|Ya, yang kalah cuci p
 大家吓得脸都白了。诸葛亮想了想，说：“别怕，听我的。”|Dàjiā xià de liǎn dōu bái le. Zhūgě Liàng xiǎng le xiǎng, shuō: "Bié pà, tīng wǒ de."|Semua pucat ketakutan. Zhuge Liang berpikir sejenak dan berkata: “Jangan takut, ikuti aku.”
 他让士兵把旗子都收起来，不许大声说话，又把四个城门全部打开，每个门口派二十个人扮成老百姓扫地。|Tā ràng shìbīng bǎ qízi dōu shōu qǐlai, bù xǔ dàshēng shuō huà, yòu bǎ sì ge chéngmén quánbù dǎkāi, měi ge ménkǒu pài èrshí gèrén bànchéng lǎobǎixìng sǎodì.|Dia menyuruh menurunkan semua bendera, melarang bicara keras, membuka keempat gerbang, dan menempatkan dua puluh orang menyamar sebagai rakyat yang menyapu di tiap gerbang.
 他自己呢，带着一把琴坐到城楼上，不慌不忙地弹了起来。|Tā zìjǐ ne, dài zhe yì bǎ qín zuòdào chénglóu shang, bù huāng bù máng de tán le qǐlai.|Dia sendiri membawa qin, duduk di menara kota, dan memetiknya dengan tenang.
-司马懿来到城下，看见诸葛亮笑着弹琴，心里很怀疑：“他一生小心，从来不冒险。城门开着，里面一定有埋伏！”|Sīmǎ Yì láidào chéng xià, kànjiàn Zhūgě Liàng xiào zhe tánqín, xīnli hěn huáiyí: "Tā yì shēng xiǎoxīn, cónglái bú màoxiǎn. Chéngmén kāi zhe, lǐmiàn yídìng yǒu máifú!"|Sima Yi tiba di bawah kota dan melihat Zhuge Liang memetik qin sambil tersenyum. Dia curiga: “Seumur hidup dia hati-hati, tak pernah ambil risiko. Gerbang terbuka, pasti ada jebakan!”
+司马懿来到城下，看见诸葛亮笑着弹琴，心里很怀疑：“他一生小心，从来不冒险。城门开着，里面一定有埋伏！”|Sīmǎ Yì láidào chéng xià, kànjiàn Zhūgě Liàng xiào zhe tánqín, xīnli hěn huáiyí: "Tā yì shēng xiǎoxīn, cóngláibù màoxiǎn. Chéngmén kāi zhe, lǐmiàn yídìng yǒu máifú!"|Sima Yi tiba di bawah kota dan melihat Zhuge Liang memetik qin sambil tersenyum. Dia curiga: “Seumur hidup dia hati-hati, tak pernah ambil risiko. Gerbang terbuka, pasti ada jebakan!”
 于是，他果断地下令：“快撤退！”十五万人马上走了。|Yúshì, tā guǒduàn de xiàlìng: "Kuài chètuì!" Shíwǔ wàn rén mǎshàng zǒu le.|Maka dia segera memerintahkan: “Cepat mundur!” Seratus lima puluh ribu orang pun pergi.
 诸葛亮擦擦手上的汗，对大家说：“他太了解我了，所以才不敢进来。”|Zhūgě Liàng cāca shǒu shang de hàn, duì dàjiā shuō: "Tā tài liǎojiě wǒ le, suǒyǐ cái bù gǎn jìnlai."|Zhuge Liang menyeka keringat di tangannya dan berkata: “Dia terlalu mengenalku, justru karena itu dia tak berani masuk.”`,
       qs: [
@@ -1035,7 +1035,7 @@ B|行，那我签了。|Xíng, nà wǒ qiān le.|Oke, saya tanda tangan.` }
 那个人马上被抓住，交给张释之审判。他说：“我听说皇帝要来，就躲到桥下。等了很久，以为已经过去了，就出来了，没想到正好碰上。”|Nàge rén mǎshàng bèi zhuāzhù, jiāogěi Zhāng Shìzhī shěnpàn. Tā shuō: "Wǒ tīngshuō huángdì yào lái, jiù duǒdào qiáo xià. Děng le hěn jiǔ, yǐwéi yǐjīng guòqù le, jiù chūlai le, méi xiǎngdào zhènghǎo pèngshang."|Orang itu segera ditangkap dan diserahkan kepada Zhang untuk diadili. Katanya: “Saya dengar kaisar akan lewat, jadi bersembunyi di bawah jembatan. Lama menunggu, saya kira sudah lewat, ternyata malah berpapasan.”
 张释之查清楚以后，依据法律，判他交一笔罚款。|Zhāng Shìzhī chá qīngchu yǐhòu, yījù fǎlǜ, pàn tā jiāo yì bǐ fákuǎn.|Setelah memeriksa, Zhang berdasarkan hukum menjatuhkan denda.
 皇帝很生气：“他吓了我的马！幸亏这匹马温和，不然我早就受伤了。你竟然只让他交钱？”|Huángdì hěn shēng qì: "Tā xià le wǒ de mǎ! Xìngkuī zhè pǐ mǎ wēnhé, bùrán wǒ zǎojiù shòu shāng le. Nǐ jìngrán zhǐ ràng tā jiāoqián?"|Kaisar marah: “Dia mengagetkan kudaku! Untung kudanya jinak, kalau tidak aku sudah terluka. Kamu cuma menyuruhnya bayar?”
-张释之平静地说：“法律是皇帝和天下人共同遵守的。法律这样规定，我就这样判。如果因为您生气就加重，老百姓以后还怎么相信法律呢？”|Zhāng Shìzhī píngjìng de shuō: "Fǎlǜ shì huángdì hé tiān xià rén gòngtóng zūnshǒu de. Fǎlǜ zhèyàng guīdìng, wǒ jiù zhèyàng pàn. Rúguǒ yīnwèi nín shēng qì jiù jiāzhòng, lǎobǎixìng yǐhòu hái zěnme xiāngxìn fǎlǜ ne?"|Zhang menjawab tenang: “Hukum dipatuhi bersama oleh kaisar dan rakyat. Begitu bunyi hukum, begitu putusan saya. Kalau diperberat hanya karena Baginda marah, bagaimana rakyat bisa percaya pada hukum?”
+张释之平静地说：“法律是皇帝和天下人共同遵守的。法律这样规定，我就这样判。如果因为您生气就加重，老百姓以后还怎么相信法律呢？”|Zhāng Shìzhī píngjìng de shuō: "Fǎlǜ shì huángdì hé tiānxià rén gòngtóng zūnshǒu de. Fǎlǜ zhèyàng guīdìng, wǒ jiù zhèyàng pàn. Rúguǒ yīnwèi nín shēng qì jiù jiāzhòng, lǎobǎixìng yǐhòu hái zěnme xiāngxìn fǎlǜ ne?"|Zhang menjawab tenang: “Hukum dipatuhi bersama oleh kaisar dan rakyat. Begitu bunyi hukum, begitu putusan saya. Kalau diperberat hanya karena Baginda marah, bagaimana rakyat bisa percaya pada hukum?”
 皇帝想了很久，说：“你判得对。”|Huángdì xiǎng le hěn jiǔ, shuō: "Nǐ pàn de duì."|Kaisar berpikir lama lalu berkata: “Putusanmu benar.”`,
       qs: [
         ['那个人为什么躲在桥下？', '听说皇帝要来', '想抢皇帝的东西', '天下雨了', '在桥下钓鱼', 'Teks: 我听说皇帝要来，就躲到桥下.'],

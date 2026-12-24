@@ -433,7 +433,7 @@ Semua kata di Mandarin Ladder. Cari dengan hanzi, pinyin (tanpa nada juga bisa, 
 placeholder="Cari: 学习, xuexi, belajar" aria-label="Cari kata"	placeholder="Search: 学习, xuexi, study" aria-label="Search for a word"
 >Semua level<	>All levels<
 >+ Hasil ke kartu<	>+ Results to flashcards<
-Level YCT ditentukan dari kesetaraan YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), dengan penyesuaian untuk kata anak-anak; daftar resmi YCT bisa sedikit berbeda. Kata HSK 7–9 adalah pilihan kata inti, bukan daftar lengkap.	The YCT level is derived from the correspondence YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), adjusted for children's words; the official YCT lists may differ slightly. The words of HSK 7–9 are a selection of core words, not the complete list.
+Level YCT ditentukan dari kesetaraan YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), dengan penyesuaian untuk kata anak-anak; daftar resmi YCT bisa sedikit berbeda. Kata HSK 7–9 mengikuti daftar standar HSK 3.0 tahun 2021.	The YCT level is derived from the correspondence YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), adjusted for children's words; the official YCT lists may differ slightly. The words of HSK 7–9 follow the 2021 standard list of HSK 3.0.
 `${res.length} kata${res.length > 300 ? ' · menampilkan 300 pertama' : ''}`	`${res.length} ${res.length === 1 ? 'word' : 'words'}${res.length > 300 ? ' · showing the first 300' : ''}`
 >Tidak ditemukan.<	>Nothing found.<
 `${n} kata ditambahkan ke kartu hafalan.` : 'Semua sudah ada di kartu.'	`${n} ${n === 1 ? 'word' : 'words'} added to your flashcards.` : 'They are all in your flashcards already.'

@@ -85,7 +85,7 @@ S6.push(
 这件事请你保密，别告诉别人。|Zhè jiàn shì qǐng nǐ bǎomì, bié gàosu biérén.|Tolong rahasiakan hal ini, jangan bilang siapa-siapa.
 他的回答很含糊，致使大家误会了。|Tā de huídá hěn hánhu, zhìshǐ dàjiā wùhuì le.|Jawabannya samar, akibatnya semua salah paham.
 我不想辜负父母的希望。|Wǒ bù xiǎng gūfù fùmǔ de xīwàng.|Saya tidak ingin mengecewakan harapan orang tua.
-他把旅行见闻写成了一本书。|Tā bǎ lǚxíng jiànwén xiěchéng le yì běnshū.|Dia menulis pengalaman perjalanannya menjadi buku.
+他把旅行见闻写成了一本书。|Tā bǎ lǚxíng jiànwén xiěchéng le yì běn shū.|Dia menulis pengalaman perjalanannya menjadi buku.
 请尽快给我答复。|Qǐng jǐnkuài gěi wǒ dáfù.|Mohon segera beri saya jawaban.
 输赢不丢人，没有尊严才丢人。|Shūyíng bù diūrén, méiyǒu zūnyán cái diūrén.|Menang kalah tidak memalukan, tak punya martabat itulah yang memalukan.
 在正式的场合，黑白要分明，话要清楚。|Zài zhèngshì de chǎnghé, hēibái yào fēnmíng, huà yào qīngchu.|Dalam acara resmi, benar dan salah harus tegas, bicara harus jelas.` }
@@ -102,13 +102,13 @@ A|他怕生疏，不好意思来。时间不早了，我该告辞了。|Tā pà 
 B|留下吃饭吧，可不许谢绝！|Liúxià chī fàn ba, kě bù xǔ xièjué!|Makan di sini saja, tidak boleh menolak!` }
     ],
     reading: { title: '三顾茅庐', id: 'Tiga kali mengunjungi pondok', lines: `
-东汉末年，天下大乱。刘备想建立自己的国家，可是身边缺少有智慧的人。|Dōng Hàn mònián, tiān xià dàluàn. Liú Bèi xiǎng jiànlì zìjǐ de guójiā, kěshì shēnbiān quēshǎo yǒu zhìhuì de rén.|Pada akhir masa Han Timur dunia kacau. Liu Bei ingin mendirikan negaranya sendiri, tetapi kekurangan orang bijak.
+东汉末年，天下大乱。刘备想建立自己的国家，可是身边缺少有智慧的人。|Dōng Hàn mònián, tiānxià dàluàn. Liú Bèi xiǎng jiànlì zìjǐ de guójiā, kěshì shēnbiān quēshǎo yǒu zhìhuì de rén.|Pada akhir masa Han Timur dunia kacau. Liu Bei ingin mendirikan negaranya sendiri, tetapi kekurangan orang bijak.
 有人告诉他，诸葛亮很有才能，住在山里的一间茅屋里。|Yǒu rén gàosu tā, Zhūgě Liàng hěn yǒu cáinéng, zhù zài shān li de yì jiān máowū li.|Ada yang memberitahunya bahwa Zhuge Liang sangat berbakat dan tinggal di pondok di gunung.
 刘备就带着关羽和张飞，拿着礼物去拜访。可是诸葛亮不在家，他们只好回去了。|Liú Bèi jiù dài zhe Guān Yǔ hé Zhāng Fēi, ná zhe lǐwù qù bàifǎng. Kěshì Zhūgě Liàng bú zài jiā, tāmen zhǐhǎo huíqu le.|Liu Bei membawa Guan Yu dan Zhang Fei serta hadiah untuk berkunjung. Namun Zhuge Liang tidak di rumah, terpaksa mereka pulang.
 过了一段时间，天气非常冷，还下着大雪，他们又去了，结果诸葛亮出门了。张飞生气地说：“这家伙太没礼貌了，哥哥何必再去！”|Guò le yí duàn shíjiān, tiānqì fēicháng lěng, hái xià zhe dàxuě, tāmen yòu qù le, jiéguǒ Zhūgě Liàng chū mén le. Zhāng Fēi shēng qì de shuō: "Zhè jiāhuo tài méi lǐmào le, gēge hébì zài qù!"|Beberapa waktu kemudian, dalam dingin dan salju lebat, mereka datang lagi, tetapi dia sedang pergi. Zhang Fei berkata marah: “Orang ini tak sopan, untuk apa Kakak datang lagi!”
 刘备却说：“请有本领的人，要有诚意。”|Liú Bèi quèshuō: "Qǐng yǒu běnlǐng de rén, yào yǒu chéngyì."|Namun Liu Bei berkata: “Mengundang orang hebat harus dengan ketulusan.”
 第三次去的时候，诸葛亮正在睡觉。刘备不让人叫醒他，恭敬地站在门外等。|Dì sān cì qù de shíhou, Zhūgě Liàng zhèngzài shuìjiào. Liú Bèi bú ràng rén jiào xǐng tā, gōngjìng de zhàn zài mén wài děng.|Kali ketiga, Zhuge Liang sedang tidur. Liu Bei melarang orang membangunkannya dan berdiri menunggu dengan hormat di luar.
-等了很久，诸葛亮才醒。他非常感动，随即请刘备进屋，给他分析了天下的情况，并答应帮助他。|Děng le hěn jiǔ, Zhūgě Liàng cái xǐng. Tā fēicháng gǎndòng, suíjí qǐng Liú Bèi jìnwū, gěi tā fēnxī le tiān xià de qíngkuàng, bìng dāying bāngzhù tā.|Lama kemudian barulah dia bangun. Dia sangat terharu, segera mempersilakan Liu Bei masuk, menjelaskan keadaan negeri, dan bersedia membantunya.
+等了很久，诸葛亮才醒。他非常感动，随即请刘备进屋，给他分析了天下的情况，并答应帮助他。|Děng le hěn jiǔ, Zhūgě Liàng cái xǐng. Tā fēicháng gǎndòng, suíjí qǐng Liú Bèi jìnwū, gěi tā fēnxī le tiānxià de qíngkuàng, bìng dāying bāngzhù tā.|Lama kemudian barulah dia bangun. Dia sangat terharu, segera mempersilakan Liu Bei masuk, menjelaskan keadaan negeri, dan bersedia membantunya.
 后来，人们用“三顾茅庐”来形容非常诚恳地邀请别人。|Hòulái, rénmen yòng "sān gù máolú" lái xíngróng fēicháng chéngkěn de yāoqǐng biérén.|Kemudian orang memakai “tiga kali mengunjungi pondok” untuk menggambarkan undangan yang sangat tulus.`,
       qs: [
         ['刘备为什么要找诸葛亮？', '需要有智慧的人', '想学写字', '他们是亲戚', '想买他的房子', 'Teks: 可是身边缺少有智慧的人.'],
@@ -231,7 +231,7 @@ B|哦，对了，谁去买？|Ò, duì le, shéi qù mǎi?|Oh ya, siapa yang bel
 那个人吞吞吐吐地说：“不，正好相反……”|Nàge rén tūn tūn tǔ tǔ de shuō: "Bù, zhènghǎo xiāngfǎn…"|Orang itu menjawab ragu: “Bukan, justru sebaliknya…”
 “还有第三个，‘重要’。你一定要告诉我，是因为它很重要吗？”|"Hái yǒu dì sān ge, 'zhòngyào'. Nǐ yídìng yào gàosu wǒ, shì yīnwèi tā hěn zhòngyào ma?"|“Masih ada yang ketiga, ‘penting’. Kamu harus memberitahuku karena ini penting?”
 “也不是很重要。”他不好意思地低下了头。|"Yě bú shì hěn zhòngyào." Tā bù hǎoyìsi de dīxià le tóu.|“Tidak terlalu penting juga.” Dia menunduk malu.
-苏格拉底笑了：“既然不一定是真的，不是善意的，也不重要，那就别说了吧。这样，它就不会影响你和我了。”|Sūgélādǐ xiào le: "Jìrán bù yídìng shì zhēn de, bú shì shànyì de, yě bú zhòngyào, nà jiù bié shuō le ba. Zhèyàng, tā jiù bú huì yǐngxiǎng nǐ hé wǒ le."|Socrates tersenyum: “Kalau belum tentu benar, tidak baik, dan tidak penting, tak usah diceritakan. Dengan begitu, ia tidak akan mengganggu kamu dan aku.”`,
+苏格拉底笑了：“既然不一定是真的，不是善意的，也不重要，那就别说了吧。这样，它就不会影响你和我了。”|Sūgélādǐ xiào le: "Jìrán bù yídìng shì zhēn de, bú shì shànyì de, yě bú zhòngyào, nà jiù biéshuō le ba. Zhèyàng, tā jiù bú huì yǐngxiǎng nǐ hé wǒ le."|Socrates tersenyum: “Kalau belum tentu benar, tidak baik, dan tidak penting, tak usah diceritakan. Dengan begitu, ia tidak akan mengganggu kamu dan aku.”`,
       qs: [
         ['那个人想说什么？', '关于苏格拉底朋友的事', '自己的病', '一本新书', '天气的变化', 'Teks: 我要告诉你一件事，是关于你朋友的！'],
         ['第一个筛子是什么？', '真实', '善意', '重要', '美丽', 'Teks: 第一个是‘真实’.'],
@@ -438,7 +438,7 @@ B|好，我这就去找他。|Hǎo, wǒ zhè jiù qù zhǎo tā.|Oke, aku cari d
         ex: `我要好好儿工作，报答父母。|Wǒ yào hǎohāor gōngzuò, bàodá fùmǔ.|Saya mau bekerja baik-baik untuk membalas budi orang tua.
 老师们默默奉献，不求回报。|Lǎoshīmen mòmò fèngxiàn, bù qiú huíbào.|Para guru mengabdi diam-diam tanpa mengharap balasan.
 借的书请按时归还。|Jiè de shū qǐng ànshí guīhuán.|Buku pinjaman harap dikembalikan tepat waktu.
-公司从来不亏待认真工作的人。|Gōngsī cónglái bù kuīdài rènzhēn gōngzuò de rén.|Perusahaan tak pernah memperlakukan pekerja rajin dengan tidak adil.` },
+公司从来不亏待认真工作的人。|Gōngsī cóngláibù kuīdài rènzhēn gōngzuò de rén.|Perusahaan tak pernah memperlakukan pekerja rajin dengan tidak adil.` },
       { t: 'Tim: 成员, 骨干, 搭档, 助手', zh: '得力的助手 · 队里的骨干', p: '',
         ex: `他是队里的骨干，经理的得力助手。|Tā shì duì li de gǔgàn, jīnglǐ de délì zhùshǒu.|Dia tulang punggung tim dan asisten andal manajer.
 团体的每个成员都要团结，大家齐心协力。|Tuántǐ de měi ge chéngyuán dōu yào tuánjié, dàjiā qí xīn xié lì.|Setiap anggota kelompok harus bersatu, semua bahu-membahu.
@@ -557,7 +557,7 @@ B|客气什么！咱们谁跟谁啊。|Kèqi shénme! Zánmen shéi gēn shéi a
       { t: 'Memengaruhi perlahan: 潜移默化', zh: '潜移默化地影响', p: 'Dipakai sebagai keterangan sebelum 影响, 改变.',
         ex: `父母的行为会潜移默化地影响孩子。|Fùmǔ de xíngwéi huì qián yí mò huà de yǐngxiǎng háizi.|Perilaku orang tua memengaruhi anak perlahan tanpa terasa.
 教育应该注重素质，而不只是文凭。|Jiàoyù yīnggāi zhùzhòng sùzhì, ér bù zhǐshì wénpíng.|Pendidikan harus mementingkan kualitas diri, bukan hanya ijazah.
-这本书着重介绍儿童心理。|Zhè běnshū zhuózhòng jièshào értóng xīnlǐ.|Buku ini menitikberatkan psikologi anak.
+这本书着重介绍儿童心理。|Zhè běn shū zhuózhòng jièshào értóng xīnlǐ.|Buku ini menitikberatkan psikologi anak.
 互联网的普及改变了学习的方式。|Hùliánwǎng de pǔjí gǎibiàn le xuéxí de fāngshì.|Meluasnya internet mengubah cara belajar.
 读了三遍，我才领会作者的意思。|Dú le sān biàn, wǒ cái lǐnghuì zuòzhě de yìsi.|Setelah tiga kali membaca barulah saya menangkap maksud penulis.
 在生活中，他慢慢领悟了这个道理。|Zài shēnghuó zhōng, tā mànmàn lǐngwù le zhège dàolǐ.|Dalam hidup, dia perlahan memahami kebenaran ini.
@@ -676,7 +676,7 @@ B|一家两位老师，太好了！|Yì jiā liǎng wèi lǎoshī, tài hǎo le!
 机遇只给有准备的人，不能靠侥幸。|Jīyù zhǐ gěi yǒu zhǔnbèi de rén, bù néng kào jiǎoxìng.|Peluang hanya untuk yang siap, tak bisa mengandalkan untung-untungan.
 他为公司立下了很大的功劳，事迹还上了报。|Tā wèi gōngsī lìxià le hěn dà de gōngláo, shìjì hái shang le bào.|Jasanya besar bagi perusahaan, kisahnya bahkan masuk koran.
 人生不可能一帆风顺，要经得起挫折。|Rénshēng bù kěnéng yì fān fēng shùn, yào jīng de qǐ cuòzhé.|Hidup tak mungkin selalu mulus, harus tahan menghadapi kegagalan.
-这位饱经沧桑的老人用一生的心血写成了这本书。|Zhè wèi bǎo jīng cāng sāng de lǎorén yòng yì shēng de xīnxuè xiěchéng le zhè běnshū.|Orang tua yang kenyang asam garam itu menulis buku ini dengan jerih payah seumur hidup.
+这位饱经沧桑的老人用一生的心血写成了这本书。|Zhè wèi bǎo jīng cāng sāng de lǎorén yòng yì shēng de xīnxuè xiěchéng le zhè běn shū.|Orang tua yang kenyang asam garam itu menulis buku ini dengan jerih payah seumur hidup.
 这里条件优越，但是他愿意去艰难的地方拼搏。|Zhèlǐ tiáojiàn yōuyuè, dànshì tā yuànyì qù jiānnán de dìfang pīnbó.|Di sini syaratnya bagus, tetapi dia mau berjuang di tempat yang berat.
 他们在沙漠里自力更生，靠辛勤的劳动站住了脚。|Tāmen zài shāmò li zì lì gēng shēng, kào xīnqín de láodòng zhànzhù le jiǎo.|Di gurun mereka berdikari dan bertahan berkat kerja keras.
 一只小鸟在水里挣扎。|Yì zhī xiǎoniǎo zài shuǐ li zhēngzhá.|Seekor burung kecil meronta di air.
@@ -776,7 +776,7 @@ B|谢谢！走，我请你吃饭。|Xièxie! Zǒu, wǒ qǐng nǐ chī fàn.|Teri
 台湾用繁体字，大陆通用简体字。|Táiwān yòng fántǐzì, dàlù tōngyòng jiǎntǐzì.|Taiwan memakai aksara tradisional, Tiongkok daratan memakai aksara sederhana.
 汉字简化以后，写起来快多了。|Hànzì jiǎnhuà yǐhòu, xiě qǐlai kuài duō le.|Setelah hanzi disederhanakan, menulisnya jauh lebih cepat.` },
       { t: 'Bagian dan jenis tulisan', zh: '标题 · 序言 · 注释 · 体裁 · 题材', p: '<b>体裁</b> = bentuk (puisi, novel, esai). <b>题材</b> = bahan yang ditulis.',
-        ex: `这本书的序言很短，注释却很详细。|Zhè běnshū de xùyán hěn duǎn, zhùshì què hěn xiángxì.|Kata pengantar buku ini pendek, tetapi catatannya rinci.
+        ex: `这本书的序言很短，注释却很详细。|Zhè běn shū de xùyán hěn duǎn, zhùshì què hěn xiángxì.|Kata pengantar buku ini pendek, tetapi catatannya rinci.
 寓言、童话、散文和传记，体裁各不相同。|Yùyán, tónghuà, sǎnwén hé zhuànjì, tǐcái gè bù xiāngtóng.|Fabel, dongeng, esai dan biografi berbeda bentuknya.
 他的小说取材于农村，题材新颖，情节生动，充满悬念。|Tā de xiǎoshuō qǔcái yú nóngcūn, tícái xīnyǐng, qíngjié shēngdòng, chōngmǎn xuánniàn.|Novelnya mengambil bahan dari desa, temanya segar, alurnya hidup dan penuh ketegangan.
 诗里描绘了草原的美景。|Shī li miáohuì le cǎoyuán de měijǐng.|Puisi itu melukiskan keindahan padang rumput.` },
@@ -992,7 +992,7 @@ A|嘘，开始了！|Xū, kāishǐ le!|Ssst, mulai!` }
     grammar: [
       { t: 'Dalam sekejap: 顿时, 瞬间, 刹那, 片刻', zh: '顿时 + V (lampau) · 一瞬间 · 片刻以后', p: '<b>顿时</b> hanya untuk kejadian yang sudah lewat. <b>片刻</b> = sebentar.',
         ex: `听到结果，全场顿时欢呼起来。|Tīngdào jiéguǒ, quán chǎng dùnshí huānhū qǐlai.|Mendengar hasilnya, seisi stadion seketika bersorak.
-球在一瞬间就飞进了球门。|Qiú zài yí shùnjiān jiù fēi jìn le qiúmén.|Dalam sekejap bola masuk ke gawang.
+球在一瞬间就飞进了球门。|Qiú zài yíshùnjiān jiù fēi jìn le qiúmén.|Dalam sekejap bola masuk ke gawang.
 刹那之间，他抓住了那个孩子。|Chànà zhījiān, tā zhuāzhù le nàge háizi.|Dalam sekejap mata dia menangkap anak itu.
 请您休息片刻。|Qǐng nín xiūxi piànkè.|Silakan beristirahat sebentar.` },
       { t: 'Dugaan: 预料, 预期, 意料, 指望', zh: '出乎{chūhū}意料 · 跟预期一样 · 别指望别人', p: '<b>出乎意料</b> = di luar dugaan.',

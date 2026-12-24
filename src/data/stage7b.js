@@ -131,7 +131,7 @@ S7.push(
       { t: 'Penyakit menular: 传染病, 瘟疫, 霍乱, 艾滋病, 阳性, 阴性, 防疫', zh: '检测呈阳性 · 致命的疾病', p: '',
         ex: `霍乱是一种传染病，跟喝不干净的水有关。|Huòluàn shì yì zhǒng chuánrǎnbìng, gēn hē bú gānjìng de shuǐ yǒuguān.|Kolera adalah penyakit menular yang berkaitan dengan minum air kotor.
 跟艾滋病人握手、吃饭，不会被传染。|Gēn àizībìng rén wòshǒu, chī fàn, bú huì bèi chuánrǎn.|Berjabat tangan atau makan bersama penderita AIDS tidak menularkan.
-检查结果是阴性，大家松了一口气；要是阳性，就得隔离。|Jiǎnchá jiéguǒ shì yīnxìng, dàjiā sōng le yì kǒuqì; yàoshi yángxìng, jiù děi gélí.|Hasil pemeriksaan negatif, semua lega; kalau positif harus diisolasi.
+检查结果是阴性，大家松了一口气；要是阳性，就得隔离。|Jiǎnchá jiéguǒ shì yīnxìng, dàjiā sōng le yì kǒu qì; yàoshi yángxìng, jiù děi gélí.|Hasil pemeriksaan negatif, semua lega; kalau positif harus diisolasi.
 有的病是隐性的，没有症状，别人不知道。|Yǒude bìng shì yǐnxìng de, méiyǒu zhèngzhuàng, biérén bù zhīdào.|Ada penyakit yang laten, tanpa gejala, orang lain tak tahu.
 这种病毒一般只引起轻微的病症，但对老人可能是致命的。|Zhè zhǒng bìngdú yìbān zhǐ yǐnqǐ qīngwēi de bìngzhèng, dàn duì lǎorén kěnéng shì zhìmìng de.|Virus ini umumnya hanya menimbulkan sakit ringan, tetapi bagi lansia bisa mematikan.
 防疫人员挨家挨户地检查，提醒大家勤洗手。|Fángyì rényuán āi jiā āi hù de jiǎnchá, tíxǐng dàjiā qín xǐshǒu.|Petugas pencegahan wabah memeriksa dari rumah ke rumah dan mengingatkan semua orang rajin mencuci tangan.
@@ -167,7 +167,7 @@ B|您的手指骨折了，所以按哪儿哪儿痛。|Nín de shǒuzhǐ gǔzhé 
       ] },
     note: `<p>Wu Lien-teh (1879–1960), dokter kelahiran Penang, memimpin penanggulangan pes paru di Manchuria 1910–1911. Masker kasanya sering disebut salah satu pendahulu masker medis modern. Dokter Prancis dalam kisah ini adalah Gérald Mesny.</p>
 <p>Kosakata bantu: <b>肺炎</b> (fèiyán) radang paru, <b>症状</b> (zhèngzhuàng) gejala, <b>手语</b> (shǒuyǔ) bahasa isyarat, <b>双胞胎</b> (shuāngbāotāi) kembar, <b>绝症</b> (juézhèng) penyakit tak tersembuhkan, <b>纱布</b> (shābù) kain kasa, <b>尸体</b> (shītǐ) jenazah, <b>火化</b> (huǒhuà) mengkremasi.</p>
-<p>Kata dari pelajaran berikutnya: <b>度</b> (dù) derajat, <b>口罩</b> (kǒuzhào) masker.</p>`
+<p>Kata dari pelajaran berikutnya: <b>度</b> (dù) derajat, batas, <b>口罩</b> (kǒuzhào) masker.</p>`
   },
   {
     id: '7-12', title: 'Pengobatan dan kesehatan', zh: '走遍名山的医生',
@@ -273,7 +273,7 @@ B|您的手指骨折了，所以按哪儿哪儿痛。|Nín de shǒuzhǐ gǔzhé 
       { t: 'Merawat dan pulih: 护理, 看护, 休养, 治愈, 根治, 后遗症, 残', zh: '护理病人 · 在家休养', p: '<b>看护</b> dibaca kānhù.',
         ex: `手术后的护理非常重要。|Shǒushù hòu de hùlǐ fēicháng zhòngyào.|Perawatan setelah operasi sangat penting.
 姐姐请了假，在医院看护母亲。|Jiějie qǐng le jià, zài yīyuàn kānhù mǔqīn.|Kakak mengambil cuti untuk merawat ibu di rumah sakit.
-医生让他回家休养一个月。|Yīshēng ràng tā huíjiā xiūyǎng yí ge yuè.|Dokter menyuruhnya memulihkan diri di rumah sebulan.
+医生让他回家休养一个月。|Yīshēng ràng tā huí jiā xiūyǎng yí ge yuè.|Dokter menyuruhnya memulihkan diri di rumah sebulan.
 这种病可以治愈，不过要根治需要时间。|Zhè zhǒng bìng kěyǐ zhìyù, búguò yào gēnzhì xūyào shíjiān.|Penyakit ini bisa disembuhkan, tetapi sembuh tuntas butuh waktu.
 车祸没有让他残废，但留下了后遗症，常常头疼。|Chēhuò méiyǒu ràng tā cánfèi, dàn liúxià le hòuyízhèng, chángcháng tóuténg.|Kecelakaan itu tidak membuatnya cacat, tetapi menyisakan gejala: sering sakit kepala.
 老年痴呆是大脑老化引起的疾病，家人要有耐心。|Lǎonián chīdāi shì dànǎo lǎohuà yǐnqǐ de jíbìng, jiārén yào yǒu nàixīn.|Demensia adalah penyakit akibat perubahan otak di usia tua; keluarga harus sabar.` },
@@ -287,7 +287,7 @@ B|您的手指骨折了，所以按哪儿哪儿痛。|Nín de shǒuzhǐ gǔzhé 
         ex: `合理的膳食、适度的运动，就是最好的养生。|Hélǐ de shànshí, shìdù de yùndòng, jiù shì zuìhǎo de yǎngshēng.|Pola makan yang wajar dan olahraga secukupnya adalah cara terbaik menjaga kesehatan.
 适量喝茶对身体有好处，喝多了就睡不着。|Shìliàng hē chá duì shēntǐ yǒu hǎochù, hē duō le jiù shuì bu zháo.|Minum teh secukupnya baik bagi tubuh; kebanyakan tak bisa tidur.
 听音乐可以减压，让人身心放松。|Tīng yīnyuè kěyǐ jiǎnyā, ràng rén shēnxīn fàngsōng.|Mendengar musik bisa mengurangi tekanan dan merilekskan jiwa raga.
-打疫苗能让千千万万的孩子受益。|Dǎ yìmiáo néng ràng qiānqiān wànwàn de háizi shòuyì.|Vaksinasi memberi manfaat bagi jutaan anak.
+打疫苗能让无数的孩子受益。|Dǎ yìmiáo néng ràng wúshù de háizi shòuyì.|Vaksinasi memberi manfaat bagi jutaan anak.
 流感季节，人多的地方最好戴口罩。|Liúgǎn jìjié, rén duō de dìfang zuìhǎo dài kǒuzhào.|Musim influenza, di tempat ramai sebaiknya memakai masker.
 每个人体质不同，孕妇吃药更要小心。|Měi ge rén tǐzhì bù tóng, yùnfù chī yào gèng yào xiǎoxīn.|Kondisi tubuh tiap orang berbeda; ibu hamil harus lebih hati-hati minum obat.
 药物抑制了疼痛，他终于酣睡了一晚。|Yàowù yìzhì le téngtòng, tā zhōngyú hānshuì le yì wǎn.|Obat menghambat rasa sakit, akhirnya dia tidur nyenyak semalaman.` }
@@ -308,7 +308,7 @@ B|有，您可能会听到太太跟您说话。|Yǒu, nín kěnéng huì tīngd�
 为了弄清每一种药，他背着药筐，走遍名山，向农民、渔民和猎人请教，还亲自尝药。|Wèile nòng qīng měi yì zhǒng yào, tā bēi zhe yào kuāng, zǒubiàn míngshān, xiàng nóngmín, yúmín hé lièrén qǐngjiào, hái qīnzì cháng yào.|Untuk memastikan setiap obat, dia memanggul keranjang, menjelajahi gunung-gunung, bertanya kepada petani, nelayan dan pemburu, bahkan mencicipi sendiri.
 他花了将近三十年，改了三次，终于写成了《本草纲目》。书里记录了一千八百多种药，还有一千多幅图。|Tā huā le jiāngjìn sānshí nián, gǎi le sān cì, zhōngyú xiěchéng le Běncǎo Gāngmù. Shū li jìlù le yìqiān bābǎi duō zhǒng yào, hái yǒu yìqiān duō fú tú.|Hampir tiga puluh tahun dihabiskannya, tiga kali direvisi, hingga selesailah 《本草纲目》. Kitab itu mencatat lebih dari seribu delapan ratus obat dan lebih dari seribu gambar.
 可惜，书在南京出版的时候，李时珍已经去世三年了。|Kěxī, shū zài Nánjīng chūbǎn de shíhou, Lǐ Shízhēn yǐjīng qùshì sān nián le.|Sayangnya, ketika kitab itu terbit di Nanjing, Li Shizhen sudah wafat tiga tahun.
-后来，这本书被翻译成多种语言，直到今天，研究药材的人还在读它。|Hòulái, zhè běnshū bèi fānyì chéng duō zhǒng yǔyán, zhí dào jīntiān, yánjiū yàocái de rén hái zài dú tā.|Kemudian kitab ini diterjemahkan ke banyak bahasa, dan sampai hari ini para peneliti bahan obat masih membacanya.`,
+后来，这本书被翻译成多种语言，直到今天，研究药材的人还在读它。|Hòulái, zhè běn shū bèi fānyì chéng duō zhǒng yǔyán, zhí dào jīntiān, yánjiū yàocái de rén hái zài dú tā.|Kemudian kitab ini diterjemahkan ke banyak bahasa, dan sampai hari ini para peneliti bahan obat masih membacanya.`,
       qs: [
         ['李时珍为什么要重新写药书？', '古代的药书有不少错误', '父亲要求他写', '他想赚钱', '皇帝让他写', 'Teks: 古代的药书有不少错误'],
         ['为了弄清每一种药，他做了什么？', '走遍名山，向人请教', '一直坐在家里读书', '去国外学习', '让别人替他尝药', 'Teks: 走遍名山，向农民、渔民和猎人请教，还亲自尝药。'],
@@ -800,7 +800,7 @@ B|是啊，她三缺一。|Shì a, tā sānquēyī.|Iya, dia kurang satu pemain.
 A|架子装好了！说明书都没看，省事吧？|Jiàzi zhuānghǎo le! Shuōmíngshū dōu méi kàn, shěngshì ba?|Raknya sudah jadi! Buku petunjuk saja tak kulihat, praktis kan?
 B|像样！不过，桌上为什么还有六颗钉子？|Xiàngyàng! Búguò, zhuō shang wèishénme hái yǒu liù kē dīngzi?|Lumayan! Tapi kenapa masih ada enam paku di meja?
 A|那是多出来的，厂家真大方。|Nà shì duō chūlai de, chǎngjiā zhēn dàfang.|Itu kelebihan, pabriknya murah hati sekali.
-B|你先放本书试试？|Nǐ xiān fàng běnshū shìshi?|Coba taruh satu buku dulu?
+B|你先放本书试试？|Nǐ xiān fàng běn shū shìshi?|Coba taruh satu buku dulu?
 A|好……你看，稳稳的……哎呀！|Hǎo… nǐ kàn, wěnwěn de… āiyā!|Oke... lihat, kokoh... aduh!
 B|现在我知道钉子是做什么用的了。|Xiànzài wǒ zhīdào dīngzi shì zuò shénme yòng de le.|Sekarang aku tahu paku itu untuk apa.` }
     ],
@@ -1201,13 +1201,13 @@ B|好吧……现在它真的红了。|Hǎo ba… xiànzài tā zhēn de hóng l
     grammar: [
       { t: 'Merencanakan: 度假, 出游, 旅程, 旅途, 路途, 目的地, 起程, 预定, 指南, 手册', zh: '旅途愉快 · 到达目的地', p: '',
         ex: `这个假期我们去海南度假。|Zhège jiàqī wǒmen qù Hǎinán dùjià.|Liburan ini kami berlibur ke Hainan.
-旅程有七天，目的地是桂林，明天一早起程。|Lǚchéng yǒu qī tiān, mùdìdì shì Guìlín, míngtiān yì zǎo qǐchéng.|Perjalanannya tujuh hari, tujuannya Guilin, besok pagi berangkat.
+旅程有七天，目的地是桂林，明天一早起程。|Lǚchéng yǒu qī tiān, mùdìdì shì Guìlín, míngtiān yìzǎo qǐchéng.|Perjalanannya tujuh hari, tujuannya Guilin, besok pagi berangkat.
 出游以前先看旅行指南，再预定房间。|Chūyóu yǐqián xiān kàn lǚxíng zhǐnán, zài yùdìng fángjiān.|Sebelum berwisata lihat dulu panduan perjalanan, lalu pesan kamar.
 路途虽然遥远，但是旅途中认识了很多朋友。|Lùtú suīrán yáoyuǎn, dànshì lǚtú zhōng rènshi le hěn duō péngyou.|Jalannya jauh, tetapi sepanjang perjalanan berkenalan dengan banyak teman.
 旅客手册上写着入境和出境的手续。|Lǚkè shǒucè shang xiě zhe rùjìng hé chū jìng de shǒuxù.|Di buku panduan penumpang tertulis prosedur masuk dan keluar negeri.` },
       { t: 'Penginapan: 食宿, 住宿, 客房, 五星级, 旺季, 售票, 通行证', zh: '旺季客房很贵 · 五星级酒店', p: '',
         ex: `旅行社负责食宿，我们只管玩儿。|Lǚxíngshè fùzé shísù, wǒmen zhǐ guǎn wánr.|Biro perjalanan mengurus makan dan penginapan, kami tinggal bersenang-senang.
-旺季的客房很贵，五星级酒店更不用说。|Wàngjì de kèfáng hěn guì, wǔxīngjí jiǔdiàn gèng búyòng shuō.|Kamar di musim ramai mahal, apalagi hotel bintang lima.
+旺季的客房很贵，五星级酒店更不用说。|Wàngjì de kèfáng hěn guì, wǔxīngjí jiǔdiàn gèng búyòngshuō.|Kamar di musim ramai mahal, apalagi hotel bintang lima.
 住宿要登记，请带好通行证。|Zhùsù yào dēngjì, qǐng dàihǎo tōngxíngzhèng.|Menginap harus mendaftar, bawalah surat izin jalan.
 景区门口的售票处排着长队。|Jǐngqū ménkǒu de shòupiào chù pái zhe chángduì.|Di loket gerbang kawasan wisata antreannya panjang.` },
       { t: 'Kawasan wisata: 景区, 景观, 美景, 风情, 乐园, 缆车, 全程, 去处', zh: '欣赏美景 · 民族风情', p: '',
@@ -1232,7 +1232,7 @@ B|好吧……现在它真的红了。|Hǎo ba… xiànzài tā zhēn de hóng l
         ex: `汽车中途停了两次，让大家休息。|Qìchē zhōngtú tíng le liǎng cì, ràng dàjiā xiūxi.|Bus berhenti dua kali di tengah jalan agar semua beristirahat.
 有当地人带路，我们少走弯路。|Yǒu dāngdì rén dàilù, wǒmen shǎo zǒuwānlù.|Dengan penduduk setempat sebagai penunjuk jalan, kami tak perlu berputar-putar.
 你先走，我们在路的尽头汇合。|Nǐ xiān zǒu, wǒmen zài lù de jìntóu huìhé.|Kamu duluan, kita bertemu di ujung jalan.
-我顺路去看老朋友，到他家作客。|Wǒ shùnlù qù kàn lǎopéngyǒu, dào tā jiā zuòkè.|Sekalian jalan aku menjenguk teman lama dan bertamu di rumahnya.
+我顺路去看老朋友，到他家作客。|Wǒ shùnlù qù kàn lǎo péngyou, dào tā jiā zuòkè.|Sekalian jalan aku menjenguk teman lama dan bertamu di rumahnya.
 他在森林里迷失了方向。|Tā zài sēnlín li míshī le fāngxiàng.|Dia kehilangan arah di hutan.
 游客成群结队地来，古镇一下子热闹起来。|Yóukè chéng qún jié duì de lái, gǔzhèn yíxià zi rènao qǐlai.|Wisatawan datang berbondong-bondong, kota kuno mendadak ramai.` },
       { t: 'Pengalaman: 亲身, 领略, 足迹, 风餐露宿, 惊险', zh: '亲身经历 · 留下足迹', p: '',
@@ -1247,7 +1247,7 @@ B|好啊！野营多有意思，星星就是电视。|Hǎo a! Yěyíng duō yǒu
 A|你带睡袋了吗？|Nǐ dài shuìdài le ma?|Kamu bawa kantong tidur?
 B|我以为你带了。|Wǒ yǐwéi nǐ dài le.|Kukira kamu yang bawa.
 A|那你带帐篷了吧？|Nà nǐ dài zhàngpeng le ba?|Tapi tendanya kamu bawa, kan?
-B|……五星级酒店其实也不算贵。|… Wǔxīngjí jiǔdiàn qíshí yě bú suàn guì.|...Hotel bintang lima sebenarnya tidak terlalu mahal.` }
+B|……五星级酒店其实也不算贵。|… Wǔxīngjí jiǔdiàn qíshí yě búsuàn guì.|...Hotel bintang lima sebenarnya tidak terlalu mahal.` }
     ],
     reading: { title: '玄奘西行', id: 'Perjalanan Xuanzang ke barat', lines: `
 《西游记》里的唐僧有孙悟空保护，历史上真正的玄奘却只有一匹瘦马。|Xīyóu Jì li de Tángsēng yǒu SūnWùkōng bǎohù, lìshǐ shang zhēnzhèng de Xuánzàng què zhǐyǒu yì pǐ shòumǎ.|Biksu Tang dalam 《西游记》 dikawal Sun Wukong, tetapi Xuanzang yang sesungguhnya hanya punya seekor kuda kurus.
@@ -1257,7 +1257,7 @@ B|……五星级酒店其实也不算贵。|… Wǔxīngjí jiǔdiàn qíshí y
 有人劝他回去，他说：“宁可向西而死，也不向东而生。”|Yǒu rén quàn tā huíqu, tā shuō: "Nìngkě xiàng xī ér sǐ, yě bú xiàng dōng ér shēng."|Ada yang membujuknya pulang, katanya: “Lebih baik mati menuju barat daripada hidup kembali ke timur.”
 几年以后，他终于到了印度，在那烂陀寺学习了大约五年，又走访了很多国家。|Jǐ nián yǐhòu, tā zhōngyú dào le Yìndù, zài Nàlàntuó Sì xuéxí le dàyuē wǔ nián, yòu zǒu fǎng le hěn duō guójiā.|Beberapa tahun kemudian dia akhirnya sampai di India, belajar sekitar lima tahun di Nalanda, lalu mengunjungi banyak negeri.
 公元六四五年，玄奘带着六百多部佛经回到长安，街上挤满了欢迎他的人。|Gōngyuán liù sì wǔ nián, Xuánzàng dài zhe liùbǎi duō bù fójīng huídào Cháng'ān, jiē shang jǐmǎn le huānyíng tā de rén.|Tahun 645 Xuanzang kembali ke Chang'an membawa lebih dari enam ratus kitab Buddha; jalanan penuh orang yang menyambutnya.
-他用剩下的十九年翻译佛经，还把一路上看到的一百多个国家写进了《大唐西域记》。直到今天，考古学家还在用这本书寻找印度的古城。|Tā yòng shèngxià de shíjiǔ nián fānyì fójīng, hái bǎ yí lùshang kàndào de yìbǎi duō ge guójiā xiějìn le Dàtáng Xīyù Jì. Zhí dào jīntiān, kǎogǔxuéjiā hái zài yòng zhè běnshū xúnzhǎo Yìndù de gǔchéng.|Sembilan belas tahun sisa hidupnya dipakai menerjemahkan kitab, dan lebih dari seratus negeri yang dilihatnya ditulis dalam 《大唐西域记》. Sampai kini arkeolog masih memakai buku ini untuk mencari kota kuno India.`,
+他用剩下的十九年翻译佛经，还把一路上看到的一百多个国家写进了《大唐西域记》。直到今天，考古学家还在用这本书寻找印度的古城。|Tā yòng shèngxià de shíjiǔ nián fānyì fójīng, hái bǎ yí lùshang kàndào de yìbǎi duō ge guójiā xiějìn le Dàtáng Xīyù Jì. Zhí dào jīntiān, kǎogǔxuéjiā hái zài yòng zhè běn shū xúnzhǎo Yìndù de gǔchéng.|Sembilan belas tahun sisa hidupnya dipakai menerjemahkan kitab, dan lebih dari seratus negeri yang dilihatnya ditulis dalam 《大唐西域记》. Sampai kini arkeolog masih memakai buku ini untuk mencari kota kuno India.`,
       qs: [
         ['玄奘为什么去印度？', '寻找佛经的原文', '保护孙悟空', '皇帝派他去', '想去做生意', 'Teks: 玄奘决定亲自去印度寻找原文。'],
         ['他在沙漠里遇到了什么？', '没有水喝', '被人打伤', '马跑丢了', '下大雨', 'Teks: 四天五夜没有喝到一滴水'],
@@ -1266,7 +1266,7 @@ B|……五星级酒店其实也不算贵。|… Wǔxīngjí jiǔdiàn qíshí y
       ] },
     note: `<p>Xuanzang (sekitar 602–664) berangkat tahun 627 atau 629 menurut sumber yang berbeda, dan pulang tahun 645 membawa 657 kitab. Kalimat “lebih baik mati menuju barat” berasal dari biografinya yang ditulis murid-muridnya.</p>
 <p>Kosakata bantu: <b>旅行社</b> (lǚxíngshè) biro perjalanan, <b>帐篷</b> (zhàngpeng) tenda, <b>柴</b> (chái) kayu bakar, <b>沙漠</b> (shāmò) gurun, <b>唐僧</b> (Tángsēng) Biksu Tang, <b>佛经</b> (fójīng) kitab Buddha, <b>考古学家</b> (kǎogǔxuéjiā) arkeolog.</p>
-<p>Kata dari pelajaran berikutnya: <b>讲解</b> (jiǎngjiě) menerangkan, <b>许</b> (xǔ) mengizinkan.</p>`
+<p>Kata dari pelajaran berikutnya: <b>一早</b> (yìzǎo) pagi-pagi, <b>不用说</b> (búyòngshuō) tak perlu dikatakan, <b>讲解</b> (jiǎngjiě) menerangkan, <b>不算</b> (búsuàn) tidak terhitung, <b>许</b> (xǔ) mengizinkan.</p>`
   },
   {
     id: '7-19', title: 'Bentang alam', zh: '八八四八点八六',
@@ -1360,14 +1360,14 @@ B|……五星级酒店其实也不算贵。|… Wǔxīngjí jiǔdiàn qíshí y
 小溪从山上流淌下来，流水的声音像音乐。|Xiǎoxī cóng shān shang liútǎng xiàlai, liúshuǐ de shēngyīn xiàng yīnyuè.|Anak sungai mengalir turun dari gunung, bunyi airnya seperti musik.
 黄河下游带来大量的泥沙。|Huáng Hé xiàyóu dài lái dàliàng de níshā.|Hilir Sungai Kuning membawa banyak lumpur dan pasir.
 傍晚，老人们在河畔散步。|Bàngwǎn, lǎo rénmen zài hépàn sàn bù.|Sore hari para lansia berjalan-jalan di tepi sungai.
-长江沿岸有很多大城市，这条江是它们的生命线。|Chángjiāng yán'àn yǒu hěn duō dà chéngshì, zhè tiáo Jiāng shì tāmen de shēngmìngxiàn.|Di sepanjang Sungai Yangtze banyak kota besar; sungai ini urat nadi mereka.
+长江沿岸有很多大城市，这条江是它们的生命线。|Cháng Jiāng yán'àn yǒu hěn duō dà chéngshì, zhè tiáo Jiāng shì tāmen de shēngmìngxiàn.|Di sepanjang Sungai Yangtze banyak kota besar; sungai ini urat nadi mereka.
 河中间有旋涡，千万别下去游泳。|Hé zhōngjiān yǒu xuánwō, qiānwàn bié xiàqu yóu yǒng.|Di tengah sungai ada pusaran, jangan sekali-kali turun berenang.
 逆水行船，不进则退。|Nìshuǐ xíngchuán, bú jìn zé tuì.|Berperahu melawan arus, tak maju berarti mundur.` },
       { t: 'Laut: 海面, 海域, 海峡, 海岸, 滨海, 半岛, 岛, 礁石, 港, 浪', zh: '海面平静 · 滨海城市', p: '',
         ex: `台湾海峡在福建和台湾之间。|Táiwān Hǎixiá zài Fújiàn hé Táiwān zhījiān.|Selat Taiwan terletak di antara Fujian dan Taiwan.
 山东半岛三面是海，滨海城市夏天很凉快。|Shāndōng Bàndǎo sān miàn shì hǎi, bīnhǎi chéngshì xiàtiān hěn liángkuai.|Semenanjung Shandong dikelilingi laut di tiga sisi; kota pesisirnya sejuk di musim panas.
 浪打在礁石上，溅起白色的水花。|Làng dǎ zài jiāoshí shang, jiànqǐ báisè de shuǐhuā.|Ombak memukul karang, memercikkan buih putih.
-风平浪静，海面像一面镜子。|Fēng pínglàng jìng, hǎimiàn xiàng yí miàn jìngzi.|Angin reda, ombak tenang, permukaan laut bagai cermin.
+风平浪静，海面像一面镜子。|Fēng pínglàng jìng, hǎimiàn xiàng yímiàn jìngzi.|Angin reda, ombak tenang, permukaan laut bagai cermin.
 这片海域有冰山，船要小心。|Zhè piàn hǎiyù yǒu bīngshān, chuán yào xiǎoxīn.|Di perairan ini ada gunung es, kapal harus hati-hati.
 船进了港，海岸上的人向我们招手。|Chuán jìn le gǎng, hǎi'àn shang de rén xiàng wǒmen zhāo shǒu.|Kapal masuk pelabuhan, orang di pantai melambai kepada kami.
 树叶在水上漂，一直漂向汪洋大海。|Shùyè zài shuǐ shang piāo, yìzhí piāoxiàng wāngyáng dàhǎi.|Daun hanyut di air, terus hanyut ke samudra luas.` },
@@ -1408,11 +1408,11 @@ B|早说嘛，我在家里也能用心看！|Zǎo shuō ma, wǒ zài jiā li yě
     ],
     reading: { title: '八八四八点八六', id: '8848,86', lines: `
 珠穆朗玛峰在中国和尼泊尔的交界处，是世界上最高的山峰。可是，它到底有多高呢？|Zhūmùlǎngmǎ Fēng zài Zhōngguó hé Níbó'ěr de jiāojièchù, shì shìjiè shang zuì gāo de shānfēng. Kěshì, tā dàodǐ yǒu duō gāo ne?|Gunung Everest di perbatasan Tiongkok dan Nepal adalah puncak tertinggi di dunia. Namun, berapa tepatnya tingginya?
-一九七五年，中国测量队把一个红色的金属架子背上了山顶，测出高度是八八四八点一三米。|Yī jiǔ qī wǔ nián, Zhōngguó cèliángduì bǎ yí ge hóngsè de jīnshǔ jiàzi bēishàng le shāndǐng, cèchū gāodù shì bābā sì bā diǎn yī sān mǐ.|Tahun 1975 tim pengukur Tiongkok memanggul rangka logam merah ke puncak dan mendapat angka 8.848,13 meter.
+一九七五年，中国测量队把一个红色的金属架子背上了山顶，测出高度是八八四八点一三米。|Yī jiǔ qī wǔ nián, Zhōngguó cèliángduì bǎ yí ge hóngsè de jīnshǔ jiàzi bēishàng le shāndǐng, cèchū gāodù shì bā bā sì bā diǎn yī sān mǐ.|Tahun 1975 tim pengukur Tiongkok memanggul rangka logam merah ke puncak dan mendapat angka 8.848,13 meter.
 二〇二〇年五月，新的队伍又出发了。因为天气不好，他们两次往上走，两次退了回来。|Èr líng èr líng nián wǔyuè, xīn de duìwu yòu chūfā le. Yīnwèi tiānqì bù hǎo, tāmen liǎng cì wǎng shàng zǒu, liǎng cì tuì le huílai.|Mei 2020 tim baru berangkat lagi. Karena cuaca buruk, dua kali mereka naik, dua kali mundur.
 五月二十七日上午，八名队员终于站在了山顶。那里又冷又缺氧，一般人停留几分钟就受不了，他们却工作了一百五十分钟。|Wǔyuè èrshíqī rì shàngwǔ, bā míng duìyuán zhōngyú zhàn zài le shāndǐng. Nàlǐ yòu lěng yòu quēyǎng, yìbān rén tíngliú jǐ fēnzhōng jiù shòubuliǎo, tāmen què gōngzuò le yìbǎi wǔshí fēnzhōng.|Pada 27 Mei pagi, delapan anggota tim akhirnya berdiri di puncak. Di sana dingin dan kurang oksigen, orang biasa tak tahan lebih dari beberapa menit, tetapi mereka bekerja 150 menit.
 为了操作仪器，有的队员脱掉了厚厚的手套。|Wèile cāozuò yíqì, yǒude duìyuán tuōdiào le hòuhòu de shǒutào.|Demi mengoperasikan alat, ada anggota yang melepas sarung tangan tebalnya.
-同年十二月八日，中国和尼泊尔共同宣布：珠峰的高度是八八四八点八六米。|Tóngnián shí'èr yuè bā rì, Zhōngguó hé Níbó'ěr gòngtóng xuānbù: Zhūfēng de gāodù shì bābā sì bā diǎn bā liù mǐ.|Pada 8 Desember tahun itu, Tiongkok dan Nepal bersama-sama mengumumkan: tinggi Everest 8.848,86 meter.
+同年十二月八日，中国和尼泊尔共同宣布：珠峰的高度是八八四八点八六米。|Tóngnián shí'èr yuè bā rì, Zhōngguó hé Níbó'ěr gòngtóng xuānbù: Zhūfēng de gāodù shì bā bā sì bā diǎn bā liù mǐ.|Pada 8 Desember tahun itu, Tiongkok dan Nepal bersama-sama mengumumkan: tinggi Everest 8.848,86 meter.
 这座山是印度板块和欧亚板块碰撞形成的，到今天还在慢慢变化。所以，以后的人也许还要再去量一次。|Zhè zuò shān shì Yìndù bǎnkuài hé ŌuYà bǎnkuài pèngzhuàng xíngchéng de, dào jīntiān hái zài mànmàn biànhuà. Suǒyǐ, yǐhòu de rén yěxǔ hái yào zài qù liáng yí cì.|Gunung ini terbentuk dari tumbukan lempeng India dan Eurasia, dan sampai kini masih berubah perlahan. Jadi, kelak mungkin orang harus mengukurnya lagi.`,
       qs: [
         ['一九七五年测出的高度是多少？', '八八四八点一三米', '八八四八点八六米', '八八四四点四三米', '九千米', 'Teks: 测出高度是八八四八点一三米。'],
@@ -1422,7 +1422,7 @@ B|早说嘛，我在家里也能用心看！|Zǎo shuō ma, wǒ zài jiā li yě
       ] },
     note: `<p>Tinggi 8.848,86 m diumumkan bersama pada 8 Desember 2020. Pengukuran Tiongkok tahun 2005 menghasilkan 8.844,43 m karena yang diukur adalah batu di puncak, tanpa lapisan salju.</p>
 <p>Kosakata bantu: <b>泥沙</b> (níshā) lumpur dan pasir, <b>溅</b> (jiàn) memercik, <b>候鸟</b> (hòuniǎo) burung migran, <b>盘旋</b> (pánxuán) berputar di udara, <b>雾</b> (wù) kabut, <b>金属</b> (jīnshǔ) logam, <b>缺氧</b> (quē yǎng) kekurangan oksigen, <b>操作</b> (cāozuò) mengoperasikan.</p>
-<p>Kata dari pelajaran berikutnya: <b>发光</b> (fāguāng) bercahaya, <b>上映</b> (shàngyìng) tayang, <b>泥土</b> (nítǔ) tanah, <b>汗水</b> (hànshuǐ) keringat, <b>同年</b> (tóngnián) tahun yang sama.</p>`
+<p>Kata dari pelajaran berikutnya: <b>发光</b> (fāguāng) bercahaya, <b>一面</b> (yímiàn) satu sisi, <b>上映</b> (shàngyìng) tayang, <b>泥土</b> (nítǔ) tanah, <b>汗水</b> (hànshuǐ) keringat, <b>同年</b> (tóngnián) tahun yang sama.</p>`
   },
   {
     id: '7-20', title: 'Cuaca dan bencana', zh: '水旱从人的都江堰',
@@ -1562,6 +1562,6 @@ B|幸好我不信，来，一起躲避吧。|Xìnghǎo wǒ bú xìn, lái, yìq�
       ] },
     note: `<p>Dujiangyan dibangun sekitar tahun 256 SM. Ungkapan <b>“水旱从人”</b> berasal dari catatan sejarah 《华阳国志》 (Huáyáng Guó Zhì) dari abad ke-4. Tokoh putra Li Bing, Erlang, lebih banyak hidup dalam legenda.</p>
 <p>Kosakata bantu: <b>警报</b> (jǐngbào) alarm, <b>洪水</b> (hóngshuǐ) banjir, <b>烟雾</b> (yānwù) asap, <b>灾区</b> (zāiqū) daerah bencana, <b>坝</b> (bà) bendungan, <b>堤</b> (dī) tanggul, <b>炸药</b> (zhàyào) bahan peledak, <b>浇</b> (jiāo) menyiram, <b>灌</b> (guàn) mengairi, <b>富饶</b> (fùráo) subur makmur.</p>
-<p>Kata dari pelajaran berikutnya: <b>俗话说</b> (súhuàshuō) kata pepatah, <b>度</b> (dù) derajat, <b>连夜</b> (liányè) malam itu juga.</p>`
+<p>Kata dari pelajaran berikutnya: <b>俗话说</b> (súhuàshuō) kata pepatah, <b>度</b> (dù) derajat, batas, <b>连夜</b> (liányè) malam itu juga.</p>`
   }
 );

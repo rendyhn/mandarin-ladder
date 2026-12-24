@@ -127,10 +127,13 @@ const zhOpt = h => `<span class="zhc" lang="zh-CN">${esc(h)}</span>`;
 const emoOpt = e => `<span class="emo">${e}</span>`;
 /* two words that could both be right: they sound the same (坐/做) or share a meaning (年/岁 = tahun; English glosses are compared without 'to' and 'a') */
 const glossesOf = w => w.gl || (w.gl = new Set(w.m.replace(/\([^)]*\)/g, '').toLowerCase().split(/[;,]/).map(t => t.trim().replace(/^(?:to|a|an|the) (?=.)/, '')).filter(Boolean)));
-const soundOf = w => w.p.toLowerCase().replace(/[^a-zà-ɏ]/g, '');
+const soundOf = w => w.sn || (w.sn = w.p.toLowerCase().replace(/[^a-zà-ɏ]/g, ''));
 const clash = (a, b) => soundOf(a) === soundOf(b) || [...glossesOf(a)].some(g => glossesOf(b).has(g));
 /* the hanzi that must not be offered as a wrong answer for w; all readings count (长 cháng / zhǎng) */
-function rivals(w, pool) { const me = [w, ...pool.filter(x => x.h === w.h)]; return new Set(pool.filter(x => me.some(y => clash(y, x))).map(x => x.h)); }
+function rivals(w, pool) {
+  const me = [w, ...pool.filter(x => x.h === w.h)], sounds = new Set(me.map(soundOf)), gl = new Set(me.flatMap(x => [...glossesOf(x)]));
+  return new Set(pool.filter(x => sounds.has(soundOf(x)) || [...glossesOf(x)].some(g => gl.has(g))).map(x => x.h));
+}
 function distract(w, pool, key, n = 3) {
   const no = rivals(w, pool), others = shuffle(pool.filter(x => x[key] && x[key] !== w[key] && !no.has(x.h)));
   return uniqBy(others, x => x[key]).slice(0, n);
@@ -577,7 +580,7 @@ VIEWS.kamus = () => {
 <div class="dict-ctrl"><input type="search" id="dq" placeholder="Cari: 学习, xuexi, belajar" aria-label="Cari kata" autocomplete="off">
 <select id="dl" aria-label="Level"><option value="">Semua level</option>${[1, 2, 3, 4].map(n => `<option value="y${n}">YCT ${n}</option>`).join('')}${[1, 2, 3, 4, 5, 6].map(n => `<option value="h${n}">HSK ${n}</option>`).join('')}<option value="h7">HSK 7–9</option></select>
 <span class="dict-count" id="dc"></span><button class="btn btn-small" type="button" id="dadd">+ Hasil ke kartu</button>${togHTML()}</div><div id="dt"></div>
-<p class="muted" style="font-size:0.88rem">Level YCT ditentukan dari kesetaraan YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), dengan penyesuaian untuk kata anak-anak; daftar resmi YCT bisa sedikit berbeda. Kata HSK 7–9 adalah pilihan kata inti, bukan daftar lengkap.</p></div>`;
+<p class="muted" style="font-size:0.88rem">Level YCT ditentukan dari kesetaraan YCT ↔ HSK (YCT 2 ≈ HSK 1, YCT 3 ≈ HSK 2, YCT 4 ≈ HSK 3), dengan penyesuaian untuk kata anak-anak; daftar resmi YCT bisa sedikit berbeda. Kata HSK 7–9 mengikuti daftar standar HSK 3.0 tahun 2021.</p></div>`;
   let res = [];
   const run = () => {
     const q = $('#dq').value.trim().toLowerCase(), lv = $('#dl').value, k = pyKey(q);

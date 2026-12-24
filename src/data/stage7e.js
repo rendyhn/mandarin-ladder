@@ -120,7 +120,7 @@ S7.push(
       { t: 'Dongeng dan pepatah: 愚公移山, 守株待兔, 亡羊补牢, 刻舟求剑, 自相矛盾, 朝三暮四, 寓意, 俗话说, 出自, 相传, 众人, 耳熟能详', zh: '寓意深刻 · 耳熟能详的故事', p: 'Masing-masing punya cerita dari kitab kuno.',
         ex: `“自相矛盾”出自《韩非子》，意思是自己的话前后不合。|"Zì xiāng máo dùn" chūzì Hánfēizǐ, yìsi shì zìjǐ dehuà qiánhòu bù hé.|“自相矛盾” berasal dari 《韩非子》, artinya ucapan sendiri saling bertentangan.
 等着机会自己来，就是守株待兔。|Děng zhe jīhuì zìjǐ lái, jiù shì shǒu zhū dài tù.|Menunggu kesempatan datang sendiri, itulah “menunggu kelinci di tunggul”.
-丢了羊再修羊圈，亡羊补牢，还不算晚。|Diū le yáng zài xiū yángjuàn, wáng yáng bǔ láo, hái bú suàn wǎn.|Domba hilang baru memperbaiki kandang: belum terlambat.
+丢了羊再修羊圈，亡羊补牢，还不算晚。|Diū le yáng zài xiū yángjuàn, wáng yáng bǔ láo, hái búsuàn wǎn.|Domba hilang baru memperbaiki kandang: belum terlambat.
 情况变了，方法不变，那是刻舟求剑。|Qíngkuàng biàn le, fāngfǎ bú biàn, nà shì kè zhōu qiú jiàn.|Keadaan berubah tetapi cara tetap, itu “menandai perahu untuk mencari pedang”.
 他今天学画，明天学琴，朝三暮四，什么也没学会。|Tā jīntiān xué huà, míngtiān xué qín, zhāo sān mù sì, shénme yě méi xuéhuì.|Hari ini belajar lukis, besok musik, berganti-ganti, akhirnya tak menguasai apa pun.
 相传愚公九十岁了，还要把门前的大山移走，众人都笑他。|Xiāngchuán yúgōng jiǔshí suì le, hái yào bǎ ménqián de dàshān yízǒu, zhòngrén dōu xiào tā.|Konon Yugong yang berumur sembilan puluh masih ingin memindahkan gunung di depan pintunya; orang menertawakannya.
@@ -129,7 +129,7 @@ S7.push(
       { t: 'Membaca dan merenung: 名著, 名言, 朗诵, 解读, 视角, 启迪, 人文, 悲欢离合, 写照, 回首, 回忆录, 文人', zh: '诗歌朗诵 · 给人启迪', p: '',
         ex: `她朗诵了李白的诗，也背了几句名言。|Tā lǎngsòng le Lǐ Bái de shī, yě bèi le jǐ jù míngyán.|Dia mendeklamasikan puisi Li Bai dan menghafal beberapa kata mutiara.
 从女人的视角解读这部名著，会有新的启迪。|Cóng nǚrén de shìjiǎo jiědú zhè bù míngzhù, huì yǒu xīn de qǐdí.|Menafsirkan karya besar ini dari sudut pandang perempuan memberi ilham baru.
-《红楼梦》写尽了一家人的悲欢离合。|Hónglóu Mèng xiě jìn le yìjiārén de bēi huān lí hé.|《红楼梦》 menggambarkan tuntas suka duka sebuah keluarga.
+《红楼梦》写尽了一家人的悲欢离合。|Hónglóu Mèng xiě jǐn le yìjiārén de bēi huān lí hé.|《红楼梦》 menggambarkan tuntas suka duka sebuah keluarga.
 这幅画是古代农村生活的真实写照。|Zhè fú huà shì gǔdài nóngcūn shēnghuó de zhēnshí xiězhào.|Lukisan ini gambaran nyata kehidupan desa zaman kuno.
 回首往事，他说自己最爱的还是人文学科。|Huíshǒu wǎngshì, tā shuō zìjǐ zuì ài de háishi rénwén xuékē.|Menengok masa lalu, dia berkata yang paling dicintainya tetap ilmu humaniora.` }
     ],
@@ -143,7 +143,7 @@ A|改成什么了？|Gǎichéng shénme le?|Diubah jadi apa?
 B|改成回忆录：主人公天天加班。|Gǎichéng huíyìlù: zhǔréngōng tiāntiān jiā bān.|Jadi memoar: tokoh utamanya lembur tiap hari.` }
     ],
     reading: { title: '一张幻灯片改变的人生', id: 'Hidup yang diubah selembar slide', lines: `
-鲁迅一八八一年出生在绍兴。小时候父亲生病，他常常跑当铺和药店，可是药没有用，父亲还是去世了。|Lǔ Xùn yī bābā yī nián chūshēng zài Shàoxīng. Xiǎoshíhou fùqīn shēng bìng, tā chángcháng pǎo dàng pù hé yàodiàn, kěshì yào méiyǒu yòng, fùqīn háishi qùshì le.|Lu Xun lahir di Shaoxing tahun 1881. Waktu kecil ayahnya sakit; dia sering berlari ke rumah gadai dan toko obat, tetapi obatnya tak mempan, ayahnya tetap meninggal.
+鲁迅一八八一年出生在绍兴。小时候父亲生病，他常常跑当铺和药店，可是药没有用，父亲还是去世了。|Lǔ Xùn yī bā bā yī nián chūshēng zài Shàoxīng. Xiǎoshíhou fùqīn shēng bìng, tā chángcháng pǎo dàng pù hé yàodiàn, kěshì yào méiyǒu yòng, fùqīn háishi qùshì le.|Lu Xun lahir di Shaoxing tahun 1881. Waktu kecil ayahnya sakit; dia sering berlari ke rumah gadai dan toko obat, tetapi obatnya tak mempan, ayahnya tetap meninggal.
 后来他去日本留学，心里有一个美好的梦：学好医学，回国以后救治像父亲一样的病人。|Hòulái tā qù Rìběn liú xué, xīnli yǒu yí ge měihǎo de mèng: xué hǎo yīxué, huíguó yǐhòu jiùzhì xiàng fùqīn yíyàng de bìngrén.|Kemudian dia belajar ke Jepang dengan satu impian indah: menguasai kedokteran lalu pulang menyembuhkan orang sakit seperti ayahnya.
 一九〇四年，他进了仙台的医学院。教解剖学的藤野先生对他很好，每星期都用红笔给他改笔记。|Yī jiǔ líng sì nián, tā jìn le Xiāntái de yīxuéyuàn. Jiāo jiěpōuxué de Téngyě xiānsheng duì tā hěn hǎo, měi xīngqī dōu yòng hóngbǐ gěi tā gǎi bǐjì.|Tahun 1904 dia masuk sekolah kedokteran di Sendai. Tuan Fujino, guru anatomi, sangat baik kepadanya dan setiap minggu mengoreksi catatannya dengan tinta merah.
 有一天下课以后，老师放幻灯片给学生看。画面上，一个中国人被日本兵抓住，马上要被杀头，旁边站着一群看热闹的中国人。他们身体很强壮，脸上却什么表情也没有。|Yǒu yì tiān xià kè yǐhòu, lǎoshī fàng huàndēngpiàn gěi xuésheng kàn. Huàmiàn shang, yí ge Zhōngguó rén bèi Rìběn bīng zhuāzhù, mǎshàng yào bèi shā tóu, pángbiān zhàn zhe yì qún kànrènao de Zhōngguó rén. Tāmen shēntǐ hěn qiángzhuàng, liǎn shang què shénme biǎoqíng yě méiyǒu.|Suatu hari seusai pelajaran guru memutar slide. Di layar, seorang Tionghoa ditangkap tentara Jepang dan akan dipenggal, di sekelilingnya berdiri kerumunan orang Tionghoa yang menonton. Tubuh mereka kuat, tetapi wajahnya tanpa ekspresi.
@@ -159,7 +159,7 @@ B|改成回忆录：主人公天天加班。|Gǎichéng huíyìlù: zhǔréngōn
       ] },
     note: `<p>Lu Xun menceritakan peristiwa ini dalam kata pengantar 《呐喊》 (Nàhǎn, 1922) dan esai 《藤野先生》. Para peneliti menemukan sebagian slide sekolah itu, tetapi belum gambar yang persis dia ceritakan, sehingga rinciannya bersandar pada ingatannya sendiri.</p>
 <p>Kosakata bantu: <b>情节</b> (qíngjié) alur cerita, <b>童话</b> (tónghuà) dongeng, <b>羊圈</b> (yángjuàn) kandang domba, <b>当铺</b> (dàngpù) rumah gadai, <b>解剖学</b> (jiěpōuxué) anatomi, <b>幻灯片</b> (huàndēngpiàn) slide, <b>杀头</b> (shā tóu) memenggal, <b>刺耳</b> (cì'ěr) menusuk telinga, <b>惜别</b> (xībié) berat berpisah.</p>
-<p>Kata dari pelajaran berikutnya: <b>尽</b> (jǐn) sedapat mungkin.</p>`
+<p>Kata dari pelajaran berikutnya: <b>不算</b> (búsuàn) tidak terhitung, <b>尽</b> (jǐn) sedapat mungkin, mendahulukan.</p>`
   },
   {
     id: '7-42', title: 'Musik dan seni rupa', zh: '二泉映月',
@@ -270,7 +270,7 @@ B|我还是买个笛子吧。|Wǒ háishi mǎi ge dízi ba.|Lebih baik aku beli 
     reading: { title: '二泉映月', id: 'Bulan di mata air Erquan', lines: `
 阿炳是无锡人，小时候在道观里跟父亲学音乐，笛子、二胡、琵琶，样样都会。|Ābǐng shì Wúxī rén, xiǎoshíhou zài dàoguàn li gēn fùqīn xué yīnyuè, dízi, èr hú, pípa, yàngyàng dūhuì.|Abing orang Wuxi. Sejak kecil dia belajar musik dari ayahnya di kuil Tao; seruling, erhu, pipa, semuanya bisa.
 三十多岁时，他的眼睛慢慢看不见了，生活也越来越穷。从此，他每天背着琵琶、拉着二胡，在街上卖艺。|Sānshí duō suì shí, tā de yǎnjing mànmàn kànbujiàn le, shēnghuó yě yuè lái yuè qióng. Cóngcǐ, tā měi tiān bēi zhe pípá, lā zhe èr hú, zài jiē shang màiyì.|Pada umur tiga puluhan matanya perlahan buta dan hidupnya makin miskin. Sejak itu setiap hari dia memanggul pipa dan menggesek erhu, mengamen di jalanan.
-深夜回家的时候，他总是一边走一边拉一首自己的曲子。这首曲子没有名字，邻居们一听就知道：阿炳回来了。|Shēnyè huíjiā de shíhou, tā zǒngshì yìbiān zǒu yìbiān lā yì shǒu zìjǐ de qǔzi. Zhè shǒu qǔzi méiyǒu míngzi, línjūmen yì tīng jiù zhīdào: Ābǐng huílai le.|Saat pulang larut malam dia selalu menggesek lagunya sendiri sambil berjalan. Lagu itu tak bernama; begitu mendengarnya para tetangga tahu: Abing pulang.
+深夜回家的时候，他总是一边走一边拉一首自己的曲子。这首曲子没有名字，邻居们一听就知道：阿炳回来了。|Shēnyè huí jiā de shíhou, tā zǒngshì yìbiān zǒu yìbiān lā yì shǒu zìjǐ de qǔzi. Zhè shǒu qǔzi méiyǒu míngzi, línjūmen yì tīng jiù zhīdào: Ābǐng huílai le.|Saat pulang larut malam dia selalu menggesek lagunya sendiri sambil berjalan. Lagu itu tak bernama; begitu mendengarnya para tetangga tahu: Abing pulang.
 一九五〇年夏天，音乐家杨荫浏带着录音机从北京来找他。那时阿炳已经很久没有拉琴了，连琴也是借来的。|Yī jiǔ wǔ líng nián xiàtiān, yīnyuèjiā Yáng Yìnliú dài zhe lùyīnjī cóng Běijīng lái zhǎo tā. Nà shí Ābǐng yǐjīng hěn jiǔ méiyǒu lāqín le, lián qín yě shì jièlái de.|Musim panas 1950 ahli musik Yang Yinliu datang dari Beijing membawa alat perekam untuk mencarinya. Saat itu Abing sudah lama tak bermain; erhunya pun pinjaman.
 他练了几天，录了三首二胡曲、三首琵琶曲。有人问：“那首没有名字的曲子叫什么好？”大家商量以后，用无锡的一处泉水，定名为“二泉映月”。|Tā liàn le jǐ tiān, lù le sān shǒu èr hú qǔ, sān shǒu pípáqū. Yǒu rén wèn: "Nà shǒu méiyǒu míngzi de qǔzi jiào shénme hǎo?" Dàjiā shāngliang yǐhòu, yòng Wúxī de yí chù quánshuǐ, dìngmíng wéi "Èrquán Yìng Yuè".|Setelah berlatih beberapa hari dia merekam tiga lagu erhu dan tiga lagu pipa. Ada yang bertanya: “Lagu tanpa nama itu sebaiknya diberi nama apa?” Setelah berunding, mereka mengambil nama mata air di Wuxi: “Bulan di mata air Erquan”.
 阿炳说，他会的曲子还有很多，等身体好了再录。大家约好第二次见面，可是几个月以后，他就去世了。|Ābǐng shuō, tā huì de qǔzi hái yǒu hěn duō, děng shēntǐ hǎo le zài lù. Dàjiā yuē hǎo dì èr cì jiàn miàn, kěshì jǐ ge yuè yǐhòu, tā jiù qùshì le.|Kata Abing, masih banyak lagu yang dikuasainya, nanti direkam kalau badannya sudah sehat. Mereka berjanji bertemu lagi, tetapi beberapa bulan kemudian dia meninggal.
@@ -406,7 +406,7 @@ B|我还是买个笛子吧。|Wǒ háishi mǎi ge dízi ba.|Lebih baik aku beli 
 舞台布置别具匠心，让人耳目一新。|Wǔtái bùzhì bié jù jiàng xīn, ràng rén ěr mù yì xīn.|Tata panggungnya penuh daya cipta, terasa segar.
 评委给了他最高分，他还得到了最佳男演员提名。|Píngwěi gěi le tā zuì gāofēn, tā hái dédào le zuì jiā nányǎnyuán tímíng.|Juri memberinya nilai tertinggi, dia juga dinominasikan sebagai aktor terbaik.
 请写下你的观感，三百字左右。|Qǐng xiěxià nǐ de guāngǎn, sānbǎi zì zuǒyòu.|Tuliskan kesanmu setelah menonton, kira-kira tiga ratus huruf.
-高雅的艺术不难懂，多看多听就会鉴赏。|Gāoyǎ de yìshù bù nándǒng, duō kàn duō tīng jiù huì jiànshǎng.|Seni tinggi tidak sulit dipahami; sering melihat dan mendengar, lama-lama bisa menikmatinya.
+高雅的艺术不难懂，多看多听就会鉴赏。|Gāoyǎ de yìshù bùnán dǒng, duō kàn duō tīng jiù huì jiànshǎng.|Seni tinggi tidak sulit dipahami; sering melihat dan mendengar, lama-lama bisa menikmatinya.
 戏服在博物馆展出，免费参观。|Xìfú zài bówùguǎn zhǎnchū, miǎnfèi cānguān.|Kostum panggung dipamerkan di museum, gratis.` }
     ],
     dialogs: [
@@ -436,7 +436,7 @@ A|演沙发上的爸爸。你看，我准备了二十年。|Yǎn shāfā shang d
       ] },
     note: `<p>Mei Lanfang (1894–1961). Penolakan tampil dan kumisnya terdokumentasi dalam foto; kisah suntikan demam berasal dari satu kesaksian, maka ditulis “据说”.</p>
 <p>Kosakata bantu: <b>动画片</b> (dònghuàpiàn) film kartun, <b>京剧</b> (jīngjù) opera Beijing, <b>组合</b> (zǔhé) grup, <b>戏服</b> (xìfú) kostum panggung, <b>主角</b> (zhǔjué) peran utama, <b>眼神</b> (yǎnshén) sorot mata, <b>手势</b> (shǒushì) gerak tangan, <b>胡子</b> (húzi) kumis, janggut, <b>占领</b> (zhànlǐng) menduduki, <b>登台</b> (dēng tái) naik panggung.</p>
-<p>Kata dari pelajaran berikutnya: <b>从头</b> (cóngtóu) dari awal.</p>`
+<p>Kata dari pelajaran berikutnya: <b>不难</b> (bùnán) tidak sulit, <b>从头</b> (cóngtóu) dari awal.</p>`
   },
   {
     id: '7-44', title: 'Olahraga dan pertandingan', zh: '第一枪',
@@ -576,7 +576,7 @@ A|演沙发上的爸爸。你看，我准备了二十年。|Yǎn shāfā shang d
 入选国家队的人都想为国争光。|Rùxuǎn guójiāduì de rén dōu xiǎng wèi guó zhēngguāng.|Semua yang terpilih masuk tim nasional ingin mengharumkan negara.
 颁奖时，历届冠军都来了。|Bānjiǎng shí, lìjiè guànjūn dōu lái le.|Saat pemberian hadiah semua juara terdahulu hadir.
 他荣获重量级比赛的金牌，奖牌挂在客厅里。|Tā rónghuò zhòngliàngjí bǐsài de jīnpái, jiǎngpái guà zài kètīng li.|Dia meraih emas kelas berat; medalinya tergantung di ruang tamu.
-这个奖项没有奖金，奖品是一面锦旗。|Zhège jiǎngxiàng méiyǒu jiǎngjīn, jiǎngpǐn shì yí miàn jǐnqí.|Penghargaan ini tak ada uangnya, hadiahnya sehelai panji sutra.
+这个奖项没有奖金，奖品是一面锦旗。|Zhège jiǎngxiàng méiyǒu jiǎngjīn, jiǎngpǐn shì yímiàn jǐnqí.|Penghargaan ini tak ada uangnya, hadiahnya sehelai panji sutra.
 第一箭就射中了靶子。|Dì yī jiàn jiù shè zhòng le bǎzi.|Panah pertama langsung mengenai sasaran.` }
     ],
     dialogs: [
@@ -604,7 +604,8 @@ B|七分半！因为昨天到的时候，包子卖完了。|Qī fēn bàn! Yīnw
         ['王义夫得了什么？', '铜牌', '金牌', '第二名', '没有得奖', 'Teks: 他的队友王义夫得了铜牌。']
       ] },
     note: `<p>Lomba itu pistol bebas 50 m putra; perolehan peraih perunggu Wang Yifu 564 poin. Murid Xu Haifeng yang menjuarai Olimpiade antara lain Li Duihong (1996) dan Tao Luna (2000).</p>
-<p>Kosakata bantu: <b>弹弓</b> (dàngōng) ketapel, <b>掌握</b> (zhǎngwò) menguasai, <b>冠军</b> (guànjūn) juara, <b>金牌</b> (jīnpái) medali emas, <b>铜牌</b> (tóngpái) medali perunggu, <b>供销社</b> (gōngxiāoshè) koperasi pemasok desa, <b>化肥</b> (huàféi) pupuk kimia, <b>子弹</b> (zǐdàn) peluru, <b>环</b> (huán) poin (menembak), <b>视力</b> (shìlì) daya lihat, <b>作弊</b> (zuò bì) curang.</p>`
+<p>Kosakata bantu: <b>弹弓</b> (dàngōng) ketapel, <b>掌握</b> (zhǎngwò) menguasai, <b>冠军</b> (guànjūn) juara, <b>金牌</b> (jīnpái) medali emas, <b>铜牌</b> (tóngpái) medali perunggu, <b>供销社</b> (gōngxiāoshè) koperasi pemasok desa, <b>化肥</b> (huàféi) pupuk kimia, <b>子弹</b> (zǐdàn) peluru, <b>环</b> (huán) poin (menembak), <b>视力</b> (shìlì) daya lihat, <b>作弊</b> (zuò bì) curang.</p>
+<p>Kata dari pelajaran berikutnya: <b>一面</b> (yímiàn) satu sisi.</p>`
   },
   {
     id: '7-45', title: 'Media dan berita', zh: '会说话的猪',
@@ -860,7 +861,7 @@ A|她说：“什么？跟谁？”现在她正坐火车赶来。|Tā shuō: "Sh
 大家七嘴八舌，谁也插不上嘴，他就更别想插嘴了。|Dàjiā qī zuǐ bā shé, shéi yě chā bu shàng zuǐ, tā jiù gèng bié xiǎng chāzuǐ le.|Semua bicara bersahutan, tak ada yang bisa menyela, apalagi dia.
 上课不要交头接耳。|Shàng kè bú yào jiāo tóu jiē ěr.|Jangan berbisik-bisik di kelas.
 他们用汉语交谈，谈论天气和吃的。|Tāmen yòng Hànyǔ jiāotán, tánlùn tiānqì hé chī de.|Mereka bercakap-cakap dalam bahasa Mandarin tentang cuaca dan makanan.
-奶奶爱絮叨，但是从来不说闲话。|Nǎinai ài xùdao, dànshì cónglái bù shuōxiánhuà.|Nenek suka mengulang-ulang cerita, tetapi tak pernah bergunjing.
+奶奶爱絮叨，但是从来不说闲话。|Nǎinai ài xùdao, dànshì cóngláibù shuōxiánhuà.|Nenek suka mengulang-ulang cerita, tetapi tak pernah bergunjing.
 同事调侃他：“你是来上班，还是来吃零食的？”|Tóngshì tiáokǎn tā: "Nǐ shì lái shàng bān, háishi lái chī língshí de?"|Teman kantor menggodanya: “Kau datang untuk kerja atau untuk ngemil?”
 校长跟学生座谈了一个小时。|Xiàozhǎng gēn xuésheng zuòtán le yí ge xiǎoshí.|Kepala sekolah berbincang dengan siswa selama satu jam.` },
       { t: 'Suara dan gaya: 腔, 口吃, 洪亮, 抑扬顿挫, 断断续续, 生硬, 口才, 开口, 开场白, 脱口而出, 绘声绘色, 有声有色, 头头是道, 夸夸其谈, 演说, 讲述, 讲解, 举例, 简短, 笼统', zh: '声音洪亮 · 口才很好', p: '',
@@ -941,7 +942,8 @@ A|好说。走，请你吃饭，你也说我一句好人。|Hǎoshuō. Zǒu, qǐ
         ['触龙为什么能说服太后？', '他从她的感情说起', '他声音很大', '他是她的儿子', '他送了礼物', 'Teks: 您是为她的将来想，希望她的子孙代代做国王。']
       ] },
     note: `<p>Kisah ini dari 《战国策》 (Zhànguócè), sekitar 265 SM. Dalam judul klasiknya 触龙说赵太后, <b>说</b> dibaca <b>shuì</b>: membujuk. Kalimatnya yang paling terkenal: orang tua yang sungguh mencintai anaknya memikirkan masa depannya jauh-jauh (父母之爱子，则为之计深远).</p>
-<p>Kosakata bantu: <b>零食</b> (língshí) camilan, <b>口音</b> (kǒuyīn) logat, <b>名单</b> (míngdān) daftar nama, <b>真理</b> (zhēnlǐ) kebenaran, <b>立场</b> (lìchǎng) pendirian, <b>让步</b> (ràng bù) mengalah, <b>攻打</b> (gōngdǎ) menyerang, <b>人质</b> (rénzhì) sandera, <b>大臣</b> (dàchén) menteri raja, <b>唾沫</b> (tuòmo) ludah, <b>卫兵</b> (wèibīng) pengawal, <b>沉默</b> (chénmò) diam.</p>`
+<p>Kosakata bantu: <b>零食</b> (língshí) camilan, <b>口音</b> (kǒuyīn) logat, <b>名单</b> (míngdān) daftar nama, <b>真理</b> (zhēnlǐ) kebenaran, <b>立场</b> (lìchǎng) pendirian, <b>让步</b> (ràng bù) mengalah, <b>攻打</b> (gōngdǎ) menyerang, <b>人质</b> (rénzhì) sandera, <b>大臣</b> (dàchén) menteri raja, <b>唾沫</b> (tuòmo) ludah, <b>卫兵</b> (wèibīng) pengawal, <b>沉默</b> (chénmò) diam.</p>
+<p>Kata dari pelajaran berikutnya: <b>从来不</b> (cóngláibù) tidak pernah.</p>`
   },
   {
     id: '7-47', title: 'Berpikir dan memahami', zh: '盲人摸象',
@@ -1184,7 +1186,7 @@ B|看见一个员工，工资很低，工作很多。|Kànjiàn yí ge yuángōn
         ex: `我的字比不上爷爷的。|Wǒ de zì bǐbushàng yéye de.|Tulisanku tak sebanding dengan tulisan kakek.
 她做的菜不亚于饭馆儿的。|Tā zuò de cài búyàyú fànguǎnr de.|Masakannya tak kalah dengan rumah makan.
 这两件事不能相提并论。|Zhè liǎng jiàn shì bù néng xiāng tí bìng lùn.|Dua hal ini tak bisa disamakan.
-南方人也有爱吃面的，不能一概而论。|Nánfāng rén yě yǒu ài chī miàn de, bù néng yígài ér lùn.|Orang selatan pun ada yang suka mi, tak bisa disamaratakan.
+南方人也有爱吃面的，不能一概而论。|Nánfāng rén yě yǒu ài chī miàn de, bù néng yí gài ér lùn.|Orang selatan pun ada yang suka mi, tak bisa disamaratakan.
 药的效果因人而异。|Yào de xiàoguǒ yīn rén ér yì.|Khasiat obat berbeda pada tiap orang.
 两个版本的结尾有所不同。|Liǎng ge bǎnběn de jiéwěi yǒu suǒ bù tóng.|Akhir kedua versi itu agak berbeda.
 妈妈总是偏向弟弟。|Māma zǒngshì piānxiàng dìdi.|Ibu selalu memihak adik.` },
@@ -1210,12 +1212,12 @@ B|好，我决定了：买葡萄。|Hǎo, wǒ juédìng le: mǎi pútao.|Baik, s
     ],
     reading: { title: '九方皋相马', id: 'Jiufang Gao menilai kuda', lines: `
 伯乐是古代最会看马的人。他老了，秦穆公问他：“你的子孙里，有没有人能帮我找好马？”|Bólè shì gǔdài zuì huì kàn mǎ de rén. Tā lǎo le, Qín Mùgōng wèn tā: "Nǐ de zǐsūn li, yǒu méiyǒu rén néng bāng wǒ zhǎohǎo mǎ?"|Bole adalah penilai kuda paling ulung di zaman kuno. Ketika dia sudah tua, Adipati Mu dari Qin bertanya: “Di antara anak cucumu adakah yang bisa mencarikanku kuda bagus?”
-伯乐说：“普通的好马，看外形就行；天下最好的马，好像有特点，又好像没有。我的儿子们看不出来。不过我有个朋友，叫九方皋，他的本领不在我之下。”|Bólè shuō: "Pǔtōng de hǎo mǎ, kàn wàixíng jiù xíng; tiān xià zuì hǎo de mǎ, hǎoxiàng yǒu tèdiǎn, yòu hǎoxiàng méiyǒu. Wǒ de érzimen kàn bu chūlai. Búguò wǒ yǒu ge péngyou, jiào Jiǔfāng Gāo, tā de běnlǐng bú zài wǒ zhī xià."|Kata Bole: “Kuda bagus biasa bisa dilihat dari rupanya; kuda terbaik di dunia seakan punya ciri, seakan tidak. Anak-anakku tak bisa mengenalinya. Tetapi aku punya teman bernama Jiufang Gao, kemampuannya tidak di bawahku.”
+伯乐说：“普通的好马，看外形就行；天下最好的马，好像有特点，又好像没有。我的儿子们看不出来。不过我有个朋友，叫九方皋，他的本领不在我之下。”|Bólè shuō: "Pǔtōng de hǎo mǎ, kàn wàixíng jiù xíng; tiānxià zuì hǎo de mǎ, hǎoxiàng yǒu tèdiǎn, yòu hǎoxiàng méiyǒu. Wǒ de érzimen kàn bu chūlai. Búguò wǒ yǒu ge péngyou, jiào Jiǔfāng Gāo, tā de běnlǐng bú zài wǒ zhī xià."|Kata Bole: “Kuda bagus biasa bisa dilihat dari rupanya; kuda terbaik di dunia seakan punya ciri, seakan tidak. Anak-anakku tak bisa mengenalinya. Tetapi aku punya teman bernama Jiufang Gao, kemampuannya tidak di bawahku.”
 穆公就派九方皋去找。三个月以后，他回来了：“找到了，在沙丘。是一匹黄色的母马。”|Mùgōng jiù pài Jiǔfāng Gāo qù zhǎo. Sān ge yuè yǐhòu, tā huílai le: "Zhǎodào le, zài Shāqiū. Shì yì pǐ huángsè de mǔmǎ."|Adipati Mu mengutus Jiufang Gao mencarinya. Tiga bulan kemudian dia kembali: “Sudah ketemu, di Shaqiu. Seekor kuda betina berwarna kuning.”
 穆公让人把马牵来，一看，是一匹黑色的公马！|Mùgōng ràng rén bǎ mǎ qiān lái, yí kàn, shì yì pǐ hēisè de gōng mǎ!|Adipati Mu menyuruh orang menuntunnya ke istana; ternyata seekor kuda jantan hitam!
 穆公很不高兴，对伯乐说：“你的朋友连颜色和公母都分不清，还懂什么马？”|Mùgōng hěn bù gāoxìng, duì Bólè shuō: "Nǐ de péngyou lián yánsè hé gōngmǔ dōu fēn bu qīng, hái dǒng shénme mǎ?"|Adipati Mu sangat kesal dan berkata kepada Bole: “Temanmu membedakan warna dan jantan betina saja tak bisa, mana mengerti kuda?”
 伯乐听了，长长地叹了一口气：“他已经到了这种程度！他看见了马的里面，就忘了马的外面；只看他要看的，不看他不用看的。他比我强一千倍啊！”|Bólè tīng le, chángcháng de tàn le yì kǒu qì: "Tā yǐjīng dào le zhè zhǒng chéngdù! Tā kànjiàn le mǎ de lǐmiàn, jiù wàng le mǎ de wàimiàn; zhǐ kàn tā yào kàn de, bú kàn tā búyòng kàn de. Tā bǐ wǒ qiáng yìqiān bèi a!"|Mendengar itu Bole menghela napas panjang: “Sudah setinggi itu tingkatnya! Dia melihat bagian dalam kuda sampai lupa bagian luarnya; hanya melihat yang perlu dilihat, tak melihat yang tak perlu. Dia seribu kali lebih hebat daripada aku!”
-大家把那匹马牵出去一试，果然是天下少有的好马。|Dàjiā bǎ nà pǐ mǎ qiān chūqu yí shì, guǒrán shì tiān xià shǎo yǒu de hǎo mǎ.|Kuda itu dibawa keluar dan dicoba; benar saja, kuda bagus yang jarang ada di dunia.
+大家把那匹马牵出去一试，果然是天下少有的好马。|Dàjiā bǎ nà pǐ mǎ qiān chūqu yí shì, guǒrán shì tiānxià shǎoyǒu de hǎo mǎ.|Kuda itu dibawa keluar dan dicoba; benar saja, kuda bagus yang jarang ada di dunia.
 知道什么无关紧要，也是一种本领。|Zhīdào shénme wú guān jǐn yào, yě shì yì zhǒng běnlǐng.|Mengetahui apa yang tidak penting juga suatu kemampuan.`,
       qs: [
         ['九方皋是谁？', '伯乐的朋友', '伯乐的儿子', '秦穆公的儿子', '卖马的人', 'Teks: 不过我有个朋友，叫九方皋'],
@@ -1224,7 +1226,8 @@ B|好，我决定了：买葡萄。|Hǎo, wǒ juédìng le: mǎi pútao.|Baik, s
         ['那匹马最后怎么样？', '是天下少有的好马', '很普通', '跑丢了', '是一匹病马', 'Teks: 果然是天下少有的好马。']
       ] },
     note: `<p>Kisah ini dari 《列子》 (Lièzǐ), bab 说符. <b>伯乐</b> kini juga berarti orang yang pandai menemukan bakat. <b>相</b> dibaca <b>xiàng</b> bila berarti menilai dari penampilan.</p>
-<p>Kosakata bantu: <b>眼前</b> (yǎnqián) saat ini, <b>版本</b> (bǎnběn) versi, <b>狐狸</b> (húli) rubah, <b>岗位</b> (gǎngwèi) jabatan, <b>重量</b> (zhòngliàng) berat, <b>本领</b> (běnlǐng) kemampuan, <b>母马</b> (mǔmǎ) kuda betina, <b>公马</b> (gōngmǎ) kuda jantan, <b>牵</b> (qiān) menuntun, <b>叹气</b> (tàn qì) menghela napas.</p>`
+<p>Kosakata bantu: <b>眼前</b> (yǎnqián) saat ini, <b>版本</b> (bǎnběn) versi, <b>狐狸</b> (húli) rubah, <b>岗位</b> (gǎngwèi) jabatan, <b>重量</b> (zhòngliàng) berat, <b>本领</b> (běnlǐng) kemampuan, <b>母马</b> (mǔmǎ) kuda betina, <b>公马</b> (gōngmǎ) kuda jantan, <b>牵</b> (qiān) menuntun, <b>叹气</b> (tàn qì) menghela napas.</p>
+<p>Kata dari pelajaran berikutnya: <b>少有</b> (shǎoyǒu) jarang ada.</p>`
   },
   {
     id: '7-49', title: 'Tekad dan kerja keras', zh: '司马迁的选择',
@@ -1363,7 +1366,7 @@ B|好，我决定了：买葡萄。|Hǎo, wǒ juédìng le: mǎi pútao.|Baik, s
 大家同舟共济，终于渡过了难关。|Dàjiā tóng zhōu gòng jì, zhōngyú dùguò le nánguān.|Semua bahu-membahu, akhirnya kesulitan terlewati.
 洪水来了，全村人众志成城，保住了大堤。|Hóngshuǐ lái le, quán cūn rén zhòng zhì chéng chéng, bǎozhù le dàdī.|Banjir datang; seisi desa bersatu dan tanggul terselamatkan.
 改革的阻力很大，他到处碰钉子。|Gǎigé de zǔlì hěn dà, tā dàochù pèngdīngzi.|Hambatan pembaruan besar sekali, di mana-mana dia ditolak.
-一路艰险，好在每次都化险为夷。|Yí lù jiānxiǎn, hǎo zài měi cì dōu huà xiǎn wéi yí.|Perjalanannya penuh bahaya, untung setiap kali selamat.
+一路艰险，好在每次都化险为夷。|Yí lù jiānxiǎn, hǎozài měi cì dōu huà xiǎn wéi yí.|Perjalanannya penuh bahaya, untung setiap kali selamat.
 父母受苦受累，养大了五个孩子。|Fùmǔ shòu kǔ shòulěi, yǎngdà le wǔ ge háizi.|Orang tua bersusah payah membesarkan lima anak.
 创业的艰辛，只有自己知道。|Chuàngyè de jiānxīn, zhǐyǒu zìjǐ zhīdào.|Pahitnya merintis usaha hanya diri sendiri yang tahu.
 经受过磨难的人，更懂得幸福。|Jīngshòu guo mónàn de rén, gèng dǒngde xìngfú.|Orang yang pernah ditempa kesulitan lebih memahami kebahagiaan.` },
@@ -1416,7 +1419,7 @@ B|十年了，从来没有放弃。|Shí nián le, cónglái méiyǒu fàngqì.|
       ] },
     note: `<p>Kata-kata tentang Gunung Tai dan bulu berasal dari surat Sima Qian kepada Ren An (报任安书); aslinya 人固有一死，或重于泰山，或轻于鸿毛. Peristiwa Li Ling terjadi tahun 99 SM.</p>
 <p>Kosakata bantu: <b>抢修</b> (qiǎngxiū) memperbaiki darurat, <b>抢救</b> (qiǎngjiù) menyelamatkan nyawa, <b>消防员</b> (xiāofángyuán) petugas pemadam, <b>洪水</b> (hóngshuǐ) banjir, <b>创业</b> (chuàngyè) merintis usaha, <b>前途</b> (qiántú) masa depan, <b>减肥</b> (jiǎnféi) diet, <b>史官</b> (shǐguān) juru sejarah, <b>败仗</b> (bàizhàng) kekalahan perang, <b>监狱</b> (jiānyù) penjara, <b>宫刑</b> (gōngxíng) hukuman kebiri, <b>羽毛</b> (yǔmáo) bulu.</p>
-<p>Kata dari pelajaran berikutnya: <b>感</b> (gǎn) perasaan.</p>`
+<p>Kata dari pelajaran berikutnya: <b>好在</b> (hǎozài) untungnya, <b>感</b> (gǎn) perasaan.</p>`
   },
   {
     id: '7-50', title: 'Perubahan zaman', zh: '十八个手印',

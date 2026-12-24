@@ -297,7 +297,7 @@ B|也行，明天再来取车。|Yě xíng, míngtiān zài lái qǔ chē.|Boleh
 清晨的海滨一片寂静。|Qīngchén de hǎibīn yí piàn jìjìng.|Pantai di pagi buta sunyi senyap.
 黄昏时，夕阳把云变成了红色的霞。|Huánghūn shí, xīyáng bǎ yún biànchéng le hóngsè de xiá.|Saat senja, matahari terbenam mengubah awan menjadi cahaya merah.` },
       { t: 'Air: 清澈, 蔚蓝, 汹涌, 波浪, 波涛', zh: '湖水清澈 · 波涛汹涌', p: '<b>波浪</b> ombak biasa, <b>波涛</b> gelombang besar.',
-        ex: `湖水清澈见底，像一面镜子。|Húshuǐ qīngchè jiàn dǐ, xiàng yí miàn jìngzi.|Air danau jernih sampai dasarnya, bagaikan cermin.
+        ex: `湖水清澈见底，像一面镜子。|Húshuǐ qīngchè jiàn dǐ, xiàng yímiàn jìngzi.|Air danau jernih sampai dasarnya, bagaikan cermin.
 蔚蓝的大海上波涛汹涌。|Wèilán de dàhǎi shang bōtāo xiōngyǒng.|Di laut yang biru, gelombang besar bergolak.
 小船随着波浪轻轻摇摆。|Xiǎochuán suízhe bōlàng qīngqīng yáobǎi.|Perahu kecil bergoyang lembut mengikuti ombak.` },
       { t: 'Nama dan kenyataan: 名副其实', zh: '名副其实的 + N', p: 'Dipakai untuk memuji. Lawannya 名不副实.',
@@ -328,8 +328,8 @@ B|你说得我也想去了。|Nǐ shuō de wǒ yě xiǎng qù le.|Mendengar ceri
 那时候交通不方便，他常常靠两只脚走路。为了看清楚一个山洞、一条河，他爬过悬崖，也几次遇到强盗。|Nà shíhou jiāotōng bù fāngbiàn, tā chángcháng kào liǎng zhī jiǎo zǒulù. Wèile kàn qīngchu yí ge shāndòng, yì tiáo hé, tā pá guo xuányá, yě jǐ cì yùdào qiángdào.|Waktu itu transportasi sulit, dia sering mengandalkan kedua kakinya. Demi melihat jelas sebuah gua atau sungai, dia memanjat tebing dan beberapa kali bertemu perampok.
 不管多累，他晚上都要把当天看到的写下来。|Bùguǎn duō lèi, tā wǎnshang dōu yào bǎ dàngtiān kàndào de xiě xiàlai.|Selelah apa pun, malamnya dia menuliskan yang dilihat hari itu.
 五十多岁时，他还去了遥远的云南，后来双脚生病，不能走路了，才被人送回家乡。|Wǔshí duō suì shí, tā hái qù le yáoyuǎn de Yúnnán, hòulái shuāngjiǎo shēng bìng, bù néng zǒulù le, cái bèi rén sònghuí jiāxiāng.|Pada usia lima puluhan dia masih pergi ke Yunnan yang jauh; kemudian kedua kakinya sakit dan tak bisa berjalan, barulah dia diantar pulang.
-他写的日记后来成了一本书，叫《徐霞客游记》。书里不但有美丽的风光，还有很多对山水的科学观察。|Tā xiě de rìjì hòulái chéng le yì běnshū, jiào Xú Xiákè yóujì. Shū li búdàn yǒu měilì de fēngguāng, hái yǒu hěn duō duì shānshuǐ de kēxué guānchá.|Catatan hariannya kelak menjadi buku “Catatan Perjalanan Xu Xiake”. Isinya bukan hanya pemandangan indah, tetapi juga banyak pengamatan ilmiah tentang gunung dan air.
-这本书的第一篇写于五月十九日，所以今天这一天是“中国旅游日”。|Zhè běnshū de dì yī piān xiě yú wǔyuè shíjiǔ rì, suǒyǐ jīntiān zhè yì tiān shì "Zhōngguó lǚyóu rì".|Tulisan pertama buku itu bertanggal 19 Mei, maka kini tanggal itu menjadi “Hari Wisata Tiongkok”.`,
+他写的日记后来成了一本书，叫《徐霞客游记》。书里不但有美丽的风光，还有很多对山水的科学观察。|Tā xiě de rìjì hòulái chéng le yì běn shū, jiào Xú Xiákè yóujì. Shū li búdàn yǒu měilì de fēngguāng, hái yǒu hěn duō duì shānshuǐ de kēxué guānchá.|Catatan hariannya kelak menjadi buku “Catatan Perjalanan Xu Xiake”. Isinya bukan hanya pemandangan indah, tetapi juga banyak pengamatan ilmiah tentang gunung dan air.
+这本书的第一篇写于五月十九日，所以今天这一天是“中国旅游日”。|Zhè běn shū de dì yī piān xiě yú wǔyuè shíjiǔ rì, suǒyǐ jīntiān zhè yì tiān shì "Zhōngguó lǚyóu rì".|Tulisan pertama buku itu bertanggal 19 Mei, maka kini tanggal itu menjadi “Hari Wisata Tiongkok”.`,
       qs: [
         ['徐霞客开始时为什么没有去旅行？', '舍不得离开母亲', '没有钱', '身体不好', '父亲不同意', 'Teks: 他舍不得离开母亲.'],
         ['母亲的态度怎么样？', '支持他出去看看', '让他留在家里', '要跟他一起去', '很生气', 'Teks: 好男儿应该到外面去看看.'],
@@ -741,7 +741,7 @@ B|我女儿长大了！|Wǒ nǚ'ér zhǎngdà le!|Anak Ibu sudah besar!` }
       { t: 'Ukuran: 直径, 体积, 密度, 毫米, 误差', zh: '直径五毫米 · 误差不超过…', p: '<b>立方</b>米 = meter kubik. <b>误差</b> = selisih ukuran dari nilai sebenarnya.',
         ex: `这颗钻石的直径只有五毫米。|Zhè kē zuànshí de zhíjìng zhǐyǒu wǔ háomǐ.|Diameter berlian ini hanya lima milimeter.
 木头的密度比水小，所以能浮在水上。|Mùtou de mìdù bǐ shuǐ xiǎo, suǒyǐ néng fú zài shuǐ shang.|Massa jenis kayu lebih kecil daripada air, maka bisa terapung.
-这个箱子的体积是一立方米。|Zhège xiāngzi de tǐjī shì yí lìfāng mǐ.|Volume kotak ini satu meter kubik.
+这个箱子的体积是一立方米。|Zhège xiāngzi de tǐjī shì yí lìfāngmǐ.|Volume kotak ini satu meter kubik.
 这种仪器非常精密，误差不超过一毫米。|Zhè zhǒng yíqì fēicháng jīngmì, wùchā bù chāoguò yì háomǐ.|Alat ini sangat presisi, galatnya tidak lebih dari satu milimeter.` },
       { t: 'Zat: 固体, 液体, 溶解, 结晶, 混合', zh: 'A 溶解在 B 里 · 把 A 和 B 混合', p: '<b>结晶</b> juga kiasan: 智慧的结晶 (buah kebijaksanaan).',
         ex: `水是液体，冷到零度以下就变成固体。|Shuǐ shì yètǐ, lěng dào língdù yǐ xià jiù biànchéng gùtǐ.|Air adalah cairan, di bawah nol derajat menjadi benda padat.
@@ -888,12 +888,12 @@ B|可以，你按这个，它就“发射”了。|Kěyǐ, nǐ àn zhège, tā j
 A|太棒了！长大以后，我要当航天员！|Tài bàng le! Zhǎngdà yǐhòu, wǒ yào dāng hángtiānyuán!|Keren! Kalau besar aku mau jadi astronaut!
 B|那得有智力，也得有体力。你很有潜力！|Nà de yǒu zhìlì, yě děi yǒu tǐlì. Nǐ hěn yǒu qiánlì!|Untuk itu perlu kecerdasan dan juga stamina. Kamu punya potensi!
 A|下午还有天文专题讲座，咱们去听吧。|Xiàwǔ hái yǒu tiānwén zhuāntí jiǎngzuò, zánmen qù tīng ba.|Sore ini masih ada kuliah khusus astronomi, ayo kita dengar.
-B|好，听完再回家。|Hǎo, tīngwán zài huíjiā.|Oke, selesai itu baru pulang.` }
+B|好，听完再回家。|Hǎo, tīngwán zài huí jiā.|Oke, selesai itu baru pulang.` }
     ],
     reading: { title: '嫦娥六号', id: 'Chang\'e 6', lines: `
 中国有一个古老的传说：一位叫嫦娥的女子吃了神药，飞到了月亮上。|Zhōngguó yǒu yí ge gǔlǎo de chuánshuō: yí wèi jiào Cháng'é de nǚzǐ chī le shén yào, fēidào le yuèliang shang.|Di Tiongkok ada legenda kuno: seorang perempuan bernama Chang'e meminum obat dewa lalu terbang ke bulan.
 今天，中国的月球探测器就用了她的名字。|Jīntiān, Zhōngguó de yuèqiú tàncèqì jiù yòng le tā de míngzi.|Kini wahana penjelajah bulan Tiongkok memakai namanya.
-月球总是用同一面对着地球，它的另一面，我们在地球上永远看不到。|Yuèqiú zǒngshì yòng tóngyī miàn duì zhe dìqiú, tā de lìng yí miàn, wǒmen zài dìqiú shang yǒngyuǎn kàn bu dào.|Bulan selalu menghadapkan sisi yang sama ke bumi; sisi lainnya tak pernah terlihat dari bumi.
+月球总是用同一面对着地球，它的另一面，我们在地球上永远看不到。|Yuèqiú zǒngshì yòng tóngyī miàn duì zhe dìqiú, tā de lìng yímiàn, wǒmen zài dìqiú shang yǒngyuǎn kàn bu dào.|Bulan selalu menghadapkan sisi yang sama ke bumi; sisi lainnya tak pernah terlihat dari bumi.
 二〇二四年五月三日，嫦娥六号从海南发射。它的任务是：去月球背面取土，再带回来。|Èr líng èr sì nián wǔyuè sān rì, Cháng'é liù hào cóng Hǎinán fāshè. Tā de rènwu shì: qù yuèqiú bèimiàn qǔtǔ, zài dài huílai.|Pada 3 Mei 2024 Chang'e 6 diluncurkan dari Hainan. Tugasnya: mengambil tanah di sisi jauh bulan lalu membawanya pulang.
 这件事非常难，因为在月球背面，地球上的信号直接到不了，要靠一颗卫星来传。|Zhè jiàn shì fēicháng nán, yīnwèi zài yuèqiú bèimiàn, dìqiú shang de xìnhào zhíjiē dào bu le, yào kào yì kē wèixīng lái zhuàn.|Ini sangat sulit karena sinyal dari bumi tidak bisa langsung sampai ke sisi jauh bulan; harus dibantu satu satelit.
 六月初，它成功落在月球背面，用了两天左右的时间，取到了土和小石头。|Liù yuè chū, tā chénggōng luò zài yuèqiú bèimiàn, yòng le liǎng tiān zuǒyòu de shíjiān, qǔdào le tǔ hé xiǎo shítou.|Awal Juni ia berhasil mendarat di sisi jauh bulan dan dalam sekitar dua hari mengambil tanah dan batu kecil.

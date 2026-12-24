@@ -108,7 +108,7 @@ S7.push(
 评奖结果会公示一周，有意见可以提。|Píngjiǎng jiéguǒ huì gōngshì yì zhōu, yǒu yìjiàn kěyǐ tí.|Hasil penilaian diumumkan seminggu, keberatan bisa disampaikan.
 学校发来公函，邀请我们参加会议。|Xuéxiào fālai gōnghán, yāoqǐng wǒmen cānjiā huìyì.|Sekolah mengirim surat resmi mengundang kami ke rapat.
 作家在报上发表了一封公开信。|Zuòjiā zài bào shang fābiǎo le yì fēng gōngkāixìn.|Penulis itu memuat surat terbuka di koran.
-申领护照不难，申办公司要多几道审批。|Shēnlǐng hùzhào bù nán, shēnbàn gōngsī yào duō jǐ dào shěnpī.|Mengurus paspor tidak sulit; mendirikan perusahaan perlu beberapa persetujuan lagi.
+申领护照不难，申办公司要多几道审批。|Shēnlǐng hùzhào bùnán, shēnbàn gōngsī yào duō jǐ dào shěnpī.|Mengurus paspor tidak sulit; mendirikan perusahaan perlu beberapa persetujuan lagi.
 教育纲要提出，要多开艺术课。|Jiàoyù gāngyào tíchū, yào duō kāi yìshù kè.|Garis besar pendidikan menganjurkan lebih banyak pelajaran seni.` },
       { t: 'Bekerja untuk rakyat: 民众, 普通人, 造福, 大局, 举措, 蓝图, 拨款, 动用, 纳入, 视察, 基层, 拟, 安定, 风尚, 国徽', zh: '造福民众 · 顾全大局', p: '',
         ex: `政府拨款修了三座桥，造福了两岸的民众。|Zhèngfǔ bōkuǎn xiū le sān zuò qiáo, zàofú le liǎng àn de mínzhòng.|Pemerintah mengucurkan dana membangun tiga jembatan, bermanfaat bagi rakyat di kedua tepi.
@@ -135,8 +135,8 @@ B|您看，我们三层楼多么团结。|Nín kàn, wǒmen sān céng lóu duō
 传说，有一天太宗正在玩儿一只漂亮的小鹰，看见魏征来了，赶紧把鹰藏在怀里。|Chuánshuō, yǒu yì tiān Tàizōng zhèngzài wánr yì zhī piàoliang de xiǎoyīng, kànjiàn Wèi Zhēng lái le, gǎnjǐn bǎ yīng cáng zài huáili.|Konon suatu hari Taizong sedang bermain dengan elang kecil yang indah; melihat Wei Zheng datang, dia buru-buru menyembunyikannya di balik baju.
 魏征早就看见了。他故意慢慢地报告，说了很久很久。等他走了，小鹰已经闷死了。|Wèi Zhēng zǎojiù kànjiàn le. Tā gùyì mànmàn de bàogào, shuō le hěn jiǔ hěn jiǔ. Děng tā zǒu le, xiǎoyīng yǐjīng mēnsǐ le.|Wei Zheng sudah melihatnya. Dia sengaja melapor pelan-pelan, lama sekali. Ketika dia pergi, elang itu sudah mati lemas.
 太宗有时也很生气，回到宫里说：“我早晚要杀了这个乡下人！”可是第二天，他还是听魏征的话。|Tàizōng yǒushí yě hěn shēng qì, huídào gōng li shuō: "Wǒ zǎowǎn yào shā le zhège xiāngxia rén!" Kěshì dì èr tiān, tā háishi tīng Wèi Zhēng dehuà.|Kadang Taizong marah besar dan di istana berkata: “Suatu saat akan kubunuh orang desa itu!” Namun keesokan harinya dia tetap mendengarkan Wei Zheng.
-魏征去世以后，太宗哭着说：“用铜做镜子，可以整理衣服；用历史做镜子，可以知道国家的兴衰；用人做镜子，可以明白自己的对错。魏征死了，我失去了一面镜子。”|Wèi Zhēng qùshì yǐhòu, Tàizōng kū zhe shuō: "Yòng tóng zuò jìngzi, kěyǐ zhěnglǐ yīfu; yòng lìshǐ zuò jìngzi, kěyǐ zhīdào guójiā de xīngshuāi; yòngrén zuò jìngzi, kěyǐ míngbai zìjǐ de duì cuò. Wèi Zhēng sǐ le, wǒ shīqù le yí miàn jìngzi."|Setelah Wei Zheng wafat Taizong menangis: “Dengan perunggu sebagai cermin, orang merapikan pakaian; dengan sejarah sebagai cermin, orang mengetahui jatuh bangunnya negara; dengan manusia sebagai cermin, orang mengetahui benar salahnya sendiri. Wei Zheng meninggal, aku kehilangan sebuah cermin.”
-有权的人身边不缺说好话的人，缺的是一面镜子。|Yǒuquán de rén shēnbiān bù quē shuō hǎohuà de rén, quē de shì yí miàn jìngzi.|Di sekitar orang berkuasa tak kurang orang yang memuji; yang kurang adalah cermin.`,
+魏征去世以后，太宗哭着说：“用铜做镜子，可以整理衣服；用历史做镜子，可以知道国家的兴衰；用人做镜子，可以明白自己的对错。魏征死了，我失去了一面镜子。”|Wèi Zhēng qùshì yǐhòu, Tàizōng kū zhe shuō: "Yòng tóng zuò jìngzi, kěyǐ zhěnglǐ yīfu; yòng lìshǐ zuò jìngzi, kěyǐ zhīdào guójiā de xīngshuāi; yòngrén zuò jìngzi, kěyǐ míngbai zìjǐ de duì cuò. Wèi Zhēng sǐ le, wǒ shīqù le yímiàn jìngzi."|Setelah Wei Zheng wafat Taizong menangis: “Dengan perunggu sebagai cermin, orang merapikan pakaian; dengan sejarah sebagai cermin, orang mengetahui jatuh bangunnya negara; dengan manusia sebagai cermin, orang mengetahui benar salahnya sendiri. Wei Zheng meninggal, aku kehilangan sebuah cermin.”
+有权的人身边不缺说好话的人，缺的是一面镜子。|Yǒuquán de rén shēnbiān bù quē shuō hǎohuà de rén, quē de shì yímiàn jìngzi.|Di sekitar orang berkuasa tak kurang orang yang memuji; yang kurang adalah cermin.`,
       qs: [
         ['魏征常常做什么？', '当面批评皇帝', '给皇帝送鹰', '帮皇帝画画', '离开皇宫去打猎', 'Teks: 魏征却常常当面批评他'],
         ['“兼听则明”是什么意思？', '多听意见就明白', '只听一个人的话', '听音乐很好', '不要听别人的', 'Teks: 多听各种意见就明白，只信一个人就糊涂。'],
@@ -145,7 +145,7 @@ B|您看，我们三层楼多么团结。|Nín kàn, wǒmen sān céng lóu duō
       ] },
     note: `<p>Wei Zheng hidup tahun 580–643. Jawaban <b>兼听则明，偏信则暗</b> dan kisah elang tercatat dalam 《资治通鉴》 (Zīzhì Tōngjiàn); ucapan tentang tiga cermin juga dalam sejarah resmi Dinasti Tang.</p>
 <p>Kosakata bantu: <b>投票</b> (tóu piào) memberikan suara, <b>党</b> (dǎng) partai, <b>滥用</b> (lànyòng) menyalahgunakan, <b>盖章</b> (gài zhāng) menstempel, <b>利益</b> (lìyì) kepentingan, <b>大臣</b> (dàchén) menteri raja, <b>当面</b> (dāngmiàn) berhadapan langsung, <b>铜</b> (tóng) perunggu, <b>兴衰</b> (xīngshuāi) jatuh bangun.</p>
-<p>Kata dari pelajaran berikutnya: <b>报</b> (bào) koran, melaporkan.</p>`
+<p>Kata dari pelajaran berikutnya: <b>报</b> (bào) koran, melaporkan, <b>不难</b> (bùnán) tidak sulit, <b>一面</b> (yímiàn) satu sisi.</p>`
   },
   {
     id: '7-32', title: 'Hukum dan pengadilan', zh: '镰刀上的苍蝇',
@@ -451,7 +451,7 @@ A|……原来他是来还我钱包的！|… Yuánlái tā shì lái huán wǒ 
 “齐先生，这幅画挂了多少年？”“二十年，从来没有动过。”|"Qí xiānsheng, zhè fú huà guà le duōshao nián?" "Èrshí nián, cónglái méiyǒu dòng guo."|“Tuan Qi, berapa lama lukisan itu tergantung?” “Dua puluh tahun, tak pernah dipindahkan.”
 “那就奇怪了。挂了二十年的画拿走以后，墙上应该有一块干净的地方。可是这面墙的颜色都一样。”|"Nà jiù qíguài le. Guà le èrshí nián de huà názǒu yǐhòu, qiáng shang yīnggāi yǒu yí kuài gānjìng de dìfang. Kěshì zhè miàn qiáng de yánsè dōu yíyàng."|“Aneh kalau begitu. Bila lukisan yang tergantung dua puluh tahun diambil, di dinding mestinya ada bagian yang bersih. Tetapi warna dinding ini sama semua.”
 齐先生的脸红了，又白了。原来，墙上从来没有挂过那幅画。他欠了一大笔债，想骗保险公司的钱。|Qí xiānsheng de liǎnhóng le, yòu bái le. Yuánlái, qiáng shang cónglái méiyǒu guà guo nà fú huà. Tā qiàn le yí dàbǐ zhài, xiǎng piàn bǎoxiǎn gōngsī de qián.|Wajah Tuan Qi memerah lalu memucat. Ternyata lukisan itu tak pernah tergantung di situ. Dia berutang banyak dan ingin menipu perusahaan asuransi.
-马警官收起本子，对阿姨说：“没事了，回家吧。墙比人老实。”|Mǎ jǐngguān shōuqǐ běnzi, duì āyí shuō: "Méi shì le, huíjiā ba. Qiáng bǐ rén lǎoshi."|Inspektur Ma menyimpan bukunya dan berkata kepada bibi itu: “Sudah beres, pulanglah. Dinding lebih jujur daripada manusia.”`,
+马警官收起本子，对阿姨说：“没事了，回家吧。墙比人老实。”|Mǎ jǐngguān shōuqǐ běnzi, duì āyí shuō: "Méi shì le, huí jiā ba. Qiáng bǐ rén lǎoshi."|Inspektur Ma menyimpan bukunya dan berkata kepada bibi itu: “Sudah beres, pulanglah. Dinding lebih jujur daripada manusia.”`,
       qs: [
         ['齐先生说是谁偷了画？', '阿姨', '他儿子', '马警官', '邻居', 'Teks: 一定是阿姨！她星期天来过。'],
         ['马警官发现了什么？', '墙的颜色都一样', '门锁坏了', '窗户开着', '阿姨有画', 'Teks: 可是这面墙的颜色都一样。'],
@@ -625,7 +625,7 @@ A|……她是真正的王牌。我撤了。|… Tā shì zhēnzhèng de wángp�
     ],
     reading: { title: '围魏救赵', id: 'Mengepung Wei, menyelamatkan Zhao', lines: `
 战国时，魏国的大将庞涓带兵围住了赵国的都城邯郸。赵国向齐国求救。|Zhànguó shí, Wèiguó de dàjiàng Páng Juān dài bīng wéizhù le Zhàoguó de dūchéng Hándān. Zhàoguó xiàng Qíguó qiújiù.|Pada zaman Negara Berperang, jenderal Wei, Pang Juan, mengepung Handan, ibu kota Zhao. Zhao meminta tolong kepada Qi.
-齐王派田忌带兵，让孙膑给他出主意。孙膑的腿受过重伤，不能走路，就坐在车里想计策。|Qí Wáng pài Tián Jì dài bīng, ràng Sūn Bìn gěi tā chūzhǔyi. Sūn Bìn de tuǐ shòu guo zhòngshāng, bù néng zǒulù, jiù zuò zài chē li xiǎng jìcè.|Raja Qi mengutus Tian Ji memimpin pasukan dan Sun Bin sebagai penasihat. Kaki Sun Bin pernah cedera parah dan tak bisa berjalan, maka dia menyusun siasat dari dalam kereta.
+齐王派田忌带兵，让孙膑给他出主意。孙膑的腿受过重伤，不能走路，就坐在车里想计策。|Qí Wáng pài Tián Jì dài bīng, ràng Sūn Bìn gěi tā chūzhǔyi. Sūn Bìn de tuǐ shòuguò zhòngshāng, bù néng zǒulù, jiù zuò zài chē li xiǎng jìcè.|Raja Qi mengutus Tian Ji memimpin pasukan dan Sun Bin sebagai penasihat. Kaki Sun Bin pernah cedera parah dan tak bisa berjalan, maka dia menyusun siasat dari dalam kereta.
 田忌想马上去邯郸跟魏军打。孙膑说：“要解开乱成一团的线，不能用拳头打；要劝开两个打架的人，不能自己也去打。”|Tián Jì xiǎng mǎshàng qù Hándān gēn wèi jūn dǎ. Sūn Bìn shuō: "Yào jiěkāi luàn chéng yì tuán de xiàn, bù néng yòng quántou dǎ; yào quànkāi liǎng ge dǎjià de rén, bù néng zìjǐ yě qù dǎ."|Tian Ji ingin langsung ke Handan melawan pasukan Wei. Kata Sun Bin: “Untuk mengurai benang kusut jangan memukulnya dengan tinju; untuk melerai orang berkelahi jangan ikut memukul.”
 “魏国最好的兵都在赵国，国内一定是空的。我们直接去打他们的都城大梁，庞涓一定会回来救。这样，赵国的危险就没有了，魏军也累坏了。”|"Wèiguó zuìhǎo de bīng dōu zài Zhàoguó, guó nèi yídìng shì kōng de. Wǒmen zhíjiē qù dǎ tāmen de dūchéng Dàliáng, Páng Juān yídìng huì huílai jiù. Zhèyàng, Zhàoguó de wēixiǎn jiù méiyǒu le, wèi jūn yě lèihuài le."|“Prajurit terbaik Wei ada di Zhao, negerinya pasti kosong. Kita langsung serang ibu kotanya, Daliang; Pang Juan pasti pulang menolong. Dengan begitu Zhao selamat, pasukan Wei pun kelelahan.”
 田忌照办了。庞涓听到消息，果然丢下邯郸，日夜赶路。走到桂陵的时候，齐军早就在那里等着。|Tián Jì zhàobàn le. Páng Juān tīngdào xiāoxi, guǒrán diū xià Hándān, rìyè gǎn lù. Zǒudào Guìlíng de shíhou, qí jūn zǎojiù zài nàlǐ děng zhe.|Tian Ji menurutinya. Mendengar kabar itu Pang Juan benar-benar meninggalkan Handan dan bergegas siang malam. Sampai di Guiling, pasukan Qi sudah lama menunggu.
@@ -639,7 +639,7 @@ A|……她是真正的王牌。我撤了。|… Tā shì zhēnzhèng de wángp�
       ] },
     note: `<p>Pertempuran Guiling (354–353 SM) tercatat dalam 《史记》. “Mengepung Wei, menyelamatkan Zhao” juga menjadi siasat kedua dalam 《三十六计》 (Sānshíliù Jì). Sun Bin dianggap keturunan Sun Tzu.</p>
 <p>Kosakata bantu: <b>敌人</b> (dírén) musuh, <b>进攻</b> (jìngōng) menyerang, <b>军队</b> (jūnduì) tentara, <b>投降</b> (tóuxiáng) menyerah, <b>牺牲</b> (xīshēng) gugur, <b>玉帛</b> (yùbó) giok dan sutra, <b>将军</b> (jiāngjūn) jenderal, <b>包围</b> (bāowéi) mengepung, <b>拳头</b> (quántou) kepalan tangan, <b>硬碰硬</b> (yìng pèng yìng) adu keras.</p>
-<p>Kata dari pelajaran berikutnya: <b>出主意</b> (chūzhǔyi) memberi ide.</p>`
+<p>Kata dari pelajaran berikutnya: <b>出主意</b> (chūzhǔyi) memberi ide, <b>受过</b> (shòuguò) pernah menerima.</p>`
   },
   {
     id: '7-35', title: 'Hubungan antarnegara', zh: '小球转动大球',
@@ -911,7 +911,7 @@ B|太好了！我宣布，两国从现在起和平共处。|Tài hǎo le! Wǒ xu
         ex: `我家祖籍福建，家谱可以追溯到明代。|Wǒ jiā zǔjí Fújiàn, jiāpǔ kěyǐ zhuīsù dào Míngdài.|Leluhur keluargaku dari Fujian, silsilahnya bisa dirunut sampai Dinasti Ming.
 他是孔子的第七十五代后裔，从小学习儒学。|Tā shì Kǒngzǐ de dì qīshíwǔ dài hòuyì, cóngxiǎo xuéxí rúxué.|Dia keturunan Konfusius generasi ke-75 dan sejak kecil belajar ajaran Konfusius.
 古人把孔子称为圣贤。|Gǔrén bǎ Kǒngzǐ chēngwéi shèngxián.|Orang zaman dulu menyebut Konfusius orang suci.
-青藏高原是长江的发源地。|QīngZàng Gāoyuán shì Chángjiāng de fāyuándì.|Dataran Tinggi Qinghai-Tibet adalah hulu Sungai Yangtze.
+青藏高原是长江的发源地。|QīngZàng Gāoyuán shì Cháng Jiāng de fāyuándì.|Dataran Tinggi Qinghai-Tibet adalah hulu Sungai Yangtze.
 两个民族渊源很深，虽然没有血缘关系，却像一家人。|Liǎng ge mínzú yuānyuán hěn shēn, suīrán méiyǒu xuèyuán guānxi, què xiàng yìjiārén.|Kedua suku punya hubungan lama; meski tak sedarah, mereka seperti sekeluarga.
 祖宗留下的血脉，要靠后人延续。|Zǔzong liúxià de xuèmài, yào kào hòurén yánxù.|Garis darah warisan leluhur diteruskan oleh anak cucu.` },
       { t: 'Mengenang: 烈士, 纪念碑, 纪念馆, 缅怀, 铭记, 遗忘, 记忆犹新, 可歌可泣, 生平, 生前', zh: '缅怀烈士 · 铭记历史', p: '',
@@ -1043,7 +1043,7 @@ B|“微波炉可用”。这是工作人员的午饭。|"Wēibōlú kě yòng".
 除夕夜，全家一起吃年夜饭，气氛祥和。|Chúxī yè, quán jiā yìqǐ chī niányèfàn, qìfēn xiánghé.|Pada malam tahun baru seluruh keluarga makan bersama dalam suasana damai.
 城里不准燃放爆竹，我们就去逛庙会。|Chéng li bùzhǔn ránfàng bàozhú, wǒmen jiù qù guàng miàohuì.|Di kota dilarang membakar petasan, jadi kami pergi ke pasar kuil.
 元宵节吃汤圆，祝你心想事成！|Yuánxiāo Jié chī tāngyuán, zhù nǐ xīn xiǎng shì chéng!|Festival Lampion makan ronde; semoga segala keinginanmu terkabul!
-每逢佳节倍思亲。|Měi féng jiājié bèi sīqīn.|Tiap kali hari raya tiba, rindu kepada keluarga berlipat ganda.` },
+每逢佳节倍思亲。|Měiféng jiājié bèi sīqīn.|Tiap kali hari raya tiba, rindu kepada keluarga berlipat ganda.` },
       { t: 'Festival dan permainan: 粽子, 龙舟, 嫦娥, 猜谜, 谜, 谜底, 盛会, 盛大, 庆典, 嘉年华, 狂欢节, 吉祥物, 焰火, 烟火, 民俗, 庆贺', zh: '赛龙舟 · 揭开谜底', p: '',
         ex: `端午吃粽子、看龙舟，中秋听嫦娥的故事。|Duānwǔ chī zòngzi, kàn lóngzhōu, Zhōngqiū tīng Cháng'é de gùshi.|Duanwu makan bakcang dan menonton perahu naga, Zhongqiu mendengar cerita Chang'e.
 猜谜游戏开始了：“千条线，万条线，掉到水里看不见。”谜底是“雨”。|Cāimí yóuxì kāishǐ le: "Qiān tiáo xiàn, wàn tiáo xiàn, diào dào shuǐ li kànbujiàn." Mídǐ shì "yǔ".|Tebak-tebakan dimulai: “Seribu benang, sepuluh ribu benang, jatuh ke air tak kelihatan.” Jawabannya “hujan”.
@@ -1112,7 +1112,7 @@ B|看来，发财的是它。|Kànlái, fācái de shì tā.|Rupanya yang untung
       ] },
     note: `<p>Ini <b>legenda</b>. Catatan tertua 《左传》 (Zuǒzhuàn) hanya menyebut Jie Zitui menyepi bersama ibunya sampai meninggal; kisah api dan pohon dedalu muncul berabad-abad kemudian.</p>
 <p>Kosakata bantu: <b>开幕</b> (kāi mù) pembukaan, <b>宗教</b> (zōngjiào) agama, <b>教堂</b> (jiàotáng) gereja, <b>龟甲</b> (guījiǎ) tempurung kura-kura, <b>喜鹊</b> (xǐquè) burung murai, <b>火化</b> (huǒhuà) kremasi, <b>灾区</b> (zāiqū) daerah bencana, <b>彩票</b> (cǎipiào) lotre, <b>国君</b> (guójūn) penguasa negara, <b>柳树</b> (liǔshù) pohon dedalu, <b>迷信</b> (míxìn) takhayul.</p>
-<p>Kata dari pelajaran berikutnya: <b>闻名</b> (wénmíng) terkenal, <b>俗话说</b> (súhuàshuō) kata pepatah, <b>出主意</b> (chūzhǔyi) memberi ide, <b>不肯</b> (bùkěn) tak mau.</p>`
+<p>Kata dari pelajaran berikutnya: <b>每逢</b> (měiféng) setiap bertemu, <b>闻名</b> (wénmíng) terkenal, <b>俗话说</b> (súhuàshuō) kata pepatah, <b>出主意</b> (chūzhǔyi) memberi ide, <b>不肯</b> (bùkěn) tak mau.</p>`
   },
   {
     id: '7-38', title: 'Sekolah dan pendidikan', zh: '一个问题，两个答案',
@@ -1203,7 +1203,7 @@ B|看来，发财的是它。|Kànlái, fācái de shì tā.|Rupanya yang untung
         ex: `老师晚上备课，先找出教科书里的难点。|Lǎoshī wǎnshang bèikè, xiān zhǎochū jiàokēshū li de nándiǎn.|Malam hari guru menyiapkan pelajaran, lebih dulu mencari bagian sulit di buku pelajaran.
 好老师不是灌输知识，而是指引方向。|Hǎo lǎoshī bú shì guànshū zhīshi, ér shì zhǐyǐn fāngxiàng.|Guru yang baik bukan menjejalkan ilmu, melainkan menunjukkan arah.
 昨天有二十位老师来观摩他的课。|Zuótiān yǒu èrshí wèi lǎoshī lái guānmó tā de kè.|Kemarin dua puluh guru datang mengamati pelajarannya.
-他耐心解答每个问题，从来不训学生。|Tā nàixīn jiědá měi ge wèntí, cónglái bú xùn xuésheng.|Dia sabar menjawab setiap pertanyaan dan tak pernah memarahi murid.
+他耐心解答每个问题，从来不训学生。|Tā nàixīn jiědá měi ge wèntí, cóngláibù xùn xuésheng.|Dia sabar menjawab setiap pertanyaan dan tak pernah memarahi murid.
 今年的高考作文由五位老师命题。|Jīnnián de gāokǎo zuòwén yóu wǔ wèi lǎoshī mìngtí.|Soal karangan ujian masuk universitas tahun ini dibuat lima guru.
 我是新来的，请多多指教。|Wǒ shì xīn lái de, qǐng duōduō zhǐjiào.|Saya orang baru, mohon bimbingannya.
 经他一指点，我的发音矫正过来了。|Jīng tā yì zhǐdiǎn, wǒ de fāyīn jiǎozhèng guòlai le.|Berkat arahannya, pelafalanku jadi benar.
@@ -1258,7 +1258,7 @@ B|每次给我解答问题，他自己就又温习了一遍。|Měi cì gěi wǒ
       ] },
     note: `<p>Percakapan ini tercatat dalam 《论语》 (Lúnyǔ, Analek), bab 先进. Angka <b>三千弟子</b> berasal dari 《史记》 dan kemungkinan dibulatkan. <b>不耻下问</b> dan <b>举一反三</b> juga berasal dari 《论语》.</p>
 <p>Kosakata bantu: <b>会计</b> (kuàijì) akuntansi, <b>学位</b> (xuéwèi) gelar akademik, <b>硕士</b> (shuòshì) magister, <b>高考</b> (gāokǎo) ujian masuk universitas, <b>朗读</b> (lǎngdú) membaca keras, <b>死记硬背</b> (sǐ jì yìng bèi) menghafal mati, <b>请教</b> (qǐngjiào) minta petunjuk, <b>考古</b> (kǎogǔ) arkeologi.</p>
-<p>Kata dari pelajaran berikutnya: <b>经</b> (jīng) setelah melalui, <b>合唱</b> (héchàng) paduan suara, <b>人文</b> (rénwén) humaniora.</p>`
+<p>Kata dari pelajaran berikutnya: <b>从来不</b> (cóngláibù) tidak pernah, <b>经</b> (jīng) setelah melalui, <b>合唱</b> (héchàng) paduan suara, <b>人文</b> (rénwén) humaniora.</p>`
   },
   {
     id: '7-39', title: 'Riset dan ilmu', zh: '六平方米里的数学家',
@@ -1394,14 +1394,14 @@ B|每次给我解答问题，他自己就又温习了一遍。|Měi cì gěi wǒ
     dialogs: [
       { title: 'Percobaan ilmiah', lines: `
 A|老何，你在研究什么？|Lǎo Hé, nǐ zài yánjiū shénme?|Lao He, kau meneliti apa?
-B|我想求证：面包掉在地上，是不是总是有果酱的那面朝下。|Wǒ xiǎng qiúzhèng: miànbāo diào zài dìshang, shì bu shì zǒngshì yǒu guǒjiàng de nà miàncháo xià.|Aku mau membuktikan: apakah roti selalu jatuh dengan sisi berselai di bawah.
+B|我想求证：面包掉在地上，是不是总是有果酱的那面朝下。|Wǒ xiǎng qiúzhèng: miànbāo diào zài dìshang, shì bu shì zǒngshì yǒu guǒjiàng de nà miàn cháo xià.|Aku mau membuktikan: apakah roti selalu jatuh dengan sisi berselai di bawah.
 A|样本有多少？|Yàngběn yǒu duōshao?|Sampelnya berapa?
 B|五十片。概率是百分之六十二。|Wǔshí piàn. Gàilǜ shì bǎi fēn zhī liùshí'èr.|Lima puluh lembar. Peluangnya enam puluh dua persen.
 A|那地板呢？|Nà dìbǎn ne?|Lalu lantainya?
 B|这个问题，我太太已经有定论了。|Zhège wèntí, wǒ tàitai yǐjīng yǒu dìnglùn le.|Soal itu istriku sudah punya kesimpulan pasti.` }
     ],
     reading: { title: '六平方米里的数学家', id: 'Matematikawan di kamar enam meter persegi', lines: `
-陈景润一九三三年出生在福州。他不爱说话，小时候最喜欢的事就是演算数学题。|Chén Jǐngrùn yī jiǔ sānsān nián chūshēng zài Fúzhōu. Tā bú ài shuō huà, xiǎoshíhou zuì xǐhuan de shì jiù shì yǎnsuàn shùxué tí.|Chen Jingrun lahir di Fuzhou tahun 1933. Dia pendiam; sejak kecil kesukaannya mengerjakan soal matematika.
+陈景润一九三三年出生在福州。他不爱说话，小时候最喜欢的事就是演算数学题。|Chén Jǐngrùn yī jiǔ sān sān nián chūshēng zài Fúzhōu. Tā bú ài shuō huà, xiǎoshíhou zuì xǐhuan de shì jiù shì yǎnsuàn shùxué tí.|Chen Jingrun lahir di Fuzhou tahun 1933. Dia pendiam; sejak kecil kesukaannya mengerjakan soal matematika.
 中学时，老师讲过一个两百多年没有人能证明的难题：哥德巴赫猜想。它说，每个大于二的偶数，都可以写成两个质数的和。|Zhōngxué shí, lǎoshī jiǎng guo yí ge liǎngbǎi duō nián méiyǒu rén néng zhèngmíng de nántí: Gēdébāhè cāixiǎng. Tā shuō, měi ge dàyú èr de ǒushù, dōu kěyǐ xiěchéng liǎng ge zhìshù de hé.|Di sekolah menengah gurunya bercerita tentang soal yang lebih dari dua ratus tahun tak terbuktikan: dugaan Goldbach. Bunyinya, setiap bilangan genap yang lebih besar dari dua bisa ditulis sebagai jumlah dua bilangan prima.
 比如，八等于三加五，二十等于七加十三。看起来很简单，可是要证明所有的偶数都是这样，难极了。|Bǐrú, bā děngyú sān jiā wǔ, èrshí děngyú qī jiā shísān. Kàn qǐlai hěn jiǎndān, kěshì yào zhèngmíng suǒyǒu de ǒushù dōu shì zhèyàng, nán jí le.|Misalnya delapan sama dengan tiga tambah lima, dua puluh sama dengan tujuh tambah tiga belas. Tampaknya mudah, tetapi membuktikan semua bilangan genap begitu luar biasa sulit.
 后来，陈景润到北京工作，住在一间只有六平方米的小屋里。桌子放不下，他就把床板当桌子，在煤油灯下算。|Hòulái, Chén Jǐngrùn dào Běijīng gōngzuò, zhù zài yì jiān zhǐyǒu liù píngfāng mǐ de xiǎowū li. Zhuōzi fàng bu xià, tā jiù bǎ chuángbǎn dàng zhuōzi, zài méiyóudēng xià suàn.|Kemudian Chen Jingrun bekerja di Beijing dan tinggal di kamar hanya enam meter persegi. Meja tak muat, maka papan ranjang dijadikannya meja, dan dia menghitung di bawah lampu minyak.

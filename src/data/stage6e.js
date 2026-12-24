@@ -107,7 +107,7 @@ A|周末来我家吃饭吧，我妈做的菜也不错！|Zhōumò lái wǒ jiā 
 两千一百多年前，汉朝常常受到匈奴的攻击。汉武帝听说，西边有一个国家叫大月氏，也恨匈奴，就想跟他们合作。|Liǎngqiān yìbǎi duō nián qián, Hàncháo chángcháng shòudào Xiōngnú de gōngjī. Hàn Wǔdì tīngshuō, xībian yǒu yí ge guójiā jiào Dà Yuèzhī, yě hèn Xiōngnú, jiù xiǎng gēn tāmen hézuò.|Lebih dari dua ribu seratus tahun lalu Dinasti Han sering diserang Xiongnu. Kaisar Wu mendengar di barat ada negeri Yuezhi Besar yang juga membenci Xiongnu, dan ingin bekerja sama.
 可是，去西边的路没有人走过，还要经过匈奴的地方。谁敢去呢？一个叫张骞的年轻人站了出来。|Kěshì, qù xībian de lù méiyǒu rén zǒu guo, hái yào jīngguò Xiōngnú de dìfang. Shéi gǎn qù ne? Yí ge jiào Zhāng Qiān de niánqīng rén zhàn le chūlai.|Namun jalan ke barat belum pernah ditempuh dan harus melewati wilayah Xiongnu. Siapa yang berani? Seorang pemuda bernama Zhang Qian maju.
 他带着一百多人出发了，没走多远，就被匈奴抓住了。匈奴人让他在那里结婚、生孩子，想让他忘记自己的任务。|Tā dài zhe yìbǎi duō rén chūfā le, méizǒu duō yuǎn, jiù bèi Xiōngnú zhuāzhù le. Xiōngnú rén ràng tā zài nàlǐ jié hūn, shēng háizi, xiǎng ràng tā wàngjì zìjǐ de rènwu.|Dia berangkat dengan seratus orang lebih, belum jauh sudah ditangkap Xiongnu. Mereka menyuruhnya menikah dan punya anak agar melupakan tugasnya.
-十多年过去了，张骞一直没有忘。有一天，他找到机会逃走，但没有回家，而是继续向西走。|Shí duō nián guòqù le, Zhāng Qiān yìzhí méiyǒu wàng. Yǒu yì tiān, tā zhǎodào jīhuì táozǒu, dàn méiyǒu huíjiā, ér shì jìxù xiàng xī zǒu.|Belasan tahun berlalu, Zhang tak pernah lupa. Suatu hari dia mendapat kesempatan lari, tetapi tidak pulang, malah terus ke barat.
+十多年过去了，张骞一直没有忘。有一天，他找到机会逃走，但没有回家，而是继续向西走。|Shí duō nián guòqù le, Zhāng Qiān yìzhí méiyǒu wàng. Yǒu yì tiān, tā zhǎodào jīhuì táozǒu, dàn méiyǒu huí jiā, ér shì jìxù xiàng xī zǒu.|Belasan tahun berlalu, Zhang tak pernah lupa. Suatu hari dia mendapat kesempatan lari, tetapi tidak pulang, malah terus ke barat.
 他终于找到了大月氏。偏偏这时候，他们生活得很好，已经不想打仗了。|Tā zhōngyú zhǎodào le Dà Yuèzhī. Piānpiān zhè shíhou, tāmen shēnghuó de hěn hǎo, yǐjīng bù xiǎng dǎzhàng le.|Akhirnya dia menemukan Yuezhi. Justru saat itu hidup mereka sudah nyaman dan tak ingin berperang lagi.
 张骞只好回国，路上又被抓住一次。等他回到长安，离开的时候已经十三年了，一百多人只剩下两个。|Zhāng Qiān zhǐhǎo huíguó, lùshang yòu bèi zhuāzhù yí cì. Děng tā huídào Cháng'ān, líkāi de shíhou yǐjīng shísān nián le, yìbǎi duō rén zhǐ shèngxià liǎng ge.|Zhang terpaksa pulang dan di jalan tertangkap sekali lagi. Ketika tiba di Chang'an sudah tiga belas tahun berlalu; dari seratus orang lebih hanya tersisa dua.
 任务没有完成，可是他带回了关于西域的很多知识。后来，商人们沿着他走过的路来来往往，这就是有名的“丝绸之路”。|Rènwu méiyǒu wánchéng, kěshì tā dàihuí le guānyú Xīyù de hěn duō zhīshi. Hòulái, shāng rénmen yán zhe tā zǒu guo de lù láilai wǎngwǎng, zhè jiù shì yǒumíng de "Sīchóu zhī lù".|Tugasnya gagal, tetapi dia membawa pulang banyak pengetahuan tentang Wilayah Barat. Kelak para pedagang lalu-lalang di jalan yang pernah dilaluinya: itulah “Jalur Sutra” yang terkenal.`,
@@ -179,7 +179,7 @@ A|周末来我家吃饭吧，我妈做的菜也不错！|Zhōumò lái wǒ jiā 
         ex: `请留下电话，以便跟您联系。|Qǐng liúxià diànhuà, yǐbiàn gēn nín liánxì.|Tinggalkan nomor telepon agar kami bisa menghubungi Anda.
 早点儿出发，以免迟到。|Zǎo diǎnr chūfā, yǐmiǎn chídào.|Berangkatlah lebih awal agar tidak terlambat.
 他太骄傲，以致失去了朋友。|Tā tài jiāo'ào, yǐzhì shīqù le péngyou.|Dia terlalu sombong sampai kehilangan teman.
-这本书影响了一代以至几代人。|Zhè běnshū yǐngxiǎng le yí dài yǐzhì jǐ dài rén.|Buku ini memengaruhi satu bahkan beberapa generasi.` },
+这本书影响了一代以至几代人。|Zhè běn shū yǐngxiǎng le yí dài yǐzhì jǐ dài rén.|Buku ini memengaruhi satu bahkan beberapa generasi.` },
       { t: 'Tak sadar: 不由得, 不禁, 不免, 未免', zh: '不由得笑了 · 不禁哭了 · 不免紧张 · 未免太…了', p: '<b>未免</b> menyatakan keberatan halus.',
         ex: `想起往事，她不由得哭了。|Xiǎngqǐ wǎngshì, tā bùyóude kū le.|Teringat masa lalu, tanpa sadar dia menangis.
 看到这儿，我不禁笑出声来。|Kàndào zhèr, wǒ bùjīn xiàochū shēng lái.|Membaca sampai sini saya tak tahan untuk tertawa.
@@ -474,11 +474,11 @@ A|明白了，谢谢您！|Míngbai le, xièxie nín!|Paham, terima kasih!` }
     ],
     reading: { title: '小章的一天', id: 'Sehari bersama Stempel Kecil', lines: `
 大家好，我是一枚小小的章，住在一家公司三楼的抽屉里。|Dàjiā hǎo, wǒ shì yì méi xiǎoxiǎo de zhāng, zhù zài yì jiā gōngsī sān lóu de chōuti li.|Halo semua, aku stempel kecil yang tinggal di dalam laci lantai tiga sebuah perusahaan.
-别看我个子小，没有我，什么文件都不算数。所以每天从早到晚，都有人来找我。|Bié kàn wǒ gèzi xiǎo, méiyǒu wǒ, shénme wénjiàn dōu bú suànshù. Suǒyǐ měi tiān cóng zǎo dào wǎn, dōu yǒu rén lái zhǎo wǒ.|Jangan lihat tubuhku kecil; tanpa aku, dokumen apa pun tidak sah. Jadi dari pagi sampai malam selalu ada yang mencariku.
+别看我个子小，没有我，什么文件都不算数。所以每天从早到晚，都有人来找我。|Biékàn wǒ gèzi xiǎo, méiyǒu wǒ, shénme wénjiàn dōu bú suànshù. Suǒyǐ měi tiān cóng zǎo dào wǎn, dōu yǒu rén lái zhǎo wǒ.|Jangan lihat tubuhku kecil; tanpa aku, dokumen apa pun tidak sah. Jadi dari pagi sampai malam selalu ada yang mencariku.
 早上九点，新来的助理小田跑上来：“请给这份合同盖个章！”可是经理还没签字。她只好跑回一楼。|Zǎoshang jiǔ diǎn, xīn lái de zhùlǐ Xiǎo Tián pǎo shànglai: "Qǐng gěi zhè fèn hétong gài ge zhāng!" Kěshì jīnglǐ hái méi qiān zì. Tā zhǐhǎo pǎohuí yì lóu.|Pukul sembilan pagi, asisten baru Xiao Tian berlari naik: “Tolong cap kontrak ini!” Padahal manajer belum tanda tangan. Terpaksa dia lari kembali ke lantai satu.
 十点，她又来了。这次签字有了，附件却忘在了桌子上。|Shí diǎn, tā yòu lái le. Zhè cì qiān zì yǒu le, fùjiàn què wàng zài le zhuōzi shang.|Pukul sepuluh dia datang lagi. Kali ini tanda tangannya ada, tetapi lampirannya tertinggal di meja.
 十一点，附件拿来了，日期又写错了。小田一天跑了八次楼梯，累得坐在地上，差点儿泄气。|Shíyī diǎn, fùjiàn ná lái le, rìqī yòu xiěcuò le. Xiǎo Tián yì tiān pǎo le bā cì lóutī, lèi de zuò zài dìshang, chàdiǎnr xièqì.|Pukul sebelas lampirannya dibawa, tanggalnya salah tulis. Xiao Tian delapan kali naik turun tangga sehari, duduk di lantai kelelahan, nyaris patah semangat.
-晚上，她没有回家，而是动手写了一张纸：第一步做什么，第二步找谁，需要哪些附件，画得一目了然。|Wǎnshang, tā méiyǒu huíjiā, ér shì dòngshǒu xiě le yì zhāng zhǐ: dì yī bù zuò shénme, dì èr bù zhǎo shéi, xūyào nǎxiē fùjiàn, huà de yí mù liǎo rán.|Malamnya dia tidak pulang, tetapi menulis selembar kertas: langkah pertama apa, langkah kedua menemui siapa, lampiran apa yang perlu, semuanya jelas sekali.
+晚上，她没有回家，而是动手写了一张纸：第一步做什么，第二步找谁，需要哪些附件，画得一目了然。|Wǎnshang, tā méiyǒu huí jiā, ér shì dòngshǒu xiě le yì zhāng zhǐ: dì yī bù zuò shénme, dì èr bù zhǎo shéi, xūyào nǎxiē fùjiàn, huà de yí mù liǎo rán.|Malamnya dia tidak pulang, tetapi menulis selembar kertas: langkah pertama apa, langkah kedua menemui siapa, lampiran apa yang perlu, semuanya jelas sekali.
 第二天，这张纸贴在了我的抽屉上面。从此以后，再也没有人白跑一次。|Dì èr tiān, zhè zhāng zhǐ tiē zài le wǒ de chōuti shàngmiàn. Cóngcǐ yǐhòu, zài yě méiyǒu rén bái pǎo yí cì.|Keesokan harinya kertas itu ditempel di atas laciku. Sejak itu tak ada lagi yang naik sia-sia.
 经理看了很高兴，说：“遭遇麻烦的人很多，动手解决麻烦的人很少。”|Jīnglǐ kàn le hěn gāoxìng, shuō: "Zāoyù máfan de rén hěn duō, dòngshǒu jiějué máfan de rén hěn shǎo."|Manajer senang melihatnya: “Orang yang mengalami kerepotan banyak, yang turun tangan menyelesaikannya sedikit.”
 我也很高兴。不过，小田现在很少来看我了，我有点儿想她。|Wǒ yě hěn gāoxìng. Búguò, Xiǎo Tián xiànzài hěn shǎo lái kàn wǒ le, wǒ yǒudiǎnr xiǎng tā.|Aku juga senang. Hanya saja, Xiao Tian sekarang jarang menjengukku. Aku agak merindukannya.`,
@@ -698,7 +698,7 @@ A|有你这句话，我就更有信心了！|Yǒu nǐ zhè jù huà, wǒ jiù g�
 他的左腿麻痹了，夜里疼得呻吟。|Tā de zuǒtuǐ mábì le, yè li téng de shēnyín.|Kaki kirinya lumpuh, malam-malam dia mengerang kesakitan.
 闻到这个味道，我恶心极了。|Wéndào zhège wèidào, wǒ ěxin jí le.|Mencium bau ini saya mual sekali.
 这场大火造成十人死亡，受伤的不止一百人。|Zhè chǎng dàhuǒ zàochéng shí rén sǐwáng, shòu shāng de bùzhǐ yìbǎi rén.|Kebakaran itu menewaskan sepuluh orang, yang terluka lebih dari seratus.
-这部电影揭露了社会丑恶的一面。|Zhè bù diànyǐng jiēlù le shèhuì chǒu'è de yí miàn.|Film ini membongkar sisi buruk masyarakat.
+这部电影揭露了社会丑恶的一面。|Zhè bù diànyǐng jiēlù le shèhuì chǒu'è de yímiàn.|Film ini membongkar sisi buruk masyarakat.
 请不要大声说话，扰乱别人休息。|Qǐng bú yào dàshēng shuō huà, rǎoluàn biérén xiūxi.|Jangan bicara keras-keras mengganggu istirahat orang.
 过年的时候，村里宰了一头猪，增添了不少热闹。|Guònián de shíhou, cūn li zǎi le yìtóu zhū, zēngtiān le bù shǎo rènao.|Saat Tahun Baru desa menyembelih seekor babi, menambah kemeriahan.
 树上有一个鸟窝，窝里有三只小鸟。|Shùshàng yǒu yí ge niǎowō, wō li yǒu sān zhī xiǎoniǎo.|Di pohon ada sarang dengan tiga anak burung.
@@ -840,7 +840,7 @@ A|好，再给我拿一张名片，以后我再来。|Hǎo, zài gěi wǒ ná y�
     reading: { title: '桃核上的小船', id: 'Perahu kecil di biji persik', lines: `
 你见过桃核吗？就是桃子里面那块又小又硬的东西。明朝有一个人，用它雕刻了一艘船。|Nǐ jiàn guo táohé ma? Jiù shì táozi lǐmiàn nà kuài yòu xiǎo yòu yìng de dōngxi. Míngcháo yǒu yí ge rén, yòng tā diāokè le yì sōu chuán.|Pernah melihat biji persik? Benda kecil dan keras di dalam buah persik. Pada zaman Ming ada orang yang mengukir sebuah perahu darinya.
 这个人叫王叔远。船长不到三厘米，高只有两粒米那么高。|Zhège rén jiào Wáng Shūyuǎn. Chuáncháng bú dào sān límǐ, gāo zhǐyǒu liǎng lì mǐ nàme gāo.|Namanya Wang Shuyuan. Panjang perahunya tak sampai tiga sentimeter, tingginya hanya setinggi dua butir biji-bijian.
-别看它小，船上什么都有：中间是船舱，两边一共有八扇小窗户。最神奇的是，窗户可以打开，也可以关上！|Bié kàn tā xiǎo, chuán shang shénme dōu yǒu: zhōngjiān shì chuáncāng, liǎngbiān yígòng yǒu bā shàn xiǎo chuānghu. Zuì shénqí de shì, chuānghu kěyǐ dǎkāi, yě kěyǐ guānshàng!|Jangan lihat kecilnya, di perahu itu semuanya ada: di tengah kabin, di kedua sisi delapan jendela kecil. Yang paling ajaib, jendelanya bisa dibuka dan ditutup!
+别看它小，船上什么都有：中间是船舱，两边一共有八扇小窗户。最神奇的是，窗户可以打开，也可以关上！|Biékàn tā xiǎo, chuán shang shénme dōu yǒu: zhōngjiān shì chuáncāng, liǎngbiān yígòng yǒu bā shàn xiǎo chuānghu. Zuì shénqí de shì, chuānghu kěyǐ dǎkāi, yě kěyǐ guānshàng!|Jangan lihat kecilnya, di perahu itu semuanya ada: di tengah kabin, di kedua sisi delapan jendela kecil. Yang paling ajaib, jendelanya bisa dibuka dan ditutup!
 船头坐着三个人，中间的是大诗人苏东坡。他和一位朋友正在看一幅画，另一位朋友抬着头，好像在看天。|Chuántóu zuò zhe sān ge rén, zhōngjiān de shì dà shīrén Sū Dōngpō. Tā hé yí wèi péngyou zhèngzài kàn yì fú huà, lìng yí wèi péngyou tái zhe tóu, hǎoxiàng zài kàn tiān.|Di haluan duduk tiga orang; yang di tengah penyair besar Su Dongpo. Dia dan seorang teman sedang melihat lukisan, teman yang lain mendongak seolah memandang langit.
 船尾有两个划船的人，一个好像在大声叫，另一个在烧水，非常安静。|Chuánwěi yǒu liǎng ge huáchuán de rén, yí ge hǎoxiàng zài dàshēng jiào, lìng yí ge zài shāo shuǐ, fēicháng ānjìng.|Di buritan ada dua pendayung: satu seperti berseru, satunya merebus air dengan tenang.
 船的底部还刻着作者的名字，字小得像蚊子的脚，但是一笔一画都很清楚。|Chuán de dǐbù hái kè zhe zuòzhě de míngzi, zì xiǎo de xiàng wénzi de jiǎo, dànshì yì bǐ yí huà dōu hěn qīngchu.|Di dasar perahu terukir nama pembuatnya, hurufnya sekecil kaki nyamuk, tetapi setiap goresannya jelas.
@@ -1083,7 +1083,7 @@ B|周日没问题，我请客！|Zhōurì méi wèntí, wǒ qǐngkè!|Minggu bis
     ],
     reading: { title: '曾子杀猪', id: 'Zengzi menyembelih babi', lines: `
 曾子是孔子的学生。有一天，他的妻子要去市场，孩子哭着要一起去。|Zēngzǐ shì Kǒngzǐ de xuésheng. Yǒu yì tiān, tā de qīzi yào qù shìchǎng, háizi kū zhe yào yìqǐ qù.|Zengzi adalah murid Konfusius. Suatu hari istrinya mau ke pasar, anaknya menangis minta ikut.
-妻子没有办法，就随便说了一句：“你在家好好儿等着，妈妈回来就杀猪给你吃肉！”孩子听了，高兴地回家了。|Qīzi méiyǒu bànfǎ, jiù suíbiàn shuō le yí jù: "Nǐ zài jiā hǎohāor děng zhe, māma huílai jiù shā zhū gěi nǐ chī ròu!" Háizi tīng le, gāoxìng de huíjiā le.|Karena kewalahan, sang istri berkata sekenanya: “Tunggu baik-baik di rumah, pulang nanti ibu sembelih babi supaya kamu makan daging!” Anak itu pulang dengan gembira.
+妻子没有办法，就随便说了一句：“你在家好好儿等着，妈妈回来就杀猪给你吃肉！”孩子听了，高兴地回家了。|Qīzi méiyǒu bànfǎ, jiù suíbiàn shuō le yí jù: "Nǐ zài jiā hǎohāor děng zhe, māma huílai jiù shā zhū gěi nǐ chī ròu!" Háizi tīng le, gāoxìng de huí jiā le.|Karena kewalahan, sang istri berkata sekenanya: “Tunggu baik-baik di rumah, pulang nanti ibu sembelih babi supaya kamu makan daging!” Anak itu pulang dengan gembira.
 妻子从市场回来，不料看见曾子拿着刀，正准备杀猪。她急忙拦住他：“我只是跟孩子开玩笑，你怎么当真了？”|Qīzi cóng shìchǎng huílai, búliào kànjiàn Zēngzǐ ná zhe dāo, zhèng zhǔnbèi shā zhū. Tā jímáng lánzhù tā: "Wǒ zhǐshì gēn háizi kāi wánxiào, nǐ zěnme dàngzhēn le?"|Sepulang dari pasar, tak disangka dia melihat Zengzi memegang pisau, siap menyembelih babi. Dia buru-buru mencegah: “Aku cuma bercanda dengan anak, kok kamu anggap sungguhan?”
 曾子斩钉截铁地说：“跟孩子不能开这种玩笑！孩子还小，什么都是向父母学的。今天你骗他，就是教他骗人。母亲骗了孩子，孩子以后就不相信母亲了，这样怎么能教育好他呢？”|Zēngzǐ zhǎn dīng jié tiě de shuō: "Gēn háizi bù néng kāi zhè zhǒng wánxiào! Háizi hái xiǎo, shénme dōu shì xiàng fùmǔ xué de. Jīntiān nǐ piàn tā, jiù shì jiào tā piàn rén. Mǔqīn piàn le háizi, háizi yǐhòu jiù bù xiāngxìn mǔqīn le, zhèyàng zěnme néng jiàoyù hǎo tā ne?"|Zengzi berkata tegas: “Dengan anak tak boleh bercanda begini! Anak masih kecil, semua dipelajarinya dari orang tua. Hari ini kamu menipunya, berarti mengajarinya menipu. Kalau ibu menipu anak, kelak anak tak percaya lagi pada ibunya. Mana bisa mendidiknya dengan baik?”
 妻子愣住了，想了想，觉得他说得有道理。|Qīzi lèngzhù le, xiǎng le xiǎng, juéde tā shuō de yǒu dàolǐ.|Istrinya tertegun, berpikir sejenak, dan merasa dia benar.
@@ -1181,7 +1181,7 @@ B|周日没问题，我请客！|Zhōurì méi wèntí, wǒ qǐngkè!|Minggu bis
 教育孩子是老师的使命。|Jiàoyù háizi shì lǎoshī de shǐmìng.|Mendidik anak adalah misi guru.
 老师的话一直鞭策着我。|Lǎoshī dehuà yìzhí biāncè zhe wǒ.|Kata-kata guru selalu memacuku.` },
       { t: 'Lainnya', zh: '破例 · 命名 · 失事 · 渺小', p: '',
-        ex: `图书馆破例让我多借了两本书。|Túshūguǎn pòlì ràng wǒ duō jiè le liǎng běnshū.|Perpustakaan membuat pengecualian, aku boleh meminjam dua buku lebih.
+        ex: `图书馆破例让我多借了两本书。|Túshūguǎn pòlì ràng wǒ duō jiè le liǎng běn shū.|Perpustakaan membuat pengecualian, aku boleh meminjam dua buku lebih.
 这座大楼用他的名字命名。|Zhè zuò dàlóu yòng tā de míngzi mìngmíng.|Gedung ini dinamai dengan namanya.
 那架飞机去年在海上失事了。|Nà jià fēijī qùnián zài hǎi shang shīshì le.|Pesawat itu tahun lalu mengalami kecelakaan di laut.
 在大海面前，人显得很渺小。|Zài dàhǎi miànqián, rén xiǎnde hěn miǎoxiǎo.|Di hadapan laut, manusia tampak sangat kecil.

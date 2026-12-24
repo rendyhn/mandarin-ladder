@@ -429,7 +429,7 @@ B|什么？！电网公司的电话是多少？|Shénme?! Diànwǎng gōngsī de
       ] },
     note: `<p>FAST (Five-hundred-meter Aperture Spherical Telescope) terletak di Pingtang, Guizhou. Nan Rendong (1945–2017) wafat pada 15 September 2017. Jumlah pulsar temuan FAST melewati seribu pada akhir 2024 menurut laporan resmi.</p>
 <p>Kosakata bantu: <b>污染</b> (wūrǎn) mencemari, <b>石油</b> (shíyóu) minyak bumi, <b>反射</b> (fǎnshè) memantul, <b>爆炸</b> (bàozhà) meledak, <b>病毒</b> (bìngdú) virus, <b>行星</b> (xíngxīng) planet, <b>射电望远镜</b> (shèdiàn wàngyuǎnjìng) teleskop radio, <b>山谷</b> (shāngǔ) lembah, <b>脉冲星</b> (màichōngxīng) pulsar.</p>
-<p>Kata dari pelajaran berikutnya: <b>传</b> (zhuàn) biografi, <b>度</b> (dù) derajat, <b>真假</b> (zhēnjiǎ) asli atau palsu, <b>圆形</b> (yuánxíng) lingkaran.</p>`
+<p>Kata dari pelajaran berikutnya: <b>传</b> (zhuàn) biografi, <b>度</b> (dù) derajat, batas, <b>真假</b> (zhēnjiǎ) asli atau palsu, <b>圆形</b> (yuánxíng) lingkaran.</p>`
   },
   {
     id: '7-24', title: 'Dunia digital', zh: '告别铅与火',
@@ -813,7 +813,7 @@ A|……啊，我去叫它“上班”。|… A, wǒ qù jiào tā "shàng bān"
       { t: 'Hati-hati: 妥, 稳妥, 万无一失, 照办', zh: '安排妥了 · 稳妥的办法', p: '',
         ex: `合同要看三遍，这样才稳妥。|Hétong yào kàn sān biàn, zhèyàng cái wěntuǒ.|Kontrak harus dibaca tiga kali, barulah aman.
 事情都办妥了，保证万无一失。|Shìqing dōu bàntuǒ le, bǎozhèng wàn wú yì shī.|Semua sudah beres, dijamin tak akan gagal.
-老板说什么，他都照办，从来不问为什么。|Lǎobǎn shuō shénme, tā dōu zhàobàn, cónglái bú wèn wèishénme.|Apa pun kata bos dilaksanakannya, tak pernah bertanya kenapa.` }
+老板说什么，他都照办，从来不问为什么。|Lǎobǎn shuō shénme, tā dōu zhàobàn, cóngláibù wèn wèishénme.|Apa pun kata bos dilaksanakannya, tak pernah bertanya kenapa.` }
     ],
     dialogs: [
       { title: 'Rapat strategi', lines: `
@@ -825,7 +825,7 @@ A|怎么商讨？|Zěnme shāngtǎo?|Bagaimana membahasnya?
 B|明天开会，后天开会，周五再开个总结会。|Míngtiān kāi huì, hòutiān kāi huì, zhōuwǔ zài kāi ge zǒngjié huì.|Besok rapat, lusa rapat, Jumat rapat kesimpulan.` }
     ],
     reading: { title: '三百多年的药铺', id: 'Toko obat berusia tiga ratus tahun lebih', lines: `
-北京有一家药铺，一六六九年开张，今天还在卖药，它就是同仁堂。|Běijīng yǒu yì jiā yàopù, yī liùliù jiǔ nián kāizhāng, jīntiān hái zài mài yào, tā jiù shì Tóngréntáng.|Di Beijing ada sebuah toko obat yang dibuka tahun 1669 dan sampai hari ini masih menjual obat: Tongrentang.
+北京有一家药铺，一六六九年开张，今天还在卖药，它就是同仁堂。|Běijīng yǒu yì jiā yàopù, yī liù liù jiǔ nián kāizhāng, jīntiān hái zài mài yào, tā jiù shì Tóngréntáng.|Di Beijing ada sebuah toko obat yang dibuka tahun 1669 dan sampai hari ini masih menjual obat: Tongrentang.
 创始人乐显扬是清朝宫里的医官。他说，“可以养生，可以救人”的事，只有医药最好。|Chuàngshǐrén Yuè Xiǎnyáng shì Qīngcháo gōng li de yīguān. Tā shuō, "kěyǐ yǎngshēng, kěyǐ jiùrén" de shì, zhǐyǒu yīyào zuìhǎo.|Pendirinya, Yue Xianyang, adalah tabib istana Qing. Katanya, untuk “merawat hidup dan menolong orang”, yang terbaik hanyalah pengobatan.
 后来，他的儿子整理了几百个药方，在书里写下了两句话：“炮制虽繁必不敢省人工，品味虽贵必不敢减物力。”|Hòulái, tā de érzi zhěnglǐ le jǐbǎi ge yàofāng, zài shū li xiěxià le liǎng jù huà: "Páozhì suī fán bì bù gǎn shěng réngōng, pǐnwèi suī guì bì bù gǎn jiǎn wùlì."|Kemudian putranya menyusun ratusan resep dan menulis dua kalimat di dalam bukunya: “Sekalipun pembuatannya rumit, takkan berani menghemat tenaga; sekalipun bahannya mahal, takkan berani mengurangi mutu.”
 意思是，做药的过程再复杂，也不能偷懒；材料再贵，也不能少放。|Yìsi shì, zuò yào de guòchéng zài fùzá, yě bù néng tōulǎn; cáiliào zài guì, yě bù néng shǎo fàng.|Artinya, serumit apa pun membuat obat, jangan malas; semahal apa pun bahannya, jangan dikurangi.
@@ -840,7 +840,7 @@ B|明天开会，后天开会，周五再开个总结会。|Míngtiān kāi huì
       ] },
     note: `<p>Tongrentang memasok obat istana dari tahun 1723 sampai runtuhnya Dinasti Qing, melewati delapan kaisar. Dua baris semboyannya berasal dari buku resep keluarga tahun 1706.</p>
 <p>Kosakata bantu: <b>设备</b> (shèbèi) peralatan, <b>空白</b> (kòngbái) kekosongan, <b>利润</b> (lìrùn) laba, <b>药铺</b> (yàopù) toko obat, <b>炮制</b> (páozhì) mengolah bahan obat, <b>繁</b> (fán) rumit, <b>修合</b> (xiūhé) meracik obat, <b>存心</b> (cúnxīn) niat hati, <b>皇宫</b> (huánggōng) istana kaisar.</p>
-<p>Kata dari pelajaran berikutnya: <b>辞</b> (cí) mengundurkan diri, <b>开张</b> (kāizhāng) mulai buka usaha.</p>`
+<p>Kata dari pelajaran berikutnya: <b>辞</b> (cí) mengundurkan diri, <b>从来不</b> (cóngláibù) tidak pernah, <b>开张</b> (kāizhāng) mulai buka usaha.</p>`
   },
   {
     id: '7-27', title: 'Karier dan pekerjaan', zh: '一个被踩过的本子',
@@ -935,7 +935,7 @@ B|明天开会，后天开会，周五再开个总结会。|Míngtiān kāi huì
 饭店雇了两个人洗碗，还想再聘一位厨师。|Fàndiàn gù le liǎng ge rén xǐwǎn, hái xiǎng zài pìn yí wèi chúshī.|Restoran mempekerjakan dua orang pencuci piring dan ingin merekrut seorang koki lagi.` },
       { t: 'Berhenti: 辞, 辞呈, 辞去, 辞退, 离职, 下岗, 跳槽, 炒鱿鱼', zh: '递交辞呈 · 被公司辞退', p: '<b>辞去</b> atas kemauan sendiri; <b>辞退</b> diberhentikan perusahaan.',
         ex: `他向上司递交了辞呈，下个月离职。|Tā xiàng shàngsi dìjiāo le cíchéng, xià ge yuè lízhí.|Dia menyerahkan surat pengunduran diri kepada atasan dan keluar bulan depan.
-她辞去了经理的职务，回家照顾孩子。|Tā cíqù le jīnglǐ de zhíwù, huíjiā zhàogù háizi.|Dia melepas jabatan manajer dan pulang mengurus anak.
+她辞去了经理的职务，回家照顾孩子。|Tā cíqù le jīnglǐ de zhíwù, huí jiā zhàogù háizi.|Dia melepas jabatan manajer dan pulang mengurus anak.
 他常常怠工，最后被公司辞退了。|Tā chángcháng dàigōng, zuìhòu bèi gōngsī cítuì le.|Dia sering bermalas-malasan, akhirnya diberhentikan perusahaan.
 九十年代，很多工人下岗，只好重新谋生。|Jiǔshí niándài, hěn duō gōngrén xiàgǎng, zhǐhǎo chóngxīn móushēng.|Tahun sembilan puluhan banyak buruh di-PHK dan terpaksa mencari nafkah baru.
 听说你要跳槽？那边的年薪高吗？|Tīngshuō nǐ yào tiàocáo? Nàbiān de niánxīn gāo ma?|Kudengar kamu mau pindah kerja? Gaji setahunnya tinggi di sana?
@@ -972,7 +972,7 @@ B|明天开会，后天开会，周五再开个总结会。|Míngtiān kāi huì
 在职学习虽然累，但是很有用。|Zàizhí xuéxí suīrán lèi, dànshì hěn yǒuyòng.|Belajar sambil bekerja memang lelah, tetapi berguna.` },
       { t: 'Serah terima: 交接, 移交, 接手, 接替, 接班, 接班人, 前任, 轮换', zh: '办理交接 · 培养接班人', p: '',
         ex: `前任经理把文件都移交给了我。|Qiánrèn jīnglǐ bǎ wénjiàn dōu yíjiāo gěi le wǒ.|Manajer sebelumnya menyerahkan semua berkas kepadaku.
-早班的人走，夜班的人来接班，两个小时轮换一次。|Zǎobān de rén zǒu, yèbān de rén lái jiēbān, liǎng ge xiǎoshí lúnhuàn yí cì.|Orang giliran pagi pulang, giliran malam menggantikan, bergiliran tiap dua jam.
+早班的人走，夜班的人来接班，两个小时轮换一次。|Zǎo bān de rén zǒu, yèbān de rén lái jiēbān, liǎng ge xiǎoshí lúnhuàn yí cì.|Orang giliran pagi pulang, giliran malam menggantikan, bergiliran tiap dua jam.
 老赵要退休了，正在培养接班人。|Lǎo Zhào yào tuì xiū le, zhèngzài péiyǎng jiēbānrén.|Lao Zhao akan pensiun dan sedang membina penggantinya.
 谁来接替他，还没有决定，交接只好推迟。|Shéi lái jiētì tā, hái méiyǒu juédìng, jiāojiē zhǐhǎo tuīchí.|Siapa penggantinya belum diputuskan, serah terima terpaksa ditunda.
 这个项目很棘手，没有人愿意接手。|Zhège xiàngmù hěn jíshǒu, méiyǒu rén yuànyì jiēshǒu.|Proyek ini pelik, tak ada yang mau mengambil alih.` },
@@ -999,7 +999,7 @@ B|我心态好。|Wǒ xīntài hǎo.|Mental saya kuat.` }
 一家公司要招一名职员，来了三十多个人。小林是最后一个。|Yì jiā gōngsī yào zhāo yì míng zhíyuán, lái le sānshí duō ge rén. Xiǎo Lín shì zuìhòu yí ge.|Sebuah perusahaan mencari seorang pegawai, lebih dari tiga puluh orang datang. Xiao Lin yang terakhir.
 她在走廊里看见地上有个本子，上面已经有好几个脚印。前面的人都从旁边走过去，好像没看见。|Tā zài zǒuláng li kànjiàn dìshang yǒu ge běnzi, shàngmiàn yǐjīng yǒu hǎo jǐ ge jiǎoyìn. Qiánmiàn de rén dōu cóng pángbiān zǒu guòqu, hǎoxiàng méi kànjiàn.|Di lorong dia melihat sebuah buku di lantai, sudah ada beberapa jejak sepatu di atasnya. Orang-orang di depannya lewat di samping seolah tak melihat.
 小林把本子捡起来，擦干净，放在经理的桌子上，说：“这可能是哪位同事丢的。”|Xiǎo Lín bǎ běnzi jiǎn qǐlai, cā gānjìng, fàng zài jīnglǐ de zhuōzi shang, shuō: "Zhè kěnéng shì nǎwèi tóngshì diū de."|Xiao Lin memungutnya, membersihkannya, dan meletakkannya di meja manajer: “Mungkin ini milik rekan yang tercecer.”
-刘经理问了几个问题，她有的会，有的不会。不会的，她就老实说：“这个我不懂，不过我可以学。”|Liú jīnglǐ wèn le jǐ ge wèntí, tā yǒude huì, yǒude bú huì. Bú huì de, tā jiù lǎoshi shuō: "Zhège wǒ bù dǒng, búguò wǒ kěyǐ xué."|Manajer Liu mengajukan beberapa pertanyaan; ada yang bisa dijawabnya, ada yang tidak. Yang tak bisa dijawabnya jujur: “Ini saya tidak paham, tapi saya bisa belajar.”
+刘经理问了几个问题，她有的会，有的不会。不会的，她就老实说：“这个我不懂，不过我可以学。”|Liú jīnglǐ wèn le jǐ ge wèntí, tā yǒude huì, yǒude bú huì. Bú huì de, tā jiù lǎoshishuō: "Zhège wǒ bù dǒng, búguò wǒ kěyǐ xué."|Manajer Liu mengajukan beberapa pertanyaan; ada yang bisa dijawabnya, ada yang tidak. Yang tak bisa dijawabnya jujur: “Ini saya tidak paham, tapi saya bisa belajar.”
 第二天，她接到了电话：“你被录取了，下周上岗。”|Dì èr tiān, tā jiēdào le diànhuà: "Nǐ bèi lùqǔ le, xiàzhōu shànggǎng."|Keesokan harinya dia menerima telepon: “Anda diterima, minggu depan mulai bekerja.”
 小林很吃惊：“别人的资历都比我好，为什么是我？”|Xiǎo Lín hěn chī jīng: "Biérén de zīlì dōu bǐ wǒ hǎo, wèishénme shì wǒ?"|Xiao Lin terkejut: “Pengalaman yang lain lebih baik, kenapa saya?”
 经理笑了：“那个本子是我放的。技术可以在试用期里学，把别人的东西当一回事，这个很难教。”|Jīnglǐ xiào le: "Nàge běnzi shì wǒ fàng de. Jìshù kěyǐ zài shìyòngqī li xué, bǎ biérén de dōngxi dàng yìhuíshì, zhège hěn nán jiào."|Manajer tertawa: “Buku itu saya yang taruh. Keterampilan bisa dipelajari selama masa percobaan; memedulikan milik orang lain sulit diajarkan.”
@@ -1012,7 +1012,7 @@ B|我心态好。|Wǒ xīntài hǎo.|Mental saya kuat.` }
       ] },
     note: `<p>Cerita ini karangan, tetapi motif “ujian tersembunyi” seperti ini populer dalam buku bacaan Tiongkok tentang dunia kerja. <b>业精于勤</b> berasal dari esai Han Yu (768–824).</p>
 <p>Kosakata bantu: <b>走廊</b> (zǒuláng) lorong, <b>脚印</b> (jiǎoyìn) jejak kaki, <b>捡</b> (jiǎn) memungut, <b>录取</b> (lùqǔ) menerima (calon), <b>名片</b> (míngpiàn) kartu nama, <b>码头</b> (mǎtou) dermaga, <b>律师</b> (lǜshī) pengacara, <b>会计</b> (kuàijì) akuntan, <b>当一回事</b> (dàng yì huí shì) menganggap penting.</p>
-<p>Kata dari pelajaran berikutnya: <b>俗话说</b> (súhuàshuō) kata pepatah, <b>指点</b> (zhǐdiǎn) memberi petunjuk, <b>一回事</b> (yìhuíshì) perkara yang sama.</p>`
+<p>Kata dari pelajaran berikutnya: <b>俗话说</b> (súhuàshuō) kata pepatah, <b>指点</b> (zhǐdiǎn) memberi petunjuk, <b>老实说</b> (lǎoshishuō) sejujurnya, <b>一回事</b> (yìhuíshì) perkara yang sama.</p>`
   },
   {
     id: '7-28', title: 'Jual beli', zh: '“戒欺”的匾',
@@ -1154,7 +1154,7 @@ A|既然是朋友，七十吧？|Jìrán shì péngyou, qīshí ba?|Kalau sudah 
 走进杭州的老药店胡庆余堂，你会看到很多匾，都朝着外面，是给顾客看的。|Zǒujìn Hángzhōu de lǎo yàodiàn Húqìngyú Táng, nǐ huì kàndào hěn duō biǎn, dōu cháozhe wàimiàn, shì gěi gùkè kàn de.|Masuklah ke toko obat tua Hu Qing Yu Tang di Hangzhou; akan kaulihat banyak papan, semua menghadap ke luar, untuk dilihat pelanggan.
 只有一块匾朝着里面，对着店员的柜台。上面写着两个大字：“戒欺”。|Zhǐyǒu yí kuài biǎn cháozhe lǐmiàn, duì zhe diànyuán de guìtái. Shàngmiàn xiě zhe liǎng ge dàzì: "Jiè qī".|Hanya satu papan yang menghadap ke dalam, ke arah meja pegawai. Di situ tertulis dua huruf besar: “戒欺”.
 “戒”是不许，“欺”是欺骗。写字的人是商人胡雪岩，他就是这家店的主人。|"Jiè" shì bù xǔ, "qī" shì qīpiàn. Xiě zì de rén shì shāngrén Hú Xuěyán, tā jiù shì zhè jiā diàn de zhǔrén.|“戒” berarti dilarang, “欺” berarti menipu. Penulisnya saudagar Hu Xueyan, pemilik toko ini.
-匾上说：做买卖都不能骗人，药关系到人的生命，更是万万不可。|Biǎn shang shuō: zuò mǎi mài dōu bù néng piàn rén, yào guānxi dào rén de shēngmìng, gèng shì wànwàn bùkě.|Papan itu berkata: dalam dagang apa pun tak boleh menipu; obat menyangkut nyawa manusia, lebih-lebih tidak boleh.
+匾上说：做买卖都不能骗人，药关系到人的生命，更是绝对不可以。|Biǎn shang shuō: zuò mǎi mài dōu bù néng piàn rén, yào guānxi dào rén de shēngmìng, gèng shì juéduì bù kěyǐ.|Papan itu berkata: dalam dagang apa pun tak boleh menipu; obat menyangkut nyawa manusia, lebih-lebih tidak boleh.
 店里还有一块匾，叫“真不二价”：东西是真的，价钱只有一个。|Diàn li hái yǒu yí kuài biǎn, jiào "zhēn bú èr jià": dōngxi shì zhēn de, jiàqián zhǐyǒu yí ge.|Di toko itu ada papan lain: “真不二价”, barangnya asli, harganya hanya satu.
 据说，有一次，别的药店都降价抢生意，伙计很着急。胡雪岩说：“好药有好药的价钱，便宜了，就得少放东西。那不是降价，是骗人。”|Jùshuō, yǒu yí cì, biéde yàodiàn dōu jiàngjià qiǎng shēngyi, huǒji hěn zháojí. Hú Xuěyán shuō: "Hǎo yào yǒu hǎo yào de jiàqián, piányi le, jiù děi shǎo fàng dōngxi. Nà bú shì jiàngjià, shì piàn rén."|Konon suatu kali toko obat lain menurunkan harga untuk merebut pelanggan, para pegawai gelisah. Kata Hu Xueyan: “Obat bagus ada harganya. Kalau murah, bahannya harus dikurangi. Itu bukan menurunkan harga, itu menipu.”
 胡雪岩后来破产了，可是药店留了下来，那块匾也留了下来。|Hú Xuěyán hòulái pòchǎn le, kěshì yàodiàn liú le xiàlai, nà kuài biǎn yě liú le xiàlai.|Kemudian Hu Xueyan bangkrut, tetapi toko obatnya bertahan, begitu pula papan itu.
@@ -1267,7 +1267,7 @@ A|既然是朋友，七十吧？|Jìrán shì péngyou, qīshí ba?|Kalau sudah 
 这么巨额的款项，一时很难筹措。|Zhème jù'é de kuǎnxiàng, yì shí hěn nán chóucuò.|Dana sebesar ini sulit dikumpulkan dalam waktu singkat.
 技术是我们谈判的筹码。|Jìshù shì wǒmen tánpàn de chóumǎ.|Teknologi adalah alat tawar kita dalam perundingan.` },
       { t: 'Kaya: 富翁, 富豪, 大款, 富足, 丰厚, 财力, 钱财, 阔绰, 大笔, 高额', zh: '收入丰厚 · 出手阔绰', p: '',
-        ex: `他年轻时很穷，老了却成了富翁。|Tā niánqīng shí hěn qióng, lǎo le què chéng le fùwēng.|Waktu muda dia miskin, setelah tua malah jadi jutawan.
+        ex: `他年轻时很穷，老了却成了富翁。|Tā niánqīng shí hěn qióng, lǎo liǎoquè chéng le fùwēng.|Waktu muda dia miskin, setelah tua malah jadi jutawan.
 那位富豪把大笔的钱送给了医院。|Nà wèi fùháo bǎ dàbǐ de qián sònggěi le yīyuàn.|Hartawan itu menyumbangkan uang dalam jumlah besar ke rumah sakit.
 他出手阔绰，别人以为他是大款，其实都是借的。|Tā chūshǒu kuòchuò, biérén yǐwéi tā shì dàkuǎn, qíshí dōu shì jiè de.|Dia royal, orang mengira dia kaya raya, padahal semuanya pinjaman.
 钱财是身外之物，生活富足不等于心里富足。|Qiáncái shì shēn wài zhī wù, shēnghuó fùzú bù děngyú xīnli fùzú.|Harta hanyalah benda di luar diri; hidup berkecukupan tak sama dengan hati yang kaya.
@@ -1315,7 +1315,7 @@ B|你应该去银行工作。|Nǐ yīnggāi qù yínháng gōngzuò.|Kamu harusn
       ] },
     note: `<p>Cerita karangan. Di Tiongkok pembayaran dengan memindai kode QR lazim sampai ke pedagang kaki lima, tetapi menurut aturan bank sentral pedagang tidak boleh menolak uang tunai.</p>
 <p>Kosakata bantu: <b>信用卡</b> (xìnyòngkǎ) kartu kredit, <b>工资</b> (gōngzī) gaji, <b>医疗费</b> (yīliáofèi) biaya pengobatan, <b>报酬</b> (bàochóu) imbalan, <b>赌博</b> (dǔbó) berjudi, <b>零钱</b> (língqián) uang kecil, <b>扫码</b> (sǎo mǎ) memindai kode, <b>心意</b> (xīnyì) ketulusan hati.</p>
-<p>Kata dari pelajaran berikutnya: <b>黑白</b> (hēibái) hitam putih.</p>`
+<p>Kata dari pelajaran berikutnya: <b>了却</b> (liǎoquè) menuntaskan, <b>黑白</b> (hēibái) hitam putih.</p>`
   },
   {
     id: '7-30', title: 'Ekonomi negara', zh: '一张编号10101的执照',
@@ -1414,7 +1414,7 @@ B|你应该去银行工作。|Nǐ yīnggāi qù yínháng gōngzuò.|Kamu harusn
 私有的财产受法律保护。|Sīyǒu de cáichǎn shòu fǎlǜ bǎohù.|Harta pribadi dilindungi hukum.` },
       { t: 'Tenaga kerja dan kesejahteraan: 劳动力, 劳务, 吸纳, 失业率, 人均, 小康, 贫富, 贫穷, 富强', zh: '人均收入 · 过上小康生活', p: '',
         ex: `服务业吸纳了大量的劳动力，失业率下降了。|Fúwùyè xīnà le dàliàng de láodònglì, shīyèlǜ xià jiàng le.|Sektor jasa menyerap banyak tenaga kerja, angka pengangguran turun.
-村里人出国做劳务，把钱寄回家。|Cūn li rén chūguó zuò láowù, bǎ qián jì huíjiā.|Warga desa bekerja di luar negeri dan mengirim uang ke rumah.
+村里人出国做劳务，把钱寄回家。|Cūn li rén chūguó zuò láowù, bǎ qián jì huí jiā.|Warga desa bekerja di luar negeri dan mengirim uang ke rumah.
 人均收入提高了，很多家庭过上了小康生活。|Rénjūn shōurù tígāo le, hěn duō jiātíng guò shang le xiǎokāng shēnghuó.|Pendapatan per kapita naik, banyak keluarga hidup berkecukupan.
 摆脱贫穷不容易，缩小贫富差距更难。|Bǎituō pínqióng bù róngyì, suōxiǎo pínfù chājù gèng nán.|Lepas dari kemiskinan tak mudah, memperkecil jurang kaya miskin lebih sulit.
 国家富强，人民才能安居乐业。|Guójiā fùqiáng, Rénmín cáinéng ānjū lèyè.|Bila negara kaya dan kuat, barulah rakyat hidup tenteram.` },

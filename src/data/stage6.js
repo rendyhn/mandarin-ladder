@@ -97,7 +97,7 @@ A|等孩子满月，我一定去看看！|Děng háizi mǎnyuè, wǒ yídìng q�
     reading: { title: '奶奶的九十大寿', id: 'Ulang tahun nenek yang ke-90', lines: `
 今年秋天，奶奶九十岁了。为了给她过生日，全家人从各地赶回来团圆。|Jīnnián qiūtiān, nǎinai jiǔshí suì le. Wèile gěi tā guò shēngrì, quán jiārén cóng gè dì gǎnhuí lái tuányuán.|Musim gugur ini nenek genap sembilan puluh tahun. Demi merayakannya, sekeluarga pulang dari berbagai daerah untuk berkumpul.
 奶奶头发全白了，脸上总是带着慈祥的笑。|Nǎinai tóufa quán bái le, liǎn shang zǒngshì dài zhe cíxiáng de xiào.|Rambut nenek sudah putih semua, wajahnya selalu tersenyum lembut.
-她年轻时吃过很多苦，一辈子为儿女操劳，却从来不说累。|Tā niánqīng shí chī guo hěn duō kǔ, yíbèizi wèi érnǚ cāoláo, què cónglái bù shuō lèi.|Semasa muda beliau banyak menderita dan seumur hidup bekerja keras demi anak-anak, tetapi tidak pernah mengeluh lelah.
+她年轻时吃过很多苦，一辈子为儿女操劳，却从来不说累。|Tā niánqīng shí chī guo hěn duō kǔ, yíbèizi wèi érnǚ cāoláo, què cóngláibù shuō lèi.|Semasa muda beliau banyak menderita dan seumur hidup bekerja keras demi anak-anak, tetapi tidak pernah mengeluh lelah.
 客厅里非常热闹：伯母和嫂子在厨房做家常菜，男人们摆桌子，孩子们跑来跑去。|Kètīng li fēicháng rènao: bómǔ hé sǎozi zài chúfáng zuò jiāchángcài, nán rénmen bǎi zhuōzi, háizimen pǎo lái pǎo qù.|Ruang tamu ramai: bibi dan kakak ipar memasak masakan rumahan, para pria menata meja, anak-anak berlarian.
 奶奶坐在中间，左手搂着小雨，右手拉着刚满三岁的弟弟，问个不停：“工作累不累？吃得好不好？”|Nǎinai zuò zài zhōngjiān, zuǒshǒu lǒu zhe Xiǎo Yǔ, yòushǒu lā zhe gāngmǎn sān suì de dìdi, wèn ge bù tíng: "Gōngzuò lèi bu lèi? Chī de hǎo bu hǎo?"|Nenek duduk di tengah, tangan kiri merangkul Xiao Yu, tangan kanan menggandeng adiknya yang baru tiga tahun, dan terus bertanya: “Kerjanya capek tidak? Makannya cukup?”
 以前，小雨觉得奶奶太唠叨。|Yǐqián, Xiǎo Yǔ juéde nǎinai tài láodao.|Dulu Xiao Yu menganggap nenek terlalu cerewet.
@@ -318,7 +318,7 @@ A|你们的感情真挚，真让人羡慕。|Nǐmen de gǎnqíng zhēnzhì, zhē
 A|你们新来的经理怎么样？|Nǐmen xīn lái de jīnglǐ zěnmeyàng?|Bagaimana manajer barumu?
 B|别提了！他又固执又霸道，谁的意见都不听。|Biétíle! Tā yòu gùzhi yòu bàdào, shéi de yìjiàn dōu bù tīng.|Aduh, jangan tanya! Keras kepala dan sewenang-wenang, tidak mau dengar siapa pun.
 A|对员工呢？|Duì yuángōng ne?|Terhadap karyawan?
-B|很粗鲁，动不动就骂人。发奖金的时候却特别吝啬。|Hěn cūlǔ, dòng bu dòng jiù màrén. Fā jiǎngjīn de shíhou què tèbié lìnsè.|Kasar, sedikit-sedikit memaki. Giliran membagi bonus, kikirnya minta ampun.
+B|很粗鲁，动不动就骂人。发奖金的时候却特别吝啬。|Hěn cūlǔ, dòngbúdòng jiù màrén. Fā jiǎngjīn de shíhou què tèbié lìnsè.|Kasar, sedikit-sedikit memaki. Giliran membagi bonus, kikirnya minta ampun.
 A|也许他是嫉妒你们比他能干吧。|Yěxǔ tā shì jídù nǐmen bǐ tā nénggàn ba.|Mungkin dia iri karena kalian lebih cakap.
 B|有可能。他能力平庸，却很虚荣，天天让人夸他。|Yǒu kěnéng. Tā nénglì píngyōng, què hěn xūróng, tiāntiān ràng rén kuā tā.|Bisa jadi. Kemampuannya biasa saja, tetapi gila pujian, tiap hari minta dipuji.
 A|当面夸他，背后骂他，你们也挺虚伪的，哈哈！|Dāngmiàn kuā tā, bèihòu mà tā, nǐmen yě tǐng xūwěi de, hāhā!|Di depan memuji, di belakang memaki, kalian munafik juga, haha!
@@ -414,7 +414,7 @@ B|对，心胸别太狭隘，跟庸俗的人生气不值得。|Duì, xīnxiōng 
 这么可恶的骗子，真让人愤怒！|Zhème kěwù de piànzi, zhēn ràng rén fènnù!|Penipu semenyebalkan ini sungguh bikin marah!
 电脑又坏了，真让人恼火。|Diànnǎo yòu huài le, zhēn ràng rén nǎohuǒ.|Komputernya rusak lagi, menjengkelkan.` },
       { t: 'Takut: 恐惧, 畏惧, 胆怯, 恐吓', zh: '恐惧 · 畏惧 · 胆怯', p: '<b>毫不畏惧</b> = tidak gentar sedikit pun. <b>恐吓</b> + orang = mengancam.',
-        ex: `面对困难，他毫不畏惧。|Miànduì kùnnan, tā háo bú wèijù.|Menghadapi kesulitan, dia tidak gentar.
+        ex: `面对困难，他毫不畏惧。|Miànduì kùnnan, tā háobù wèijù.|Menghadapi kesulitan, dia tidak gentar.
 第一次上台，她有些胆怯。|Dì yī cì shàngtái, tā yǒuxiē dǎnqiè.|Pertama kali naik panggung, dia agak ciut.
 有人打电话恐吓他，要他交钱。|Yǒu rén dǎ diànhuà kǒnghè tā, yào tā jiāoqián.|Ada yang menelepon mengancamnya agar menyerahkan uang.
 那部恐怖电影让我恐惧得睡不着。|Nà bù kǒngbù diànyǐng ràng wǒ kǒngjù de shuì bu zháo.|Film horor itu membuat saya ketakutan sampai tidak bisa tidur.` },
@@ -460,7 +460,7 @@ B|他向我道了歉。可是整个下午，办公室里气氛都很沉闷。|T�
 我鼓起勇气，猛地推开门，大吼一声：“谁？”|Wǒ gǔqǐ yǒngqì, měng de tuīkāi mén, dà hǒu yì shēng: "Shéi?"|Kukumpulkan keberanian, kudorong pintu dan berteriak: “Siapa?”
 一双圆圆的眼睛惊讶地看着我——原来是邻居家的小猫！|Yì shuāng yuányuán de yǎnjing jīngyà de kàn zhe wǒ – yuánlái shì línjū jiā de xiǎo māo!|Sepasang mata bulat menatapku kaget: ternyata kucing tetangga!
 它从窗户跳进来躲雨，尾巴一下一下地打在门上。|Tā cóng chuānghu tiào jìnlai duǒ yǔ, wěiba yíxià yíxià de dǎ zài mén shang.|Ia melompat masuk lewat jendela untuk berteduh, ekornya memukul-mukul pintu.
-我又尴尬又想笑，坐在地上，叹了一口气。|Wǒ yòu gāngà yòu xiǎng xiào, zuò zài dìshang, tàn le yì kǒuqì.|Aku malu sekaligus ingin tertawa, duduk di lantai dan menghela napas.
+我又尴尬又想笑，坐在地上，叹了一口气。|Wǒ yòu gāngà yòu xiǎng xiào, zuò zài dìshang, tàn le yì kǒu qì.|Aku malu sekaligus ingin tertawa, duduk di lantai dan menghela napas.
 从那以后，我明白了：很多恐惧，都是我们自己想出来的。|Cóng nà yǐhòu, wǒ míngbai le: hěn duō kǒngjù, dōu shì wǒmen zìjǐ xiǎng chūlai de.|Sejak itu aku paham: banyak ketakutan hanyalah buatan pikiran kita sendiri.`,
       qs: [
         ['那天晚上，家里有谁？', '只有“我”一个人', '父母和“我”', '小偷', '邻居', 'Teks: 只有我一个人在家.'],
@@ -528,7 +528,7 @@ B|他向我道了歉。可是整个下午，办公室里气氛都很沉闷。|T�
 灵魂|línghún|jiwa, roh|6`,
     grammar: [
       { t: 'Ingin sekali: 恨不得, 巴不得, 迫不及待', zh: '恨不得 + V · 巴不得 · 迫不及待地 + V', p: '<b>恨不得</b> untuk hal yang mustahil dilakukan. <b>巴不得</b> untuk hal yang mungkin terjadi. <b>迫不及待</b> = tidak sabar.',
-        ex: `听到这个消息，他恨不得马上飞回家。|Tīngdào zhège xiāoxi, tā hènbùdé mǎshàng fēi huíjiā.|Mendengar kabar itu, dia ingin rasanya langsung terbang pulang.
+        ex: `听到这个消息，他恨不得马上飞回家。|Tīngdào zhège xiāoxi, tā hènbùdé mǎshàng fēi huí jiā.|Mendengar kabar itu, dia ingin rasanya langsung terbang pulang.
 孩子们巴不得天天放假。|Háizimen bābùdé tiāntiān fàng jià.|Anak-anak sangat berharap libur setiap hari.
 节日的晚上，到处都是欢乐的歌声。|Jiérì de wǎnshang, dàochù dōu shì huānlè de gēshēng.|Di malam perayaan, lagu riang terdengar di mana-mana.
 她迫不及待地打开了礼物。|Tā pò bù jí dài de dǎkāi le lǐwù.|Dia tidak sabar membuka hadiahnya.` },
@@ -571,13 +571,13 @@ A|祝她事事称心如意，学业圆满！|Zhù tā shìshì chèn xīn rú y�
     reading: { title: '塞翁失马', id: 'Kakek di perbatasan kehilangan kuda', lines: `
 从前，在北方住着一位老人，大家都叫他塞翁。|Cóngqián, zài běifāng zhù zhe yí wèi lǎorén, dàjiā dōu jiào tā Sài Wēng.|Dahulu di utara tinggal seorang kakek yang dipanggil Sai Weng.
 有一天，他家的一匹马跑丢了。邻居们都来安慰他，为他难过。|Yǒu yì tiān, tā jiā de yì pǐ mǎ pǎo diū le. Línjūmen dōu lái ānwèi tā, wèi tā nánguò.|Suatu hari seekor kudanya hilang. Para tetangga datang menghiburnya dan ikut bersedih.
-老人却笑着说：“没关系，谁知道这不是一件好事呢？”|Lǎorén què xiào zhe shuō: "Méi guānxi, shéi zhīdào zhè bú shì yí jiàn hǎoshì ne?"|Kakek itu malah tersenyum: “Tidak apa-apa, siapa tahu ini justru hal baik?”
+老人却笑着说：“没关系，谁知道这不是一件好事呢？”|Lǎorén què xiào zhe shuō: "Méi guānxi, shéizhīdào zhè bú shì yí jiàn hǎoshì ne?"|Kakek itu malah tersenyum: “Tidak apa-apa, siapa tahu ini justru hal baik?”
 过了几个月，那匹马回来了，还带回来一匹又高又大的好马。|Guò le jǐ ge yuè, nà pǐ mǎ huílai le, hái dài huílai yì pǐ yòu gāo yòu dà de hǎo mǎ.|Beberapa bulan kemudian kuda itu pulang, bahkan membawa seekor kuda bagus yang tinggi besar.
 邻居们兴高采烈地来祝贺，赞叹他有福气。|Línjūmen xìng gāo cǎi liè de lái zhùhè, zàntàn tā yǒu fúqi.|Para tetangga datang dengan gembira memberi selamat dan mengagumi keberuntungannya.
-老人摇了摇头：“谁知道这不是一件坏事呢？”|Lǎorén yáo le yáo tóu: "Shéi zhīdào zhè bú shì yí jiàn huàishì ne?"|Kakek itu menggeleng: “Siapa tahu ini justru hal buruk?”
+老人摇了摇头：“谁知道这不是一件坏事呢？”|Lǎorén yáo le yáo tóu: "Shéizhīdào zhè bú shì yí jiàn huàishì ne?"|Kakek itu menggeleng: “Siapa tahu ini justru hal buruk?”
 他的儿子对那匹马着了迷，天天骑，非常快活。|Tā de érzi duì nà pǐ mǎ zhe le mí, tiāntiān qí, fēicháng kuàihuo.|Putranya terpikat pada kuda itu, menungganginya setiap hari dengan riang.
 没想到，有一天他从马上摔下来，摔断了腿。|Méi xiǎngdào, yǒu yì tiān tā cóng mǎshàng shuāi xiàlai, shuāiduàn le tuǐ.|Tak disangka suatu hari dia jatuh dari kuda dan kakinya patah.
-大家又来安慰，老人还是那句话：“谁知道这不是一件好事呢？”|Dàjiā yòu lái ānwèi, lǎorén háishi nà jù huà: "Shéi zhīdào zhè bú shì yí jiàn hǎoshì ne?"|Orang-orang kembali menghibur, tetapi kakek itu tetap berkata: “Siapa tahu ini justru hal baik?”
+大家又来安慰，老人还是那句话：“谁知道这不是一件好事呢？”|Dàjiā yòu lái ānwèi, lǎorén háishi nà jù huà: "Shéizhīdào zhè bú shì yí jiàn hǎoshì ne?"|Orang-orang kembali menghibur, tetapi kakek itu tetap berkata: “Siapa tahu ini justru hal baik?”
 一年以后，战争开始了，村里的年轻人都去打仗，很多人再也没有回来。|Yì nián yǐhòu, zhànzhēng kāishǐ le, cūn li de niánqīng rén dōu qù dǎzhàng, hěn duō rén zài yě méiyǒu huílai.|Setahun kemudian perang pecah; pemuda desa pergi berperang dan banyak yang tidak kembali.
 他的儿子因为腿不好，留在了家里，一家人平平安安。|Tā de érzi yīnwèi tuǐ bù hǎo, liú zài le jiā li, yìjiārén píngpíng'ān'ān.|Putranya tetap di rumah karena kakinya, dan sekeluarga selamat.
 人们感慨地说：好事和坏事，常常会互相变化，保持平静的心态最重要。|Rénmen gǎnkǎi de shuō: hǎoshì hé huàishì, chángcháng huì hùxiāng biànhuà, bǎochí píngjìng de xīntài zuì zhòngyào.|Orang berkata penuh haru: hal baik dan buruk sering saling berubah, yang terpenting menjaga sikap tenang.`,

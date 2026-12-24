@@ -62,16 +62,14 @@ ${EX(`一举两得|yì jǔ liǎng dé|sekali tindakan dua hasil (sekali dayung d
   ],
   core: `
 长期|chángqī|jangka panjang|5
-所谓|suǒwèi|yang disebut|5
 摒弃|bìngqì|meninggalkan, membuang|6
 机制|jīzhì|mekanisme|6
 可持续|kě chíxù|berkelanjutan|6
-融合|rónghé|berpadu|6
-深远|shēnyuǎn|jangka panjang (pengaruh)|6`
+融合|rónghé|berpadu|6`
 });
 
 stage({
-  id: 's7', no: 7, guide: true, lessons: S7, soon: 'Baru 50 dari 55 pelajaran Tahap 7 yang tersedia; sisanya ditambahkan bertahap. Sementara itu, tab Kosakata inti berisi kata pilihan yang belum masuk pelajaran.', name: 'Profesional', zh: '高等', lv: 'var(--lv7)',
+  id: 's7', no: 7, guide: true, lessons: S7, name: 'Profesional', zh: '高等', lv: 'var(--lv7)',
   targets: ['HSK 3.0 · 7–9'],
   blurb: 'Level baru HSK 3.0: ±11.000 kata, 3.000+ hanzi. Satu ujian, skor menentukan level 7, 8 atau 9. Termasuk berbicara dan menerjemahkan.',
   html: () => `
@@ -131,7 +129,6 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Pelajara
 匮乏|kuìfá|kekurangan|7
 屡见不鲜|lǚ jiàn bù xiān|sudah sering terjadi|7
 秉性|bǐngxìng|watak|7
-迄今|qìjīn|hingga kini|7
 倾注|qīngzhù|mencurahkan|7
 诠释|quánshì|menafsirkan|7
 甄别|zhēnbié|menyaring, memilah|7
@@ -140,7 +137,5 @@ ${BOX('tip', 'Catatan jujur', '<p>Level 7–9 butuh ribuan jam belajar. Pelajara
 因地制宜|yīn dì zhì yí|menyesuaikan dengan kondisi setempat|7
 蕴含|yùnhán|mengandung (makna)|7
 运筹帷幄|yùn chóu wéi wò|menyusun strategi dari balik layar|7
-旨在|zhǐzài|bertujuan|7
-综上所述|zōng shàng suǒ shù|berdasarkan semua di atas|7
 左右为难|zuǒ yòu wéi nán|serba salah|7`
 });
